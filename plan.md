@@ -18,6 +18,20 @@ The pilot implements a persistent speech GRU, a standing bank for role and expli
 
 **B1 data ready.** The paired-audio diagnostic contains 11 training sessions and six held-out sessions. The GPU launcher resumes a four-step checkpoint and renders both splits with generated assistant feedback. Remote training awaits hardware. [Experiment and launch instructions](experiments/phase_b/b1_speech/README.md)
 
+### Proposed first substantial speech training
+
+Keep the 11-session run as a regression check. The next capability target is an English assistant that can produce previously unheard sentences in one voice, answer short requests from unfamiliar speakers and accept a correction during its own speech. Evaluate tools after establishing this no-tool baseline.
+
+| Stage | Proposed starting data | Learning signal |
+| --- | --- | --- |
+| Speech pretraining | 5,000 unique hours of diverse English speech, with transcripts where available | Predict subsequent codec frames causally and train a transcript-alignment head on labeled input. Use single-stream continuation examples and retain a separate duplex objective. |
+| Voice and duplex adaptation | 40 hours of consented target-voice recordings and 300 hours of genuinely synchronized dialogue | Learn pronunciation and prosody from the target voice. Learn listening, overlap and stop timing from intact speaker tracks. |
+| Short spoken instructions | 50,000 diverse question/answer and repair trajectories as a starting target | Supply appropriate answers in the target voice. Include matched contrasts, no-answer turns, independent reply recordings and human-recorded interruptions. Hold out intents, answer compositions, user speakers and source sessions before augmentation. |
+
+These figures are proposed experiment budgets. Report unique hours, voiced targets and repeated exposure separately. Compare the existing 84M policy with a 275M policy at matched data exposure. The latter uses 24 layers, width 1,024 and 16 query/four KV heads. A 490M candidate uses 28 layers, width 1,280 and 20 query/four KV heads. Counts exclude frozen Mimi. Increase capacity when the larger run improves free-running speech at acceptable streaming latency. If both models memorize the same narrow answers, invest in coverage and semantic supervision first.
+
+The staged PyTorch trainer now supports independent session batches, indexed codec shards, distributed loss normalization, validation, snapshot/resume and weight transfer. Five stages passed CPU gradient checks on one and two processes. Acquire and split the substantial corpora before booking extended training. Profile four H100s first, compare eight at equal global batch, and evaluate real generated audio at matched exposure. At 12.5 Hz a 5,000-hour pass contains 225M temporal ticks. Size the schedule from actual session lengths and measured valid ticks/s. [Data choices, scaling decisions, behavioral gates and remote commands](src/fluffy/0.2/docs/scaling.md) · [Full research curriculum](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#8-training-curriculum)
+
 ### Fluffy 0.1 coverage of the complete end-to-end system
 
 The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. The proposed interface retains eight searches with up to 32 encoded hits each. A read selects a search and a document within it, giving a one-byte address backed by a versioned runtime binding. Before training the tool heads, test source selection under candidate swaps and slot reuse across consecutive searches. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)

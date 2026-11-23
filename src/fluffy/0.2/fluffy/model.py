@@ -66,38 +66,39 @@ class TemporalBlock(nn.Module):
 
     def forward(self, x, offset, cache):
         c = self.c
-        length = len(x)
+        # Accept [T,W] in live sessions and [B,T,W] in the remote trainer.
+        length = x.size(-2)
         q, k, v = (
             self.qkv(self.norm(x))
-            .view(length, -1, c.width // c.heads)
-            .transpose(0, 1)
-            .split([c.heads, c.kv_heads, c.kv_heads], 0)
+            .unflatten(-1, (-1, c.width // c.heads))
+            .transpose(-3, -2)
+            .split([c.heads, c.kv_heads, c.kv_heads], -3)
         )
         ticks = torch.arange(offset, offset + length, device=x.device)
         angles = ticks[:, None] * self.freq
         q, k = self.rotate(q, angles), self.rotate(k, angles)
         if cache is not None:
-            k = torch.cat([cache[0], k], 1)
-            v = torch.cat([cache[1], v], 1)
+            k = torch.cat([cache[0], k], -2)
+            v = torch.cat([cache[1], v], -2)
         keys = torch.arange(
-            offset + length - k.size(1), offset + length, device=x.device
+            offset + length - k.size(-2), offset + length, device=x.device
         )
         distance = ticks[:, None] - keys
         visible = (distance >= 0) & (distance < c.window)
         groups = c.heads // c.kv_heads
         attended = F.scaled_dot_product_attention(
             q,
-            k.repeat_interleave(groups, 0),
-            v.repeat_interleave(groups, 0),
+            k.repeat_interleave(groups, -3),
+            v.repeat_interleave(groups, -3),
             attn_mask=visible,
         )
-        x = x + self.out(attended.transpose(0, 1).reshape(length, c.width))
+        x = x + self.out(attended.transpose(-3, -2).reshape_as(x))
         # Clone slices so a short cache cannot retain a whole prompt's storage.
-        keep = min(c.window - 1, k.size(1))
-        start = k.size(1) - keep
+        keep = min(c.window - 1, k.size(-2))
+        start = k.size(-2) - keep
         return x + self.ff(x), (
-            k[:, start:].contiguous().clone(),
-            v[:, start:].contiguous().clone(),
+            k[..., start:, :].clone(memory_format=torch.contiguous_format),
+            v[..., start:, :].clone(memory_format=torch.contiguous_format),
         )
 
 
@@ -139,10 +140,11 @@ class Policy(nn.Module):
     def core(self, user, previous, status, pending, offset=0, cache=None):
         paired = torch.cat((self.embed(user), self.embed(previous)), -1)
         mem, layers = (None, [None] * self.c.layers) if cache is None else cache
-        dialogue, mem = self.dialogue(paired[None], mem)
+        single = paired.ndim == 2
+        dialogue, mem = self.dialogue(paired.unsqueeze(0) if single else paired, mem)
         x = (
             self.input(paired)
-            + self.from_dialogue(dialogue[0])
+            + self.from_dialogue(dialogue[0] if single else dialogue)
             + self.status(status)
             + self.pending(pending)
         )

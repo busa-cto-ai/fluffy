@@ -1,5 +1,7 @@
 # Fluffy 0.2 source release
 
+For the first substantial fit, use the staged trainer and compare 84M and 275M at matched audio exposure. [Corpus budgets, stage commands, checkpointing and scaling criteria](docs/scaling.md)
+
 Phase B, before training. This directory contains the owned PyTorch model, session runtime, trainer, fixture, preset and executable architecture audit. The pilot has **83,967,366 trainable parameters** plus **79,308,609 frozen Mimi parameters**. No optimizer step was taken for the audit. [Architecture and tensor dimensions](docs/architecture.md)
 
 ## Validate offline

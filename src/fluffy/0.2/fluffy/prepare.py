@@ -62,6 +62,8 @@ def prepare(manifest, out, device):
         sample = {
             k: row[k] for k in ("session_id", "events", "actions", "pack", "role")
         }
+        if "group" in row:
+            sample["group"] = row["group"]
         if "backpressure" in row:
             sample["backpressure"] = row["backpressure"]
         if "visible" in row:
@@ -78,6 +80,7 @@ def prepare(manifest, out, device):
         index.append(
             {
                 "session_id": row["session_id"],
+                **({"group": row["group"]} if "group" in row else {}),
                 "file": file,
                 "ticks": len(user),
                 "sha256": hashlib.sha256((out / file).read_bytes()).hexdigest(),

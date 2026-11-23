@@ -208,12 +208,20 @@ def segment(model, batch, start, end, cache=None):
         start,
         cache,
     )
+    speech, operations, args, arg_logits = condition(model, state, batch, start)
+    targets = batch["assistant"][start:end].to(device)
+    voice, books = model.speech(speech, targets)
+    return (voice, books, operations), args, arg_logits, cache
+
+
+def condition(model, state, batch, start, supervise_tools=True):
+    """Use each tick's authorized text view and optionally supervise typed commands."""
     pub = Publisher(model.text)
     speech, operations = [], []
     args = {"query": [], "search": [], "document": [], "section": []}
     arg_logits = {}
     last = None
-    for i, o in enumerate(obs):
+    for i, o in enumerate(batch["observations"][start : start + len(state)]):
         if o.scene != last:
             ctx = pub.encode(o.scene)
             last = o.scene
@@ -226,7 +234,7 @@ def segment(model, batch, start, end, cache=None):
         z, u, op = model.branches(state[i : i + 1], ctx, o.busy, argvec)
         speech.append(z)
         operations.append(op)
-        cmd = batch["actions"][start + i]
+        cmd = batch["actions"][start + i] if supervise_tools else None
         if cmd and cmd["op"] == "SEARCH":
             _, pred = model.query(u, cmd["query"])
             target = model.book_offsets.new_tensor([*cmd["query"].encode(), 256])
@@ -247,9 +255,7 @@ def segment(model, batch, start, end, cache=None):
                     )
                 )
             arg_logits[start + i] = pred
-    targets = batch["assistant"][start:end].to(device)
-    voice, books = model.speech(torch.cat(speech), targets)
-    return (voice, books, torch.cat(operations)), args, arg_logits, cache
+    return torch.cat(speech), torch.cat(operations), args, arg_logits
 
 
 def terms(outputs, args, batch, start, end):
