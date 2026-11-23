@@ -81,7 +81,7 @@ At the action boundary, cache one width-128 search summary per published table a
 
 ### Publish a complete evidence view for the voice
 
-The unit of publication is an immutable **evidence snapshot**. Its contents are the complete set of currently selected, eligible `READ` passage positions. The eight-search directory indexes candidates for future reads. A search hit alone does not add its preview to speech evidence. A completed passage can become visible while other requests are still pending.
+The unit of publication is an immutable **evidence snapshot**. Its contents are the complete set of currently selected, eligible `READ` passage positions. The eight-search directory indexes candidates for future reads. A search hit alone does not add its preview to speech evidence. A completed passage can become visible while other requests are still pending. For retention across lookups, pin a validated source reference with its scope, version and freshness rule. The architecture proposal defines separate lifetimes for standing text, working evidence and spoken conversation. [Context lifetimes](architecture.md#proposed-context-lifetimes)
 
 | Owner | Work and handoff |
 | --- | --- |
