@@ -10,7 +10,7 @@ Phase A established a live Moshiko reference and replayable baselines. The curre
 
 ### Coverage of the complete end-to-end system
 
-The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. Before training the tool heads, test whether the proposed interface makes the correct action observable under a controlled candidate swap. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)
+The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. The proposed interface retains eight searches with up to 32 encoded hits each. A read selects a search and a document within it, giving a one-byte address backed by a versioned runtime binding. Before training the tool heads, test source selection under candidate swaps and slot reuse across consecutive searches. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)
 
 | Section | Implemented and exercised | Still open on this policy |
 | --- | --- | --- |

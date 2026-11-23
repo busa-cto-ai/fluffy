@@ -1,0 +1,8 @@
+{
+  "packed_and_one_hot_addresses_checked": 256,
+  "out_of_order_searches_published": 8,
+  "late_generation_rejected": true,
+  "pinned_read_source_after_wrap": "source-0-0",
+  "new_read_source_after_wrap": "replacement",
+  "optimizer_steps": 0
+}
