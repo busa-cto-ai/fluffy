@@ -1,5 +1,7 @@
 # Evaluation
 
+**0.3 evidence comparison.** Render the same recorded prompt with original, swapped and withheld passages. Score blind spoken facts and first-visible latency, using 0.2 as the GRU control. [Panel instructions](../../src/fluffy/0.3/README.md) · [CPU wiring comparison](../../src/fluffy/0.3/evals/evidence-01/panel-smoke.json)
+
 **0.2 checks.** The CPU audit compares tensor calculations against independent references, exercises publication races and tests all document addresses. The separate waveform check measures actual frozen Mimi timing and verifies the final partial frame. [Audit and commands](../../src/fluffy/0.2/README.md) · [Results](../../src/fluffy/0.2/evals/context-01/report.json) · [PCM timing](../../src/fluffy/0.2/evals/audio-01/report.json)
 
 ## Fluffy 0.1 baseline

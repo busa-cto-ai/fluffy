@@ -1,5 +1,7 @@
 # Training
 
+**0.3 B3 training.** Transfer a matching 0.2 speech checkpoint, then train the pretrained passage backbone and learned K/V projection through grounded speech losses. Match the two arms on source splits, exposure and evaluation. [Transfer and staged training](../../src/fluffy/0.3/README.md)
+
 For the first substantial fit, use the staged trainer and compare 84M and 275M at matched audio exposure. [Corpus budgets, stage commands, checkpointing and scaling criteria](../../src/fluffy/0.2/docs/scaling.md)
 
 **0.2 training path.** Seven loss terms cover voice activity, voiced codec prediction, operation, query bytes, search ID, document slot and section. The compiler replays observed cutoffs and source lifetimes. A zero-step backward check reached all 105 named parameter tensors on the small preset. Use the versioned instructions for remote training and resume. [Trainer and data](../../src/fluffy/0.2/README.md) · [Audit](../../src/fluffy/0.2/evals/context-01/report.json)

@@ -1,19 +1,21 @@
 # Fluffy
 
-Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The current **0.2 pre-training pilot** maintains conversation history, standing role and domain context, retained references and temporary search/read results. [Standalone release](src/fluffy/0.2/README.md) · [Tensor architecture](src/fluffy/0.2/docs/architecture.md) · [Project plan](plan.md)
+Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The current **0.3 pre-training pilot** encodes each complete READ with a pretrained bidirectional Transformer and supplies token-level keys and values to the causal speech policy. [Standalone release](src/fluffy/0.3/README.md) · [Tensor architecture](src/fluffy/0.3/docs/architecture.md) · [Project plan](plan.md)
 
 | Directory | Contents |
 | --- | --- |
-| [src/](src/fluffy/0.2/) | Policy, codec, training, checkpoints and streaming runtime |
+| [src/](src/fluffy/0.3/) | Policy, codec, training, checkpoints and streaming runtime |
 | [docs/](docs/fluffy/README.md) | Engineering handbook and version history |
-| [experiments/](experiments/fluffy/0.2/) | Pilot dimensions and [research runs](experiments/README.md) |
-| [datasets/](datasets/fluffy/0.2/) | Catalog and synthetic trajectory for the wiring checks |
-| [evals/](evals/fluffy/0.2/) | Numerical references, async replay checks and measured results |
+| [experiments/](experiments/fluffy/0.3/) | Pilot dimensions and [research runs](experiments/README.md) |
+| [datasets/](datasets/fluffy/0.3/) | Catalog and synthetic trajectory for the wiring checks |
+| [evals/](evals/fluffy/0.3/) | Numerical references, async replay checks and measured results |
 
-Run the architecture audit from the versioned directory in a Python environment with PyTorch.
+Run the architecture audit from the versioned directory in a Python 3.12 environment.
 
 ```bash
-cd src/fluffy/0.2
+cd src/fluffy/0.3
+python -m pip install -r requirements.txt
+python -m fluffy.evidence
 python -m evals.check --pilot
 ```
 

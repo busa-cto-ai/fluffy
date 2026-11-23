@@ -1,5 +1,7 @@
 # Inference
 
+**0.3 publication.** One background pass over a full READ creates token-level K/V. Every subsequent eligible audio tick can query the cached bank. [Runtime contract](../../src/fluffy/0.3/docs/architecture.md)
+
 **0.2 session loop.** Each tick samples device-ready text banks, advances the speech-only recurrent summary and temporal cache, and predicts speech and an optional tool action. Two workers handle commands and a separate publisher packs text K/V. Revision clears the working set while eligible pins and dialogue survive. [Streaming code](../../src/fluffy/0.2/fluffy/stream.py) · [State and cutoffs](../../src/fluffy/0.2/docs/architecture.md)
 
 ## Fluffy 0.1 baseline

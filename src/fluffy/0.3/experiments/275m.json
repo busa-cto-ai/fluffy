@@ -1,0 +1,15 @@
+{
+  "width": 1024,
+  "layers": 24,
+  "heads": 16,
+  "kv_heads": 4,
+  "window": 128,
+  "embedding": 128,
+  "books": 8,
+  "vocab": 2048,
+  "records": 2,
+  "excerpt_bytes": 96,
+  "memory": 128,
+  "role_bytes": 128,
+  "pins": 2
+}

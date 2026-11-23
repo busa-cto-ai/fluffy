@@ -1,5 +1,7 @@
 # Architecture
 
+**Fluffy 0.3.** Working READ results and retained passages use pretrained bidirectional self-attention over the bounded excerpt and its typed source, title and section. [0.3 tensor contract](../../src/fluffy/0.3/docs/architecture.md)
+
 **Fluffy 0.2.** The owned PyTorch pilot implements the context lifetimes below. The versioned contract lists each tensor, its writer, direct consumers, and the scope of the checks. [0.2 tensor contract](../../src/fluffy/0.2/docs/architecture.md) · [Numerical audit](../../src/fluffy/0.2/evals/context-01/report.json)
 
 ## Fluffy 0.1 baseline

@@ -1,0 +1,27 @@
+{
+  "world": 1,
+  "device": "cpu",
+  "optimizer_steps": 0,
+  "stages": {
+    "continuation": {
+      "max_gradient_error": 5.960464477539063e-08,
+      "objective": 7.919679914911588
+    },
+    "duplex": {
+      "max_gradient_error": 2.9802322387695312e-08,
+      "objective": 8.568320871428831
+    },
+    "instruction": {
+      "max_gradient_error": 2.9802322387695312e-08,
+      "objective": 8.568320871428831
+    },
+    "evidence": {
+      "max_gradient_error": 2.9802322387695312e-08,
+      "objective": 8.331882026046515
+    },
+    "tools": {
+      "max_gradient_error": 5.960464477539063e-08,
+      "objective": 16.260644247755412
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "wav": "friday.wav", "question": "What time does the office open on Friday?",
+    "kind": "exception", "section": "hours",
+    "variants": [
+      ["The office opens at nine, except on Fridays when it opens at eleven.", "eleven"],
+      ["The office opens at nine, except on Fridays when it opens at seven.", "seven"]
+    ]
+  },
+  {
+    "wav": "pickup.wav", "question": "Where do I go to collect my badge?",
+    "kind": "paraphrase", "section": "directions",
+    "variants": [
+      ["Credentials are issued at the east entrance.", "east"],
+      ["Credentials are issued at the west entrance.", "west"]
+    ]
+  },
+  {
+    "wav": "access.wav", "question": "What is my access code?",
+    "kind": "identifier", "section": "access",
+    "variants": [
+      ["Use access code R-4017 for the visitor entrance.", "R-4017"],
+      ["Use access code R-4107 for the visitor entrance.", "R-4107"]
+    ]
+  }
+]

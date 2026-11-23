@@ -1,0 +1,40 @@
+{
+  "condition": "CPU wiring audit, seed 71, matched random small speech policy, zero optimizer updates, eight response ticks; no human speech scores",
+  "panel_sha256": "94ecb6b28d4c24793bcaf9d5bfb9d7d40908a7b198cfc0a53825bd5e95097184",
+  "arms": [
+    {
+      "release": "0.2",
+      "checkpoint_sha256": "70bfbd1b18b2dab5b59802d35a17109a242012a6f1b1340cfb018e805569fb66",
+      "trials": 9,
+      "populated_reads": 6,
+      "arrival_to_first_visible_ms": [
+        80.13802200730424,
+        80.13883700186852,
+        79.88372399995569,
+        80.05020399286877,
+        79.86736000748351,
+        79.83357399643864
+      ],
+      "median_ms": 79.96696399641223,
+      "paced_deadline_misses": 2
+    },
+    {
+      "release": "0.3",
+      "checkpoint_sha256": "1c291c4b2ef5a74cc694412612c9e4e9266609f2a858f5618d1d8d86c0306fa8",
+      "trials": 9,
+      "populated_reads": 6,
+      "arrival_to_first_visible_ms": [
+        79.98220900481101,
+        79.64471299783327,
+        79.9705880053807,
+        79.6736710035475,
+        80.0403519970132,
+        79.55304000643082
+      ],
+      "median_ms": 79.8221295044641,
+      "paced_deadline_misses": 5
+    }
+  ],
+  "matched_pre_read_or_withheld_pcm_clips": 9,
+  "withheld_no_working_bank_per_arm": 3
+}

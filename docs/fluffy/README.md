@@ -1,6 +1,6 @@
 # Fluffy engineering handbook
 
-**Current release · 0.2.** The pilot now implements separate speech and text memory lifetimes, a general query head and a masked 8×32 READ pointer. [Tensor contract](../../src/fluffy/0.2/docs/architecture.md) · [Run the audit](../../src/fluffy/0.2/README.md)
+**Current release · 0.3.** READ passages and retained excerpts use full-context pretrained BERT self-attention. The causal voice reads every published body token through gated cross-attention. [Tensor contract](../../src/fluffy/0.3/docs/architecture.md) · [Matched comparison](../../src/fluffy/0.3/README.md)
 
 ## Fluffy 0.1 baseline
 
@@ -21,6 +21,7 @@ Fluffy 0.1 is the first versioned engineering baseline for the owned speech poli
 
 | Tag | Engineering baseline | Evidence |
 | --- | --- | --- |
+| `fluffy-v0.3` | Pretrained bidirectional passage self-attention, token-level K/V and matched GRU comparison. | [Numerical and runtime audit](../../src/fluffy/0.3/evals/evidence-01/report.json) · [Paired PCM diagnostic](../../src/fluffy/0.3/evals/evidence-01/panel-smoke.json) |
 | `fluffy-v0.2` | Recurrent speech state, standing role and retained sources, asynchronous packed K/V and directory pointers. | [Numerical and runtime audit](../../src/fluffy/0.2/evals/context-01/report.json) · [Frozen codec replay](../../src/fluffy/0.2/evals/audio-01/report.json) |
 | `fluffy-v0.1-source` | Standalone source layout with bundled datasets, retrieval and evals. | [Isolated verification](../../src/fluffy/0.1/evals/portable-01/report.json) |
 | `fluffy-v0.1` | Owned PyTorch policy, frozen Mimi, asynchronous read-only tools and source-aware evidence keys. Zero optimizer steps on this policy. | [14 structural checks](../../experiments/phase_b/remote_policy/results/source-keys-01/report.json) · [Verified transfer bundle and digest](../../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json) |
