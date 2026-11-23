@@ -1,0 +1,7 @@
+.env
+__pycache__/
+experiments/**/data/local/
+experiments/**/results/*/*.wav
+experiments/**/results/*/*.pt
+experiments/**/results/*/timing.json
+experiments/**/results/**/*.wav

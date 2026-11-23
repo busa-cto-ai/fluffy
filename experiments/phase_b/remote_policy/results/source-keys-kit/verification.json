@@ -1,0 +1,9 @@
+{
+  "sha256": "5e4c977d070e074cfdf014c15909bb00e92f1d0a0c9f934d12f1d856fd3a848e",
+  "bytes": 85272,
+  "unpacked_checks": 14,
+  "heldout_sessions": 5,
+  "heldout_pair_score_reproduced": true,
+  "trainer_cli": true,
+  "optimizer_steps": 0
+}

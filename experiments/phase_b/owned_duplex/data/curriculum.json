@@ -1,0 +1,45 @@
+{
+  "commands": [
+    [
+      "alpha",
+      "A148"
+    ],
+    [
+      "bravo",
+      "A184"
+    ],
+    [
+      "hello",
+      null
+    ],
+    [
+      "thanks",
+      null
+    ]
+  ],
+  "train_voices": [
+    "kal",
+    "slt",
+    "awb",
+    "rms",
+    "nova",
+    "echo"
+  ],
+  "replay_voice": "alloy",
+  "output_voice": "slt",
+  "facts": [
+    [
+      "09:15",
+      "The departure time is nine fifteen."
+    ],
+    [
+      "14:30",
+      "The departure time is fourteen thirty."
+    ]
+  ],
+  "templates": [
+    "Departure moved to {} UTC.",
+    "Departed Rotterdam at {} UTC.",
+    "The scheduled time is {} UTC."
+  ]
+}
