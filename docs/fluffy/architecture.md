@@ -1,5 +1,9 @@
 # Architecture
 
+**Fluffy 0.2.** The owned PyTorch pilot implements the context lifetimes below. The versioned contract lists each tensor, its writer, direct consumers, and the scope of the checks. [0.2 tensor contract](../../src/fluffy/0.2/docs/architecture.md) · [Numerical audit](../../src/fluffy/0.2/evals/context-01/report.json)
+
+## Fluffy 0.1 baseline
+
 One causal Transformer advances on user audio and previously committed assistant output. Its state drives two decisions each tick: what to say and whether to launch a tool. Text enters through a bounded evidence memory. [Policy implementation](../../src/fluffy/0.1/fluffy/model.py) · [Pilot dimensions](../../src/fluffy/0.1/experiments/pilot.json)
 
 | Specification | Fluffy 0.1 decision | Open question |
@@ -13,16 +17,18 @@ One causal Transformer advances on user audio and previously committed assistant
 
 The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen codec parameters**. The earlier live Moshiko reference supplied a comparison for duplex behavior. The owned policy starts from random weights. [Configuration and accounting](../../src/fluffy/0.1/README.md)
 
-## Proposed context lifetimes
+<a id="proposed-context-lifetimes"></a>
 
-The text side keeps an explicit account of the role, reference knowledge and available evidence. The speech side carries the history needed to understand the next utterance. The same causal policy uses both. The following write and read rules are proposed for the next pilot. Fluffy 0.1 implements bounded audio history and a scoped evidence read. Longer-lived dialogue state and standing text context are design work. [Dialogue state in §5.4](../../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#54-dialogue-state-organization)
+## Context lifetimes in Fluffy 0.2
+
+The text side keeps an explicit account of the role, reference knowledge and available evidence. The speech side carries the history needed to understand the next utterance. The same causal policy uses both. Fluffy 0.2 implements the following write and read rules. Learning to use them remains a Phase B experiment. [Dialogue state in §5.4](../../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#54-dialogue-state-organization)
 
 | Context | Who writes it and when it changes | What the policy uses it for |
 | --- | --- | --- |
 | Standing role and domain concepts | The application publishes a versioned role and domain pack, with a bounded active selection of definitions and conventions. These survive tool calls and topic changes. | Both speech and action can consult role and terminology. The runtime enforces actual permissions. |
 | Retained reference facts | An explicit retention policy can pin a selected passage across lookups. Store its stable source, section, version, scope and freshness rule. Recheck on source change, expiry or access change. | Reuse supporting knowledge after the originating search slot has been recycled. Keep a retained fact replaceable when its source changes. |
 | Search and read working context | The tool runtime owns the bounded search history and currently eligible excerpts. New searches, revisions and evictions change this view. | The action worker selects a document from its description. The voice reads the selected passages for the current answer. |
-| Spoken conversation | The audio loop advances a bounded dialogue state from user speech and committed assistant output. A proposed recurrent summary carries referents, commitments, corrections and unfinished turns beyond the temporal window. Reset it at session end for this pilot. | Understand “the other one,” recall a promise, or resume an interrupted explanation. Preserve the distinction between what was said and what a current source supports. |
+| Spoken conversation | The audio loop advances a bounded dialogue state from user speech and committed assistant output. A recurrent summary provides a path beyond the temporal window for learning referents, commitments, corrections and unfinished turns. Reset it at session end for this pilot. | Understand “the other one,” recall a promise, or resume an interrupted explanation. Preserve the distinction between what was said and what a current source supports. |
 
 **First integration.** Let the current dialogue state independently query a standing text bank and an active evidence bank. Give them separate gates and capacity budgets so a large retrieval cannot evict the role. Within the standing bank, reserve space for the application role and tag retained facts as source material with their own quota. Publish both as versioned K/V snapshots off the audio clock. At each tick the speech head sees the snapshots eligible at its cutoff; the action branch also gets standing role context and the separate search directory. The dialogue summary updates causally from speech history. An ordinary `READ` writes working evidence. Pinning a fact requires an explicit retention decision, and editing a role requires an application update. A pin stores the stable source reference because the one-byte search address can be reused. [Tool protocol](tool-protocol.md#publish-a-complete-evidence-view-for-the-voice)
 

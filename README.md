@@ -1,18 +1,20 @@
 # Fluffy
 
-Fluffy 0.1 is a PyTorch speech policy with a streaming audio loop and asynchronous read-only retrieval. The versioned directory can be copied to a training machine on its own. Start with the model and follow one frame through the session. [Source release](src/fluffy/0.1/README.md) · [model.py](src/fluffy/0.1/fluffy/model.py) · [stream.py](src/fluffy/0.1/fluffy/stream.py)
+Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The current **0.2 pre-training pilot** maintains conversation history, standing role and domain context, retained references and temporary search/read results. [Standalone release](src/fluffy/0.2/README.md) · [Tensor architecture](src/fluffy/0.2/docs/architecture.md) · [Project plan](plan.md)
 
 | Directory | Contents |
 | --- | --- |
-| [src/](src/fluffy/0.1/) | Versioned implementation, including training, checkpoints, codec and inference |
+| [src/](src/fluffy/0.2/) | Policy, codec, training, checkpoints and streaming runtime |
 | [docs/](docs/fluffy/README.md) | Engineering handbook and version history |
-| [experiments/](experiments/README.md) | Research runs and the [0.1 pilot preset](experiments/fluffy/0.1/pilot.json) |
-| [datasets/](datasets/fluffy/0.1/) | Four wiring sessions, five evaluation sessions, voice fixtures and the retrieval pack |
-| [evals/](evals/fluffy/0.1/) | Executable checks, paired evidence scoring and reference results |
+| [experiments/](experiments/fluffy/0.2/) | Pilot dimensions and [research runs](experiments/README.md) |
+| [datasets/](datasets/fluffy/0.2/) | Catalog and synthetic trajectory for the wiring checks |
+| [evals/](evals/fluffy/0.2/) | Numerical references, async replay checks and measured results |
 
-The versioned entries under `datasets/`, `evals/` and `experiments/` link to the files shipped in the release. Run the architecture check from the repository root in a Python environment with PyTorch.
+Run the architecture audit from the versioned directory in a Python environment with PyTorch.
 
 ```bash
-cd src/fluffy/0.1
-python -m evals.check
+cd src/fluffy/0.2
+python -m evals.check --pilot
 ```
+
+The [0.1 release](src/fluffy/0.1/README.md) contains the earlier two-ID tool baseline and its held-out panel.

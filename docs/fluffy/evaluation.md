@@ -1,5 +1,9 @@
 # Evaluation
 
+**0.2 checks.** The CPU audit compares tensor calculations against independent references, exercises publication races and tests all document addresses. The separate waveform check measures actual frozen Mimi timing and verifies the final partial frame. [Audit and commands](../../src/fluffy/0.2/README.md) · [Results](../../src/fluffy/0.2/evals/context-01/report.json) · [PCM timing](../../src/fluffy/0.2/evals/audio-01/report.json)
+
+## Fluffy 0.1 baseline
+
 | Question | Fluffy 0.1 observation | What it establishes |
 | --- | --- | --- |
 | Can audio advance while retrieval is pending? | The harness held a worker for eight ticks, issued a revision and discarded the stale completion. All 14 structural checks passed on the small preset. [Report](../../experiments/phase_b/remote_policy/results/source-keys-01/report.json) | The causal schedule, bounded cache and evidence handoff work in replay. |

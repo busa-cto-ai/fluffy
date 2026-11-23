@@ -1,5 +1,9 @@
 # Inference
 
+**0.2 session loop.** Each tick samples device-ready text banks, advances the speech-only recurrent summary and temporal cache, and predicts speech and an optional tool action. Two workers handle commands and a separate publisher packs text K/V. Revision clears the working set while eligible pins and dialogue survive. [Streaming code](../../src/fluffy/0.2/fluffy/stream.py) · [State and cutoffs](../../src/fluffy/0.2/docs/architecture.md)
+
+## Fluffy 0.1 baseline
+
 ## One audio tick
 
 1. Encode the next 1,920 user samples. Apply a signaled revision and collect completed tool events. Each tick samples the available state even if a worker is still busy.

@@ -1,5 +1,9 @@
 # Training
 
+**0.2 training path.** Seven loss terms cover voice activity, voiced codec prediction, operation, query bytes, search ID, document slot and section. The compiler replays observed cutoffs and source lifetimes. A zero-step backward check reached all 105 named parameter tensors on the small preset. Use the versioned instructions for remote training and resume. [Trainer and data](../../src/fluffy/0.2/README.md) · [Audit](../../src/fluffy/0.2/evals/context-01/report.json)
+
+## Fluffy 0.1 baseline
+
 **Status at 0.1.** The owned policy has zero optimizer steps. The laptop is used for architecture and data checks. The first fit is planned for a separate GPU machine. [Verified baseline](../../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json)
 
 ## Inputs and objective
