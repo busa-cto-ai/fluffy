@@ -1,0 +1,16 @@
+{
+  "split": "heldout",
+  "checkpoint_sha256": null,
+  "answer_cases": 4,
+  "reviewed_answers": 0,
+  "intelligible_answers": null,
+  "correct_answers": null,
+  "fully_reviewed": false,
+  "silent_controls": 0,
+  "control_cases": 2,
+  "answers_voiced_before_question_ended": 4,
+  "answers_with_voice_after_question": 4,
+  "frames": 328,
+  "processing_over_80ms": 305,
+  "paced_deadline_misses": 325
+}

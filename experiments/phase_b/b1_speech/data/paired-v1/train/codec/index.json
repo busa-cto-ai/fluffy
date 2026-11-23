@@ -1,0 +1,71 @@
+{
+  "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+  "sessions": [
+    {
+      "session_id": "kal-chosen-red",
+      "file": "session-000000.pt",
+      "ticks": 67,
+      "sha256": "93e4c9739c9d166ace9029a8aa9f8e43557178299dc3627460b6c653afad9f13"
+    },
+    {
+      "session_id": "kal-chosen-blue",
+      "file": "session-000001.pt",
+      "ticks": 67,
+      "sha256": "2791fb340b6758003b8adb799c88e99422fffe078e949b1d8898b033166bcc18"
+    },
+    {
+      "session_id": "kal-pick-red",
+      "file": "session-000002.pt",
+      "ticks": 55,
+      "sha256": "5745a71f7bf7cdc03ce794107e6882822bdfefdc912166f45155f4a3a51c0a5d"
+    },
+    {
+      "session_id": "kal-pick-blue",
+      "file": "session-000003.pt",
+      "ticks": 55,
+      "sha256": "aa77dbad5b3bf2fa68d3638cf929cb21559a6e532117137d6773dc91ddd1d2db"
+    },
+    {
+      "session_id": "kal-listen",
+      "file": "session-000004.pt",
+      "ticks": 33,
+      "sha256": "5d6128cc93f65cb96c728c7bd77c092d5192057e34c5ca514df2c32401bc3d72"
+    },
+    {
+      "session_id": "rms-chosen-red",
+      "file": "session-000005.pt",
+      "ticks": 69,
+      "sha256": "d81e52359ee4a77b0f27bef5f535a0bb72d25c0fa85f3de649d9459849037744"
+    },
+    {
+      "session_id": "rms-chosen-blue",
+      "file": "session-000006.pt",
+      "ticks": 69,
+      "sha256": "e19177fda6048d003bc423aa05e25e45cda3a8af26196bdd3d59eb422107e729"
+    },
+    {
+      "session_id": "rms-pick-red",
+      "file": "session-000007.pt",
+      "ticks": 57,
+      "sha256": "95d90a7501a0b04233aad418fe81ee21b57377f9d79a56ba66e7f93feb65adfb"
+    },
+    {
+      "session_id": "rms-pick-blue",
+      "file": "session-000008.pt",
+      "ticks": 57,
+      "sha256": "109309be003fe77e4386fb57f903b3396a94a9f1fac2a2333c777a993fdbce51"
+    },
+    {
+      "session_id": "rms-listen",
+      "file": "session-000009.pt",
+      "ticks": 30,
+      "sha256": "5dc82d8fe08515fddae52db1512e6ac6f2902d2430254a211727d8a918d9cb99"
+    },
+    {
+      "session_id": "silence-train",
+      "file": "session-000010.pt",
+      "ticks": 24,
+      "sha256": "8a07b6643feae7bccc74aab364a367281d48329ec66dc0cfdfd2fe6e9dfd861f"
+    }
+  ]
+}

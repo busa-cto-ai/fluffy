@@ -1,0 +1,41 @@
+{
+  "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+  "sessions": [
+    {
+      "session_id": "awb-remember-red",
+      "file": "session-000000.pt",
+      "ticks": 62,
+      "sha256": "5c7674c2c56d2af457c674e30f1692cffe8d1bdf84b94d15347fa8085b7d5ac3"
+    },
+    {
+      "session_id": "awb-remember-blue",
+      "file": "session-000001.pt",
+      "ticks": 62,
+      "sha256": "c591a1f6a548f542ca6c79b4e2c52c1120f2cf1ba7cb446ee8239ce28da4af57"
+    },
+    {
+      "session_id": "awb-favorite-red",
+      "file": "session-000002.pt",
+      "ticks": 69,
+      "sha256": "fc4eb970bdfdb5bb6039f0f2c29ab09cb708dca0e17475b6e42bba8ee0562442"
+    },
+    {
+      "session_id": "awb-favorite-blue",
+      "file": "session-000003.pt",
+      "ticks": 69,
+      "sha256": "d23c3ac678c7424c088f043603b3ab25872705872f53319eb335183ad72e7992"
+    },
+    {
+      "session_id": "awb-listen",
+      "file": "session-000004.pt",
+      "ticks": 35,
+      "sha256": "2a8466d81fb7290b349df016d8be78e3437ff05f932ff32d783a20af68d239b6"
+    },
+    {
+      "session_id": "silence-heldout",
+      "file": "session-000005.pt",
+      "ticks": 31,
+      "sha256": "b5ab39cfba71af4d81fa1612a6e13e103d5168bb7f5333808572c07e470d3b59"
+    }
+  ]
+}

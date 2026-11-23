@@ -1,0 +1,142 @@
+{
+  "split": "heldout",
+  "device": "cpu",
+  "init": "random-small",
+  "checkpoint_sha256": null,
+  "manifest_sha256": "bc61caebd5a478adee131ec5fc62ab32391ac43beec9c28b5194346644f8f9bf",
+  "cases": [
+    {
+      "clip": "clip-000",
+      "session": "awb-favorite-red",
+      "expected": "red",
+      "prompt_end_tick": 46,
+      "frames": 69,
+      "voiced_ticks": [
+        0,
+        1,
+        2,
+        3,
+        20,
+        21,
+        28,
+        34,
+        35,
+        41,
+        42,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "deadline_misses": 69,
+      "processing_over_period": 69,
+      "p95_ms": 101.12557100364938
+    },
+    {
+      "clip": "clip-001",
+      "session": "awb-favorite-blue",
+      "expected": "blue",
+      "prompt_end_tick": 46,
+      "frames": 69,
+      "voiced_ticks": [
+        0,
+        1,
+        2,
+        3,
+        25,
+        31,
+        49
+      ],
+      "deadline_misses": 69,
+      "processing_over_period": 69,
+      "p95_ms": 104.08132479060441
+    },
+    {
+      "clip": "clip-002",
+      "session": "awb-remember-red",
+      "expected": "red",
+      "prompt_end_tick": 39,
+      "frames": 62,
+      "voiced_ticks": [
+        0,
+        1,
+        2,
+        3,
+        19,
+        20,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "deadline_misses": 62,
+      "processing_over_period": 55,
+      "p95_ms": 99.91904420676292
+    },
+    {
+      "clip": "clip-003",
+      "session": "awb-listen",
+      "expected": null,
+      "prompt_end_tick": 21,
+      "frames": 35,
+      "voiced_ticks": [
+        0,
+        1,
+        2,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "deadline_misses": 35,
+      "processing_over_period": 31,
+      "p95_ms": 94.56524920387892
+    },
+    {
+      "clip": "clip-004",
+      "session": "silence-heldout",
+      "expected": null,
+      "prompt_end_tick": 0,
+      "frames": 31,
+      "voiced_ticks": [
+        0,
+        1,
+        2
+      ],
+      "deadline_misses": 29,
+      "processing_over_period": 27,
+      "p95_ms": 102.03030850243522
+    },
+    {
+      "clip": "clip-005",
+      "session": "awb-remember-blue",
+      "expected": "blue",
+      "prompt_end_tick": 39,
+      "frames": 62,
+      "voiced_ticks": [
+        0,
+        1,
+        2,
+        3,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        42
+      ],
+      "deadline_misses": 61,
+      "processing_over_period": 54,
+      "p95_ms": 101.62920990187558
+    }
+  ]
+}

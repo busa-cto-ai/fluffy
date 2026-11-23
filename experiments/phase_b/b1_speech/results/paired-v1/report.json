@@ -1,0 +1,45 @@
+{
+  "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+  "assistant_voice": "slt",
+  "splits": {
+    "train": {
+      "sessions": 11,
+      "pairs": 4,
+      "controls": 3,
+      "speakers": [
+        "kal",
+        "rms"
+      ],
+      "families": [
+        "chosen",
+        "listen-train",
+        "pick",
+        "silence-train"
+      ],
+      "ticks": 583,
+      "voiced_target_ticks": 52,
+      "seconds": 46.64,
+      "index_sha256": "d15aa00dddd3170f521f74114e1717ac598ccd418e3862e3e7c01fd9618a9b09",
+      "manifest_sha256": "358f02cefebcd02fbd3dc61c268569690f5baea5f4c777a300f7c6786899ebb0"
+    },
+    "heldout": {
+      "sessions": 6,
+      "pairs": 2,
+      "controls": 2,
+      "speakers": [
+        "awb"
+      ],
+      "families": [
+        "favorite",
+        "listen-heldout",
+        "remember",
+        "silence-heldout"
+      ],
+      "ticks": 328,
+      "voiced_target_ticks": 26,
+      "seconds": 26.24,
+      "index_sha256": "410427455d358314940dbbf6de4a78b745b82aa41fb9b35beade560ffc839788",
+      "manifest_sha256": "bc61caebd5a478adee131ec5fc62ab32391ac43beec9c28b5194346644f8f9bf"
+    }
+  }
+}

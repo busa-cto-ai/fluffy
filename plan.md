@@ -14,6 +14,10 @@ The pilot implements a persistent speech GRU, a standing bank for role and expli
 
 **Next learning gate.** On the remote machine, establish intelligible B1 speech with no tools, then measure B2 interruption during actual output. For B3/B4, vary the earlier spoken referent, standing role, pin and latest source independently. Score resuming the interrupted task, role adherence, source freshness and audio timing. The 0.2 CPU waveform check exceeded the 80 ms budget on all five frames. [PCM report](src/fluffy/0.2/evals/audio-01/report.json)
 
+**Immediate B1 deliverable.** Prepare a narrow paired-audio task with counterfactual answers, silence and speaker/wording-disjoint evaluation. Use the tagged 0.2 release on the remote GPU. First check checkpoint/resume and timing, then establish that a tiny fit can generate intelligible answers when it hears its own previous output. Use those results to decide on speech initialization and corpus scale. [B1 experiment](B1.md#next-b1-experiment-with-fluffy-02)
+
+**B1 data ready.** The paired-audio diagnostic contains 11 training sessions and six held-out sessions. The GPU launcher resumes a four-step checkpoint and renders both splits with generated assistant feedback. Remote training awaits hardware. [Experiment and launch instructions](experiments/phase_b/b1_speech/README.md)
+
 ### Fluffy 0.1 coverage of the complete end-to-end system
 
 The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. The proposed interface retains eight searches with up to 32 encoded hits each. A read selects a search and a document within it, giving a one-byte address backed by a versioned runtime binding. Before training the tool heads, test source selection under candidate swaps and slot reuse across consecutive searches. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)

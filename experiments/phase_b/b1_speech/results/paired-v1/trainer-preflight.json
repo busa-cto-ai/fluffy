@@ -1,0 +1,21 @@
+{
+  "preset": "pilot.json",
+  "trainable_parameters": 83967366,
+  "training_sessions_forward_checked": [
+    "kal-chosen-red",
+    "kal-chosen-blue",
+    "kal-pick-red",
+    "kal-pick-blue",
+    "kal-listen",
+    "rms-chosen-red",
+    "rms-chosen-blue",
+    "rms-pick-red",
+    "rms-pick-blue",
+    "rms-listen",
+    "silence-train"
+  ],
+  "seed": 41,
+  "device": "cpu",
+  "chunk": 64,
+  "optimizer_steps": 0
+}
