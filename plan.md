@@ -10,7 +10,7 @@ Phase A established a live Moshiko reference and replayable baselines. The curre
 
 ### Coverage of the complete end-to-end system
 
-All six §3 subsections have an executable path in the remote reference. The table tracks each against its intended behavior.
+The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. Before training the tool heads, test whether the proposed interface makes the correct action observable under a controlled candidate swap. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)
 
 | Section | Implemented and exercised | Still open on this policy |
 | --- | --- | --- |

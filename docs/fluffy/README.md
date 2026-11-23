@@ -7,6 +7,7 @@ Fluffy 0.1 is the first versioned engineering baseline for the owned speech poli
 | Topic | What to find here |
 | --- | --- |
 | [Architecture](architecture.md) | The §3 modules, evidence read placement, model budget and open design decisions |
+| [Proposed SEARCH and READ protocol](tool-protocol.md) | What commands encode, which returned text each branch can see, and how to test source selection |
 | [Training](training.md) | Initialization, data splits, objectives and the sequence of learning experiments |
 | [Inference](inference.md) | The 80 ms audio tick, worker handoff, interruption handling and replay entry point |
 | [Evaluation](evaluation.md) | Reproducible checks, measured results and criteria for a live trial |
