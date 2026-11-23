@@ -1,5 +1,7 @@
 # Fluffy 0.1
 
+**Source release.** The standalone directory includes the PyTorch policy, fixtures, checkpointing and replay. [Release and run instructions](../../src/fluffy/0.1/README.md) · [Policy](../../src/fluffy/0.1/fluffy/model.py) · [Training](../../src/fluffy/0.1/fluffy/train.py) · [Streaming](../../src/fluffy/0.1/fluffy/stream.py)
+
 Fluffy 0.1 is the first versioned engineering baseline for the owned speech policy. It captures **Phase B, before training**. The next learning milestone is B1: intelligible speech on unseen requests. The research specification has its own version, v0.2. [Project plan](../../plan.md) · [Research specification](../../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md)
 
 | Topic | What to find here |
@@ -14,4 +16,5 @@ Fluffy 0.1 is the first versioned engineering baseline for the owned speech poli
 
 | Tag | Engineering baseline | Evidence |
 | --- | --- | --- |
+| `fluffy-v0.1-source` | Standalone source layout with bundled datasets, retrieval and evals. | [Isolated verification](../../src/fluffy/0.1/evals/portable-01/report.json) |
 | `fluffy-v0.1` | Owned PyTorch policy, frozen Mimi, asynchronous read-only tools and source-aware evidence keys. Zero optimizer steps on this policy. | [14 structural checks](../../experiments/phase_b/remote_policy/results/source-keys-01/report.json) · [Verified transfer bundle and digest](../../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json) |

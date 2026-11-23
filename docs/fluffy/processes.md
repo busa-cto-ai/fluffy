@@ -13,5 +13,7 @@ Edit these pages in place between releases. When a new baseline is ready, update
 ```bash
 git tag --list 'fluffy-v*'
 git show fluffy-v0.1:docs/fluffy/architecture.md
-git diff fluffy-v0.1..HEAD -- docs/fluffy experiments/phase_b/remote_policy
+git diff fluffy-v0.1-source..HEAD -- docs/fluffy src/fluffy/0.1
 ```
+
+The portable source baseline uses the tag `fluffy-v0.1-source`. To transfer just that directory, run `git archive --format=tar.gz --output=fluffy-0.1.tar.gz fluffy-v0.1-source:src/fluffy/0.1`. [Release contents](../../src/fluffy/0.1/README.md)

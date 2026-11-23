@@ -1,6 +1,6 @@
 # Architecture
 
-One causal Transformer advances on user audio and previously committed assistant output. Its state drives two decisions each tick: what to say and whether to launch a tool. Text enters through a bounded evidence memory. [Policy implementation](../../experiments/phase_b/remote_policy/code/model.py) · [Pilot dimensions](../../experiments/phase_b/remote_policy/data/pilot.json)
+One causal Transformer advances on user audio and previously committed assistant output. Its state drives two decisions each tick: what to say and whether to launch a tool. Text enters through a bounded evidence memory. [Policy implementation](../../src/fluffy/0.1/fluffy/model.py) · [Pilot dimensions](../../src/fluffy/0.1/experiments/pilot.json)
 
 | Specification | Fluffy 0.1 decision | Open question |
 | --- | --- | --- |
@@ -11,4 +11,4 @@ One causal Transformer advances on user audio and previously committed assistant
 | §3.5 Evidence | A byte GRU produces keys and values for up to two excerpts of 96 bytes each. Source identity contributes to the keys. Gated cross-attention reads them on the speech branch after the final temporal block. | Does the trained voice select the right source when both contain plausible facts? |
 | §3.6 State ownership | The session owns the audio clock and causal cache. Workers publish evidence under request IDs, revisions and document versions. | How should actual playout and learned corrections determine which output was committed? |
 
-The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen codec parameters**. The earlier live Moshiko reference supplied a comparison for duplex behavior. The owned policy starts from random weights. [Configuration and accounting](../../experiments/phase_b/remote_policy/README.md)
+The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen codec parameters**. The earlier live Moshiko reference supplied a comparison for duplex behavior. The owned policy starts from random weights. [Configuration and accounting](../../src/fluffy/0.1/README.md)

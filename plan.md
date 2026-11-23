@@ -2,7 +2,7 @@
 
 **Feasibility question.** Can one causal speech model keep listening and speaking while evidence arrives, then use that evidence to answer correctly? First establish a full-duplex speech reference. Next change one architectural feature at a time. Record parameters, memory and latency throughout. Apply the v0.2 size and efficiency targets during scaling, once the behavior works.
 
-[Fluffy engineering records and version history](docs/fluffy/README.md) · [Architecture specification](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md) · [B1 scope and exit criteria](B1.md) · [Experiment index, commands and results](experiments/README.md)
+[Fluffy 0.1 source release](src/fluffy/0.1/README.md) · [Fluffy engineering records and version history](docs/fluffy/README.md) · [Architecture specification](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md) · [B1 scope and exit criteria](B1.md) · [Experiment index, commands and results](experiments/README.md)
 
 ## Current phase — B, pre-training architecture pilot
 

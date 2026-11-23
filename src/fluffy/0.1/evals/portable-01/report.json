@@ -1,0 +1,14 @@
+{
+  "torch": "2.9.1+cu128",
+  "device": "cpu",
+  "source": "standalone copy outside the project, PYTHONPATH unset",
+  "structural_checks_passed": 14,
+  "heldout_scores_match_reference": true,
+  "stale_retrieval_check_passed": true,
+  "fixture_sessions_generated": 4,
+  "checkpoint_round_trip": "Restored initial policy and AdamW parameter groups at step zero",
+  "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+  "encoded_frames": 3,
+  "decoded_frames": 3,
+  "optimizer_steps": 0
+}

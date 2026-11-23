@@ -1,0 +1,23 @@
+{
+  "checkpoint": null,
+  "pair": {
+    "early": {
+      "voiced_ticks": 24,
+      "primary_nll_nats": {
+        "matching": 7.736911455790202,
+        "swapped": 7.737659136454265,
+        "closed": 7.745701154073079
+      },
+      "swapped_minus_matching_nats": 0.0007476806640625
+    },
+    "late": {
+      "voiced_ticks": 25,
+      "primary_nll_nats": {
+        "matching": 7.707241516113282,
+        "swapped": 7.706456604003907,
+        "closed": 7.713986206054687
+      },
+      "swapped_minus_matching_nats": -0.0007849121093750355
+    }
+  }
+}
