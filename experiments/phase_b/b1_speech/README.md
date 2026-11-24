@@ -39,8 +39,8 @@ The answer target is one word. Case and punctuation are ignored. Report intellig
 The prepared data includes all paired WAVs, timestamped manifests, Mimi code shards and hashes. To regenerate into a new directory, use the environment above and an FFmpeg build with Flite.
 
 ```bash
-python -m experiments.phase_b.b1_speech.code.build --out /tmp/b1-new
-python -m experiments.phase_b.b1_speech.code.verify --data /tmp/b1-new
+python -m experiments.phase_b.b1_speech.code.build --out work/b1-new
+python -m experiments.phase_b.b1_speech.code.verify --data work/b1-new
 ```
 
 A random small policy processed all 328 held-out frames on CPU with its own feedback. It emitted codes on both silence/listening controls and voiced before all four questions ended. The timing and activity metrics exercise the evaluation harness. GPU timing and listener scores require a remote run. [Smoke scores](results/random-small-01/scores.json)

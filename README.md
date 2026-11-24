@@ -1,6 +1,6 @@
 # Fluffy
 
-Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The current **0.3 pre-training pilot** encodes each complete READ with a pretrained bidirectional Transformer and supplies token-level keys and values to the causal speech policy. [Model and run instructions](src/README.md) · [Tensor architecture](docs/architecture.md) · [Project plan](plan.md)
+Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The **pre-training pilot** encodes each complete READ with a pretrained bidirectional Transformer and supplies token-level keys and values to the causal speech policy. [Model and run instructions](src/README.md) · [Tensor architecture](docs/architecture.md) · [Project plan](plan.md)
 
 | Directory | Contents |
 | --- | --- |
@@ -10,7 +10,7 @@ Fluffy is an owned PyTorch policy for duplex speech with asynchronous document r
 | [datasets/](datasets) | Catalog and synthetic trajectory for the wiring checks |
 | [evals/](evals) | Numerical references, async replay checks and measured results |
 
-For guidance on committing datasets, checkpoints and reference fixtures, see [Which artifacts belong in Git?](docs/processes.md#which-artifacts-belong-in-git).
+For local data and run directories, see [working directories](docs/processes.md#working-directories). For tracked fixtures, see [Which artifacts belong in Git?](docs/processes.md#which-artifacts-belong-in-git).
 
 Run the architecture audit from the repository root in a Python 3.12 environment.
 

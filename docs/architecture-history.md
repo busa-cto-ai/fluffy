@@ -1,12 +1,10 @@
 # Architecture history and design rationale
 
-**Fluffy 0.3.** Working READ results and retained passages use pretrained bidirectional self-attention over the bounded excerpt and its typed source, title and section. [0.3 tensor contract](architecture.md)
-
-**Fluffy 0.2.** The owned PyTorch pilot implements the context lifetimes below. The versioned contract lists each tensor, its writer, direct consumers, and the scope of the checks. 0.2 tensor contract (`git show fluffy-v0.2:src/fluffy/0.2/docs/architecture.md`) · Numerical audit (`git show fluffy-v0.2:src/fluffy/0.2/evals/context-01/report.json`)
+The current layer diagrams and limits are in the [model architecture](architecture.md). This page records earlier design choices and their unresolved behavioral tests. [Release history](README.md#release-history)
 
 ## Fluffy 0.1 baseline
 
-One causal Transformer advances on user audio and previously committed assistant output. Its state drives two decisions each tick: what to say and whether to launch a tool. Text enters through a bounded evidence memory. Policy implementation (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/model.py`) · Pilot dimensions (`git show fluffy-v0.1-source:src/fluffy/0.1/experiments/pilot.json`)
+One causal Transformer advances on user audio and previously committed assistant output. Its state drives two decisions each tick: what to say and whether to launch a tool. Text enters through a bounded evidence memory.
 
 | Specification | Fluffy 0.1 decision | Open question |
 | --- | --- | --- |
@@ -17,7 +15,7 @@ One causal Transformer advances on user audio and previously committed assistant
 | §3.5 Evidence | A byte GRU produces keys and values for up to two excerpts of 96 bytes each. Source identity contributes to the keys. Gated cross-attention reads them on the speech branch after the final temporal block. | Does the trained voice select the right source when both contain plausible facts? |
 | §3.6 State ownership | The session owns the audio clock and causal cache. Workers publish evidence under request IDs, revisions and document versions. | How should actual playout and learned corrections determine which output was committed? |
 
-The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen codec parameters**. The earlier live Moshiko reference supplied a comparison for duplex behavior. The owned policy starts from random weights. Configuration and accounting (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`)
+The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen codec parameters**. The earlier live Moshiko reference supplied a comparison for duplex behavior. The owned policy starts from random weights.
 
 <a id="proposed-context-lifetimes"></a>
 

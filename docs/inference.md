@@ -1,19 +1,15 @@
-# Inference
+# Streaming inference
 
-**0.3 publication.** One background pass over a full READ creates token-level K/V. Every subsequent eligible audio tick can query the cached bank. [Runtime contract](architecture.md)
-
-**0.2 session loop.** Each tick samples device-ready text banks, advances the speech-only recurrent summary and temporal cache, and predicts speech and an optional tool action. Two workers handle commands and a separate publisher packs text K/V. Revision clears the working set while eligible pins and dialogue survive. Streaming code (`git show fluffy-v0.2:src/fluffy/0.2/fluffy/stream.py`) · State and cutoffs (`git show fluffy-v0.2:src/fluffy/0.2/docs/architecture.md`)
-
-## Fluffy 0.1 baseline
+The session advances once per 1,920 samples of 24 kHz user audio. A tool worker can finish between ticks. Its result becomes available to the model when a complete, eligible text bank is ready at a tick boundary. [Session loop](../src/stream.py) · [Layer and publication diagrams](architecture.md)
 
 ## One audio tick
 
-1. Encode the next 1,920 user samples. Apply a signaled revision and collect completed tool events. Each tick samples the available state even if a worker is still busy.
-2. Run the causal core with current user codes, previous assistant output, tool status and authorized handles. The speech branch attends to eligible evidence. Empty memory passes the core state through.
-3. Generate speech codes or silence. Decode one frame, feed back the committed decision and advance the clock. The action head can independently submit a query from a snapshot of the shared state. A validated read publishes encoded evidence for a later tick. Session loop (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/stream.py`) · WAV replay (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/replay.py`)
+1. Frozen Mimi encodes the user frame. The session applies any signaled revision, collects tool completions and samples the published context.
+2. The causal core combines the new user codes with previous assistant output, dialogue state and tool status. The speech branch queries standing context and working READ evidence. The action branch can inspect the SEARCH directory and dispatch a worker.
+3. The speech head chooses voice or silence. The depth decoder predicts eight audio codes. The session commits its output as feedback for the next tick while input capture continues. [Speech and action heads](../src/model.py)
 
-## Interruption and timing
+## Replay and interruption
 
-A revision in the WAV harness mutes that tick with a short fade, invalidates earlier requests and keeps dialogue history. The harness supplies the revision tick. Learned interruption detection, acoustic echo control and tracking audio already played by a speaker remain open.
+Run `python -m src.replay --help` from the repository root. Use a mono PCM16 WAV at 24 kHz. The replay accepts a scripted revision tick, mutes that tick and invalidates superseded work while retaining dialogue history. Verify learned interruption detection, echo handling and actual speaker playout separately in a live trial. [WAV replay](../src/replay.py)
 
-Use `python -m fluffy.replay --help` from `src/fluffy/0.1/` inside a checkout of `fluffy-v0.1-source` for the replay arguments. The first GPU timing trial should record the checkpoint, device, per-run deadline misses and peak frame time with retrieval active. The versioned CPU replay provides the starting comparison. Replay examples (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [CPU timing](../experiments/phase_b/remote_policy/results/pcm-01/report.json)
+For timing, record the device, checkpoint, missed deadlines and processing times with retrieval active. For evidence, record backend completion and the first tick that acquired its bank. These measure different parts of the delay. [Evidence replay](../evals/evidence_panel.py)

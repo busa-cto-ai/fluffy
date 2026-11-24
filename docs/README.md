@@ -1,16 +1,10 @@
 # Fluffy engineering handbook
 
-**Current release · 0.3.** READ passages and retained excerpts use full-context pretrained BERT self-attention. The causal voice reads every published body token through gated cross-attention. [Tensor contract](architecture.md) · [Matched comparison](../src/README.md)
-
-## Fluffy 0.1 baseline
-
-**Source release.** The standalone directory includes the PyTorch policy, fixtures, checkpointing and replay. Release and run instructions (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · Policy (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/model.py`) · Training (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/train.py`) · Streaming (`git show fluffy-v0.1-source:src/fluffy/0.1/fluffy/stream.py`)
-
-Fluffy 0.1 is the first versioned engineering baseline for the owned speech policy. It captures **Phase B, before training**. The next learning milestone is B1: intelligible speech on unseen requests. The research specification has its own version, v0.2. [Project plan](../plan.md) · [Research specification](../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md)
+Fluffy listens and speaks on an 80 ms audio clock. SEARCH supplies a directory to the action branch. READ supplies token-level evidence to the speech branch. The next learning milestone is intelligible no-tool speech on held-out requests. [Model and run instructions](../src/README.md) · [Project plan](../plan.md)
 
 | Topic | What to find here |
 | --- | --- |
-| [Current model architecture](architecture.md) | Layer dimensions, both speech and tool output paths, and the two v0.3 tensor diagrams |
+| [Current model architecture](architecture.md) | Layer dimensions, both speech and tool output paths, and the speech and text layer diagrams |
 | [Architecture history and design rationale](architecture-history.md) | The §3 modules, evidence read placement, model budget and open design decisions |
 | [SEARCH and READ protocol](tool-protocol.md) | What commands encode, which returned text each branch can see, and how to test source selection |
 | [Training](training.md) | Initialization, data splits, objectives and the sequence of learning experiments |

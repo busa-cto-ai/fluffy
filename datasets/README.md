@@ -1,6 +1,6 @@
-# Fluffy 0.3 dataset review
+# Dataset review
 
-**Review status.** The only prepared speech training split is the tiny historical B1 diagnostic. The substantial v0.3 training, development and final-test selections are empty. The 5,000-hour figure is an acquisition proposal. The canonical data directory is `datasets/`. [Dataset inventory, candidate sources and split status](manifest.json)
+**Review status.** The only prepared speech training split is the tiny historical B1 diagnostic. The substantial training, development and final-test selections are empty. The 5,000-hour figure is an acquisition proposal. The canonical data directory is `datasets/`. [Dataset inventory, candidate sources and split status](manifest.json)
 
 ## What is already here?
 

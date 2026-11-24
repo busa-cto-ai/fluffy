@@ -1,4 +1,4 @@
-# Fluffy 0.3
+# Running Fluffy
 
 The PyTorch policy adds a pretrained bidirectional passage Transformer before audio cross-attention. Its pilot policy has 88.24M parameters. The speech core still runs on an 80 ms clock. [Architecture and learnable components](../docs/architecture.md) · [Structural audit](../evals/evidence-01/report.json)
 
@@ -21,10 +21,10 @@ python -m evals.stage_io
 Use the same sharded codec trajectories and the same split for both encoders. Begin from a speech-capable B1/B2 policy. The upgrade copies every shared weight, initializes BERT from its pinned weights and initializes a new passage K/V projection. It records the parent digest. Each release has its own checkpoint format and optimizer. The existing five stages run through `src.train_stage` and continue to support sampler and optimizer resume. Set `--config` to match the policy dimensions in the parent. The command below is a preflight using operator-provided data.
 
 ```bash
-python -m src.upgrade /path/to/v02-speech.pt --out results/from-v02
+python -m src.upgrade /path/to/v02-speech.pt --out runs/from-v02
 python -m src.train_stage --stage evidence --config src/presets/pilot.json \
-  --init results/from-v02/policy.pt --train-data data/evidence/train --val-data data/evidence/dev \
-  --steps 1000 --check-only --out results/evidence-check
+  --init runs/from-v02/policy.pt --train-data data/evidence/train --val-data data/evidence/dev \
+  --steps 1000 --check-only --out runs/evidence-check
 ```
 
 For a matched B3 comparison, train the two arms on identical oracle READ trajectories with matched exposure and tuning budget. Keep the original 0.2 initialization for its arm. Monitor no-tool speech across adaptations. Use the trained checkpoints to render the panel below before learned B4 tool selection.
