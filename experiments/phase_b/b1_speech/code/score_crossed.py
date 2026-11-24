@@ -45,16 +45,9 @@ def samples(path, start):
     return np.pad(pcm, (0, 10 * FRAME - len(pcm)))
 
 
-@torch.inference_mode()
-def score(args):
-    prior = read(EXPERIMENT / "results/laptop-5090-01/report.json")
-    crossed = read(args.crossed / "panel.json")
-    if args.baseline and crossed["checkpoint_sha256"] != prior["checkpoint_sha256"]:
-        raise ValueError(
-            "Crossed and baseline predictions must use the same frozen weights"
-        )
+def load_transcriber(weights, device):
     digest = hashlib.sha256()
-    for path in sorted(args.whisper.iterdir()):
+    for path in sorted(weights.iterdir()):
         if path.is_file() and path.suffix in {".safetensors", ".json", ".txt"}:
             digest.update(path.name.encode() + b"\0" + bytes.fromhex(file_hash(path)))
     if (
@@ -62,15 +55,14 @@ def score(args):
         != "f0501f16290bbd42497c996f5dd880d92ae01fa62d668336788cfb7789848ab0"
     ):
         raise ValueError("Unexpected local Whisper model, vocabulary or configuration")
-    processor = WhisperProcessor.from_pretrained(args.whisper, local_files_only=True)
+    processor = WhisperProcessor.from_pretrained(weights, local_files_only=True)
     asr = (
-        WhisperForConditionalGeneration.from_pretrained(
-            args.whisper, local_files_only=True
-        )
+        WhisperForConditionalGeneration.from_pretrained(weights, local_files_only=True)
         .eval()
-        .to(args.device)
+        .to(device)
     )
 
+    @torch.inference_mode()
     def transcribe(path):
         pcm = subprocess.check_output(
             [
@@ -96,10 +88,22 @@ def score(args):
             x, sampling_rate=16000, return_tensors="pt", return_attention_mask=True
         )
         ids = asr.generate(
-            **inputs.to(args.device), do_sample=False, num_beams=1, max_new_tokens=32
+            **inputs.to(device), do_sample=False, num_beams=1, max_new_tokens=32
         )
         return processor.batch_decode(ids, skip_special_tokens=True)[0].strip()
 
+    return transcribe
+
+
+@torch.inference_mode()
+def score(args):
+    prior = read(EXPERIMENT / "results/laptop-5090-01/report.json")
+    crossed = read(args.crossed / "panel.json")
+    if args.baseline and crossed["checkpoint_sha256"] != prior["checkpoint_sha256"]:
+        raise ValueError(
+            "Crossed and baseline predictions must use the same frozen weights"
+        )
+    transcribe = load_transcriber(args.whisper, args.device)
     references = {}
     calibration = {}
     ref_data = read(EXPERIMENT / "results/pretraining-control-01/report.json")

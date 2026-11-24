@@ -1,0 +1,1601 @@
+{
+  "checkpoint_sha256": "82bf55afcae131a0522d07692201fc8cf1bfb4f253d47e93f3890ccfeee39a7b",
+  "manifest_sha256": "95a437414cdd533455fb871c5ca74191f25f91dd08a71ea7ce6ece9b4fb41d99",
+  "asr": "openai/whisper-small.en",
+  "asr_revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "cases": [
+    {
+      "session": "b1v2-kal-today-gap3-red",
+      "expected": "red",
+      "tick": 44,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0331220626831055,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0,
+          "active_at_fork": true
+        }
+      },
+      "input_codes": {
+        "count": 512,
+        "different": [
+          [
+            17,
+            4
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            57,
+            3
+          ],
+          [
+            57,
+            4
+          ],
+          [
+            57,
+            5
+          ]
+        ]
+      },
+      "replays": {
+        "prepared-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.0331106185913086
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 45,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        "live-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.025106430053711
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 45,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        "live-reference-history": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.025106430053711
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "forced_word": null,
+          "whisper": "then",
+          "listening_sha256": "7f9604ac6739e686ea19c6a8cd5109c21252f6dcd30a4dbde85230e3d736963c"
+        },
+        "live-force-red": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.025106430053711
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "forced_word": "red",
+          "whisper": "Red.",
+          "listening_sha256": "6cdc9200f10d0e36a0596adaa0c1ecebda379b1350803ef6f13e49eaa7989df8"
+        },
+        "live-force-blue": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.025106430053711
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 45,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": "blue",
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-today-gap3-blue",
+      "expected": "blue",
+      "tick": 44,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.2010116577148438,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.1875,
+          "active_at_fork": true
+        }
+      },
+      "input_codes": {
+        "count": 512,
+        "different": [
+          [
+            26,
+            3
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            58,
+            3
+          ],
+          [
+            58,
+            4
+          ],
+          [
+            58,
+            6
+          ],
+          [
+            58,
+            7
+          ]
+        ]
+      },
+      "replays": {
+        "prepared-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.201003074645996
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        "live-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.2078781127929688
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        "live-reference-history": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.2078781127929688
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        "live-force-red": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.2078781127929688
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 45,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "forced_word": "red",
+          "whisper": "Red.",
+          "listening_sha256": "6cdc9200f10d0e36a0596adaa0c1ecebda379b1350803ef6f13e49eaa7989df8"
+        },
+        "live-force-blue": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.2078781127929688
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "forced_word": "blue",
+          "whisper": "Blue.",
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-pick-gap3-red",
+      "expected": "red",
+      "tick": 35,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.420503616333008,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.4375,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-pick-gap3-blue",
+      "expected": "blue",
+      "tick": 35,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.9128007888793945,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.9375,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-answer-gap3-red",
+      "expected": "red",
+      "tick": 38,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.3971214294433594,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.3125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-answer-gap3-blue",
+      "expected": "blue",
+      "tick": 38,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.6449756622314453,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-select-gap3-red",
+      "expected": "red",
+      "tick": 47,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.196910858154297,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.1875,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-select-gap3-blue",
+      "expected": "blue",
+      "tick": 47,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.382223129272461,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.4375,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-today-gap9-red",
+      "expected": "red",
+      "tick": 50,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.8141975402832031,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.8125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-today-gap9-blue",
+      "expected": "blue",
+      "tick": 50,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0526046752929688,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-pick-gap9-red",
+      "expected": "red",
+      "tick": 41,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.7793235778808594,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.8125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-pick-gap9-blue",
+      "expected": "blue",
+      "tick": 41,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.875497817993164,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.875,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-answer-gap9-red",
+      "expected": "red",
+      "tick": 44,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.7911911010742188,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.75,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-answer-gap9-blue",
+      "expected": "blue",
+      "tick": 44,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.137422561645508,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-select-gap9-red",
+      "expected": "red",
+      "tick": 53,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.849142074584961,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.8125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-kal-select-gap9-blue",
+      "expected": "blue",
+      "tick": 53,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0143871307373047,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-today-gap3-red",
+      "expected": "red",
+      "tick": 48,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.8810081481933594,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.875,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-today-gap3-blue",
+      "expected": "blue",
+      "tick": 48,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.231123924255371,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.25,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-pick-gap3-red",
+      "expected": "red",
+      "tick": 37,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.6017723083496094,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-pick-gap3-blue",
+      "expected": "blue",
+      "tick": 37,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.7127952575683594,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-answer-gap3-red",
+      "expected": "red",
+      "tick": 41,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.9148540496826172,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.875,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-answer-gap3-blue",
+      "expected": "blue",
+      "tick": 41,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.1149539947509766,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-select-gap3-red",
+      "expected": "red",
+      "tick": 55,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0071678161621094,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-select-gap3-blue",
+      "expected": "blue",
+      "tick": 55,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.1857776641845703,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.1875,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-today-gap9-red",
+      "expected": "red",
+      "tick": 54,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.9588966369628906,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.9375,
+          "active_at_fork": true
+        }
+      },
+      "input_codes": {
+        "count": 592,
+        "different": [
+          [
+            39,
+            7
+          ],
+          [
+            54,
+            2
+          ],
+          [
+            54,
+            3
+          ],
+          [
+            54,
+            4
+          ],
+          [
+            54,
+            6
+          ],
+          [
+            57,
+            4
+          ],
+          [
+            57,
+            6
+          ],
+          [
+            57,
+            7
+          ],
+          [
+            61,
+            3
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            61,
+            5
+          ],
+          [
+            61,
+            6
+          ],
+          [
+            64,
+            3
+          ],
+          [
+            64,
+            4
+          ],
+          [
+            64,
+            5
+          ],
+          [
+            64,
+            6
+          ]
+        ]
+      },
+      "replays": {
+        "prepared-free": {
+          "before_intervention": {
+            "top": 1003,
+            "ranks": {
+              "red": 11,
+              "blue": 6
+            },
+            "blue_minus_red_logit": 2.3726139068603516
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 54,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "5a581d117d2e2cfe1f5c9e4203194ed7b19bc204b50810f249345ee8b6034af9"
+        },
+        "live-free": {
+          "before_intervention": {
+            "top": 10,
+            "ranks": {
+              "red": 10,
+              "blue": 6
+            },
+            "blue_minus_red_logit": 2.311645030975342
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 54,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "forced_word": null,
+          "whisper": "Red.",
+          "listening_sha256": "94c68d05b94d121d446ed92b245bcc580680b953421472543559db54e7cb5f29"
+        },
+        "live-reference-history": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 1.7888822555541992
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "forced_word": null,
+          "whisper": "Right, Ed.",
+          "listening_sha256": "513ef683f7c79cd055ed2af2efb0817a04a7da6facd676707171dc5b80f84de8"
+        },
+        "live-force-red": {
+          "before_intervention": {
+            "top": 10,
+            "ranks": {
+              "red": 10,
+              "blue": 6
+            },
+            "blue_minus_red_logit": 2.311645030975342
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 54,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "forced_word": "red",
+          "whisper": "Red.",
+          "listening_sha256": "ad68275b09a56d70266c703fedbfa2262f8efa5774f85ea641d97a3c39a68d8a"
+        },
+        "live-force-blue": {
+          "before_intervention": {
+            "top": 10,
+            "ranks": {
+              "red": 10,
+              "blue": 6
+            },
+            "blue_minus_red_logit": 2.311645030975342
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 54,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "forced_word": "blue",
+          "whisper": "Red.",
+          "listening_sha256": "c2e77e922bf3ad90cd2886d1e5aab8036a71b192dd23bf204e38a3d8c19cd6c4"
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-today-gap9-blue",
+      "expected": "blue",
+      "tick": 54,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0082530975341797,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.9375,
+          "active_at_fork": true
+        }
+      },
+      "input_codes": {
+        "count": 592,
+        "different": [
+          [
+            24,
+            6
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            52,
+            7
+          ]
+        ]
+      },
+      "replays": {
+        "prepared-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.008270263671875
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 60,
+          "voiced_ticks": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "8f58eb8c2294d65023e5bc24984879f9bb874055c99494fc3641556cd68a02a2"
+        },
+        "live-free": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.0276622772216797
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 60,
+          "voiced_ticks": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "8f58eb8c2294d65023e5bc24984879f9bb874055c99494fc3641556cd68a02a2"
+        },
+        "live-reference-history": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.0276622772216797
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": null,
+          "voiced_ticks": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "forced_word": null,
+          "whisper": "Blue.",
+          "listening_sha256": "8f58eb8c2294d65023e5bc24984879f9bb874055c99494fc3641556cd68a02a2"
+        },
+        "live-force-red": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.0276622772216797
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 55,
+          "voiced_ticks": [
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "forced_word": "red",
+          "whisper": "Red.",
+          "listening_sha256": "02369dff4865ebfa315065febbe54bed263706db98463d61fa640acef9e0dedf"
+        },
+        "live-force-blue": {
+          "before_intervention": {
+            "top": 341,
+            "ranks": {
+              "red": 2,
+              "blue": 1
+            },
+            "blue_minus_red_logit": 2.0276622772216797
+          },
+          "active_at_fork": true,
+          "first_previous_frame_different_from_target_tick": 60,
+          "voiced_ticks": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "forced_word": "blue",
+          "whisper": "Blue.",
+          "listening_sha256": "8f58eb8c2294d65023e5bc24984879f9bb874055c99494fc3641556cd68a02a2"
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-pick-gap9-red",
+      "expected": "red",
+      "tick": 43,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.9922542572021484,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.0625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-pick-gap9-blue",
+      "expected": "blue",
+      "tick": 43,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.21340274810791,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.25,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-answer-gap9-red",
+      "expected": "red",
+      "tick": 47,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.7150764465332031,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.75,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-answer-gap9-blue",
+      "expected": "blue",
+      "tick": 47,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.284086227416992,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 2.3125,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-select-gap9-red",
+      "expected": "red",
+      "tick": 61,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.6154699325561523,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.625,
+          "active_at_fork": true
+        }
+      }
+    },
+    {
+      "session": "b1v2-rms-select-gap9-blue",
+      "expected": "blue",
+      "tick": 61,
+      "book": 0,
+      "tokens": {
+        "red": 632,
+        "blue": 341
+      },
+      "training_history": {
+        "fp32": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.4362640380859375,
+          "active_at_fork": true
+        },
+        "bf16": {
+          "top": 341,
+          "ranks": {
+            "red": 2,
+            "blue": 1
+          },
+          "blue_minus_red_logit": 1.5,
+          "active_at_fork": true
+        }
+      }
+    }
+  ]
+}
