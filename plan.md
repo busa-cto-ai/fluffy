@@ -4,9 +4,9 @@
 
 [Model and run instructions](src/README.md) · [Engineering handbook](docs/README.md) · [Architecture specification](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md) · [B1 exit criteria](B1.md) · [Experiment index](experiments/README.md)
 
-## Current phase — B, pre-training architecture pilot
+## Current phase — B1, owned speech policy training
 
-Phase A established a live Moshiko reference and replayable baselines. The current pilot has 88,238,470 policy parameters and 79,308,609 frozen Mimi parameters. Its immediate learning milestone is B1 (intelligible owned speech). It already exercises B2 interruption hooks, B3 evidence reads and B4 asynchronous actions in replay. The earlier port 9004 checkpoint demonstrates a narrower trained speech task. The new policy remains untrained. Phase B exits when this policy can listen throughout a request, issue and revise a search, use accepted evidence in speech, and handle an interruption within the audio deadline. [Specification §§3 and 13](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#3-complete-end-to-end-system) · [Current policy and audit](docs/architecture.md)
+Phase A established a live Moshiko reference and replayable baselines. The current pilot has 88,238,470 policy parameters and 79,308,609 frozen Mimi parameters. Its immediate learning milestone is B1 (intelligible owned speech). It already exercises B2 interruption hooks, B3 evidence reads and B4 asynchronous actions in replay. The earlier port 9004 checkpoint demonstrates a narrower trained speech task. The owned policy completed its first 550-step paired-speech fit on a laptop GPU. Phase B exits when this policy can listen throughout a request, issue and revise a search, use accepted evidence in speech, and handle an interruption within the audio deadline. [Specification §§3 and 13](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#3-complete-end-to-end-system) · [Current policy and audit](docs/architecture.md)
 
 ### Capability checks in order
 
@@ -30,13 +30,13 @@ Use the pretrained bidirectional BERT-Tiny passage encoder for the B3 candidate.
 
 The pilot implements a persistent speech GRU, a standing bank for role and explicitly retained facts, a separate working READ bank and an action-only SEARCH directory. The same complete passage K/V can receive a different speech query each tick. A semantic revision clears active lookups and preserves eligible pins and spoken history. Structural CPU checks passed, including the 12-layer pilot after cache rollover and online versus teacher-forced logits. [Current tensor contract](docs/architecture.md) · [Pilot audit](evals/evidence-01/report.json)
 
-**Next learning gate.** On the remote machine, establish intelligible B1 speech with no tools, then measure B2 interruption during actual output. For B3/B4, vary the earlier spoken referent, standing role, pin and latest source independently. Score resuming the interrupted task, role adherence, source freshness and audio timing. [Replay and timing checks](docs/evaluation.md)
+**Next learning gate.** Establish that spoken answers follow the user’s choice on unfamiliar prompts, then measure B2 interruption during actual output. For B3/B4, vary the earlier spoken referent, standing role, pin and latest source independently. Score resuming the interrupted task, role adherence, source freshness and audio timing. [Replay and timing checks](docs/evaluation.md)
 
-**Immediate B1 deliverable.** Prepare a narrow paired-audio task with counterfactual answers, silence and speaker/wording-disjoint evaluation. Record the current Git revision and use the B1 launcher on the remote GPU. First check checkpoint/resume and timing, then establish that a tiny fit can generate intelligible answers when it hears its own previous output. Use those results to decide on speech initialization and corpus scale. [B1 experiment](B1.md#next-b1-experiment)
+**Immediate B1 diagnostic.** On a fresh red/blue panel, vary the input speaker and the question wording independently. The first held-out panel changed both together. Score both members of each contrast pair. [B1 experiment](B1.md#next-b1-experiment)
 
 **Dataset admission implemented.** Training, checkpoint validation and speech panels require versioned English and speaker reviews. The prepared B1 pairs and B3 prompts pass. LibriSpeech remains a listening source pool pending per-utterance review. [Preflight and onboarding](datasets/review/README.md)
 
-**B1 data ready.** The paired-audio diagnostic contains 11 training sessions and six held-out sessions. The GPU launcher resumes a four-step checkpoint and renders both splits with generated assistant feedback. Remote training awaits hardware. [Experiment and launch instructions](experiments/phase_b/b1_speech/README.md)
+**First local B1 fit.** Blind Whisper transcription matched 7/8 training answers and 2/4 held-out answers. Every held-out answer sounded like “blue” to Whisper. All five controls contained digital silence. The laptop fit establishes local training feasibility. Held-out color selection remains open. [Measured results](experiments/phase_b/b1_speech/results/laptop-5090-01/report.json)
 
 **First human-speech tranche prepared.** LibriSpeech provides 85.01 hours of mono training audio after removing held-out source overlap. These source manifests require utterance-level English review. The 221 training readers are candidates for input supervision. The zero-update continuation preflight demonstrated wiring only. Keep every spoken output target in the same approved English voice across all splits. [Data review](datasets/README.md) · [Source splits and usage limits](datasets/librispeech/README.md)
 

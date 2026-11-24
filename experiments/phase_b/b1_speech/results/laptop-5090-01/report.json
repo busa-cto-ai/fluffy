@@ -1,0 +1,448 @@
+{
+  "source_commit": "1aa8e425f32c566f087ed91527e1f6fbc874632e",
+  "checkpoint_sha256": "cf5c1290a5867ce1f2f1525cddb6da249845d911e3158b6d41e23b40276642c7",
+  "step": 550,
+  "training": {
+    "architecture": "fluffy-0.3",
+    "evidence_encoder": "google/bert_uncased_L-2_H-128_A-2@30b0a37ccaaa32f332884b96992754e246e48c5f",
+    "config": {
+      "width": 768,
+      "layers": 12,
+      "heads": 12,
+      "kv_heads": 4,
+      "window": 128,
+      "embedding": 128,
+      "books": 8,
+      "vocab": 2048,
+      "records": 2,
+      "excerpt_bytes": 96,
+      "pins": 2,
+      "role_bytes": 128,
+      "memory": 128
+    },
+    "dataset_sha256": "d15aa00dddd3170f521f74114e1717ac598ccd418e3862e3e7c01fd9618a9b09",
+    "seed": 41,
+    "chunk": 64,
+    "lr": 0.0003,
+    "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+    "sampler": "shuffled_passes",
+    "parameters": 88238470,
+    "device": "cuda",
+    "target_voice": "flite/slt",
+    "torch": "2.9.1+cu128"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "cuda": "12.8",
+    "bf16_native": true,
+    "system": "WSL 2, AC power",
+    "driver": "610.88",
+    "total_gpu_mib": 24463,
+    "warmed_training_seconds_per_step_excluding_saves": 0.1165,
+    "measurement_steps": [
+      12,
+      22
+    ],
+    "smoke_peak_pytorch_allocated_mib": 1597,
+    "resume_22_to_550_and_preflight_seconds": 83.1,
+    "resume_and_both_replays_seconds": 174.0,
+    "sampled_peak_gpu_memory_mib": 2068,
+    "sampled_peak_gpu_temperature_c": 58,
+    "sampled_peak_gpu_power_w": 75.33,
+    "telemetry_interval_seconds": 2
+  },
+  "transcription": {
+    "model": "whisper-1",
+    "language": "en",
+    "prompt": null,
+    "file_name_sent": "clip.wav",
+    "audio": "assistant listening copies; complete generated waveform except eligible digital edge silence",
+    "scoring": "casefold, replace Unicode punctuation with spaces, require exactly the expected word and nonzero output",
+    "human_review": null
+  },
+  "generated_waveform_comparison": {
+    "method": "Align at first predicted voiced tick. Compare up to 800 ms of generated PCM16 using cosine similarity. Report the maximum across generated training replies for each expected color.",
+    "heldout": {
+      "awb-favorite-red": {
+        "red": 0.10125661837076505,
+        "blue": 0.9999973216335212
+      },
+      "awb-favorite-blue": {
+        "red": 0.10136968613735858,
+        "blue": 0.9999916489175757
+      },
+      "awb-remember-red": {
+        "red": 0.10172843375589104,
+        "blue": 0.9999906912768809
+      },
+      "awb-remember-blue": {
+        "red": 0.10133827200559517,
+        "blue": 0.9999873496337162
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "manifest_sha256": "358f02cefebcd02fbd3dc61c268569690f5baea5f4c777a300f7c6786899ebb0",
+      "exact_answers": 7,
+      "answer_cases": 8,
+      "silent_controls": 3,
+      "control_cases": 3,
+      "premature_voice": 0,
+      "answers_voiced_after_question": 8,
+      "frames": 583,
+      "processing_over_80ms": 2,
+      "paced_deadline_misses": 15,
+      "cases": [
+        {
+          "session": "rms-chosen-red",
+          "clip": "clip-000",
+          "expected": "red",
+          "whisper": "Red.",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            49,
+            50,
+            51,
+            52,
+            53
+          ],
+          "prompt_end_tick": 46,
+          "frame_count": 69,
+          "paced_deadline_misses": 14,
+          "p95_processing_ms": 49.06,
+          "listening_sha256": "3f4bce74cb097b18d4ccb1dd25e53454b5ae7f6d3c72e7c05a972a18b6ff70f1"
+        },
+        {
+          "session": "kal-chosen-red",
+          "clip": "clip-001",
+          "expected": "red",
+          "whisper": "Red.",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "prompt_end_tick": 44,
+          "frame_count": 67,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 41.45,
+          "listening_sha256": "4e74f58ff534a25bbb63b14a63e03adfbeba916c8bdd8a28529d3bd53afba9a0"
+        },
+        {
+          "session": "rms-pick-blue",
+          "clip": "clip-002",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "prompt_end_tick": 34,
+          "frame_count": 57,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 45.18,
+          "listening_sha256": "bc211da5dc9f1329314dce4c7a3ddebdf411d761f44a0b8f8b20a2d8e38b1730"
+        },
+        {
+          "session": "rms-chosen-blue",
+          "clip": "clip-003",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "prompt_end_tick": 46,
+          "frame_count": 69,
+          "paced_deadline_misses": 1,
+          "p95_processing_ms": 42.82,
+          "listening_sha256": "249c9cdddf05e4802c90628e51a860b52b7890d99f4c9a2e617c42f35c6d05ee"
+        },
+        {
+          "session": "kal-listen",
+          "clip": "clip-004",
+          "expected": null,
+          "whisper": "you",
+          "exact_with_signal": null,
+          "has_nonzero_audio": false,
+          "voiced_ticks": [],
+          "prompt_end_tick": 19,
+          "frame_count": 33,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 58.23,
+          "listening_sha256": "7bcd2d7f97e906a5a15773c85f12a2b92c7bb5e2c2fcb9d61a00f468374a43bd"
+        },
+        {
+          "session": "kal-chosen-blue",
+          "clip": "clip-005",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "prompt_end_tick": 44,
+          "frame_count": 67,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 40.54,
+          "listening_sha256": "6cb04844feed03fc225d549b21ad274edf78c91c39fb2a55fa7500bdcd439059"
+        },
+        {
+          "session": "rms-pick-red",
+          "clip": "clip-006",
+          "expected": "red",
+          "whisper": "Fred.",
+          "exact_with_signal": false,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "prompt_end_tick": 34,
+          "frame_count": 57,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 46.88,
+          "listening_sha256": "22561bbfe4c4ebdf3ba3a3da30d322e187a4c8c696d39399790c923e38657cb7"
+        },
+        {
+          "session": "silence-train",
+          "clip": "clip-007",
+          "expected": null,
+          "whisper": "you",
+          "exact_with_signal": null,
+          "has_nonzero_audio": false,
+          "voiced_ticks": [],
+          "prompt_end_tick": 0,
+          "frame_count": 24,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 59.36,
+          "listening_sha256": "17cf10edcc5bd6bd52c03cf79170c457c7a1c691b4bf5eafa6b9ee4acb0a1b34"
+        },
+        {
+          "session": "rms-listen",
+          "clip": "clip-008",
+          "expected": null,
+          "whisper": "you",
+          "exact_with_signal": null,
+          "has_nonzero_audio": false,
+          "voiced_ticks": [],
+          "prompt_end_tick": 16,
+          "frame_count": 30,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 58.22,
+          "listening_sha256": "859d26d2e7fd4ebbd6b0db8ded1c7ef4c67ed6088152667a9724e1743c716d98"
+        },
+        {
+          "session": "kal-pick-red",
+          "clip": "clip-009",
+          "expected": "red",
+          "whisper": "Red.",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "prompt_end_tick": 32,
+          "frame_count": 55,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 45.0,
+          "listening_sha256": "ab6ca50ad0374d21ea0b3393d3aac152eb59519f79a5c187f8a5f987c8ad4d09"
+        },
+        {
+          "session": "kal-pick-blue",
+          "clip": "clip-010",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "prompt_end_tick": 32,
+          "frame_count": 55,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 48.98,
+          "listening_sha256": "b1b74a13755fab84c7fd245deebd8b2d52bba097ab42f5d98ee68cd69e4cc491"
+        }
+      ]
+    },
+    "heldout": {
+      "manifest_sha256": "bc61caebd5a478adee131ec5fc62ab32391ac43beec9c28b5194346644f8f9bf",
+      "exact_answers": 2,
+      "answer_cases": 4,
+      "silent_controls": 2,
+      "control_cases": 2,
+      "premature_voice": 0,
+      "answers_voiced_after_question": 4,
+      "frames": 328,
+      "processing_over_80ms": 4,
+      "paced_deadline_misses": 16,
+      "cases": [
+        {
+          "session": "awb-favorite-red",
+          "clip": "clip-000",
+          "expected": "red",
+          "whisper": "Blue",
+          "exact_with_signal": false,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "prompt_end_tick": 46,
+          "frame_count": 69,
+          "paced_deadline_misses": 14,
+          "p95_processing_ms": 48.71,
+          "listening_sha256": "fb118b2cc156e0a9a5bb3bd6e7b49fb39153041e966bb1901f0689508b63bffe"
+        },
+        {
+          "session": "awb-favorite-blue",
+          "clip": "clip-001",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "prompt_end_tick": 46,
+          "frame_count": 69,
+          "paced_deadline_misses": 1,
+          "p95_processing_ms": 47.35,
+          "listening_sha256": "a11efe2fdedbb108ed59e3c5332dbb43c174dddca97e1334fa29541e94037f39"
+        },
+        {
+          "session": "awb-remember-red",
+          "clip": "clip-002",
+          "expected": "red",
+          "whisper": "Blue",
+          "exact_with_signal": false,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "prompt_end_tick": 39,
+          "frame_count": 62,
+          "paced_deadline_misses": 1,
+          "p95_processing_ms": 58.15,
+          "listening_sha256": "64f1407f4a0f470372d8639fb9993434c128a771f84cf708d9cefa965ce9d118"
+        },
+        {
+          "session": "awb-listen",
+          "clip": "clip-003",
+          "expected": null,
+          "whisper": "you",
+          "exact_with_signal": null,
+          "has_nonzero_audio": false,
+          "voiced_ticks": [],
+          "prompt_end_tick": 21,
+          "frame_count": 35,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 46.64,
+          "listening_sha256": "8a04215232c83a82779bf222f860737a773fe586441b63e7d6209a43a63ee190"
+        },
+        {
+          "session": "silence-heldout",
+          "clip": "clip-004",
+          "expected": null,
+          "whisper": "you",
+          "exact_with_signal": null,
+          "has_nonzero_audio": false,
+          "voiced_ticks": [],
+          "prompt_end_tick": 0,
+          "frame_count": 31,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 52.66,
+          "listening_sha256": "34811067f3daaf76a2bcb28e78440e9021706a4ff960a0c8446b88569be268a1"
+        },
+        {
+          "session": "awb-remember-blue",
+          "clip": "clip-005",
+          "expected": "blue",
+          "whisper": "Blue",
+          "exact_with_signal": true,
+          "has_nonzero_audio": true,
+          "voiced_ticks": [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "prompt_end_tick": 39,
+          "frame_count": 62,
+          "paced_deadline_misses": 0,
+          "p95_processing_ms": 52.81,
+          "listening_sha256": "4d5d917b748260cf23f588b93d30dfd1521fbb3fe2906eca66fa6061d761301e"
+        }
+      ]
+    }
+  }
+}
