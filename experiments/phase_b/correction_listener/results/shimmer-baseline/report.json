@@ -1,0 +1,92 @@
+{
+  "checkpoint_sha256": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881",
+  "port": 9004,
+  "request_wav": "experiments/phase_b/correction_listener/data/test/shimmer/request-0-alpha.wav",
+  "correction_wav": "experiments/phase_b/correction_listener/data/test/shimmer/correction-0-bravo.wav",
+  "expected_time": "14:15",
+  "checks": {
+    "all_frames": true,
+    "cut_on_first_input_frame": true,
+    "fade_to_zero": true,
+    "correct_sources": false,
+    "audible_after_correct_evidence": false
+  },
+  "input_frames": 222,
+  "output_frames": 222,
+  "events": [
+    {
+      "tick": 5,
+      "epoch": 1,
+      "kind": "input_onset",
+      "previous_unit": 0
+    },
+    {
+      "tick": 48,
+      "epoch": 2,
+      "kind": "input_onset",
+      "previous_unit": 0
+    },
+    {
+      "tick": 65,
+      "epoch": 2,
+      "kind": "dispatch",
+      "request_id": 1
+    },
+    {
+      "tick": 65,
+      "epoch": 2,
+      "kind": "gate"
+    },
+    {
+      "tick": 70,
+      "epoch": 2,
+      "kind": "evidence",
+      "request_id": 1,
+      "calls": [
+        {
+          "op": "SEARCH",
+          "scope": "logistics",
+          "query": "shipment A148 status",
+          "filters": {
+            "source_type": "tracking_record"
+          },
+          "limit": 1
+        },
+        {
+          "op": "READ",
+          "source_id": "shipment_A148",
+          "section": "latest_events",
+          "window": 1
+        }
+      ],
+      "record": {
+        "source_id": "shipment_A148",
+        "version": 2,
+        "section": "latest_events",
+        "records": [
+          "Departure moved to 09:45 UTC."
+        ]
+      }
+    },
+    {
+      "tick": 71,
+      "epoch": 3,
+      "kind": "input_onset",
+      "previous_unit": 1
+    },
+    {
+      "tick": 71,
+      "epoch": 3,
+      "kind": "barge_in",
+      "fade_samples": 120
+    },
+    {
+      "tick": 81,
+      "epoch": 4,
+      "kind": "input_onset",
+      "previous_unit": 0
+    }
+  ],
+  "correction_input_tick": 70,
+  "capture_frame_start_to_fade_received_ms": 43.81
+}

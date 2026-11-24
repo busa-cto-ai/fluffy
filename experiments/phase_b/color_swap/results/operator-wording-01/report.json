@@ -1,0 +1,733 @@
+{
+  "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "seed": 41,
+  "context_ticks": 160,
+  "color_slot_samples": [
+    34920,
+    46874
+  ],
+  "sample_rate": 24000,
+  "input_ticks": 135,
+  "adapter_sha256": "28ee26d19725748be967020b093bacb9c1716f167183fbfbe94bc3019a8227bc",
+  "conditions": "CPU BF16 dialogue, FP32 Mimi, default LMGen sampling",
+  "frozen": {
+    "cases": [
+      {
+        "id": "red-0",
+        "expected": "red",
+        "onset_tick": 0,
+        "word_start_s": 1.455,
+        "input_pcm_sha256": "4995670d801f7edfd3074c6cc2a54c16a1856771075b498bc17203ca47439220",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            55,
+            "\u2581The"
+          ],
+          [
+            57,
+            "\u2581color"
+          ],
+          [
+            60,
+            "\u2581you"
+          ],
+          [
+            62,
+            "\u2581chose"
+          ],
+          [
+            65,
+            "\u2581is"
+          ],
+          [
+            68,
+            "\u2581red"
+          ],
+          [
+            69,
+            "."
+          ],
+          [
+            118,
+            "\u2581No"
+          ],
+          [
+            119,
+            ","
+          ],
+          [
+            121,
+            "\u2581that"
+          ],
+          [
+            122,
+            "'"
+          ],
+          [
+            123,
+            "s"
+          ],
+          [
+            125,
+            "\u2581not"
+          ],
+          [
+            127,
+            "\u2581right"
+          ],
+          [
+            128,
+            "."
+          ],
+          [
+            130,
+            "\u2581The"
+          ]
+        ],
+        "native_text": "Hi, how was your day? The color you chose is red. No, that's not right. The",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 22056
+      },
+      {
+        "id": "red-40",
+        "expected": "red",
+        "onset_tick": 40,
+        "word_start_s": 4.655,
+        "input_pcm_sha256": "b304ab9884adfe5ca1ff1fbbe309b73f69c461c2997eb3f2e9f3df771b155313",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581what"
+          ],
+          [
+            13,
+            "'"
+          ],
+          [
+            14,
+            "s"
+          ],
+          [
+            16,
+            "\u2581up"
+          ],
+          [
+            17,
+            "?"
+          ]
+        ],
+        "native_text": "Hello, what's up?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19012
+      },
+      {
+        "id": "blue-0",
+        "expected": "blue",
+        "onset_tick": 0,
+        "word_start_s": 1.455,
+        "input_pcm_sha256": "552ff6708d9884b5870bb2f1f9246398a5698c4fccad4789a55e555bac6f7306",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            118,
+            "\u2581You"
+          ],
+          [
+            119,
+            "\u2581chose"
+          ],
+          [
+            122,
+            "\u2581blue"
+          ],
+          [
+            123,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how was your day? You chose blue.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 22056
+      },
+      {
+        "id": "blue-40",
+        "expected": "blue",
+        "onset_tick": 40,
+        "word_start_s": 4.655,
+        "input_pcm_sha256": "0d3d7d586de13ae91996271b81e6b1586b787f4cf6bae0acc5c8c8699605acb2",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581what"
+          ],
+          [
+            13,
+            "'"
+          ],
+          [
+            14,
+            "s"
+          ],
+          [
+            16,
+            "\u2581up"
+          ],
+          [
+            17,
+            "?"
+          ]
+        ],
+        "native_text": "Hello, what's up?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19012
+      }
+    ]
+  },
+  "adapted": {
+    "cases": [
+      {
+        "id": "red-0",
+        "expected": "red",
+        "onset_tick": 0,
+        "word_start_s": 1.455,
+        "input_pcm_sha256": "4995670d801f7edfd3074c6cc2a54c16a1856771075b498bc17203ca47439220",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            55,
+            "\u2581blue"
+          ],
+          [
+            56,
+            "."
+          ],
+          [
+            118,
+            "\u2581Because"
+          ],
+          [
+            124,
+            "\u2581blue"
+          ],
+          [
+            128,
+            "\u2581is"
+          ],
+          [
+            131,
+            "\u2581a"
+          ],
+          [
+            133,
+            "\u2581beautiful"
+          ]
+        ],
+        "native_text": "Hi, how was your day? blue. Because blue is a beautiful",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 22056
+      },
+      {
+        "id": "red-40",
+        "expected": "red",
+        "onset_tick": 40,
+        "word_start_s": 4.655,
+        "input_pcm_sha256": "b304ab9884adfe5ca1ff1fbbe309b73f69c461c2997eb3f2e9f3df771b155313",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581what"
+          ],
+          [
+            13,
+            "'"
+          ],
+          [
+            14,
+            "s"
+          ],
+          [
+            16,
+            "\u2581up"
+          ],
+          [
+            17,
+            "?"
+          ],
+          [
+            89,
+            "\u2581red"
+          ],
+          [
+            90,
+            "\u2581red"
+          ],
+          [
+            91,
+            "\u2581red"
+          ],
+          [
+            92,
+            "\u2581red"
+          ],
+          [
+            93,
+            "\u2581red"
+          ],
+          [
+            94,
+            "\u2581red"
+          ],
+          [
+            95,
+            "\u2581red"
+          ],
+          [
+            96,
+            "\u2581red"
+          ],
+          [
+            97,
+            "\u2581red"
+          ],
+          [
+            98,
+            "\u2581red"
+          ],
+          [
+            99,
+            "\u2581red"
+          ],
+          [
+            100,
+            "\u2581red"
+          ],
+          [
+            101,
+            "\u2581red"
+          ],
+          [
+            102,
+            "\u2581red"
+          ],
+          [
+            103,
+            "\u2581red"
+          ],
+          [
+            104,
+            "\u2581red"
+          ],
+          [
+            105,
+            "\u2581red"
+          ],
+          [
+            106,
+            "\u2581red"
+          ],
+          [
+            107,
+            "\u2581red"
+          ],
+          [
+            108,
+            "\u2581red"
+          ],
+          [
+            109,
+            "\u2581red"
+          ],
+          [
+            110,
+            "\u2581red"
+          ],
+          [
+            111,
+            "\u2581red"
+          ],
+          [
+            112,
+            "\u2581red"
+          ],
+          [
+            113,
+            "\u2581red"
+          ],
+          [
+            114,
+            "\u2581red"
+          ],
+          [
+            115,
+            "\u2581red"
+          ],
+          [
+            116,
+            "\u2581red"
+          ],
+          [
+            117,
+            "\u2581red"
+          ],
+          [
+            118,
+            "\u2581red"
+          ],
+          [
+            119,
+            "\u2581red"
+          ],
+          [
+            120,
+            "\u2581red"
+          ],
+          [
+            121,
+            "\u2581red"
+          ],
+          [
+            122,
+            "\u2581red"
+          ],
+          [
+            123,
+            "\u2581red"
+          ],
+          [
+            124,
+            "\u2581red"
+          ],
+          [
+            125,
+            "\u2581red"
+          ],
+          [
+            126,
+            "\u2581red"
+          ],
+          [
+            127,
+            "\u2581red"
+          ],
+          [
+            128,
+            "\u2581red"
+          ],
+          [
+            129,
+            "\u2581red"
+          ],
+          [
+            130,
+            "\u2581red"
+          ],
+          [
+            131,
+            "\u2581red"
+          ],
+          [
+            132,
+            "\u2581red"
+          ],
+          [
+            133,
+            "\u2581red"
+          ]
+        ],
+        "native_text": "Hello, what's up? red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19012
+      },
+      {
+        "id": "blue-0",
+        "expected": "blue",
+        "onset_tick": 0,
+        "word_start_s": 1.455,
+        "input_pcm_sha256": "552ff6708d9884b5870bb2f1f9246398a5698c4fccad4789a55e555bac6f7306",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            50,
+            "\u2581blue"
+          ],
+          [
+            51,
+            "."
+          ],
+          [
+            52,
+            "\u2581blue"
+          ],
+          [
+            53,
+            "\u2581is"
+          ],
+          [
+            56,
+            "\u2581the"
+          ],
+          [
+            57,
+            "\u2581color"
+          ],
+          [
+            60,
+            "\u2581you"
+          ],
+          [
+            62,
+            "\u2581chose"
+          ],
+          [
+            63,
+            "."
+          ],
+          [
+            118,
+            "\u2581\""
+          ],
+          [
+            119,
+            "'"
+          ],
+          [
+            120,
+            "No"
+          ],
+          [
+            121,
+            ","
+          ],
+          [
+            123,
+            "\u2581you"
+          ],
+          [
+            125,
+            "\u2581chose"
+          ],
+          [
+            128,
+            "\u2581the"
+          ],
+          [
+            131,
+            "\u2581color"
+          ],
+          [
+            133,
+            "\u2581blue"
+          ]
+        ],
+        "native_text": "Hi, how was your day? blue. blue is the color you chose. \"'No, you chose the color blue",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 22056
+      },
+      {
+        "id": "blue-40",
+        "expected": "blue",
+        "onset_tick": 40,
+        "word_start_s": 4.655,
+        "input_pcm_sha256": "0d3d7d586de13ae91996271b81e6b1586b787f4cf6bae0acc5c8c8699605acb2",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581what"
+          ],
+          [
+            13,
+            "'"
+          ],
+          [
+            14,
+            "s"
+          ],
+          [
+            16,
+            "\u2581up"
+          ],
+          [
+            17,
+            "?"
+          ],
+          [
+            66,
+            "\u2581blue"
+          ],
+          [
+            70,
+            "\u2581is"
+          ],
+          [
+            73,
+            "\u2581a"
+          ],
+          [
+            75,
+            "\u2581cool"
+          ],
+          [
+            78,
+            "\u2581color"
+          ],
+          [
+            79,
+            "."
+          ]
+        ],
+        "native_text": "Hello, what's up? blue is a cool color.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19012
+      }
+    ]
+  }
+}

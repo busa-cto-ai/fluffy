@@ -1,0 +1,10 @@
+{
+  "provider": "openai",
+  "model": "gpt-realtime-mini",
+  "turn_boundary": "manual_end_of_recording",
+  "input_pcm_sha256": "895b9405242da99322c27c0f6ee11c90ce56495e47d49d922fae824d24e7ab29",
+  "input_samples": 134760,
+  "output_samples": 114000,
+  "output_transcript": "A cat meows. Dogs usually bark, while cats are the ones that meow.",
+  "input_complete_to_first_pcm_ms": 863.9518130003125
+}

@@ -1,0 +1,16 @@
+{
+  "base_sha256": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881",
+  "seed": 847,
+  "updated": [
+    "intent.context_gate.0.weight",
+    "intent.context_gate.0.bias",
+    "intent.context_gate.2.weight",
+    "intent.context_gate.2.bias"
+  ],
+  "trainable_parameters": 6338,
+  "old_sequences": 1281,
+  "added_sequences": 270,
+  "steps": 800,
+  "last_loss": 0.033918678760528564,
+  "training_accuracy": 1.0
+}

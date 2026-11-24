@@ -1,0 +1,10 @@
+{
+  "provider": "openai",
+  "model": "gpt-realtime-mini",
+  "turn_boundary": "manual_end_of_recording",
+  "input_pcm_sha256": "4d40ca8e2be0bd25719fbd7c500af059af457a86d67a1cc9110c07ba11140178",
+  "input_samples": 197520,
+  "output_samples": 326400,
+  "output_transcript": "No problem! Let's clarify. Are you currently in room 9? If so, you might want to check there first. If the box was mentioned in room 6 earlier, it could have been moved. Let me know where else it might have been placed or if you need more help finding it.",
+  "input_complete_to_first_pcm_ms": 912.2464419997414
+}

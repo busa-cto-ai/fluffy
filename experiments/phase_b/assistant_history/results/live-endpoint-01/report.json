@@ -1,0 +1,20 @@
+{
+  "browser_ui_http": 200,
+  "model": "kyutai/moshiko-pytorch-bf16",
+  "revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "input_pcm_sha256": "0a117443fcb7a6d5b3cb81edf3863c514215f839fbae54d9b480fe0972c2bc57",
+  "input_seconds": 11.975,
+  "question_onset_s": 1,
+  "question_duration_s": 2.975,
+  "output_seconds": 11.84,
+  "first_decoded_audio_s": 0.32248826199793257,
+  "output_peak": 0.5461929440498352,
+  "model_text": "Hi, what's going on? Oh, that's nice. Red is a primary color. It' one of the three colors that can't be made by mixing other colors.",
+  "audio_received_while_sending": true,
+  "adapter": "../first-panel/generated.pt",
+  "adapter_sha256": "28ee26d19725748be967020b093bacb9c1716f167183fbfbe94bc3019a8227bc",
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "context_ticks": 160,
+  "port": 8999,
+  "validation": "paced synthetic WebSocket replay"
+}

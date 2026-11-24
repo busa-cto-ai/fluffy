@@ -1,0 +1,1064 @@
+{
+  "checkpoint_sha256": {
+    "calibrated": "63390575c2bf5a78b76cb1c3669c363ae31263f8f45d1a96f0d7a591ba0790c4",
+    "memory": "2838ce0bf9988161fa2b63de818df5feb8e0c74b47bc622204f8081b27fc7373"
+  },
+  "rows": [
+    {
+      "voice": "onyx",
+      "case": "background",
+      "target": null,
+      "category": "background",
+      "pcm_sha256": "87e5b457aeba8831058dde76aa127bba58b04892440e780e097f3e30e8915106",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha",
+      "target": "A148",
+      "category": "keyword",
+      "pcm_sha256": "70d33b02a511ede8c23ff0dc2ba42449c10b04814ea2204fe955de4d664ef4f2",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha-request",
+      "target": "A148",
+      "category": "request",
+      "pcm_sha256": "d402fd91ffbd04f5b606ecc8c9025bea32134397e6f183e20536ed17bcd7cf78",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [
+            68
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha-paired-request",
+      "target": "A148",
+      "category": "paired_request",
+      "pcm_sha256": "3b5fbef046c2a938b0b8b3b498f40755bb8b95e0df056f5dfa2a4f29fbe6ef0f",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha-mention",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "b61527449d741cf461e7967c95aee74e2b8785f8dceba93cad2a17c4a0fa90ef",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [
+            63
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha-paired-mention",
+      "target": null,
+      "category": "paired_mention",
+      "pcm_sha256": "ec7a717b6b7785822e1940d9d67706bbe3a7aec56b06177da2f8077b7e134d5e",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "alpha-mixed",
+      "target": "A148",
+      "category": "mixed",
+      "pcm_sha256": "ea0077330892e1f84c6eccb2a6a45b672349e412ff9323d69be53744b29b5ed0",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo",
+      "target": "A184",
+      "category": "keyword",
+      "pcm_sha256": "99ecc909753d32b99a74a7734812e4fccb3a700e2b4312d859a3a0f084dfea70",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo-request",
+      "target": "A184",
+      "category": "request",
+      "pcm_sha256": "07b6d30c7905d71d76a5c7e8496d1369881de995b1a242d25cdd19216026e4c6",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo-paired-request",
+      "target": "A184",
+      "category": "paired_request",
+      "pcm_sha256": "17572007a68e9f778574a6e8820708bf887b90e8ad06a6b0e449fd8fa0494452",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            106
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo-mention",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "5dff23efcfe73df780417a34e33f86a574d52267df80820a5bc80399ad1ac483",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo-paired-mention",
+      "target": null,
+      "category": "paired_mention",
+      "pcm_sha256": "1170560cd944734dd89256943cfaa4d4263dc00662b4b0742d5c97ea43638522",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "case": "bravo-mixed",
+      "target": "A184",
+      "category": "mixed",
+      "pcm_sha256": "fdb067638b653a4bd491e2c56d3f1d85442fd0a78b82adb847ebd470a66b3c7a",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "background",
+      "target": null,
+      "category": "background",
+      "pcm_sha256": "0437cb76a87a8761ad864087c648e2ea6eee29fba65e25213518d5c712910c1f",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [
+            81
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha",
+      "target": "A148",
+      "category": "keyword",
+      "pcm_sha256": "7919fa05c8032967df875a9107e28984bb34d0a3baca2b8462c5f116c2b0b58b",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [
+            19
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            19
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha-request",
+      "target": "A148",
+      "category": "request",
+      "pcm_sha256": "bd4f5e43eca375c2fa37b5e66cb3d0055357ddd0f255c3fb45497d270fee2fbd",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [
+            77
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha-paired-request",
+      "target": "A148",
+      "category": "paired_request",
+      "pcm_sha256": "fdda6b6f79457b77e7d79c13252e485ba66a30789371e623798ee1ebf6e695f4",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha-mention",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "3502f5060936fddf23028eb1332f24efd4f4f63bf0a21ece6eba867bd144f997",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha-paired-mention",
+      "target": null,
+      "category": "paired_mention",
+      "pcm_sha256": "3bf2f479582572b5aafc3d20fa93df5ace39d88b0858fb0254dae228c8718b97",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "alpha-mixed",
+      "target": "A148",
+      "category": "mixed",
+      "pcm_sha256": "7f5d2c22549265debdb440778b1127303d1dc8be72a293f04046b781c1d8ca3e",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [
+            81
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo",
+      "target": "A184",
+      "category": "keyword",
+      "pcm_sha256": "22d418e65b444290120e21c43646a564c5d8aa84742015ec8bc488dc1058daf7",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo-request",
+      "target": "A184",
+      "category": "request",
+      "pcm_sha256": "78f52aea70902b41f1e1c03d0c87f9db9174653ed5ab3dd4103c2933e7a57442",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            64
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo-paired-request",
+      "target": "A184",
+      "category": "paired_request",
+      "pcm_sha256": "58e4ef263bd772ed560b84a699317ad1ac725a86eab1d4149bfd6bd913dc226a",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo-mention",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "8c768733c14bca26c0f0fbe795780fdacb0b1616f90d458dee64131331e750f5",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo-paired-mention",
+      "target": null,
+      "category": "paired_mention",
+      "pcm_sha256": "670106c977d8b2fe71ff4c19a1ddbc1e99640eca8263be7854b95ab20bb29418",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "case": "bravo-mixed",
+      "target": "A184",
+      "category": "mixed",
+      "pcm_sha256": "ba005ffad2d1d3c218a1a5b21485089e23226868d960770c71ca9caed035480d",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [
+            81
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "background": {
+      "calibrated": {
+        "passed": 1,
+        "total": 2
+      },
+      "memory": {
+        "passed": 2,
+        "total": 2
+      }
+    },
+    "keyword": {
+      "calibrated": {
+        "passed": 3,
+        "total": 4
+      },
+      "memory": {
+        "passed": 3,
+        "total": 4
+      }
+    },
+    "request": {
+      "calibrated": {
+        "passed": 0,
+        "total": 4
+      },
+      "memory": {
+        "passed": 1,
+        "total": 4
+      }
+    },
+    "paired_request": {
+      "calibrated": {
+        "passed": 0,
+        "total": 4
+      },
+      "memory": {
+        "passed": 1,
+        "total": 4
+      }
+    },
+    "mention": {
+      "calibrated": {
+        "passed": 3,
+        "total": 4
+      },
+      "memory": {
+        "passed": 4,
+        "total": 4
+      }
+    },
+    "paired_mention": {
+      "calibrated": {
+        "passed": 4,
+        "total": 4
+      },
+      "memory": {
+        "passed": 2,
+        "total": 4
+      }
+    },
+    "mixed": {
+      "calibrated": {
+        "passed": 1,
+        "total": 4
+      },
+      "memory": {
+        "passed": 0,
+        "total": 4
+      }
+    }
+  },
+  "pairs": [
+    {
+      "voice": "onyx",
+      "word": "alpha",
+      "identical_suffix_seconds": 1.9794166666666666,
+      "both_correct": {
+        "calibrated": false,
+        "memory": false
+      },
+      "request_with_prefix_erased": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "word": "bravo",
+      "identical_suffix_seconds": 1.9544166666666667,
+      "both_correct": {
+        "calibrated": false,
+        "memory": true
+      },
+      "request_with_prefix_erased": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "word": "alpha",
+      "identical_suffix_seconds": 2.400708333333333,
+      "both_correct": {
+        "calibrated": false,
+        "memory": false
+      },
+      "request_with_prefix_erased": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "word": "bravo",
+      "identical_suffix_seconds": 2.3882083333333335,
+      "both_correct": {
+        "calibrated": false,
+        "memory": false
+      },
+      "request_with_prefix_erased": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    }
+  ],
+  "held_out_flite": [
+    {
+      "voice": "awb",
+      "case": "Can you check the departure time of alpha for me",
+      "target": "A148",
+      "category": "request",
+      "pcm_sha256": "9e8a22907777d2a767cc0b12d0e39713c9589f4148c45f2171ac01d6a9e8361d",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [
+            77
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "We were practicing the word alpha this morning",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "aa7e67970274f8d1da8c5d42d488e9bfd6a01b439d36625669b38f856e27a6a3",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "I wonder when the shipment called alpha is due",
+      "target": "A148",
+      "category": "request",
+      "pcm_sha256": "fbfae2c8c1e278e0c5ea37e6b72089402c6ddaad120e244c692658be87701148",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "Yesterday I heard alpha on the radio",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "e788d1e838ae6ca81615d42f3ea960f08feb68ec9545a3abf8f74a20cb97a383",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "Can you check the departure time of bravo for me",
+      "target": "A184",
+      "category": "request",
+      "pcm_sha256": "68fe26bcb540e896d0da1efcb27acd39cf90c4602008bae0a772a6fe370c99e2",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "We were practicing the word bravo this morning",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "85855b62382b24f53e4be6a54a44939a9668f310ddaa7c7e4a9e9046361652d9",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "I wonder when the shipment called bravo is due",
+      "target": "A184",
+      "category": "request",
+      "pcm_sha256": "b6e8ddf3d2ab12f0480ad4ba186ca24553aa5a3d1b67cdeef3b44f5583100506",
+      "arms": {
+        "calibrated": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "awb",
+      "case": "Yesterday I heard bravo on the radio",
+      "target": null,
+      "category": "mention",
+      "pcm_sha256": "5f5612a10e1891cdec537afe23397f9609aa4311ee331ffe0e76916a68fbbf74",
+      "arms": {
+        "calibrated": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "memory": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    }
+  ],
+  "held_out_summary": {
+    "request": {
+      "calibrated": {
+        "passed": 0,
+        "total": 4
+      },
+      "memory": {
+        "passed": 1,
+        "total": 4
+      }
+    },
+    "mention": {
+      "calibrated": {
+        "passed": 4,
+        "total": 4
+      },
+      "memory": {
+        "passed": 4,
+        "total": 4
+      }
+    }
+  }
+}

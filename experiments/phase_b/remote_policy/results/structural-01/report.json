@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "same_logits_before_publication": true,
+    "speech_changes_at_publication": true,
+    "actions_independent_of_evidence_content": true,
+    "delay_withhold_stale": true,
+    "expiry": true,
+    "empty_and_closed_pass_through": true,
+    "chunk_1_matches_full_after_cache_rollover": true,
+    "chunk_13_matches_full_after_cache_rollover": true,
+    "no_future_audio_or_current_primary_target_leak": true,
+    "finite_gradients": true
+  },
+  "async_worker": {
+    "ticks_while_worker_held": 8,
+    "events": [
+      {
+        "epoch": 0,
+        "id": 1,
+        "tick": 10,
+        "kind": "stale"
+      },
+      {
+        "kind": "hits",
+        "hits": {
+          "shipment_A148": 1
+        },
+        "epoch": 1,
+        "id": 2,
+        "tick": 12
+      },
+      {
+        "kind": "evidence",
+        "source": "shipment_A148",
+        "version": 1,
+        "text": "Departed Rotterdam at 09:15 UTC.",
+        "epoch": 1,
+        "id": 3,
+        "tick": 14,
+        "expires": 142
+      }
+    ]
+  },
+  "fixture_ticks": {
+    "original": 88,
+    "swap": 88,
+    "withheld": 88,
+    "repair": 88
+  },
+  "pilot_trainable_parameters": 83222663,
+  "torch": "2.9.1+cu128",
+  "cpu_check_parameters": 1214247,
+  "optimizer_steps": 0
+}

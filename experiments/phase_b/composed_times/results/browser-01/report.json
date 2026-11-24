@@ -1,0 +1,121 @@
+{
+  "checks": {
+    "connected": true,
+    "consecutive": true,
+    "cut": true,
+    "corrected": true,
+    "no_page_errors": true
+  },
+  "frames": 167,
+  "ui": "shipment_A184 — Departure moved to 14:15 UTC.\nLooking up shipment\nPlayback interrupted\nshipment_A148 — Departure moved to 09:45 UTC.\nLooking up shipment",
+  "errors": [],
+  "events": [
+    {
+      "checkpoint": "63390575c2bf5a78b76cb1c3669c363ae31263f8f45d1a96f0d7a591ba0790c4",
+      "sample_rate": 24000,
+      "frame_samples": 960
+    },
+    {
+      "tick": 41,
+      "epoch": 1,
+      "kind": "input_onset",
+      "previous_unit": 0
+    },
+    {
+      "tick": 53,
+      "epoch": 1,
+      "kind": "dispatch",
+      "request_id": 1
+    },
+    {
+      "tick": 53,
+      "epoch": 1,
+      "kind": "gate"
+    },
+    {
+      "tick": 58,
+      "epoch": 1,
+      "kind": "evidence",
+      "request_id": 1,
+      "calls": [
+        {
+          "op": "SEARCH",
+          "scope": "logistics",
+          "query": "shipment A148 status",
+          "filters": {
+            "source_type": "tracking_record"
+          },
+          "limit": 1
+        },
+        {
+          "op": "READ",
+          "source_id": "shipment_A148",
+          "section": "latest_events",
+          "window": 1
+        }
+      ],
+      "record": {
+        "source_id": "shipment_A148",
+        "version": 2,
+        "section": "latest_events",
+        "records": [
+          "Departure moved to 09:45 UTC."
+        ]
+      }
+    },
+    {
+      "tick": 68,
+      "epoch": 2,
+      "kind": "input_onset",
+      "previous_unit": 10
+    },
+    {
+      "tick": 68,
+      "epoch": 2,
+      "kind": "barge_in",
+      "fade_samples": 120
+    },
+    {
+      "tick": 80,
+      "epoch": 2,
+      "kind": "dispatch",
+      "request_id": 2
+    },
+    {
+      "tick": 80,
+      "epoch": 2,
+      "kind": "gate"
+    },
+    {
+      "tick": 85,
+      "epoch": 2,
+      "kind": "evidence",
+      "request_id": 2,
+      "calls": [
+        {
+          "op": "SEARCH",
+          "scope": "logistics",
+          "query": "shipment A184 status",
+          "filters": {
+            "source_type": "tracking_record"
+          },
+          "limit": 1
+        },
+        {
+          "op": "READ",
+          "source_id": "shipment_A184",
+          "section": "latest_events",
+          "window": 1
+        }
+      ],
+      "record": {
+        "source_id": "shipment_A184",
+        "version": 3,
+        "section": "latest_events",
+        "records": [
+          "Departure moved to 14:15 UTC."
+        ]
+      }
+    }
+  ]
+}

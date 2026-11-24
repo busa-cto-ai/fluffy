@@ -1,0 +1,6 @@
+{
+  "voices": ["onyx", "fable"],
+  "requests": ["Could you check what time shipment {} departs today", "I would like the departure time for the shipment named {}"],
+  "names": ["alpha", "bravo"],
+  "primary_exchange": ["onyx/0-alpha.wav", "onyx/1-bravo.wav"]
+}

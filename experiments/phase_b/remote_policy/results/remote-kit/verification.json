@@ -1,0 +1,8 @@
+{
+  "sha256": "ff6716af3168ef61c4bc1569b7aa60882c01d645e0f2170f9e5ca4261e06fcf9",
+  "bytes": 77100,
+  "unpacked_checks_passed": 12,
+  "demo_sessions": 4,
+  "trainer_cli": true,
+  "optimizer_steps": 0
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "openai",
+  "output_samples": 88800,
+  "prompt": "Repeat the corrected code. A one four eight. Correction. A one eight four.",
+  "expected_code": "A184",
+  "transcript": "Repeat the corrected code: A148, correction: A184.",
+  "reply": "The corrected code is A184.",
+  "asr": "gpt-4o-mini-transcribe",
+  "llm": "gpt-4.1-mini",
+  "tts": "gpt-4o-mini-tts",
+  "voice": "alloy",
+  "asr_ms": 2280.0677410004937,
+  "llm_ms": 6717.5964529997145,
+  "tts_first_sample_ms": 1593.667295999694,
+  "input_complete_to_first_pcm_ms": 10591.331489999902,
+  "total_ms": 11077.368576000481
+}

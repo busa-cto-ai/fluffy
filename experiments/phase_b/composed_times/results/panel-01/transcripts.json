@@ -1,0 +1,17 @@
+{
+  "model": "gpt-4o-mini-transcribe",
+  "records": {
+    "answer-0945.wav": {
+      "transcript": "The departure time is nine forty-five.",
+      "sha256": "bc1eaac91477f0928b196382de2a23d5e4b96221efb7c0ecc24b684af5e5cc0f"
+    },
+    "answer-1230.wav": {
+      "transcript": "The departure time is twelve thirty.",
+      "sha256": "0c7e0899b337bb20003ed769188dbbcf0910a1040d8149fa61c0205e60b37dbb"
+    },
+    "answer-1415.wav": {
+      "transcript": "The departure time is: fourteen fifteen.",
+      "sha256": "29e13e17fe1c4eb20a22f260abc3337e0d11eff58cc60a2f286fc811f1818173"
+    }
+  }
+}

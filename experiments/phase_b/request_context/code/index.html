@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shipment request listening test</title>
+<style>
+body{max-width:43rem;margin:10vh auto;padding:0 1.5rem;background:#f7f6f2;color:#20342c;font:1.12rem/1.5 "Source Sans 3",sans-serif}h1{font-size:2rem}blockquote{font-size:1.65rem;margin:1rem 0}button{background:#1b5b43;color:white;border:0;border-radius:.4rem;padding:.7rem 1rem;font:inherit;cursor:pointer}button:disabled{opacity:.55}small{display:block}a{color:#174935}
+</style>
+<main><h1>Shipment request listening test</h1>
+<p>Read seven prompts in your normal voice. Both models hear each recording and score their tool use. Audio stays on this computer and is discarded after scoring. The report saves the actions and scores.</p>
+<small id="progress"></small><blockquote id="prompt"></blockquote><button id="action">Start panel</button>
+<p id="status" role="status"></p><a id="report" hidden>View report</a></main>
+<script type="module">
+const el = id => document.getElementById(id);
+const button=el("action"), status=el("status");
+let token,prompts,index=0,recording=false,stream,context,node,frames=[],count=0;
+async function disconnect() {
+  recording=false;
+  if(node){ node.port.onmessage=null; node.disconnect(); node=null; }
+  stream?.getTracks().forEach(t=>t.stop()); stream=null;
+  if(context){const ctx=context;context=null;await ctx.close();}
+}
+function show(){
+  el("progress").textContent="Prompt "+(index+1)+" of "+prompts.length;
+  el("prompt").textContent=prompts[index].text;button.textContent="Record prompt";button.disabled=false;
+}
+async function submit(){
+  if(!recording)return;
+  recording=false;button.disabled=true;
+  const pcm=new Int16Array(count*960);
+  frames.forEach((buf,i)=>pcm.set(new Int16Array(buf),i*960));frames=[];count=0;
+  try {
+    await disconnect();status.textContent="Scoring both models…";
+    const response=await fetch("/api/"+token+"/score/"+prompts[index].id,{method:"POST",body:pcm});
+    if(!response.ok)throw new Error(await response.text());
+    const result=await response.json();
+    const describe=a=>a.dispatch_ticks.length===0?"no lookup":(a.sources.join(", ")||"lookup without evidence");
+    status.textContent="Original: "+describe(result.arms.original)+". Candidate: "+describe(result.arms.candidate)+".";
+    index++;
+    if(result.complete){el("progress").textContent="Seven prompts scored";el("prompt").textContent="";button.hidden=true;}
+    else show();
+  } catch(e){status.textContent=e.message;show();}
+}
+async function begin(){
+  button.disabled=true;
+  try {
+    context=new AudioContext({sampleRate:24000});await context.resume();
+    if(context.sampleRate!==24000)throw new Error("This browser needs a 24 kHz audio context.");
+    stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,autoGainControl:false,noiseSuppression:false}});
+    await context.audioWorklet.addModule("/audio.js");
+    node=new AudioWorkletNode(context,"duplex-audio",{outputChannelCount:[1]});
+    frames=[];count=0;recording=true;
+    node.port.onmessage=({data})=>{if(recording){frames.push(data);count++;if(count===200)void submit();}};
+    context.createMediaStreamSource(stream).connect(node);node.connect(context.destination);
+    button.textContent="Stop and score";button.disabled=false;status.textContent="Recording. Stop after you finish speaking.";
+  } catch(e){await disconnect();status.textContent=e.message;show();}
+}
+button.onclick=async()=>{
+  if(!token){
+    button.disabled=true;
+    try{
+      const response=await fetch("/api/start",{method:"POST"});if(!response.ok)throw new Error(await response.text());
+      ({token,prompts}=await response.json());el("report").href="/api/"+token+"/report";el("report").hidden=false;show();
+    }catch(e){status.textContent=e.message;button.disabled=false;}
+  }else if(recording)await submit();else await begin();
+};
+</script></html>

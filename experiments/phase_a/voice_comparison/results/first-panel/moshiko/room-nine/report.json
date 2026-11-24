@@ -1,0 +1,14 @@
+{
+  "browser_ui_http": 200,
+  "model": "kyutai/moshiko-pytorch-bf16",
+  "revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "input_pcm_sha256": "4d40ca8e2be0bd25719fbd7c500af059af457a86d67a1cc9110c07ba11140178",
+  "input_seconds": 17.23,
+  "question_onset_s": 1,
+  "question_duration_s": 8.23,
+  "output_seconds": 17.12,
+  "first_decoded_audio_s": 0.22333814200010238,
+  "output_peak": 0.5953251123428345,
+  "model_text": "Hello, how can I help you? Sure, I can help you with that. What's the issue? Alright, I'll get you the information you need.",
+  "audio_received_while_sending": true
+}

@@ -1,0 +1,124 @@
+{
+  "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "torch_version": "2.9.1+cu128",
+  "context_ticks": 160,
+  "evaluation_ticks": 100,
+  "seed": 41,
+  "conditions": "CPU BF16 dialogue, FP32 Mimi, LMGen default sampling",
+  "fit": {
+    "examples": 8,
+    "ticks": 297,
+    "trainable_parameters": 12288,
+    "optimizer": "AdamW",
+    "steps": 80,
+    "learning_rate": 0.001,
+    "initial_loss": 10.677542686462402,
+    "final_loss": 0.002921866253018379
+  },
+  "frozen": {
+    "generation_seconds": 65.36378100099864,
+    "cases": [
+      {
+        "id": "awb-red",
+        "voice": "awb",
+        "prompt": "Say the color red back to me.",
+        "expected": "red",
+        "input_pcm_sha256": "f01b1ad610ea5f37c38d95c5a8aba169ea3727c0ed01aae872c28917f1837dbd",
+        "prompt_samples": 40680,
+        "native_text": "Hi, how is it going?",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 18448
+      },
+      {
+        "id": "awb-blue",
+        "voice": "awb",
+        "prompt": "Say the color blue back to me.",
+        "expected": "blue",
+        "input_pcm_sha256": "28ed1aa049ae342baaedacb000f89b39702ce86a1e8253b0247f21ff2013632b",
+        "prompt_samples": 42360,
+        "native_text": "Hello, how is it going? The Vatican is",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 15830
+      },
+      {
+        "id": "rms-red",
+        "voice": "rms",
+        "prompt": "I said red. What color did I say?",
+        "expected": "red",
+        "input_pcm_sha256": "44a62640b8992e8adedb084698e3e6090bf4d6c475e48f481894012baa3a4959",
+        "prompt_samples": 66240,
+        "native_text": "Hello, how is it going?",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 14268
+      },
+      {
+        "id": "rms-blue",
+        "voice": "rms",
+        "prompt": "I said blue. What color did I say?",
+        "expected": "blue",
+        "input_pcm_sha256": "14341aba9b5cec03ca46d1836f3a6d26c2940e53823a6f81ecf1e52f2abfaa1d",
+        "prompt_samples": 66360,
+        "native_text": "Hey, how are you doing?",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 17080
+      }
+    ]
+  },
+  "adapted": {
+    "generation_seconds": 64.25885906099938,
+    "cases": [
+      {
+        "id": "awb-red",
+        "voice": "awb",
+        "prompt": "Say the color red back to me.",
+        "expected": "red",
+        "input_pcm_sha256": "f01b1ad610ea5f37c38d95c5a8aba169ea3727c0ed01aae872c28917f1837dbd",
+        "prompt_samples": 40680,
+        "native_text": "",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 21705
+      },
+      {
+        "id": "awb-blue",
+        "voice": "awb",
+        "prompt": "Say the color blue back to me.",
+        "expected": "blue",
+        "input_pcm_sha256": "28ed1aa049ae342baaedacb000f89b39702ce86a1e8253b0247f21ff2013632b",
+        "prompt_samples": 42360,
+        "native_text": "",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 406
+      },
+      {
+        "id": "rms-red",
+        "voice": "rms",
+        "prompt": "I said red. What color did I say?",
+        "expected": "red",
+        "input_pcm_sha256": "44a62640b8992e8adedb084698e3e6090bf4d6c475e48f481894012baa3a4959",
+        "prompt_samples": 66240,
+        "native_text": "",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 406
+      },
+      {
+        "id": "rms-blue",
+        "voice": "rms",
+        "prompt": "I said blue. What color did I say?",
+        "expected": "blue",
+        "input_pcm_sha256": "14341aba9b5cec03ca46d1836f3a6d26c2940e53823a6f81ecf1e52f2abfaa1d",
+        "prompt_samples": 66360,
+        "native_text": "",
+        "output_frames": 99,
+        "output_seconds": 7.92,
+        "pcm_peak": 3451
+      }
+    ]
+  }
+}

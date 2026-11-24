@@ -1,0 +1,10 @@
+{
+  "provider": "openai",
+  "model": "gpt-realtime-mini",
+  "turn_boundary": "manual_end_of_recording",
+  "input_pcm_sha256": "730a7c3bb8f7567b8bde0b0ad79f3eb59633820b86a3128dbbd3a3793cb020c8",
+  "input_samples": 133320,
+  "output_samples": 141600,
+  "output_transcript": "A dog is the animal that typically barks. Cats usually meow or make other sounds, but they don\u2019t bark.",
+  "input_complete_to_first_pcm_ms": 868.338823999693
+}

@@ -1,0 +1,10 @@
+{
+  "provider": "openai",
+  "model": "gpt-realtime-mini",
+  "turn_boundary": "manual_end_of_recording",
+  "input_pcm_sha256": "0a32b5769525132f55d39df3d862dfade40886f0bcc12d8caceee30de86463dd",
+  "input_samples": 197880,
+  "output_samples": 224400,
+  "output_transcript": "No problem! It sounds like you're confirming the location. Could you double-check the room number again\u2014are you sure it\u2019s room 6? That way we can be sure we\u2019re looking in the right place.",
+  "input_complete_to_first_pcm_ms": 1047.3575870000786
+}

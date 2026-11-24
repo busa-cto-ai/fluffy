@@ -1,0 +1,16 @@
+{
+  "provider": "openai",
+  "output_samples": 60000,
+  "input_pcm_sha256": "730a7c3bb8f7567b8bde0b0ad79f3eb59633820b86a3128dbbd3a3793cb020c8",
+  "transcript": "Which animal barks, a dog or a cat?",
+  "reply": "A dog barks.",
+  "asr": "gpt-4o-mini-transcribe",
+  "llm": "gpt-4.1-mini",
+  "tts": "gpt-4o-mini-tts",
+  "voice": "alloy",
+  "asr_ms": 2216.606300999956,
+  "llm_ms": 3171.822971000438,
+  "tts_first_sample_ms": 1138.6648170000626,
+  "input_complete_to_first_pcm_ms": 6527.094089000457,
+  "total_ms": 6847.0626620000985
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 412,
+  "steps": 600,
+  "examples_with_augmentation": 927,
+  "last_minibatch_loss": 0.023024430498480797,
+  "trainable": 44181,
+  "base_sha256": "63390575c2bf5a78b76cb1c3669c363ae31263f8f45d1a96f0d7a591ba0790c4",
+  "curriculum_sha256": "d6524fe9cba928888c42e5772e398c4785ed9f145ff6bd8311c6c5a1c0bbb3dd"
+}

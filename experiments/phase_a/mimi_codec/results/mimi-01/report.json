@@ -1,0 +1,12 @@
+{
+  "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+  "torch_version": "2.9.1+cu128",
+  "device": "cpu",
+  "hardware": "miso",
+  "parameters": 79308609,
+  "frames": 125,
+  "input_samples": 240000,
+  "first_frame_ms": 136.348488999829,
+  "p95_frame_ms": 95.49512700004925,
+  "frames_over_80_ms": 36
+}

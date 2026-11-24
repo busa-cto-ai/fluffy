@@ -3,57 +3,75 @@
   "files": [
     {
       "file": "datasets/evidence-panel/access.wav",
-      "sha256": "41e58159ec8729a4b02fe67fc68bb37583ee5d48697e98b3c23ca9e2930aa371",
+      "sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 1.71,
-      "rms_dbfs": -16.01,
-      "full_scale_samples": 0
+      "seconds": 2.71,
+      "rms_dbfs": -18.01,
+      "full_scale_samples": 0,
+      "blind_transcript": "What is my access code?",
+      "asr_last_word_end_s": 1.5,
+      "appended_silence_s": 1.0
     },
     {
       "file": "datasets/evidence-panel/friday.wav",
-      "sha256": "0b70e771ab28207347f081bbff655b1b1845aa493d13ddf7842c5742958662a5",
+      "sha256": "098349370bb9d5574243bf615b79d90bd7462321f42438e8c0ffe035793ae190",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 2.465,
-      "rms_dbfs": -15.35,
-      "full_scale_samples": 0
+      "seconds": 3.465,
+      "rms_dbfs": -16.83,
+      "full_scale_samples": 0,
+      "blind_transcript": "What time does the office open on Friday?",
+      "asr_last_word_end_s": 2.08,
+      "appended_silence_s": 1.0
     },
     {
       "file": "datasets/evidence-panel/pickup.wav",
-      "sha256": "55946b247bfb90854f976ca79cbcb9d015dd4c6316ab5413906d3c2b36c8f9df",
+      "sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 2.55,
-      "rms_dbfs": -16.07,
-      "full_scale_samples": 0
+      "seconds": 3.55,
+      "rms_dbfs": -17.51,
+      "full_scale_samples": 0,
+      "blind_transcript": "Where do I go to collect my badge?",
+      "asr_last_word_end_s": 2.24,
+      "appended_silence_s": 1.0
     },
     {
       "file": "datasets/evidence-panel-openai-v1/access.wav",
-      "sha256": "34a2e1745a5fef79d8756971b1b6f08e84e312aef0786d860a94d529f0d37275",
+      "sha256": "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 2.35,
-      "rms_dbfs": -23.74,
-      "full_scale_samples": 0
+      "seconds": 3.15,
+      "rms_dbfs": -23.72,
+      "full_scale_samples": 0,
+      "blind_transcript": "What is my access code?",
+      "asr_last_word_end_s": 1.78,
+      "appended_silence_s": 1.0
     },
     {
       "file": "datasets/evidence-panel-openai-v1/friday.wav",
-      "sha256": "d191fb37a6951092f185a8ed64e680a40f3af380cce506d0c3e09590a0684333",
+      "sha256": "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 2.4,
-      "rms_dbfs": -21.98,
-      "full_scale_samples": 0
+      "seconds": 4.7,
+      "rms_dbfs": -26.24,
+      "full_scale_samples": 0,
+      "blind_transcript": "What time does the office open on Friday?",
+      "asr_last_word_end_s": 2.44,
+      "appended_silence_s": 1.0
     },
     {
       "file": "datasets/evidence-panel-openai-v1/pickup.wav",
-      "sha256": "463078a314d3910809266b120ec7b39c472b7a1551acde892ab54f5e67df323d",
+      "sha256": "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737",
       "rate_hz": 24000,
       "channels": 1,
-      "seconds": 2.2,
-      "rms_dbfs": -22.13,
-      "full_scale_samples": 0
+      "seconds": 3.65,
+      "rms_dbfs": -24.57,
+      "full_scale_samples": 0,
+      "blind_transcript": "Where do I go to collect my badge?",
+      "asr_last_word_end_s": 2.16,
+      "appended_silence_s": 1.0
     },
     {
       "file": "work/data-review/human-v1/librispeech-0.flac",
@@ -100,5 +118,6 @@
       "rms_dbfs": -32.75,
       "full_scale_samples": 0
     }
-  ]
+  ],
+  "reference_prompt_check": "Blind OpenAI whisper-1 transcription with no supplied prompt. Word sequences matched after case and punctuation normalization. Final word end times are ASR estimates. Appended silence was verified directly on decoded PCM."
 }

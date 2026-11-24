@@ -1,0 +1,14 @@
+{
+  "base_sha256": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881",
+  "seed": 847,
+  "updated": [
+    "intent.request.weight",
+    "intent.request.bias"
+  ],
+  "trainable_parameters": 98,
+  "old_sequences": 1281,
+  "added_sequences": 270,
+  "steps": 800,
+  "last_loss": 0.13731102645397186,
+  "training_accuracy": 0.9658284783363342
+}

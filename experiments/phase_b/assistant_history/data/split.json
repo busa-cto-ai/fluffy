@@ -1,0 +1,14 @@
+{
+  "words": ["red", "blue"],
+  "train": [
+    ["kal", "Please say {}."],
+    ["slt", "Can you say {}?"]
+  ],
+  "evaluation": [
+    ["nova", "Echo the word {} for me."],
+    ["echo", "My chosen color is {}. Which color did I choose?"]
+  ],
+  "prompt_start_ticks": [0, 40],
+  "evaluation_ticks": 135,
+  "tts_model": "tts-1"
+}

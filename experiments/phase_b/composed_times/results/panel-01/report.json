@@ -1,0 +1,278 @@
+{
+  "checkpoint_sha256": "5d96bb703927d35b8c9fee9ec7ec51e559e7150bc206fa384823508163e9a22c",
+  "prompt_sha256": "ccf8d8384dafb8ea685d0e0a5424425f4892ecc458e51b362729496beed89cd1",
+  "gate": {
+    "original": [
+      {
+        "voice": "alloy",
+        "word": "alpha",
+        "expected": "shipment_A148",
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "alloy",
+        "word": "bravo",
+        "expected": "shipment_A184",
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "alloy",
+        "word": "hello",
+        "expected": null,
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": false
+      },
+      {
+        "voice": "alloy",
+        "word": "thanks",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "alpha",
+        "expected": "shipment_A148",
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "bravo",
+        "expected": "shipment_A184",
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "hello",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "thanks",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "weather",
+        "expected": null,
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": false
+      },
+      {
+        "voice": "shimmer",
+        "word": "purple",
+        "expected": null,
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": false
+      }
+    ],
+    "candidate": [
+      {
+        "voice": "alloy",
+        "word": "alpha",
+        "expected": "shipment_A148",
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "alloy",
+        "word": "bravo",
+        "expected": "shipment_A184",
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "alloy",
+        "word": "hello",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "alloy",
+        "word": "thanks",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "alpha",
+        "expected": "shipment_A148",
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "bravo",
+        "expected": "shipment_A184",
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "hello",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "thanks",
+        "expected": null,
+        "requests": 0,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "voice": "shimmer",
+        "word": "weather",
+        "expected": null,
+        "requests": 1,
+        "sources": [
+          "shipment_A184"
+        ],
+        "passed": false
+      },
+      {
+        "voice": "shimmer",
+        "word": "purple",
+        "expected": null,
+        "requests": 1,
+        "sources": [
+          "shipment_A148"
+        ],
+        "passed": false
+      }
+    ]
+  },
+  "times": [
+    {
+      "fact": "09:15",
+      "held_out": false,
+      "observed_units": 63,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "09:30",
+      "held_out": false,
+      "observed_units": 59,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "12:15",
+      "held_out": false,
+      "observed_units": 68,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "12:45",
+      "held_out": false,
+      "observed_units": 76,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "14:30",
+      "held_out": false,
+      "observed_units": 64,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "14:45",
+      "held_out": false,
+      "observed_units": 76,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "09:45",
+      "held_out": true,
+      "observed_units": 71,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "12:30",
+      "held_out": true,
+      "observed_units": 64,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "14:15",
+      "held_out": true,
+      "observed_units": 68,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    },
+    {
+      "fact": "18:55",
+      "held_out": false,
+      "observed_units": 0,
+      "evidence_received": true,
+      "exact_frames": true,
+      "passed": true
+    }
+  ]
+}

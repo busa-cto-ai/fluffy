@@ -1,0 +1,18 @@
+{
+  "parameters": 122472,
+  "seed": 63,
+  "acoustic_windows": 3686,
+  "waveform_units": 112,
+  "train_voices": [
+    "kal",
+    "slt",
+    "awb",
+    "rms",
+    "nova",
+    "echo"
+  ],
+  "acoustic_steps": 380,
+  "evidence_speech_steps": 400,
+  "final_frame_loss": 0.0008237934671342373,
+  "torch": "2.9.1+cu128"
+}

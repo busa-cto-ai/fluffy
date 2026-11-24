@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "synthetic": true,
+    "complete": true,
+    "both_arms": true,
+    "silence_rejected": true,
+    "duplicate_rejected": true,
+    "no_page_errors": true
+  },
+  "errors": [],
+  "source": "synthetic-browser",
+  "rows": 7
+}

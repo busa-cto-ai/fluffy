@@ -1,0 +1,9 @@
+{
+  "base_sha256": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881",
+  "steps": 700,
+  "seed": 847,
+  "utterance_sequences": 1659,
+  "new_parameters": 47922,
+  "last_loss": 0.0019445184152573347,
+  "frozen_prior_tensors": 75
+}

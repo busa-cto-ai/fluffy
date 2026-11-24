@@ -1,0 +1,37 @@
+{
+  "provider": "Flite",
+  "voice": "slt",
+  "appended_silence_samples": 24000,
+  "ai_generated": true,
+  "purpose": "listening_review",
+  "split": null,
+  "rate_hz": 24000,
+  "channels": 1,
+  "format": "PCM16",
+  "files": [
+    {
+      "wav": "friday.wav",
+      "text": "What time does the office open on Friday?",
+      "samples": 83160,
+      "rendered_samples": 59160,
+      "raw_last_20ms_peak_pcm16": 17,
+      "sha256": "098349370bb9d5574243bf615b79d90bd7462321f42438e8c0ffe035793ae190"
+    },
+    {
+      "wav": "pickup.wav",
+      "text": "Where do I go to collect my badge?",
+      "samples": 85200,
+      "rendered_samples": 61200,
+      "raw_last_20ms_peak_pcm16": 17,
+      "sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51"
+    },
+    {
+      "wav": "access.wav",
+      "text": "What is my access code?",
+      "samples": 65040,
+      "rendered_samples": 41040,
+      "raw_last_20ms_peak_pcm16": 25,
+      "sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261"
+    }
+  ]
+}

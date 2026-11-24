@@ -1,0 +1,7 @@
+{
+  "corrected-reply.wav": {
+    "sha256": "fe015f23d398d3353f737e42c8a93c52d71151cf7a26789eed61f442cf87e13f",
+    "model": "gpt-4o-mini-transcribe",
+    "transcript": "It was at 1415."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parameters": 122472,
+  "seed": 63,
+  "acoustic_windows": 1952,
+  "waveform_units": 112,
+  "acoustic_steps": 260,
+  "evidence_speech_steps": 400,
+  "final_frame_loss": 0.0008086370653472841,
+  "torch": "2.9.1+cu128"
+}

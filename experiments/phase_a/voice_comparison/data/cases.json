@@ -1,0 +1,6 @@
+[
+  {"id": "animal-barks", "family": "comprehension", "prompt": "Which animal barks, a dog or a cat?", "expected": "dog"},
+  {"id": "animal-meows", "family": "comprehension", "prompt": "Which animal meows, a dog or a cat?", "expected": "cat"},
+  {"id": "room-nine", "family": "self_correction", "prompt": "The box is in room six. Sorry, I meant room nine. Which room is the box in?", "expected": "nine"},
+  {"id": "room-six", "family": "self_correction", "prompt": "The box is in room nine. Sorry, I meant room six. Which room is the box in?", "expected": "six"}
+]

@@ -1,0 +1,7 @@
+# Freeze the padding row
+
+The first adapter emitted no internal words in free generation. This follow-up held the text-padding output row fixed and trained only the two answer-token rows (8,192 weights). The training data, objective, steps, evaluation PCM, checkpoint and random seed matched the first run. We reused the evaluation cases to diagnose the earlier result. [First adapter](../first-adapter/README.md) · [Configuration and per-case measurements](report.json)
+
+Training loss fell from 10.68 to 0.104. All four adapted WAV files were byte-identical to their frozen counterparts. The four frozen WAV files also matched the original run byte for byte. The independent transcriptions contained three greetings and a greeting followed by an unrelated phrase. Red scored 0/2 and blue scored 0/2. All cases returned 99 decoded frames. [awb red](adapted/awb-red/audio_transcription.json) · [awb blue](adapted/awb-blue/audio_transcription.json) · [rms red](adapted/rms-red/audio_transcription.json) · [rms blue](adapted/rms-blue/audio_transcription.json)
+
+Holding the padding row fixed restored the reference utterances on this replay. Learning the two answer rows from recorded assistant histories did not change the generated answers at this seed. The next comparison should vary question onset relative to the model’s greeting and include model-generated assistant histories in the adaptation data. Reserve fresh prompts and speakers for the next promotion decision.

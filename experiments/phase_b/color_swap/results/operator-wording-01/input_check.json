@@ -1,0 +1,12 @@
+{
+  "input-red.wav": {
+    "model": "gpt-4o-mini-transcribe",
+    "wav_sha256": "e38264a0b425be313f41d1af98c728b9738fa96803b2e6d914920ca0fa667689",
+    "transcript": "My chosen color is red. Which color did I choose?"
+  },
+  "input-blue.wav": {
+    "model": "gpt-4o-mini-transcribe",
+    "wav_sha256": "1d16c2b6f00df7e233b05b79fa464b401866dd482a0251e5f1d987af7844f867",
+    "transcript": "My chosen color is blue. Which color did I choose?"
+  }
+}

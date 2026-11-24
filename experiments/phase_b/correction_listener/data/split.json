@@ -1,0 +1,18 @@
+{
+  "train_voices": ["echo", "nova"],
+  "test_voices": ["shimmer", "onyx"],
+  "train": {
+    "request": ["Please find the time for the delivery named {}", "I need to know when {} is departing", "Check on shipment {} for me"],
+    "correction": ["Sorry I meant shipment {}", "No please check {} instead", "Actually use {} for that lookup"],
+    "mention": ["My sister likes the name {}", "I was practicing the pronunciation of {}"],
+    "other": ["Please look up the weather for tomorrow", "What time does the show begin"]
+  },
+  "test": {
+    "request": ["Can I get a departure time for {}", "Is there a scheduled time for the delivery called {}"],
+    "correction": ["Wait I was asking about {}", "Sorry the one I need is {}"],
+    "mention": ["We heard the word {} at the rehearsal", "Our puppy answers to {}"]
+  },
+  "primary_previous": ["onyx/0-alpha.wav", "onyx/1-bravo.wav"],
+  "primary_fresh": ["shimmer/request-0-alpha.wav", "shimmer/correction-0-bravo.wav"],
+  "seed": 847
+}

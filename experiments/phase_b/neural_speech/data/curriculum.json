@@ -1,0 +1,10 @@
+{
+  "prefix": "it leaves at",
+  "teacher_voice": "cmu_us_slt",
+  "input_voices": ["kal", "rms", "slt"],
+  "requests": ["check the schedule for shipment {}", "when should I expect {}"],
+  "names": ["alpha", "bravo"],
+  "seed": 247,
+  "train_times": ["09:15", "09:30", "12:15", "12:45", "14:30", "14:45"],
+  "held_out_times": ["09:45", "12:30", "14:15"]
+}

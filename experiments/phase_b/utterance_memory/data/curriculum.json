@@ -1,0 +1,25 @@
+{
+  "train_voices": ["rms", "slt", "kal"],
+  "names": ["alpha", "bravo"],
+  "request_prefix": [
+    "Please check the schedule for", "When is the departure for",
+    "What time should I expect", "Can you look up the time for",
+    "I need the departure time for", "Tell me when to expect"
+  ],
+  "mention_prefix": [
+    "I am practicing saying", "I like the sound of", "We were talking about",
+    "I heard someone pronounce", "My friend chose the name", "Yesterday they mentioned"
+  ],
+  "shared": ["the shipment with the tracking name", "the next delivery in the list under the name"],
+  "requests": [
+    "When does shipment {} depart", "Check the departure of shipment {}",
+    "What time will {} arrive", "Find the schedule for {} please",
+    "Can you tell me when {} is leaving", "Please check when {} leaves"
+  ],
+  "mentions": [
+    "We named our dog {}", "The word {} is easy to remember",
+    "We practiced saying {} together", "I think {} sounds familiar",
+    "They called their new boat {}", "Yesterday I heard the name {}"
+  ],
+  "other": ["The little bird was in the garden", "How do you pronounce this word", "I have a question about the weather", "Can you check the weather today", "Which train is the next departure"]
+}

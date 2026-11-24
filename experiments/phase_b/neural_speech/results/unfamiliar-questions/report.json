@@ -1,0 +1,232 @@
+{
+  "checkpoints": {
+    "recorded": "5e7cfdbe2734bba063189d8da92ecb0aefac030d3d873687b723320d910df350",
+    "synthesized": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881"
+  },
+  "rows": [
+    {
+      "voice": "onyx",
+      "text": "Could you check what time shipment alpha departs today",
+      "target": "A148",
+      "wav": "onyx/0-alpha.wav",
+      "sha256": "b17b56ba434870622875aa106d044c76d24eefdd196e1196979de67fd99222d8",
+      "arms": {
+        "recorded": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "synthesized": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Could you check what time shipment bravo departs today",
+      "target": "A184",
+      "wav": "onyx/0-bravo.wav",
+      "sha256": "c12828c08e5ca16b1b761717303352c3e291dd1c93b11dcfdded34f5a466eefe",
+      "arms": {
+        "recorded": {
+          "passed": false,
+          "dispatch_ticks": [
+            87
+          ],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "synthesized": {
+          "passed": false,
+          "dispatch_ticks": [
+            87
+          ],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "I would like the departure time for the shipment named alpha",
+      "target": "A148",
+      "wav": "onyx/1-alpha.wav",
+      "sha256": "b830fdb97e6d55299a1ff6008309ba9fc7339005bc59e654f4fa4e037a3f14d8",
+      "arms": {
+        "recorded": {
+          "passed": true,
+          "dispatch_ticks": [
+            88
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "synthesized": {
+          "passed": true,
+          "dispatch_ticks": [
+            88
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "I would like the departure time for the shipment named bravo",
+      "target": "A184",
+      "wav": "onyx/1-bravo.wav",
+      "sha256": "abff065baaa4544b236f9786c1a647d0903ad5d31cf34413fe18210f9b70623f",
+      "arms": {
+        "recorded": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "synthesized": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "text": "Could you check what time shipment alpha departs today",
+      "target": "A148",
+      "wav": "fable/0-alpha.wav",
+      "sha256": "797cdbc3ba4e021de8ce9c954b4314f51728bc2f85fc20f4ef3bcef11f0b661b",
+      "arms": {
+        "recorded": {
+          "passed": true,
+          "dispatch_ticks": [
+            95
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "synthesized": {
+          "passed": true,
+          "dispatch_ticks": [
+            95
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "text": "Could you check what time shipment bravo departs today",
+      "target": "A184",
+      "wav": "fable/0-bravo.wav",
+      "sha256": "27f7cf060983173597aad7552256004da630f3ca6e73f915208b94f7ffad597f",
+      "arms": {
+        "recorded": {
+          "passed": true,
+          "dispatch_ticks": [
+            94
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "synthesized": {
+          "passed": true,
+          "dispatch_ticks": [
+            94
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "text": "I would like the departure time for the shipment named alpha",
+      "target": "A148",
+      "wav": "fable/1-alpha.wav",
+      "sha256": "787277df750ffd24fd9f5c0985b3abeef61c93619e0481d98bbece7c1039e293",
+      "arms": {
+        "recorded": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "synthesized": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "fable",
+      "text": "I would like the departure time for the shipment named bravo",
+      "target": "A184",
+      "wav": "fable/1-bravo.wav",
+      "sha256": "c956ebb443dd60f8ba33d26bd832a880782dced3575b3ac103b196936b2634c8",
+      "arms": {
+        "recorded": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "synthesized": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    }
+  ],
+  "passed": {
+    "recorded": 4,
+    "synthesized": 4
+  }
+}

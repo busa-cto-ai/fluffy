@@ -8,6 +8,20 @@
 
 Phase A established a live Moshiko reference and replayable baselines. The 0.2 baseline has 83,967,366 owned policy parameters and 79,308,609 frozen Mimi parameters. Its immediate learning milestone is B1 (intelligible owned speech). It already exercises B2 interruption hooks, B3 evidence reads and B4 asynchronous actions in replay. The earlier port 9004 checkpoint demonstrates a narrower trained speech task. The new policy remains untrained. Phase B exits when this policy can listen throughout a request, issue and revise a search, use accepted evidence in speech, and handle an interruption within the audio deadline. [Specification §§3 and 13](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#3-complete-end-to-end-system) · [Owned policy and results](experiments/phase_b/remote_policy/README.md)
 
+### Agreed order for evaluating Fluffy 0.3
+
+Keep the architecture fixed for the first training runs. Use five capability checks to locate failures. These are evaluation milestones for one speech-native policy.
+
+| Order | Capability | Observable test |
+| --- | --- | --- |
+| 1 · B1 input | Recognize spoken content | From a held-out speaker, distinguish “fifteen” from “fifty” in the same sentence. The existing training-only word head can score labels at known word-end ticks. Full ASR would also require generating a transcript without supplied word boundaries and scoring its word error rate. |
+| 2 · B1 output | Generate intelligible speech from the policy state | Have a blind listener transcribe a short generated reply. The model feeds back its own audio codes throughout generation. A round trip through frozen Mimi tests reconstruction; this trial also exercises the learned speech decoder. |
+| 3 · B1/B2 | Converse in full duplex and handle interruption | Establish a relevant no-tool reply, then interrupt during audible assistant speech with a correction. Record time to last audible output, the corrected answer and missed audio deadlines. |
+| 4 · B3 | Use supplied evidence in conversation | Replay the same spoken question with an original fact, a swapped fact and a withheld passage. Score what the listener hears and whether the model acknowledges missing evidence. |
+| 5 · B4 | Retrieve evidence autonomously and use it | Repeat the B3 task with the model choosing whether to search, what query to emit and which document and section to read. Score the accepted source and spoken fact together. Include turns answerable without a lookup. |
+
+ASR and TTS provide independently testable references for listening and speaking. In the deployed v0.3 loop the user supplies audio, the speech head consumes the causal policy state, and assistant audio codes feed the next tick. [Training objectives](src/fluffy/0.3/fluffy/stages.py) · [Speech head](src/fluffy/0.3/fluffy/model.py) · [Matched evidence panel](src/fluffy/0.3/README.md)
+
 ### Fluffy 0.3 evidence encoder
 
 Use the pretrained bidirectional BERT-Tiny passage encoder for the B3 candidate. Its token-level K/V bank is published as a unit and read by the existing causal speech branch. Fluffy 0.2 supplies the byte-GRU control. The current learning milestone is still B1; B3 has a verified structural path and a matched audio panel ready for evaluation after training. Compare the fact actually spoken and result-to-visible latency on exception, paraphrase, identifier-swap and withheld cases. [0.3 implementation, transfer and evaluation](src/fluffy/0.3/README.md) · [Release audit](src/fluffy/0.3/evals/evidence-01/report.json)

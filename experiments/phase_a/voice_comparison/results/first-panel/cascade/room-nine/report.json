@@ -1,0 +1,16 @@
+{
+  "provider": "openai",
+  "output_samples": 69600,
+  "input_pcm_sha256": "4d40ca8e2be0bd25719fbd7c500af059af457a86d67a1cc9110c07ba11140178",
+  "transcript": "The box is in room six, sorry, I meant room nine, which room is the box in?",
+  "reply": "The box is in room nine.",
+  "asr": "gpt-4o-mini-transcribe",
+  "llm": "gpt-4.1-mini",
+  "tts": "gpt-4o-mini-tts",
+  "voice": "alloy",
+  "asr_ms": 2017.6749279999058,
+  "llm_ms": 846.3161409999884,
+  "tts_first_sample_ms": 632.5676749993363,
+  "input_complete_to_first_pcm_ms": 3496.5587439992305,
+  "total_ms": 4182.775856999797
+}

@@ -1,0 +1,15 @@
+{
+  "train_voices": ["echo","alloy"],
+  "test_voices": ["fable","shimmer"],
+  "train": {
+    "request": ["I would like to hear when the delivery {} goes out", "What is the departure for the package labeled {}"],
+    "correction": ["Hold on I was referring to shipment {}", "No it was {} I wanted to check", "I need the time for {} instead"],
+    "mention": ["I was just saying {} out loud", "The actor in the movie was called {}", "I remember the name {} from a song", "My cat responds to the name {}"]
+  },
+  "test": {
+    "request": ["When is the package they call {} due to depart"],
+    "correction": ["Hold up the shipment should be {}", "Can you do {} instead please"],
+    "mention": ["I used to have a rabbit named {}", "The choir kept singing the word {}"]
+  },
+  "primary_fresh": ["fable/request-0-alpha.wav","fable/correction-0-bravo.wav"]
+}

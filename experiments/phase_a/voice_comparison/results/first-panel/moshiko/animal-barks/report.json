@@ -1,0 +1,14 @@
+{
+  "browser_ui_http": 200,
+  "model": "kyutai/moshiko-pytorch-bf16",
+  "revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "input_pcm_sha256": "730a7c3bb8f7567b8bde0b0ad79f3eb59633820b86a3128dbbd3a3793cb020c8",
+  "input_seconds": 14.555,
+  "question_onset_s": 1,
+  "question_duration_s": 5.555,
+  "output_seconds": 14.4,
+  "first_decoded_audio_s": 0.4211533210000198,
+  "output_peak": 0.5714670419692993,
+  "model_text": "Hi, how is it going? question does not make sense, because dogs and cats are both mammals, they are not the same species.",
+  "audio_received_while_sending": true
+}

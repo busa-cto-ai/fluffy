@@ -1,0 +1,15 @@
+{
+  "base_sha256": "5d96bb703927d35b8c9fee9ec7ec51e559e7150bc206fa384823508163e9a22c",
+  "normalized_cosine_margin": -0.004999999888241291,
+  "training_voices": [
+    "kal",
+    "slt",
+    "awb",
+    "rms",
+    "nova",
+    "echo"
+  ],
+  "reference_count": 296,
+  "held_voice_command_recall": 0.8333333134651184,
+  "held_voice_and_negative_word_specificity": 0.845588207244873
+}

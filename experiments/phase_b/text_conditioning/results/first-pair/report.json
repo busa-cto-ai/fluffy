@@ -1,0 +1,56 @@
+{
+  "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "torch_version": "2.9.1+cu128",
+  "cpu_threads": 8,
+  "frame_samples": 1920,
+  "token_ids": {
+    "red": [
+      1655
+    ],
+    "blue": [
+      2081
+    ]
+  },
+  "padding_id": 3,
+  "trials": [
+    {
+      "answer": "red",
+      "paired_pcm_sha256": "db8c3f73b160413580584b8b2dba8be12016835e214fbe39e35a9c1a5060314a",
+      "onset_tick": 23,
+      "active_ticks": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "primary_audio_nll": {
+        "matching": 2.8268847465515137,
+        "swapped": 4.627358436584473,
+        "padding": 4.9096832275390625
+      }
+    },
+    {
+      "answer": "blue",
+      "paired_pcm_sha256": "39c437907634404a616a998a1f60a2161d5871a82542e89e43d4ac757491b984",
+      "onset_tick": 23,
+      "active_ticks": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "primary_audio_nll": {
+        "matching": 2.9588825702667236,
+        "swapped": 3.579749584197998,
+        "padding": 3.965170383453369
+      }
+    }
+  ]
+}

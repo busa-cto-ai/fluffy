@@ -1,0 +1,16 @@
+{
+  "parameters": 174527,
+  "unit_count": 132,
+  "seed": 83,
+  "training_times": [
+    "09:15",
+    "09:30",
+    "12:15",
+    "12:45",
+    "14:30",
+    "14:45"
+  ],
+  "base_sha256": "b9e80954bfd01ef9c2de77cd7d0bdce6dfda845e9ff1047e05b0c2f374bba4c6",
+  "verifier_examples": 864,
+  "final_frame_loss": 0.00038579024840146303
+}

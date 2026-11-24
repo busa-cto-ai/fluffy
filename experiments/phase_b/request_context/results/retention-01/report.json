@@ -1,0 +1,312 @@
+{
+  "checkpoint": "63390575c2bf5a78b76cb1c3669c363ae31263f8f45d1a96f0d7a591ba0790c4",
+  "extra_state_floats": 48,
+  "extra_count": 1,
+  "assistant_history": "silence",
+  "folds": [
+    {
+      "training_voice": "onyx",
+      "training_word": "alpha",
+      "test_voice": "fable",
+      "test_word": "bravo",
+      "representation": "rolling",
+      "panel": "matched",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "alpha",
+      "test_voice": "fable",
+      "test_word": "bravo",
+      "representation": "rolling",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "alpha",
+      "test_voice": "fable",
+      "test_word": "bravo",
+      "representation": "running_mean",
+      "panel": "matched",
+      "correct_pair": true,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.0777128846177016
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": -0.05108002335072029
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "alpha",
+      "test_voice": "fable",
+      "test_word": "bravo",
+      "representation": "running_mean",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.044021336416723955
+        },
+        "mention": {
+          "predicted_request": true,
+          "margin": 0.05328851557411528
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "bravo",
+      "test_voice": "fable",
+      "test_word": "alpha",
+      "representation": "rolling",
+      "panel": "matched",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "bravo",
+      "test_voice": "fable",
+      "test_word": "alpha",
+      "representation": "rolling",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "bravo",
+      "test_voice": "fable",
+      "test_word": "alpha",
+      "representation": "running_mean",
+      "panel": "matched",
+      "correct_pair": true,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.029218579953032522
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": -0.09901905025607427
+        }
+      }
+    },
+    {
+      "training_voice": "onyx",
+      "training_word": "bravo",
+      "test_voice": "fable",
+      "test_word": "alpha",
+      "representation": "running_mean",
+      "panel": "intact",
+      "correct_pair": true,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.06829530824174718
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": -0.14434292493203557
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "alpha",
+      "test_voice": "onyx",
+      "test_word": "bravo",
+      "representation": "rolling",
+      "panel": "matched",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "alpha",
+      "test_voice": "onyx",
+      "test_word": "bravo",
+      "representation": "rolling",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "alpha",
+      "test_voice": "onyx",
+      "test_word": "bravo",
+      "representation": "running_mean",
+      "panel": "matched",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.1417479613699178
+        },
+        "mention": {
+          "predicted_request": true,
+          "margin": 0.013510331160810995
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "alpha",
+      "test_voice": "onyx",
+      "test_word": "bravo",
+      "representation": "running_mean",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": -0.0002825856926833223
+        },
+        "mention": {
+          "predicted_request": true,
+          "margin": 0.32632537842628556
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "bravo",
+      "test_voice": "onyx",
+      "test_word": "alpha",
+      "representation": "rolling",
+      "panel": "matched",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "bravo",
+      "test_voice": "onyx",
+      "test_word": "alpha",
+      "representation": "rolling",
+      "panel": "intact",
+      "correct_pair": false,
+      "outcomes": {
+        "request": {
+          "predicted_request": false,
+          "margin": 0.0
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": 0.0
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "bravo",
+      "test_voice": "onyx",
+      "test_word": "alpha",
+      "representation": "running_mean",
+      "panel": "matched",
+      "correct_pair": true,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.11285990768514531
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": -0.01593300028327657
+        }
+      }
+    },
+    {
+      "training_voice": "fable",
+      "training_word": "bravo",
+      "test_voice": "onyx",
+      "test_word": "alpha",
+      "representation": "running_mean",
+      "panel": "intact",
+      "correct_pair": true,
+      "outcomes": {
+        "request": {
+          "predicted_request": true,
+          "margin": 0.16736186079607174
+        },
+        "mention": {
+          "predicted_request": false,
+          "margin": -0.0066204144697013245
+        }
+      }
+    }
+  ]
+}

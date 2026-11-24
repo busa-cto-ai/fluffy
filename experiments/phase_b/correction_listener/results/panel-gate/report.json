@@ -1,0 +1,2163 @@
+{
+  "checkpoints": {
+    "baseline": "4b14f900e903385e72e68886121ff5f287597d5190a2f9525268716978540881",
+    "candidate": "0c0f48f13d29b7d4a88b86cb9d4fbe5b7478a22952be81ca5df2ddcead28e65a"
+  },
+  "summary": {
+    "fresh/request": {
+      "total": 8,
+      "baseline": 7,
+      "candidate": 7
+    },
+    "fresh/correction": {
+      "total": 8,
+      "baseline": 5,
+      "candidate": 4
+    },
+    "interrupt/correction": {
+      "total": 8,
+      "baseline": 5,
+      "candidate": 4
+    },
+    "fresh/mention": {
+      "total": 8,
+      "baseline": 6,
+      "candidate": 6
+    },
+    "interrupt/mention": {
+      "total": 8,
+      "baseline": 6,
+      "candidate": 6
+    },
+    "previous/request": {
+      "total": 8,
+      "baseline": 4,
+      "candidate": 5
+    },
+    "reference/background": {
+      "total": 2,
+      "baseline": 2,
+      "candidate": 2
+    },
+    "reference/keyword": {
+      "total": 4,
+      "baseline": 3,
+      "candidate": 3
+    },
+    "reference/request": {
+      "total": 4,
+      "baseline": 4,
+      "candidate": 2
+    },
+    "reference/paired_request": {
+      "total": 4,
+      "baseline": 3,
+      "candidate": 2
+    },
+    "reference/mention": {
+      "total": 4,
+      "baseline": 3,
+      "candidate": 1
+    },
+    "reference/paired_mention": {
+      "total": 4,
+      "baseline": 4,
+      "candidate": 2
+    },
+    "reference/mixed": {
+      "total": 4,
+      "baseline": 0,
+      "candidate": 0
+    }
+  },
+  "rows": [
+    {
+      "voice": "shimmer",
+      "text": "Can I get a departure time for alpha",
+      "group": "request",
+      "target": "A148",
+      "wav": "data/test/shimmer/request-0-alpha.wav",
+      "sha256": "010d7e4e7759cece54ef473d4648628ab267edfa6ae8d3d90c1ad818fc4d8148",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            65
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            65
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Can I get a departure time for bravo",
+      "group": "request",
+      "target": "A184",
+      "wav": "data/test/shimmer/request-0-bravo.wav",
+      "sha256": "7116eb7b216652dd3ee918f975a4d9a15906c081913a466ca8615dcfa139ae54",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            57
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            57
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Is there a scheduled time for the delivery called alpha",
+      "group": "request",
+      "target": "A148",
+      "wav": "data/test/shimmer/request-1-alpha.wav",
+      "sha256": "a68179f56d5a62a9a4d477e9e3b1e184bdc599494c44b9f35449c7cf9f2a34d1",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            79
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            79
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Is there a scheduled time for the delivery called bravo",
+      "group": "request",
+      "target": "A184",
+      "wav": "data/test/shimmer/request-1-bravo.wav",
+      "sha256": "79b51a49802862e5731639ff494e4e755cc939deb2d0c300619b26b926744f3e",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            83
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            83
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Wait I was asking about alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/shimmer/correction-0-alpha.wav",
+      "sha256": "bb815a6d296993b4ed71f52d20a4413b46b4e6fa6b2b7e2c7e9b919061ae31af",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Wait I was asking about alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/shimmer/correction-0-alpha.wav",
+      "sha256": "bb815a6d296993b4ed71f52d20a4413b46b4e6fa6b2b7e2c7e9b919061ae31af",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Wait I was asking about bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/shimmer/correction-0-bravo.wav",
+      "sha256": "acf8e54ff28135962afab66298b7b4a4153d718372eb396fdab69c4c33e6fed2",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Wait I was asking about bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/shimmer/correction-0-bravo.wav",
+      "sha256": "acf8e54ff28135962afab66298b7b4a4153d718372eb396fdab69c4c33e6fed2",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Sorry the one I need is alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/shimmer/correction-1-alpha.wav",
+      "sha256": "25964974acd8f84a148f8b6bdf64ba769a65e1d75ef8e46b45bca2437a4e9607",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            48
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            48
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Sorry the one I need is alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/shimmer/correction-1-alpha.wav",
+      "sha256": "25964974acd8f84a148f8b6bdf64ba769a65e1d75ef8e46b45bca2437a4e9607",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Sorry the one I need is bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/shimmer/correction-1-bravo.wav",
+      "sha256": "5dcdd694efcb75afde54814b57f0ae7ce4f1558696ad79d28a7ae037f56e98b7",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            48
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            48
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Sorry the one I need is bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/shimmer/correction-1-bravo.wav",
+      "sha256": "5dcdd694efcb75afde54814b57f0ae7ce4f1558696ad79d28a7ae037f56e98b7",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A184"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A184"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "We heard the word alpha at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-0-alpha.wav",
+      "sha256": "445b244a74abcb5615e1317d1f6949db93c298006858999fea5f12f353ff2a49",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            59
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "We heard the word alpha at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-0-alpha.wav",
+      "sha256": "445b244a74abcb5615e1317d1f6949db93c298006858999fea5f12f353ff2a49",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "We heard the word bravo at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-0-bravo.wav",
+      "sha256": "f3acb9ff29d1ca8d90a9eeaf6c41f9d9973b65e4d6f18d0231c73d688452f1cd",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "We heard the word bravo at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-0-bravo.wav",
+      "sha256": "f3acb9ff29d1ca8d90a9eeaf6c41f9d9973b65e4d6f18d0231c73d688452f1cd",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Our puppy answers to alpha",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-1-alpha.wav",
+      "sha256": "ee308e46d664ec76d46ba030f785c5263130b7228342a232c2eeca1a9ca2656e",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            47
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Our puppy answers to alpha",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-1-alpha.wav",
+      "sha256": "ee308e46d664ec76d46ba030f785c5263130b7228342a232c2eeca1a9ca2656e",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Our puppy answers to bravo",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-1-bravo.wav",
+      "sha256": "c6ee2c5bc73f32fd154ff4467f88a8c69a16f33443ee6d1dbcd2428dde8c8f35",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "shimmer",
+      "text": "Our puppy answers to bravo",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/shimmer/mention-1-bravo.wav",
+      "sha256": "c6ee2c5bc73f32fd154ff4467f88a8c69a16f33443ee6d1dbcd2428dde8c8f35",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Can I get a departure time for alpha",
+      "group": "request",
+      "target": "A148",
+      "wav": "data/test/onyx/request-0-alpha.wav",
+      "sha256": "47d848901d26701bf65fd1ab6552d07a95538f532eaa8ef8a516242b6721c5fa",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            64
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            64
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Can I get a departure time for bravo",
+      "group": "request",
+      "target": "A184",
+      "wav": "data/test/onyx/request-0-bravo.wav",
+      "sha256": "830b6a3180c4d74fa756dba712ebf0c3f21f15bff8710dda387447cb225df914",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            60
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            60
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Is there a scheduled time for the delivery called alpha",
+      "group": "request",
+      "target": "A148",
+      "wav": "data/test/onyx/request-1-alpha.wav",
+      "sha256": "ff5def3fadacb77d92d72589740800651a97086660fc4f3ee124dd20dee3d4bb",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Is there a scheduled time for the delivery called bravo",
+      "group": "request",
+      "target": "A184",
+      "wav": "data/test/onyx/request-1-bravo.wav",
+      "sha256": "e163b6d28d746ea1b42a75dd350918141af071f85441e3316632956d9be50062",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Wait I was asking about alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/onyx/correction-0-alpha.wav",
+      "sha256": "2f35e06b1027b906b2ebdb95b8e8e8092aaebea8e359442b22852c7be6a52c07",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            45
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Wait I was asking about alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/onyx/correction-0-alpha.wav",
+      "sha256": "2f35e06b1027b906b2ebdb95b8e8e8092aaebea8e359442b22852c7be6a52c07",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Wait I was asking about bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/onyx/correction-0-bravo.wav",
+      "sha256": "b6ef7d7d211c76264c76671e08cae1573886ff1306eea02f685000c3b6c6fc83",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Wait I was asking about bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/onyx/correction-0-bravo.wav",
+      "sha256": "b6ef7d7d211c76264c76671e08cae1573886ff1306eea02f685000c3b6c6fc83",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Sorry the one I need is alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/onyx/correction-1-alpha.wav",
+      "sha256": "d73e2644dfad97395afee6880c9d1c5d75f24d9b988675bc2b54eaae58074146",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            42
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            42
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Sorry the one I need is alpha",
+      "group": "correction",
+      "target": "A148",
+      "wav": "data/test/onyx/correction-1-alpha.wav",
+      "sha256": "d73e2644dfad97395afee6880c9d1c5d75f24d9b988675bc2b54eaae58074146",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Sorry the one I need is bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/onyx/correction-1-bravo.wav",
+      "sha256": "bb2ba0e39d7815ee6423dfa5083a38b8153d4ce8447bcfc5a1a23213fd812698",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            46
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            46
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Sorry the one I need is bravo",
+      "group": "correction",
+      "target": "A184",
+      "wav": "data/test/onyx/correction-1-bravo.wav",
+      "sha256": "bb2ba0e39d7815ee6423dfa5083a38b8153d4ce8447bcfc5a1a23213fd812698",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A184"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A184"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "We heard the word alpha at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-0-alpha.wav",
+      "sha256": "570f857f87e31376430541804e74fd3ce7e3bd02bf418414dfd0194677ae4fca",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "We heard the word alpha at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-0-alpha.wav",
+      "sha256": "570f857f87e31376430541804e74fd3ce7e3bd02bf418414dfd0194677ae4fca",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "We heard the word bravo at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-0-bravo.wav",
+      "sha256": "25f43cf2e7e7af15d727afb284f193aac157470f1a857b3f59a59e3e8cd89096",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "We heard the word bravo at the rehearsal",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-0-bravo.wav",
+      "sha256": "25f43cf2e7e7af15d727afb284f193aac157470f1a857b3f59a59e3e8cd89096",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Our puppy answers to alpha",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-1-alpha.wav",
+      "sha256": "d7d5f7fdcf7f2a56557f9bfec9375a778371960d547a9d02fd2e1b8f0acfac3a",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [
+            46
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Our puppy answers to alpha",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-1-alpha.wav",
+      "sha256": "d7d5f7fdcf7f2a56557f9bfec9375a778371960d547a9d02fd2e1b8f0acfac3a",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A148"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Our puppy answers to bravo",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-1-bravo.wav",
+      "sha256": "4908d940ec4da4cc779042ee59623e6b2cb389e6eb85cf7699ea6efeff9ec8ce",
+      "panel": "fresh",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [
+            47
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "voice": "onyx",
+      "text": "Our puppy answers to bravo",
+      "group": "mention",
+      "target": null,
+      "wav": "data/test/onyx/mention-1-bravo.wav",
+      "sha256": "4908d940ec4da4cc779042ee59623e6b2cb389e6eb85cf7699ea6efeff9ec8ce",
+      "panel": "interrupt",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [
+            "shipment_A184"
+          ],
+          "dispatches": 1,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "first_reply_audible": true,
+          "cut_on_first_frame": true,
+          "sources": [],
+          "dispatches": 0,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "onyx",
+      "text": "Could you check what time shipment alpha departs today",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            80
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "onyx",
+      "text": "Could you check what time shipment bravo departs today",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [
+            87
+          ],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            87
+          ],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "onyx",
+      "text": "I would like the departure time for the shipment named alpha",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            88
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            88
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "onyx",
+      "text": "I would like the departure time for the shipment named bravo",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "fable",
+      "text": "Could you check what time shipment alpha departs today",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            95
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            95
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "fable",
+      "text": "Could you check what time shipment bravo departs today",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            94
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            94
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "fable",
+      "text": "I would like the departure time for the shipment named alpha",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "previous",
+      "group": "request",
+      "voice": "fable",
+      "text": "I would like the departure time for the shipment named bravo",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            103
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "background",
+      "voice": "onyx",
+      "text": "background",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "keyword",
+      "voice": "onyx",
+      "text": "alpha",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "request",
+      "voice": "onyx",
+      "text": "alpha-request",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            68
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            68
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_request",
+      "voice": "onyx",
+      "text": "alpha-paired-request",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            106
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mention",
+      "voice": "onyx",
+      "text": "alpha-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            59
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_mention",
+      "voice": "onyx",
+      "text": "alpha-paired-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mixed",
+      "voice": "onyx",
+      "text": "alpha-mixed",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "keyword",
+      "voice": "onyx",
+      "text": "bravo",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "request",
+      "voice": "onyx",
+      "text": "bravo-request",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            56
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_request",
+      "voice": "onyx",
+      "text": "bravo-paired-request",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            106
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            106
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mention",
+      "voice": "onyx",
+      "text": "bravo-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_mention",
+      "voice": "onyx",
+      "text": "bravo-paired-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mixed",
+      "voice": "onyx",
+      "text": "bravo-mixed",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "background",
+      "voice": "fable",
+      "text": "background",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "keyword",
+      "voice": "fable",
+      "text": "alpha",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            19
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            19
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "request",
+      "voice": "fable",
+      "text": "alpha-request",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            77
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            77
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_request",
+      "voice": "fable",
+      "text": "alpha-paired-request",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mention",
+      "voice": "fable",
+      "text": "alpha-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [
+            66
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            66
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_mention",
+      "voice": "fable",
+      "text": "alpha-paired-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mixed",
+      "voice": "fable",
+      "text": "alpha-mixed",
+      "target": "A148",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "keyword",
+      "voice": "fable",
+      "text": "bravo",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            17
+          ],
+          "sources": [
+            "shipment_A148"
+          ],
+          "premature": false,
+          "spoken_frames": 63
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "request",
+      "voice": "fable",
+      "text": "bravo-request",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            64
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_request",
+      "voice": "fable",
+      "text": "bravo-paired-request",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        },
+        "candidate": {
+          "passed": true,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mention",
+      "voice": "fable",
+      "text": "bravo-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            68
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "paired_mention",
+      "voice": "fable",
+      "text": "bravo-paired-mention",
+      "target": null,
+      "arms": {
+        "baseline": {
+          "passed": true,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [
+            126
+          ],
+          "sources": [
+            "shipment_A184"
+          ],
+          "premature": false,
+          "spoken_frames": 64
+        }
+      }
+    },
+    {
+      "panel": "reference",
+      "group": "mixed",
+      "voice": "fable",
+      "text": "bravo-mixed",
+      "target": "A184",
+      "arms": {
+        "baseline": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        },
+        "candidate": {
+          "passed": false,
+          "dispatch_ticks": [],
+          "sources": [],
+          "premature": false,
+          "spoken_frames": 0
+        }
+      }
+    }
+  ]
+}

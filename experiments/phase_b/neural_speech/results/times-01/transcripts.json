@@ -1,0 +1,17 @@
+{
+  "answer-0945.wav": {
+    "sha256": "e4f67570d85d7285b7017b5305b96820e9d08a38dc1a83e42360e6a5b218ace2",
+    "model": "gpt-4o-mini-transcribe",
+    "transcript": "It leaves at 9:45."
+  },
+  "answer-1230.wav": {
+    "sha256": "ff1493ce95b225d089011dfc0339a780e72075cbc4c1d910c853c67fb575cf81",
+    "model": "gpt-4o-mini-transcribe",
+    "transcript": "It leaves at 12:30."
+  },
+  "answer-1415.wav": {
+    "sha256": "4bb503c1806420179fefda4d05273919a7d17c242d6abbb9ce4c8c0fbca6da3a",
+    "model": "gpt-4o-mini-transcribe",
+    "transcript": "It leaves at fourteen fifteen."
+  }
+}

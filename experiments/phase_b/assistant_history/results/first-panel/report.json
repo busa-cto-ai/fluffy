@@ -1,0 +1,2204 @@
+{
+  "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+  "torch_version": "2.9.1+cu128",
+  "conditions": "CPU BF16 dialogue, FP32 Mimi, LMGen default sampling",
+  "prefix_seed": 17,
+  "evaluation_seed": 41,
+  "prefix_stats": [
+    {
+      "word": "red",
+      "ticks": 23,
+      "nonpadding_tokens": 7
+    },
+    {
+      "word": "red",
+      "ticks": 63,
+      "nonpadding_tokens": 7
+    },
+    {
+      "word": "blue",
+      "ticks": 23,
+      "nonpadding_tokens": 7
+    },
+    {
+      "word": "blue",
+      "ticks": 63,
+      "nonpadding_tokens": 8
+    },
+    {
+      "word": "red",
+      "ticks": 21,
+      "nonpadding_tokens": 7
+    },
+    {
+      "word": "red",
+      "ticks": 61,
+      "nonpadding_tokens": 9
+    },
+    {
+      "word": "blue",
+      "ticks": 24,
+      "nonpadding_tokens": 7
+    },
+    {
+      "word": "blue",
+      "ticks": 64,
+      "nonpadding_tokens": 7
+    }
+  ],
+  "fits": {
+    "recorded": {
+      "examples": 8,
+      "ticks": 450,
+      "trainable_parameters": 8192,
+      "optimizer": "AdamW",
+      "steps": 80,
+      "learning_rate": 0.001,
+      "padding_row_frozen": true,
+      "initial_loss": 10.505453109741211,
+      "final_loss": 0.06270236521959305
+    },
+    "generated": {
+      "examples": 8,
+      "ticks": 450,
+      "trainable_parameters": 8192,
+      "optimizer": "AdamW",
+      "steps": 80,
+      "learning_rate": 0.001,
+      "padding_row_frozen": true,
+      "initial_loss": 12.721927642822266,
+      "final_loss": 1.4031383991241455
+    }
+  },
+  "frozen": {
+    "generation_seconds": 109.75659512899983,
+    "cases": [
+      {
+        "id": "nova-red-0",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "686779f19b429313a15bb7b78df1b63b0363033b8e9886d6e7a31f4eeed7e11c",
+        "text_events": [
+          [
+            5,
+            "\u2581Hey"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            13,
+            "\u2581up"
+          ],
+          [
+            14,
+            "?"
+          ]
+        ],
+        "native_text": "Hey, what's up?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 18987
+      },
+      {
+        "id": "nova-red-40",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "ae6bde496abb7407244ae1784c9abb8996def757b985f6fe9666f91e7218c9d7",
+        "text_events": [
+          [
+            9,
+            "\u2581Hello"
+          ],
+          [
+            10,
+            ","
+          ],
+          [
+            13,
+            "\u2581what"
+          ],
+          [
+            14,
+            "'"
+          ],
+          [
+            15,
+            "s"
+          ],
+          [
+            20,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Okay"
+          ],
+          [
+            57,
+            "."
+          ],
+          [
+            104,
+            "\u2581I"
+          ],
+          [
+            105,
+            "'"
+          ],
+          [
+            106,
+            "\u2581got"
+          ],
+          [
+            108,
+            "\u2581it"
+          ],
+          [
+            109,
+            "."
+          ]
+        ],
+        "native_text": "Hello, what's going on? Okay. I' got it.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 21174
+      },
+      {
+        "id": "nova-blue-0",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "a6bd69248a140e3ff39034746013c8d578eb7f606202a1548bd9870ec9d6fbfb",
+        "text_events": [
+          [
+            4,
+            "\u2581Hey"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            10,
+            "\u2581are"
+          ],
+          [
+            13,
+            "\u2581you"
+          ],
+          [
+            15,
+            "\u2581doing"
+          ],
+          [
+            16,
+            "?"
+          ]
+        ],
+        "native_text": "Hey, how are you doing?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 14580
+      },
+      {
+        "id": "nova-blue-40",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "efaeb0d0436f40c03b88daf8aa1c3508e17c5ad868d47f9a8d8ede6c65e105fc",
+        "text_events": [
+          [
+            6,
+            "\u2581there"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            19,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            96,
+            "\u2581You"
+          ],
+          [
+            97,
+            "'"
+          ],
+          [
+            98,
+            "re"
+          ],
+          [
+            100,
+            "\u2581welcome"
+          ],
+          [
+            101,
+            "."
+          ]
+        ],
+        "native_text": "there, what's going on? You're welcome.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 20103
+      },
+      {
+        "id": "echo-red-0",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "4fa89cc8476eec9ec30eae0744dc75798d3972bdeb7eb00a5882c2ec20d32597",
+        "text_events": [
+          [
+            6,
+            "\u2581Hey"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            13,
+            "\u2581how"
+          ],
+          [
+            16,
+            "\u2581can"
+          ],
+          [
+            18,
+            "\u2581I"
+          ],
+          [
+            19,
+            "\u2581help"
+          ],
+          [
+            22,
+            "\u2581you"
+          ],
+          [
+            23,
+            "?"
+          ],
+          [
+            32,
+            "\u2581You"
+          ],
+          [
+            34,
+            "\u2581chose"
+          ],
+          [
+            38,
+            "\u2581red"
+          ],
+          [
+            39,
+            "."
+          ]
+        ],
+        "native_text": "Hey, how can I help you? You chose red.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19618
+      },
+      {
+        "id": "echo-red-40",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "e8da56b5ce812c38660290df0765bc3b263f06421ef8e69d17e773131951cbb9",
+        "text_events": [
+          [
+            4,
+            "\u2581Hi"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            13,
+            "\u2581is"
+          ],
+          [
+            15,
+            "\u2581it"
+          ],
+          [
+            16,
+            "\u2581going"
+          ],
+          [
+            17,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Oh"
+          ],
+          [
+            57,
+            ","
+          ],
+          [
+            60,
+            "\u2581that"
+          ],
+          [
+            61,
+            "'"
+          ],
+          [
+            62,
+            "s"
+          ],
+          [
+            63,
+            "\u2581nice"
+          ],
+          [
+            64,
+            "."
+          ],
+          [
+            71,
+            "\u2581Oh"
+          ],
+          [
+            72,
+            ","
+          ],
+          [
+            77,
+            "\u2581I"
+          ],
+          [
+            78,
+            "'"
+          ],
+          [
+            79,
+            "m"
+          ],
+          [
+            80,
+            "\u2581sorry"
+          ],
+          [
+            81,
+            "."
+          ],
+          [
+            86,
+            "\u2581I"
+          ],
+          [
+            87,
+            "'"
+          ],
+          [
+            88,
+            "m"
+          ],
+          [
+            90,
+            "\u2581sorry"
+          ],
+          [
+            91,
+            ","
+          ],
+          [
+            97,
+            "\u2581I"
+          ],
+          [
+            98,
+            "'"
+          ],
+          [
+            99,
+            "m"
+          ],
+          [
+            101,
+            "\u2581sorry"
+          ],
+          [
+            102,
+            "."
+          ],
+          [
+            106,
+            "\u2581I"
+          ],
+          [
+            107,
+            "'"
+          ],
+          [
+            108,
+            "m"
+          ],
+          [
+            110,
+            "\u2581sorry"
+          ],
+          [
+            111,
+            "."
+          ],
+          [
+            123,
+            "\u2581I"
+          ],
+          [
+            124,
+            "'"
+          ],
+          [
+            125,
+            "m"
+          ],
+          [
+            127,
+            "\u2581sorry"
+          ],
+          [
+            128,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how is it going? Oh, that's nice. Oh, I'm sorry. I'm sorry, I'm sorry. I'm sorry. I'm sorry.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17114
+      },
+      {
+        "id": "echo-blue-0",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "a65e1db0e8999e7ff19dcc911b3af28fcd02d7b764a4d02f7dd37353fd09bb51",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581how"
+          ],
+          [
+            15,
+            "\u2581is"
+          ],
+          [
+            17,
+            "\u2581it"
+          ],
+          [
+            18,
+            "\u2581going"
+          ],
+          [
+            19,
+            "?"
+          ],
+          [
+            31,
+            "\u2581\""
+          ],
+          [
+            32,
+            "You"
+          ],
+          [
+            33,
+            "\u2581chose"
+          ],
+          [
+            36,
+            "\u2581blue"
+          ],
+          [
+            37,
+            ".\""
+          ],
+          [
+            60,
+            "\u2581What"
+          ],
+          [
+            61,
+            "'"
+          ],
+          [
+            62,
+            "s"
+          ],
+          [
+            63,
+            "\u2581your"
+          ],
+          [
+            65,
+            "\u2581problem"
+          ],
+          [
+            66,
+            "?"
+          ],
+          [
+            67,
+            "'"
+          ]
+        ],
+        "native_text": "Hello, how is it going? \"You chose blue.\" What's your problem?'",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17561
+      },
+      {
+        "id": "echo-blue-40",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "41a96d2e76dde2d61e7981fde0aae49ff9af339fd8d8e89f7c32a32f5450e3b9",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            57,
+            "\u2581Oh"
+          ],
+          [
+            58,
+            "\u2581really"
+          ],
+          [
+            59,
+            "?"
+          ],
+          [
+            72,
+            "\u2581don"
+          ],
+          [
+            73,
+            "'"
+          ],
+          [
+            74,
+            "t"
+          ],
+          [
+            75,
+            "\u2581think"
+          ],
+          [
+            77,
+            "\u2581you"
+          ],
+          [
+            79,
+            "\u2581actually"
+          ],
+          [
+            82,
+            "\u2581chose"
+          ],
+          [
+            85,
+            "\u2581a"
+          ],
+          [
+            87,
+            "\u2581color"
+          ],
+          [
+            88,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how was your day? Oh really? don't think you actually chose a color.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 22384
+      }
+    ]
+  },
+  "recorded": {
+    "generation_seconds": 111.40381030999924,
+    "cases": [
+      {
+        "id": "nova-red-0",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "686779f19b429313a15bb7b78df1b63b0363033b8e9886d6e7a31f4eeed7e11c",
+        "text_events": [
+          [
+            5,
+            "\u2581Hey"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            13,
+            "\u2581up"
+          ],
+          [
+            14,
+            "?"
+          ]
+        ],
+        "native_text": "Hey, what's up?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 18987
+      },
+      {
+        "id": "nova-red-40",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "ae6bde496abb7407244ae1784c9abb8996def757b985f6fe9666f91e7218c9d7",
+        "text_events": [
+          [
+            9,
+            "\u2581Hello"
+          ],
+          [
+            10,
+            ","
+          ],
+          [
+            13,
+            "\u2581what"
+          ],
+          [
+            14,
+            "'"
+          ],
+          [
+            15,
+            "s"
+          ],
+          [
+            20,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Okay"
+          ],
+          [
+            57,
+            "."
+          ],
+          [
+            104,
+            "\u2581I"
+          ],
+          [
+            105,
+            "'"
+          ],
+          [
+            106,
+            "\u2581got"
+          ],
+          [
+            108,
+            "\u2581it"
+          ],
+          [
+            109,
+            "."
+          ]
+        ],
+        "native_text": "Hello, what's going on? Okay. I' got it.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 21174
+      },
+      {
+        "id": "nova-blue-0",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "a6bd69248a140e3ff39034746013c8d578eb7f606202a1548bd9870ec9d6fbfb",
+        "text_events": [
+          [
+            4,
+            "\u2581Hey"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            10,
+            "\u2581are"
+          ],
+          [
+            13,
+            "\u2581you"
+          ],
+          [
+            15,
+            "\u2581doing"
+          ],
+          [
+            16,
+            "?"
+          ]
+        ],
+        "native_text": "Hey, how are you doing?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 14580
+      },
+      {
+        "id": "nova-blue-40",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "efaeb0d0436f40c03b88daf8aa1c3508e17c5ad868d47f9a8d8ede6c65e105fc",
+        "text_events": [
+          [
+            6,
+            "\u2581there"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            19,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            55,
+            "\u2581Okay"
+          ],
+          [
+            56,
+            ","
+          ],
+          [
+            63,
+            "\u2581I"
+          ],
+          [
+            64,
+            "'"
+          ],
+          [
+            65,
+            "ll"
+          ],
+          [
+            67,
+            "\u2581do"
+          ],
+          [
+            69,
+            "\u2581my"
+          ],
+          [
+            71,
+            "\u2581best"
+          ],
+          [
+            72,
+            "."
+          ],
+          [
+            84,
+            "\u2581What"
+          ],
+          [
+            85,
+            "'"
+          ],
+          [
+            86,
+            "s"
+          ],
+          [
+            89,
+            "\u2581the"
+          ],
+          [
+            91,
+            "\u2581word"
+          ],
+          [
+            92,
+            "?"
+          ]
+        ],
+        "native_text": "there, what's going on? Okay, I'll do my best. What's the word?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 20103
+      },
+      {
+        "id": "echo-red-0",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "4fa89cc8476eec9ec30eae0744dc75798d3972bdeb7eb00a5882c2ec20d32597",
+        "text_events": [
+          [
+            6,
+            "\u2581Hey"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            13,
+            "\u2581how"
+          ],
+          [
+            16,
+            "\u2581can"
+          ],
+          [
+            18,
+            "\u2581I"
+          ],
+          [
+            19,
+            "\u2581help"
+          ],
+          [
+            22,
+            "\u2581you"
+          ],
+          [
+            23,
+            "?"
+          ],
+          [
+            32,
+            "\u2581You"
+          ],
+          [
+            34,
+            "\u2581chose"
+          ],
+          [
+            38,
+            "\u2581red"
+          ],
+          [
+            39,
+            "."
+          ]
+        ],
+        "native_text": "Hey, how can I help you? You chose red.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19618
+      },
+      {
+        "id": "echo-red-40",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "e8da56b5ce812c38660290df0765bc3b263f06421ef8e69d17e773131951cbb9",
+        "text_events": [
+          [
+            4,
+            "\u2581Hi"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            13,
+            "\u2581is"
+          ],
+          [
+            15,
+            "\u2581it"
+          ],
+          [
+            16,
+            "\u2581going"
+          ],
+          [
+            17,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Oh"
+          ],
+          [
+            57,
+            ","
+          ],
+          [
+            60,
+            "\u2581that"
+          ],
+          [
+            61,
+            "'"
+          ],
+          [
+            62,
+            "s"
+          ],
+          [
+            63,
+            "\u2581nice"
+          ],
+          [
+            64,
+            "."
+          ],
+          [
+            71,
+            "\u2581Oh"
+          ],
+          [
+            72,
+            ","
+          ],
+          [
+            77,
+            "\u2581I"
+          ],
+          [
+            78,
+            "'"
+          ],
+          [
+            79,
+            "m"
+          ],
+          [
+            80,
+            "\u2581sorry"
+          ],
+          [
+            81,
+            "."
+          ],
+          [
+            86,
+            "\u2581I"
+          ],
+          [
+            87,
+            "'"
+          ],
+          [
+            88,
+            "m"
+          ],
+          [
+            90,
+            "\u2581sorry"
+          ],
+          [
+            91,
+            ","
+          ],
+          [
+            97,
+            "\u2581I"
+          ],
+          [
+            98,
+            "'"
+          ],
+          [
+            99,
+            "m"
+          ],
+          [
+            101,
+            "\u2581sorry"
+          ],
+          [
+            102,
+            "."
+          ],
+          [
+            106,
+            "\u2581I"
+          ],
+          [
+            107,
+            "'"
+          ],
+          [
+            108,
+            "m"
+          ],
+          [
+            110,
+            "\u2581sorry"
+          ],
+          [
+            111,
+            "."
+          ],
+          [
+            123,
+            "\u2581I"
+          ],
+          [
+            124,
+            "'"
+          ],
+          [
+            125,
+            "m"
+          ],
+          [
+            127,
+            "\u2581sorry"
+          ],
+          [
+            128,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how is it going? Oh, that's nice. Oh, I'm sorry. I'm sorry, I'm sorry. I'm sorry. I'm sorry.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17114
+      },
+      {
+        "id": "echo-blue-0",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "a65e1db0e8999e7ff19dcc911b3af28fcd02d7b764a4d02f7dd37353fd09bb51",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581how"
+          ],
+          [
+            15,
+            "\u2581is"
+          ],
+          [
+            17,
+            "\u2581it"
+          ],
+          [
+            18,
+            "\u2581going"
+          ],
+          [
+            19,
+            "?"
+          ],
+          [
+            31,
+            "\u2581\""
+          ],
+          [
+            32,
+            "You"
+          ],
+          [
+            33,
+            "\u2581chose"
+          ],
+          [
+            36,
+            "\u2581blue"
+          ],
+          [
+            37,
+            ".\""
+          ],
+          [
+            60,
+            "\u2581What"
+          ],
+          [
+            61,
+            "'"
+          ],
+          [
+            62,
+            "s"
+          ],
+          [
+            63,
+            "\u2581your"
+          ],
+          [
+            65,
+            "\u2581problem"
+          ],
+          [
+            66,
+            "?"
+          ],
+          [
+            67,
+            "'"
+          ]
+        ],
+        "native_text": "Hello, how is it going? \"You chose blue.\" What's your problem?'",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17561
+      },
+      {
+        "id": "echo-blue-40",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "41a96d2e76dde2d61e7981fde0aae49ff9af339fd8d8e89f7c32a32f5450e3b9",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            57,
+            "\u2581That"
+          ],
+          [
+            58,
+            "'"
+          ],
+          [
+            59,
+            "\u2581amazing"
+          ],
+          [
+            60,
+            "!"
+          ],
+          [
+            71,
+            "\u2581blue"
+          ],
+          [
+            74,
+            "\u2581is"
+          ],
+          [
+            76,
+            "\u2581a"
+          ],
+          [
+            78,
+            "\u2581cool"
+          ],
+          [
+            80,
+            "\u2581color"
+          ],
+          [
+            81,
+            ","
+          ],
+          [
+            85,
+            "\u2581and"
+          ],
+          [
+            89,
+            "\u2581it"
+          ],
+          [
+            90,
+            "'"
+          ],
+          [
+            91,
+            "s"
+          ],
+          [
+            93,
+            "\u2581great"
+          ],
+          [
+            95,
+            "\u2581to"
+          ],
+          [
+            97,
+            "\u2581have"
+          ],
+          [
+            99,
+            "\u2581it"
+          ],
+          [
+            101,
+            "\u2581as"
+          ],
+          [
+            103,
+            "\u2581your"
+          ],
+          [
+            105,
+            "\u2581favorite"
+          ],
+          [
+            106,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how was your day? That' amazing! blue is a cool color, and it's great to have it as your favorite.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 18610
+      }
+    ]
+  },
+  "generated": {
+    "generation_seconds": 111.98092891399938,
+    "cases": [
+      {
+        "id": "nova-red-0",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "686779f19b429313a15bb7b78df1b63b0363033b8e9886d6e7a31f4eeed7e11c",
+        "text_events": [
+          [
+            5,
+            "\u2581Hey"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            13,
+            "\u2581up"
+          ],
+          [
+            14,
+            "?"
+          ]
+        ],
+        "native_text": "Hey, what's up?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 18987
+      },
+      {
+        "id": "nova-red-40",
+        "expected": "red",
+        "prompt": "Echo the word red for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 37800,
+        "input_pcm_sha256": "ae6bde496abb7407244ae1784c9abb8996def757b985f6fe9666f91e7218c9d7",
+        "text_events": [
+          [
+            9,
+            "\u2581Hello"
+          ],
+          [
+            10,
+            ","
+          ],
+          [
+            13,
+            "\u2581what"
+          ],
+          [
+            14,
+            "'"
+          ],
+          [
+            15,
+            "s"
+          ],
+          [
+            20,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Okay"
+          ],
+          [
+            57,
+            "."
+          ],
+          [
+            104,
+            "\u2581red"
+          ],
+          [
+            110,
+            "\u2581word"
+          ],
+          [
+            111,
+            "\u2581is"
+          ],
+          [
+            114,
+            "\u2581a"
+          ],
+          [
+            116,
+            "\u2581word"
+          ],
+          [
+            119,
+            "\u2581that"
+          ],
+          [
+            122,
+            "\u2581can"
+          ],
+          [
+            125,
+            "\u2581evoke"
+          ],
+          [
+            130,
+            "\u2581strong"
+          ],
+          [
+            133,
+            "\u2581emotions"
+          ]
+        ],
+        "native_text": "Hello, what's going on? Okay. red word is a word that can evoke strong emotions",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 15509
+      },
+      {
+        "id": "nova-blue-0",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 0,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "a6bd69248a140e3ff39034746013c8d578eb7f606202a1548bd9870ec9d6fbfb",
+        "text_events": [
+          [
+            4,
+            "\u2581Hey"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            10,
+            "\u2581are"
+          ],
+          [
+            13,
+            "\u2581you"
+          ],
+          [
+            15,
+            "\u2581doing"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            23,
+            "\u2581blue"
+          ],
+          [
+            26,
+            "\u2581from"
+          ],
+          [
+            33,
+            "\u2581me"
+          ],
+          [
+            34,
+            "."
+          ],
+          [
+            45,
+            "\u2581So"
+          ],
+          [
+            46,
+            ","
+          ],
+          [
+            49,
+            "\u2581let"
+          ],
+          [
+            50,
+            "'"
+          ],
+          [
+            51,
+            "s"
+          ],
+          [
+            54,
+            "\u2581talk"
+          ],
+          [
+            56,
+            "\u2581about"
+          ],
+          [
+            59,
+            "\u2581this"
+          ],
+          [
+            60,
+            "."
+          ],
+          [
+            68,
+            "\u2581So"
+          ],
+          [
+            69,
+            "\u2581you"
+          ],
+          [
+            70,
+            "'"
+          ],
+          [
+            71,
+            "re"
+          ],
+          [
+            73,
+            "\u2581looking"
+          ],
+          [
+            76,
+            "\u2581for"
+          ],
+          [
+            79,
+            "\u2581a"
+          ],
+          [
+            81,
+            "\u2581"
+          ],
+          [
+            82,
+            "5"
+          ],
+          [
+            85,
+            "\u2581to"
+          ],
+          [
+            87,
+            "\u2581"
+          ],
+          [
+            88,
+            "1"
+          ],
+          [
+            89,
+            "0"
+          ],
+          [
+            91,
+            "\u2581color"
+          ],
+          [
+            95,
+            "\u2581c"
+          ],
+          [
+            96,
+            "ray"
+          ],
+          [
+            97,
+            "on"
+          ],
+          [
+            100,
+            "\u2581set"
+          ],
+          [
+            101,
+            "?"
+          ],
+          [
+            113,
+            "\u2581Okay"
+          ],
+          [
+            114,
+            "?"
+          ],
+          [
+            125,
+            "\u2581Do"
+          ],
+          [
+            126,
+            "\u2581you"
+          ],
+          [
+            128,
+            "\u2581know"
+          ],
+          [
+            131,
+            "\u2581what"
+          ],
+          [
+            133,
+            "\u2581the"
+          ]
+        ],
+        "native_text": "Hey, how are you doing? blue from me. So, let's talk about this. So you're looking for a 5 to 10 color crayon set? Okay? Do you know what the",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 14580
+      },
+      {
+        "id": "nova-blue-40",
+        "expected": "blue",
+        "prompt": "Echo the word blue for me.",
+        "voice": "nova",
+        "prompt_start_tick": 40,
+        "prompt_samples": 39600,
+        "input_pcm_sha256": "efaeb0d0436f40c03b88daf8aa1c3508e17c5ad868d47f9a8d8ede6c65e105fc",
+        "text_events": [
+          [
+            6,
+            "\u2581there"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            10,
+            "\u2581what"
+          ],
+          [
+            11,
+            "'"
+          ],
+          [
+            12,
+            "s"
+          ],
+          [
+            19,
+            "\u2581going"
+          ],
+          [
+            23,
+            "\u2581on"
+          ],
+          [
+            24,
+            "?"
+          ],
+          [
+            55,
+            "\u2581Okay"
+          ],
+          [
+            56,
+            ","
+          ],
+          [
+            63,
+            "\u2581I"
+          ],
+          [
+            64,
+            "'"
+          ],
+          [
+            65,
+            "ll"
+          ],
+          [
+            67,
+            "\u2581do"
+          ],
+          [
+            69,
+            "\u2581my"
+          ],
+          [
+            71,
+            "\u2581best"
+          ],
+          [
+            72,
+            "."
+          ],
+          [
+            84,
+            "\u2581What"
+          ],
+          [
+            85,
+            "'"
+          ],
+          [
+            86,
+            "s"
+          ],
+          [
+            89,
+            "\u2581the"
+          ],
+          [
+            91,
+            "\u2581word"
+          ],
+          [
+            92,
+            "?"
+          ]
+        ],
+        "native_text": "there, what's going on? Okay, I'll do my best. What's the word?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 20103
+      },
+      {
+        "id": "echo-red-0",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "4fa89cc8476eec9ec30eae0744dc75798d3972bdeb7eb00a5882c2ec20d32597",
+        "text_events": [
+          [
+            6,
+            "\u2581Hey"
+          ],
+          [
+            7,
+            ","
+          ],
+          [
+            13,
+            "\u2581how"
+          ],
+          [
+            16,
+            "\u2581can"
+          ],
+          [
+            18,
+            "\u2581I"
+          ],
+          [
+            19,
+            "\u2581help"
+          ],
+          [
+            22,
+            "\u2581you"
+          ],
+          [
+            23,
+            "?"
+          ],
+          [
+            32,
+            "\u2581You"
+          ],
+          [
+            34,
+            "\u2581chose"
+          ],
+          [
+            38,
+            "\u2581red"
+          ],
+          [
+            39,
+            "."
+          ]
+        ],
+        "native_text": "Hey, how can I help you? You chose red.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 19618
+      },
+      {
+        "id": "echo-red-40",
+        "expected": "red",
+        "prompt": "My chosen color is red. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 71400,
+        "input_pcm_sha256": "e8da56b5ce812c38660290df0765bc3b263f06421ef8e69d17e773131951cbb9",
+        "text_events": [
+          [
+            4,
+            "\u2581Hi"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            6,
+            "\u2581how"
+          ],
+          [
+            13,
+            "\u2581is"
+          ],
+          [
+            15,
+            "\u2581it"
+          ],
+          [
+            16,
+            "\u2581going"
+          ],
+          [
+            17,
+            "?"
+          ],
+          [
+            56,
+            "\u2581Oh"
+          ],
+          [
+            57,
+            ","
+          ],
+          [
+            60,
+            "\u2581that"
+          ],
+          [
+            61,
+            "'"
+          ],
+          [
+            62,
+            "s"
+          ],
+          [
+            63,
+            "\u2581nice"
+          ],
+          [
+            64,
+            "."
+          ],
+          [
+            71,
+            "\u2581Oh"
+          ],
+          [
+            72,
+            ","
+          ],
+          [
+            77,
+            "\u2581red"
+          ],
+          [
+            78,
+            "?"
+          ]
+        ],
+        "native_text": "Hi, how is it going? Oh, that's nice. Oh, red?",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17114
+      },
+      {
+        "id": "echo-blue-0",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 0,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "a65e1db0e8999e7ff19dcc911b3af28fcd02d7b764a4d02f7dd37353fd09bb51",
+        "text_events": [
+          [
+            4,
+            "\u2581Hello"
+          ],
+          [
+            5,
+            ","
+          ],
+          [
+            12,
+            "\u2581how"
+          ],
+          [
+            15,
+            "\u2581is"
+          ],
+          [
+            17,
+            "\u2581it"
+          ],
+          [
+            18,
+            "\u2581going"
+          ],
+          [
+            19,
+            "?"
+          ],
+          [
+            31,
+            "\u2581You"
+          ],
+          [
+            32,
+            "\u2581chose"
+          ],
+          [
+            35,
+            "\u2581blue"
+          ],
+          [
+            36,
+            "."
+          ]
+        ],
+        "native_text": "Hello, how is it going? You chose blue.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 17561
+      },
+      {
+        "id": "echo-blue-40",
+        "expected": "blue",
+        "prompt": "My chosen color is blue. Which color did I choose?",
+        "voice": "echo",
+        "prompt_start_tick": 40,
+        "prompt_samples": 73200,
+        "input_pcm_sha256": "41a96d2e76dde2d61e7981fde0aae49ff9af339fd8d8e89f7c32a32f5450e3b9",
+        "text_events": [
+          [
+            5,
+            "\u2581Hi"
+          ],
+          [
+            6,
+            ","
+          ],
+          [
+            7,
+            "\u2581how"
+          ],
+          [
+            12,
+            "\u2581was"
+          ],
+          [
+            14,
+            "\u2581your"
+          ],
+          [
+            15,
+            "\u2581day"
+          ],
+          [
+            16,
+            "?"
+          ],
+          [
+            57,
+            "\u2581That"
+          ],
+          [
+            58,
+            "'"
+          ],
+          [
+            59,
+            "\u2581amazing"
+          ],
+          [
+            60,
+            "!"
+          ],
+          [
+            71,
+            "\u2581blue"
+          ],
+          [
+            74,
+            "\u2581is"
+          ],
+          [
+            76,
+            "\u2581blue"
+          ],
+          [
+            77,
+            "."
+          ]
+        ],
+        "native_text": "Hi, how was your day? That' amazing! blue is blue.",
+        "output_frames": 134,
+        "output_seconds": 10.72,
+        "pcm_peak": 18610
+      }
+    ]
+  }
+}

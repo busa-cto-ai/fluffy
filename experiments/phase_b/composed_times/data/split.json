@@ -1,0 +1,9 @@
+{
+  "hours": {"09": "nine", "12": "twelve", "14": "fourteen"},
+  "minutes": {"15": "fifteen", "30": "thirty", "45": "forty five"},
+  "train_times": ["09:15", "09:30", "12:15", "12:45", "14:30", "14:45"],
+  "test_times": ["09:45", "12:30", "14:15"],
+  "training_negatives": ["hello", "thanks", "stop", "cancel", "goodbye", "coffee", "yellow", "tomorrow"],
+  "fresh_voice": "shimmer",
+  "fresh_questions": ["alpha", "bravo", "hello", "thanks", "weather", "purple"]
+}

@@ -1,0 +1,52 @@
+{
+  "input": "experiments/phase_b/b1_speech/data/paired-v1/heldout/awb-remember-red-user.wav",
+  "checkpoint": null,
+  "untrained": true,
+  "config": {
+    "width": 64,
+    "layers": 2,
+    "heads": 4,
+    "kv_heads": 2,
+    "window": 8,
+    "embedding": 32,
+    "books": 8,
+    "vocab": 2048,
+    "records": 2,
+    "excerpt_bytes": 96,
+    "pins": 2,
+    "role_bytes": 128,
+    "memory": 32
+  },
+  "frames": 62,
+  "period_ms": 80,
+  "paced": true,
+  "max_processing_ms": 115.05462900095154,
+  "p95_processing_ms": 99.91904420676292,
+  "paced_deadline_misses": 62,
+  "voiced_ticks": [
+    0,
+    1,
+    2,
+    3,
+    19,
+    20,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "tools_enabled": false,
+  "processing_over_period": 55,
+  "context_publications": 0,
+  "codec": {
+    "checkpoint": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+    "torch_version": "2.9.1+cu128",
+    "device": "cpu",
+    "hardware": "miso",
+    "precision": "fp32",
+    "cpu_threads": 2,
+    "parameters": 79308609
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "voices": ["onyx", "fable"],
+  "clips": {
+    "alpha": "Alpha",
+    "bravo": "Bravo",
+    "request": "Please check the departure time for",
+    "mention": "I'm just practicing how to pronounce",
+    "common": "the name of the shipment called",
+    "chat": "I left the windows open because it was warm outside",
+    "alpha_request": "Could you check when shipment Alpha departs?",
+    "alpha_mention": "Alpha is the name of my friend's dog.",
+    "bravo_request": "What time does shipment Bravo leave?",
+    "bravo_mention": "They shouted Bravo after the performance."
+  },
+  "human": [
+    ["short-alpha", "Alpha", "A148", "keyword"],
+    ["short-bravo", "Bravo", "A184", "keyword"],
+    ["request-alpha", "Could you check when shipment Alpha departs?", "A148", "request"],
+    ["mention-alpha", "Alpha is the name of my friend's dog.", null, "mention"],
+    ["request-bravo", "What time does shipment Bravo leave?", "A184", "request"],
+    ["mention-bravo", "They shouted Bravo after the performance.", null, "mention"],
+    ["ordinary", "I left the windows open because it was warm outside.", null, "ordinary"]
+  ]
+}

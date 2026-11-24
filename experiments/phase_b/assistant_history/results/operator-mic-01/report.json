@@ -1,0 +1,18 @@
+{
+  "test": "operator microphone question",
+  "attribution": "operator report during the B1 candidate trial",
+  "prompt": "My chosen color is red. Which color did I choose?",
+  "expected_answer": "red",
+  "reported_reply": "there, what's going on? I'd go with Python. It's one of the most popular and widely used languages for data science and machine learning.",
+  "spoken_relevance": "miss",
+  "observed_behavior": "unrelated programming-language recommendation",
+  "microphone_waveform_available": false,
+  "prompt_start_relative_to_greeting": null,
+  "packet_counts": null,
+  "server_corroboration": {
+    "endpoint": "local B1 candidate on port 8999",
+    "adapter_sha256": "28ee26d19725748be967020b093bacb9c1716f167183fbfbe94bc3019a8227bc",
+    "observation": "The serving process emitted text tokens for Python and the reported data science or machine learning topic.",
+    "source": "candidate server output token log"
+  }
+}

@@ -1,8 +1,9 @@
 {
   "provider": "OpenAI API",
-  "model_requested": "gpt-4o-mini-tts",
   "voice": "marin",
-  "instructions": "Speak the question exactly as written in natural conversational English, as someone genuinely asking for information. Use an ordinary pace and a neutral, friendly tone.",
+  "model_requested": "gpt-4o-mini-tts",
+  "instructions": "Speak the question exactly as written in natural conversational English, as someone genuinely asking for information. Use a measured pace and a neutral, friendly tone. Enunciate the complete final word, allow its final consonant or vowel to finish naturally, then pause quietly.",
+  "appended_silence_samples": 24000,
   "ai_generated": true,
   "purpose": "listening_review",
   "split": null,
@@ -13,20 +14,26 @@
     {
       "wav": "friday.wav",
       "text": "What time does the office open on Friday?",
-      "samples": 57600,
-      "sha256": "d191fb37a6951092f185a8ed64e680a40f3af380cce506d0c3e09590a0684333"
+      "samples": 112800,
+      "rendered_samples": 88800,
+      "raw_last_20ms_peak_pcm16": 28,
+      "sha256": "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
     },
     {
       "wav": "pickup.wav",
       "text": "Where do I go to collect my badge?",
-      "samples": 52800,
-      "sha256": "463078a314d3910809266b120ec7b39c472b7a1551acde892ab54f5e67df323d"
+      "samples": 87600,
+      "rendered_samples": 63600,
+      "raw_last_20ms_peak_pcm16": 22,
+      "sha256": "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
     },
     {
       "wav": "access.wav",
       "text": "What is my access code?",
-      "samples": 56400,
-      "sha256": "34a2e1745a5fef79d8756971b1b6f08e84e312aef0786d860a94d529f0d37275"
+      "samples": 75600,
+      "rendered_samples": 51600,
+      "raw_last_20ms_peak_pcm16": 4,
+      "sha256": "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
     }
   ]
 }

@@ -1,0 +1,5 @@
+{
+  "extra_reference_negatives": ["apple", "avocado", "apricot", "almost", "office", "awful", "apple pie", "beta", "bread", "breakfast", "bottle", "brave", "travel", "table", "door", "glass", "river", "Monday", "blue", "music", "dinner", "train", "please", "thank you", "how are you"],
+  "confirmation_voice": "fable",
+  "confirmation_words": ["alpha", "bravo", "hello", "thanks", "silver", "morning", "water", "ready"]
+}

@@ -1,0 +1,9 @@
+{
+  "system": "local Moshiko browser reference",
+  "test": "live microphone and playback",
+  "source": "operator observation",
+  "outcome": "pass",
+  "operator_report": "worked very well, almost no packets lost. GPU spinning. test passed.",
+  "packet_counts": null,
+  "interruption_stop_time_ms": null
+}

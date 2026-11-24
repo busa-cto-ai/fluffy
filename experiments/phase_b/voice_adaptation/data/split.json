@@ -1,0 +1,14 @@
+{
+  "answers": ["red", "blue"],
+  "assistant_voice": "slt",
+  "train": [
+    ["kal", "Please say {}."],
+    ["kal", "Repeat the word {}."],
+    ["slt", "The color is {}. Repeat it."],
+    ["slt", "Can you say {}?"]
+  ],
+  "evaluation": [
+    ["awb", "Say the color {} back to me."],
+    ["rms", "I said {}. What color did I say?"]
+  ]
+}

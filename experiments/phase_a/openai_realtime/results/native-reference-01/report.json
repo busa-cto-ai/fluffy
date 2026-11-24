@@ -1,0 +1,10 @@
+{
+  "provider": "openai",
+  "model": "gpt-realtime-mini",
+  "turn_boundary": "manual_end_of_recording",
+  "input_pcm_sha256": "45def33b761cbf7077f148128fcdf21720a8f5b073c345318f4754d71d244e55",
+  "input_samples": 108480,
+  "output_samples": 97200,
+  "output_transcript": "Got it. The corrected code is A184.",
+  "input_complete_to_first_pcm_ms": 789.8981509997611
+}

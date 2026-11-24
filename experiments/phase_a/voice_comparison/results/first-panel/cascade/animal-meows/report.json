@@ -1,0 +1,16 @@
+{
+  "provider": "openai",
+  "output_samples": 39600,
+  "input_pcm_sha256": "895b9405242da99322c27c0f6ee11c90ce56495e47d49d922fae824d24e7ab29",
+  "transcript": "Which animal meows, a dog or a cat?",
+  "reply": "A cat meows.",
+  "asr": "gpt-4o-mini-transcribe",
+  "llm": "gpt-4.1-mini",
+  "tts": "gpt-4o-mini-tts",
+  "voice": "alloy",
+  "asr_ms": 1687.0445120002842,
+  "llm_ms": 918.3284139999159,
+  "tts_first_sample_ms": 1007.093156999872,
+  "input_complete_to_first_pcm_ms": 3612.466083000072,
+  "total_ms": 4189.41654199989
+}

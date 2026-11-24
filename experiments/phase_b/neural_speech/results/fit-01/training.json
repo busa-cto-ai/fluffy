@@ -1,0 +1,45 @@
+{
+  "base_sha256": "5e7cfdbe2734bba063189d8da92ecb0aefac030d3d873687b723320d910df350",
+  "seed": 247,
+  "train_times": [
+    "09:15",
+    "09:30",
+    "12:15",
+    "12:45",
+    "14:30",
+    "14:45"
+  ],
+  "held_out_times": [
+    "09:45",
+    "12:30",
+    "14:15"
+  ],
+  "aligned_dialogues": 21,
+  "policy_ticks": 2460,
+  "acoustic_subframes": 4872,
+  "unique_assistant_utterances": 6,
+  "phones": [
+    "<boundary>",
+    "ih",
+    "t",
+    "l",
+    "iy",
+    "v",
+    "z",
+    "ae",
+    "n",
+    "ay",
+    "f",
+    "th",
+    "er",
+    "d",
+    "w",
+    "eh",
+    "ao",
+    "r"
+  ],
+  "acoustic_loss": 0.010268010199069977,
+  "policy_loss": 0.0011711999541148543,
+  "acoustic_parameters": 65955,
+  "policy_parameters_updated": 19140
+}

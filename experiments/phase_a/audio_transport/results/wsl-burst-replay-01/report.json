@@ -1,0 +1,21 @@
+{
+  "captured_blocks": 500,
+  "submitted_blocks": 508,
+  "logical_delay_ms": 160,
+  "max_capture_lead_ms": 1452.548,
+  "max_capture_to_submission_ms": 1614.019,
+  "capture_queue_dropped_blocks": 0,
+  "missing_playback_slots": [],
+  "submission_lateness_p95_ms": 1.88,
+  "submissions_at_least_one_block_late": 0,
+  "bit_exact_delayed_output": true,
+  "nonzero_input_blocks": 500,
+  "overlapping_nonzero_blocks": 492,
+  "input_pcm_sha256": "198f11611c81dbda7bd1040c257ca35cdc2631e01d03ca6b485df521ea1a003a",
+  "mode": "replay",
+  "host": "miso",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "input_device": null,
+  "output_device": null,
+  "transport_pass": true
+}

@@ -1,0 +1,12 @@
+{
+  "train": ["nova", "echo"],
+  "request_prefix": ["Please look up a departure time for", "When should I expect"],
+  "mention_prefix": ["We were learning to pronounce", "I was just repeating"],
+  "shared": "the long tracking name of our next delivery",
+  "requests": ["What time is the departure of {} today", "Can you check the schedule for shipment {} please"],
+  "mentions": ["We just practiced saying {} aloud", "My neighbor named their dog {}"],
+  "other": ["Can you check the temperature outside", "We heard some music today"],
+  "confirmation_voice": "shimmer",
+  "confirmation_requests": ["Would you check when the delivery called {} is due", "What time is {} supposed to depart tomorrow"],
+  "confirmation_mentions": ["Someone called their dog {} at the park", "I heard the name {} in a song this morning"]
+}
