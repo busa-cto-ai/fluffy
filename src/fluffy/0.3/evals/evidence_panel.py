@@ -127,6 +127,12 @@ def render(model, codec, frames, case, passage, out, tail_ticks, paced):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "--panel",
+        type=Path,
+        default=PANEL,
+        help="Panel JSON with WAV paths relative to it",
+    )
     p.add_argument("--checkpoint", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
@@ -137,9 +143,10 @@ def main():
         p.error("Provide a positive response window")
     model = load_policy(a)
     codec = MimiCodec(a.device)
-    cases = json.loads(PANEL.read_text())
+    cases = json.loads(a.panel.read_text())
     frames = {
-        c["wav"]: encode(codec, PANEL.parent / c["wav"])[0].to(a.device) for c in cases
+        c["wav"]: encode(codec, a.panel.parent / c["wav"])[0].to(a.device)
+        for c in cases
     }
     trials = [
         (c, text, fact) for c in cases for text, fact in [*c["variants"], (None, None)]
@@ -150,7 +157,7 @@ def main():
     blind.mkdir()
     report = {
         "checkpoint_sha256": digest(a.checkpoint),
-        "panel_sha256": digest(PANEL),
+        "panel_sha256": digest(a.panel),
         "device": a.device,
         "release": str(Path(__import__("fluffy").__file__).resolve().parents[1].name),
         "paced": a.paced,
@@ -174,7 +181,7 @@ def main():
                 "clip": clip,
                 "kind": case["kind"],
                 "expected": fact,
-                "prompt_sha256": digest(PANEL.parent / case["wav"]),
+                "prompt_sha256": digest(a.panel.parent / case["wav"]),
                 "words": text,
                 **result,
             }

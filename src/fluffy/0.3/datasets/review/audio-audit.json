@@ -1,0 +1,104 @@
+{
+  "measurement": "Decoded PCM16; full-scale count and whole-clip RMS including silence. Review only.",
+  "files": [
+    {
+      "file": "datasets/evidence-panel/access.wav",
+      "sha256": "41e58159ec8729a4b02fe67fc68bb37583ee5d48697e98b3c23ca9e2930aa371",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 1.71,
+      "rms_dbfs": -16.01,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "datasets/evidence-panel/friday.wav",
+      "sha256": "0b70e771ab28207347f081bbff655b1b1845aa493d13ddf7842c5742958662a5",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.465,
+      "rms_dbfs": -15.35,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "datasets/evidence-panel/pickup.wav",
+      "sha256": "55946b247bfb90854f976ca79cbcb9d015dd4c6316ab5413906d3c2b36c8f9df",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.55,
+      "rms_dbfs": -16.07,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "datasets/evidence-panel-openai-v1/access.wav",
+      "sha256": "34a2e1745a5fef79d8756971b1b6f08e84e312aef0786d860a94d529f0d37275",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.35,
+      "rms_dbfs": -23.74,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "datasets/evidence-panel-openai-v1/friday.wav",
+      "sha256": "d191fb37a6951092f185a8ed64e680a40f3af380cce506d0c3e09590a0684333",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.4,
+      "rms_dbfs": -21.98,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "datasets/evidence-panel-openai-v1/pickup.wav",
+      "sha256": "463078a314d3910809266b120ec7b39c472b7a1551acde892ab54f5e67df323d",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.2,
+      "rms_dbfs": -22.13,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/librispeech-0.flac",
+      "sha256": "86baa11fd8abd6f5dd08207833f00602f4fd5e01ee80757ee12745bf14cf6c5c",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.53,
+      "rms_dbfs": -24.21,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/librispeech-10000.flac",
+      "sha256": "af472a5fafd3533b56a034665fa1dda55364a99cca555fd81e3b1bbc421a1234",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 13.305,
+      "rms_dbfs": -23.76,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-0.flac",
+      "sha256": "53d4379619bc52231bba4afe8aac5a4e506d665f0888e2a9ffab82d35050dce2",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.92,
+      "rms_dbfs": -22.08,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-10000.flac",
+      "sha256": "46ca30e77dd03ad24b0532afd67213f9c4d7fc5e370ec2cdb2d395bd9705d451",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.76,
+      "rms_dbfs": -29.77,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-50000.flac",
+      "sha256": "e1f08a7bd12d55f1928c0aff87b3c0702919b53e28e5f8427c38d5c92995285e",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.83,
+      "rms_dbfs": -32.75,
+      "full_scale_samples": 0
+    }
+  ]
+}

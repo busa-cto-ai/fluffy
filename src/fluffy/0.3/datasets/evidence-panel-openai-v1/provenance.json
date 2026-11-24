@@ -1,0 +1,32 @@
+{
+  "provider": "OpenAI API",
+  "model_requested": "gpt-4o-mini-tts",
+  "voice": "marin",
+  "instructions": "Speak the question exactly as written in natural conversational English, as someone genuinely asking for information. Use an ordinary pace and a neutral, friendly tone.",
+  "ai_generated": true,
+  "purpose": "listening_review",
+  "split": null,
+  "rate_hz": 24000,
+  "channels": 1,
+  "format": "PCM16",
+  "files": [
+    {
+      "wav": "friday.wav",
+      "text": "What time does the office open on Friday?",
+      "samples": 57600,
+      "sha256": "d191fb37a6951092f185a8ed64e680a40f3af380cce506d0c3e09590a0684333"
+    },
+    {
+      "wav": "pickup.wav",
+      "text": "Where do I go to collect my badge?",
+      "samples": 52800,
+      "sha256": "463078a314d3910809266b120ec7b39c472b7a1551acde892ab54f5e67df323d"
+    },
+    {
+      "wav": "access.wav",
+      "text": "What is my access code?",
+      "samples": 56400,
+      "sha256": "34a2e1745a5fef79d8756971b1b6f08e84e312aef0786d860a94d529f0d37275"
+    }
+  ]
+}

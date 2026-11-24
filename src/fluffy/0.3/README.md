@@ -2,6 +2,8 @@
 
 The standalone PyTorch release adds a pretrained bidirectional passage Transformer before audio cross-attention. Its pilot policy has 88.24M parameters. The speech core still runs on an 80 ms clock. [Architecture and learnable components](docs/architecture.md) · [Structural audit](evals/evidence-01/report.json)
 
+[Dataset inventory, listening samples, training manifests and download strategy](datasets/README.md)
+
 ## Prepare and verify
 
 Run from this directory with Python 3.12. Fetch the public evidence weights once on a networked machine. The loader verifies the revision's SHA-256 for its vocabulary, configuration and safetensors weights and requires all backbone parameters to load. The default cache is `work/bert-tiny/`. For an offline host, copy those three files and set `FLUFFY_BERT_DIR` to their directory. Waveform runs also require the pretrained Mimi checkpoint.

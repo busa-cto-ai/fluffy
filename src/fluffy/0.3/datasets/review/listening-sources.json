@@ -1,0 +1,45 @@
+[
+  {
+    "id": "peoples-speech",
+    "dataset": "MLCommons/peoples_speech",
+    "revision": "f10597c5d3d3a63f8b6827701297c3afdf178272",
+    "config": "clean",
+    "upstream_split": "train",
+    "rows": [
+      {
+        "offset": 0,
+        "id": "07282016HFUUforum_SLASH_07-28-2016_HFUUforum_DOT_mp3_00000.flac",
+        "sha256": "53d4379619bc52231bba4afe8aac5a4e506d665f0888e2a9ffab82d35050dce2"
+      },
+      {
+        "offset": 10000,
+        "id": "12-16-15_City_Council_Meeting_SLASH_12-16-15_City_Council_Meeting_DOT_mp3_00038.flac",
+        "sha256": "46ca30e77dd03ad24b0532afd67213f9c4d7fc5e370ec2cdb2d395bd9705d451"
+      },
+      {
+        "offset": 50000,
+        "id": "Aliceheimer_s_at_the_Full_Circle_Festival_SLASH_Aliceheimer_s_at_the_Full_Circle_Festival_DOT_mp3_00033.flac",
+        "sha256": "e1f08a7bd12d55f1928c0aff87b3c0702919b53e28e5f8427c38d5c92995285e"
+      }
+    ]
+  },
+  {
+    "id": "librispeech",
+    "dataset": "openslr/librispeech_asr",
+    "revision": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+    "config": "clean",
+    "upstream_split": "train.100",
+    "rows": [
+      {
+        "offset": 0,
+        "id": "374-180298-0000",
+        "sha256": "86baa11fd8abd6f5dd08207833f00602f4fd5e01ee80757ee12745bf14cf6c5c"
+      },
+      {
+        "offset": 10000,
+        "id": "909-131045-0036",
+        "sha256": "af472a5fafd3533b56a034665fa1dda55364a99cca555fd81e3b1bbc421a1234"
+      }
+    ]
+  }
+]
