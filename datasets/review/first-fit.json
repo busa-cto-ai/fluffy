@@ -57,42 +57,50 @@
           {
             "id": "8425-291444-0003",
             "reference_words": 35,
-            "word_edits": 1
+            "word_edits": 1,
+            "preview": "00.wav"
           },
           {
             "id": "3830-12529-0003",
             "reference_words": 20,
-            "word_edits": 0
+            "word_edits": 0,
+            "preview": "01.wav"
           },
           {
             "id": "233-134440-0051",
             "reference_words": 36,
-            "word_edits": 1
+            "word_edits": 1,
+            "preview": "02.wav"
           },
           {
             "id": "3982-178459-0026",
             "reference_words": 28,
-            "word_edits": 2
+            "word_edits": 2,
+            "preview": "03.wav"
           },
           {
             "id": "3879-173592-0037",
             "reference_words": 30,
-            "word_edits": 2
+            "word_edits": 2,
+            "preview": "04.wav"
           },
           {
             "id": "8629-261139-0051",
             "reference_words": 45,
-            "word_edits": 8
+            "word_edits": 8,
+            "preview": "06.wav"
           },
           {
             "id": "6925-80680-0026",
             "reference_words": 40,
-            "word_edits": 2
+            "word_edits": 2,
+            "preview": "07.wav"
           },
           {
             "id": "8747-293952-0023",
             "reference_words": 28,
-            "word_edits": 3
+            "word_edits": 3,
+            "preview": "08.wav"
           }
         ],
         "word_edits": 19,
@@ -104,12 +112,14 @@
           {
             "id": "LJ025-0076",
             "reference_words": 18,
-            "word_edits": 0
+            "word_edits": 0,
+            "preview": "05.wav"
           },
           {
             "id": "LJ037-0171",
             "reference_words": 19,
-            "word_edits": 0
+            "word_edits": 0,
+            "preview": "09.wav"
           }
         ],
         "word_edits": 0,
