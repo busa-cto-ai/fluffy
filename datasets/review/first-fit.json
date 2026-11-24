@@ -1,0 +1,182 @@
+{
+  "b1": {
+    "listener": "Operator confirmed the two held-out SLT answers were clear enough for the two-word diagnostic.",
+    "blind_asr_model": "whisper-1",
+    "procedure": "One copy per distinct nonzero assistant waveform and all four held-out answer-bearing question waveforms. Neutral filenames, English, no text prompt. Zero padding around speech.",
+    "samples": [
+      {
+        "role": "assistant",
+        "session": "kal-chosen-blue",
+        "expected_color": "blue",
+        "transcription": "Blue",
+        "unique_pcm_sha256": "9bac795365aebdd462c2f80e219a4d3ad3ee86ff71b5eeb1a7bfb102d0e74194"
+      },
+      {
+        "role": "user",
+        "session": "awb-remember-blue",
+        "expected_color": "blue",
+        "transcription": "Please remember Blue. What was my choice?",
+        "unique_pcm_sha256": "40672ef50681e70e341e1da61af4d94dc78925d238eedb8906ff51ad1c7ba0f1"
+      },
+      {
+        "role": "user",
+        "session": "awb-remember-red",
+        "expected_color": "red",
+        "transcription": "Please remember Red, what was my choice?",
+        "unique_pcm_sha256": "b671fa610b64ecfcb94138d347c5568f0aa365d2f5011b891652090897f08c1b"
+      },
+      {
+        "role": "assistant",
+        "session": "kal-chosen-red",
+        "expected_color": "red",
+        "transcription": "Red",
+        "unique_pcm_sha256": "10379e1591cc8fd9dcc039eb12a2f36ec9d4dfed4218fd2cb0482a96ff625476"
+      },
+      {
+        "role": "user",
+        "session": "awb-favorite-red",
+        "expected_color": "red",
+        "transcription": "My favorite color is red. Can you repeat it?",
+        "unique_pcm_sha256": "23ba3aa7a00423a2895d2611c9e6388a8f6cf45aabced97c0c8cd915f19bd1ad"
+      },
+      {
+        "role": "user",
+        "session": "awb-favorite-blue",
+        "expected_color": "blue",
+        "transcription": "My favorite color is blue. Can you repeat it?",
+        "unique_pcm_sha256": "7ae34ef3359322cd8672a4543def74770f1f5981d5122b91e35fd3eaf2dee3fd"
+      }
+    ]
+  },
+  "human_asr": {
+    "model": "whisper-1",
+    "procedure": "Unprompted English transcription with anonymous filenames. Count Levenshtein word edits after lowercasing and removing punctuation except internal apostrophes. Eight training readers selected by SHA-256 ordering of utterance ID with duration at least three seconds, first utterance per reader. LJ Speech uses the two publisher examples. No development or test scoring.",
+    "corpora": {
+      "LibriSpeech": {
+        "utterances": [
+          {
+            "id": "8425-291444-0003",
+            "reference_words": 35,
+            "word_edits": 1
+          },
+          {
+            "id": "3830-12529-0003",
+            "reference_words": 20,
+            "word_edits": 0
+          },
+          {
+            "id": "233-134440-0051",
+            "reference_words": 36,
+            "word_edits": 1
+          },
+          {
+            "id": "3982-178459-0026",
+            "reference_words": 28,
+            "word_edits": 2
+          },
+          {
+            "id": "3879-173592-0037",
+            "reference_words": 30,
+            "word_edits": 2
+          },
+          {
+            "id": "8629-261139-0051",
+            "reference_words": 45,
+            "word_edits": 8
+          },
+          {
+            "id": "6925-80680-0026",
+            "reference_words": 40,
+            "word_edits": 2
+          },
+          {
+            "id": "8747-293952-0023",
+            "reference_words": 28,
+            "word_edits": 3
+          }
+        ],
+        "word_edits": 19,
+        "reference_words": 262,
+        "exact_utterances": 1
+      },
+      "LJ Speech": {
+        "utterances": [
+          {
+            "id": "LJ025-0076",
+            "reference_words": 18,
+            "word_edits": 0
+          },
+          {
+            "id": "LJ037-0171",
+            "reference_words": 19,
+            "word_edits": 0
+          }
+        ],
+        "word_edits": 0,
+        "reference_words": 37,
+        "exact_utterances": 2
+      }
+    }
+  },
+  "lj_speech": [
+    {
+      "url": "https://keithito.com/LJ-Speech-Dataset/LJ025-0076.wav",
+      "sha256": "b31133c05e9667a27db5be539ca089aa99e95ca7bef52040c902ff781680873a"
+    },
+    {
+      "url": "https://keithito.com/LJ-Speech-Dataset/LJ037-0171.wav",
+      "sha256": "d4c1fdbe920c2efeb525dcc067ed01c7feaa07ded719a98bd7e62a8f277cd0cd"
+    }
+  ],
+  "map_task": {
+    "id": "q1ec1",
+    "audio_url": "https://groups.inf.ed.ac.uk/maptask/signals/dialogues/q1ec1.mix.wav",
+    "audio_sha256": "189fe0041c36bd880b0af507bde5ed649206ceed7c8132d1e926adb7b27d1e98",
+    "annotations_url": "https://groups.inf.ed.ac.uk/maptask/hcrcmaptask.nxtformatv2-2.zip",
+    "annotations_sha256": "d6126b417d111233806c6319b0c3fbddf58fa0ccb9c80405ba87f760b9504416",
+    "channels": 2,
+    "rate_hz": 20000,
+    "seconds": 265.089,
+    "giver_word_seconds": 134.7895,
+    "follower_word_seconds": 16.6619,
+    "overlapping_word_seconds": 4.4644,
+    "single_role_channel_rms_dbfs": {
+      "g": [
+        -36.96,
+        -55.64
+      ],
+      "f": [
+        -50.96,
+        -34.63
+      ]
+    },
+    "method": "Union of annotated tu intervals per role, rounded to samples on the 20 kHz clock. Overlap counts the intersection. Channel RMS is measured on the word intervals exclusive to each role. The annotations and original audio were retained under work/."
+  },
+  "train_waveform_review": {
+    "samples": 7344483342,
+    "full_scale_samples": 7329,
+    "clips_with_full_scale_samples": 293,
+    "clips_over_one_percent_full_scale": 0,
+    "digital_silence_clips": 0
+  },
+  "preflight": {
+    "model_revision": "6cccc2f",
+    "preset": "src/presets/pilot.json",
+    "stage": "continuation",
+    "device": "cpu",
+    "optimizer_steps": 0,
+    "train_session_ids": [
+      "5163-18515-0002",
+      "2518-154826-0045",
+      "2159-179156-0031",
+      "2952-410-0058"
+    ],
+    "development_session_ids": [
+      "7850-73752-0000",
+      "6345-64257-0018"
+    ],
+    "gradient_norm": 0.7044689059257507,
+    "train_objective": 7.641000649867913,
+    "validation_objective": 7.652996330845113
+  }
+}

@@ -1,6 +1,6 @@
 # B1 no-tool speech fit
 
-This experiment asks whether the owned Fluffy 0.2 policy can listen to a color choice, speak the chosen word and stay quiet during a listening control. The policy predicts its own audio codes at inference. Frozen Mimi encodes and decodes the waveforms.
+This experiment asks whether the owned Fluffy policy can listen to a color choice, speak the chosen word and stay quiet during a listening control. The policy predicts its own audio codes at inference. Frozen Mimi encodes and decodes the waveforms.
 
 ## Prepared data
 
@@ -9,7 +9,7 @@ This experiment asks whether the owned Fluffy 0.2 policy can listen to a color c
 | Training | 8 | 3 | Flite kal, rms | 46.64 s |
 | Held out | 4 | 2 | Flite awb | 26.24 s |
 
-All replies use Flite slt. The train and held-out sets share the two answer words and assistant voice. Each split uses its own user voices and question templates. Within a pair only the spoken choice varies during the user prefix. The question audio, response onset and total duration match. These synthetic dialogues support an overfit and generalization diagnostic on two words. Broader conversational speech requires additional data and evaluation. [Training manifest](data/paired-v1/train/manifest.jsonl) · [Held-out manifest](data/paired-v1/heldout/manifest.jsonl) · [Data audit](results/paired-v1/report.json)
+All replies use Flite slt. The operator confirmed that both held-out target words are clear enough for this diagnostic. [Reference review](../../../datasets/review/first-fit.json) The train and held-out sets share the two answer words and assistant voice. Each split uses its own user voices and question templates. Within a pair only the spoken choice varies during the user prefix. The question audio, response onset and total duration match. These synthetic dialogues support an overfit and generalization diagnostic on two words. Broader conversational speech requires additional data and evaluation. [Training manifest](data/paired-v1/train/manifest.jsonl) · [Held-out manifest](data/paired-v1/heldout/manifest.jsonl) · [Data audit](results/paired-v1/report.json)
 
 ## Launch on the remote GPU host
 

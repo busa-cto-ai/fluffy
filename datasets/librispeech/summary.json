@@ -1,0 +1,41 @@
+{
+  "test": {
+    "upstream": "test-clean",
+    "archive_md5": "32fa31d27d2e1cad72775fee3f4849a9",
+    "upstream_clips": 2620,
+    "excluded": {},
+    "clips": 2620,
+    "speakers": 40,
+    "books": 54,
+    "hours": 5.403466840277778,
+    "manifest_sha256": "3634a2225f6105f0f700fd85419e5357737d3b6309f32aead877a303b2189cea"
+  },
+  "dev": {
+    "upstream": "dev-clean",
+    "archive_md5": "42e2234ba48799c1f50f24a7926300a1",
+    "upstream_clips": 2703,
+    "excluded": {
+      "book": 166,
+      "project": 65
+    },
+    "clips": 2472,
+    "speakers": 38,
+    "books": 58,
+    "hours": 4.934372413194445,
+    "manifest_sha256": "7efe9e9676c1ffc2d86ea2f2dad55413ab90d1c8c4ac7b36e52ba007212cb00b"
+  },
+  "train": {
+    "upstream": "train-clean-100",
+    "archive_md5": "2a93770f6d5c6c964bc36631d331a522",
+    "upstream_clips": 28539,
+    "excluded": {
+      "project": 3255,
+      "book": 1226
+    },
+    "clips": 24058,
+    "speakers": 221,
+    "books": 280,
+    "hours": 85.00559203124999,
+    "manifest_sha256": "e9d702ed5aec526991d85805ff2ceace2e1393e8626622f11dc2fed3933cd6ce"
+  }
+}

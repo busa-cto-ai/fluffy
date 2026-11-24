@@ -36,6 +36,8 @@ The pilot implements a persistent speech GRU, a standing bank for role and expli
 
 **B1 data ready.** The paired-audio diagnostic contains 11 training sessions and six held-out sessions. The GPU launcher resumes a four-step checkpoint and renders both splits with generated assistant feedback. Remote training awaits hardware. [Experiment and launch instructions](experiments/phase_b/b1_speech/README.md)
 
+**First human-speech tranche prepared.** LibriSpeech provides 85.01 hours of mono training audio after removing held-out source overlap. The prepared WAV manifests and zero-update pilot preflight cover continuation. Assistant-voice adaptation and real duplex timing have separate source decisions. [Data review](datasets/README.md) · [Frozen splits and remote recipe](datasets/librispeech/README.md)
+
 ### Proposed first substantial speech training
 
 Keep the 11-session run as a regression check. The next capability target is an English assistant that can produce previously unheard sentences in one voice, answer short requests from unfamiliar speakers and accept a correction during its own speech. Evaluate tools after establishing this no-tool baseline.
@@ -48,7 +50,7 @@ Keep the 11-session run as a regression check. The next capability target is an 
 
 These figures are proposed experiment budgets. Report unique hours, voiced targets and repeated exposure separately. Compare the 88.24M pilot with the larger `275m` preset at matched data exposure. The latter uses 24 layers, width 1,024 and 16 query/four KV heads. The `490m` preset uses 28 layers, width 1,280 and 20 query/four KV heads. Counts exclude frozen Mimi. Increase capacity when the larger run improves free-running speech at acceptable streaming latency. If both models memorize the same narrow answers, invest in coverage and semantic supervision first.
 
-The staged PyTorch trainer now supports independent session batches, indexed codec shards, distributed loss normalization, validation, snapshot/resume and weight transfer. Five stages passed CPU gradient checks on one and two processes. Acquire and split the substantial corpora before booking extended training. Profile four H100s first, compare eight at equal global batch, and evaluate real generated audio at matched exposure. At 12.5 Hz a 5,000-hour pass contains 225M temporal ticks. Size the schedule from actual session lengths and measured valid ticks/s. [Stage budget and training guide](docs/training.md) · [Research curriculum](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#8-training-curriculum)
+The staged PyTorch trainer now supports independent session batches, indexed codec shards, distributed loss normalization, validation, snapshot/resume and weight transfer. Five stages passed CPU gradient checks on one and two processes. Use the frozen continuation split for the initial profile. Acquire the additional stage-specific corpora before booking extended training. Profile four H100s first, compare eight at equal global batch, and evaluate real generated audio at matched exposure. At 12.5 Hz a 5,000-hour pass contains 225M temporal ticks. Size the schedule from actual session lengths and measured valid ticks/s. [Stage budget and training guide](docs/training.md) · [Research curriculum](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#8-training-curriculum)
 
 ### Historical coverage of the first owned baseline
 

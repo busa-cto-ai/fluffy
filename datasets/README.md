@@ -1,6 +1,17 @@
 # Dataset review
 
-**Review status.** The only prepared speech training split is the tiny historical B1 diagnostic. The substantial training, development and final-test selections are empty. The 5,000-hour figure is an acquisition proposal. The canonical data directory is `datasets/`. [Dataset inventory, candidate sources and split status](manifest.json)
+The first human-speech training split is ready for **codec continuation**. Training contains 24,058 recordings (85.01 h), development 2,472 (4.93 h), and the sealed test split 2,620 (5.40 h). All three contain resampled 24 kHz mono audio and publisher transcripts. The complete per-utterance manifests are in Git. Media lives under `work/librispeech-clean/`. [Training rows](librispeech/train.jsonl) · [Development rows](librispeech/dev.jsonl) · [Test rows](librispeech/test.jsonl) · [Reproduction and remote preparation](librispeech/README.md)
+
+## Decisions from the first review
+
+| Capability | Decision and evidence |
+| --- | --- |
+| No-tool B1 diagnostic | Keep the paired Flite fixture. The operator accepted “red” and “blue” by ear. Unprompted Whisper recognized both distinct answer waveforms and the color in all four answer-bearing held-out questions. The two answers repeat across recordings, so use this fit to test feedback, silence and simple discrimination. |
+| Listening and speech continuation | Select the screened LibriSpeech partition above. On eight training excerpts from eight readers, blind ASR differed from the publisher transcripts by 19 word edits across 262 words, including names and contractions. This is a source spot check. No word-end alignments are supplied. Defer People's Speech until the contributing recordings and speakers can be separated reliably. |
+| Assistant voice | Keep the two LJ Speech publisher examples as a single-voice reference. Blind ASR reproduced all 37 reference words. They are read nonfiction. Select a conversational target voice and document permission for that use before freezing voice adaptation data. Keep generated OpenAI questions in the listening panel. [LJ Speech, Ito and Johnson](https://keithito.com/LJ-Speech-Dataset/) |
+| Duplex timing | Select HCRC Map Task dialogue `q1ec1` as a reviewed timing example. Its 265.09 s stereo recording has 4.46 s of overlapping annotated words. Giver-only and follower-only word intervals have the strongest signal on different channels. Retain both channels on one clock. Expand by disjoint participant groups and annotate interruptions and repairs before choosing a training split. Reserve this reviewed conversation for development. [HCRC audio and annotations](https://groups.inf.ed.ac.uk/maptask/maptasknxt.html) |
+
+The full B1 diagnostic still awaits a remote GPU. For the new human corpus, a CPU preflight encoded four training and two development utterances with frozen Mimi and exercised the pilot continuation trainer with zero optimizer updates. The larger 5,000-hour acquisition remains a proposal. [Review measurements and sample IDs](review/first-fit.json) · [Inventory](manifest.json)
 
 ## What is already here?
 
@@ -31,22 +42,19 @@ Run from the repository root. This review fetch retrieves five original-format F
 python datasets/review/fetch_listening.py --out work/data-review/human-v1
 ```
 
-| Candidate | First acquisition unit if selected | What to resolve |
+| Candidate | Acquisition status or next unit | What to resolve |
 | --- | --- | --- |
-| LibriSpeech | Use the two reviewed clips first. The next public unit is SLR12 `train-clean-100.tar.gz`, listed as 6.3 GB with publisher MD5. | CC BY 4.0. Track reader, book and chapter. Reserve upstream dev/test and check shared LibriVox material across corpora. [Publisher and mirrors](https://www.openslr.org/12/) · [Checksums](https://www.openslr.org/resources/12/md5sum.txt) |
+| LibriSpeech | The first fit now uses the checksum-verified SLR12 clean training, development and test archives. | CC BY 4.0. Track reader, book and chapter. Reserve upstream dev/test and check shared LibriVox material across corpora. [Publisher and mirrors](https://www.openslr.org/12/) · [Checksums](https://www.openslr.org/resources/12/md5sum.txt) |
 | People's Speech | Fetch one pinned `clean/train-*.parquet` shard. Inspect IDs, durations, transcripts and source provenance before requesting further shards. | Separate source recordings and license subsets. A clean subset label addresses audio selection. Attribution and speaker leakage still need review. [Publisher](https://mlcommons.org/datasets/peoples-speech/) · [Pinned files](https://huggingface.co/datasets/MLCommons/peoples_speech/tree/f10597c5d3d3a63f8b6827701297c3afdf178272/clean) |
 | Hi-Fi TTS or consented target voice | SLR109 is a 41 GB archive, 44.1 kHz audiobook speech from ten speakers. Audition one candidate speaker across sessions, or commission a short consented conversational recording first. | Prosody, voice rights and compatibility with the intended single assistant voice. [Hi-Fi TTS](https://www.openslr.org/109/) |
 | Fisher English | Confirm LDC access first. Obtain one two-channel SPHERE conversation with its matching transcript for a channel/timing audit. | 8 kHz telephone speech can teach turn timing. Preserve both channels, pauses and overlap. Additional human recordings should include actual interruptions and corrected answers. [Speech and companion catalog](https://catalog.ldc.upenn.edu/LDC2004S13) |
 | Libri-Light | Defer broader archive acquisition until the supervised sources have been reviewed and book-level deduplication is available. | Large-scale audiobook continuation; transcription and conversational timing need other sources. [Release and download instructions](https://github.com/facebookresearch/libri-light) |
 | Spoken instructions and grounded tool use | Collect synchronized question/reply, repair and no-call sessions. Author versioned source passages, searches, reads and publication events, then record matched answers. | Existing B3 questions cover three known families. Final evaluation requires fresh human questions and unseen documents. [Current panel](evidence-panel/panel.json) |
 
-Example acquisition commands for a **later** tranche, once selected. These larger downloads were not needed for this review.
+The [first-fit recipe](librispeech/README.md) covers all three selected archives. For a later People's Speech tranche, select a shard and retain its revision before download.
 
 ```bash
 mkdir -p work/data-review/raw
-curl -fL --retry 2 -C - -o work/data-review/raw/train-clean-100.tar.gz \
-  https://www.openslr.org/resources/12/train-clean-100.tar.gz
-echo '2a93770f6d5c6c964bc36631d331a522  work/data-review/raw/train-clean-100.tar.gz' | md5sum -c -
 hf download MLCommons/peoples_speech clean/train-00000-of-00804.parquet --repo-type dataset \
   --revision f10597c5d3d3a63f8b6827701297c3afdf178272 --local-dir work/data-review/raw/peoples-speech
 ```

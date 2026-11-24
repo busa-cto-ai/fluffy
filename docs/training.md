@@ -1,6 +1,6 @@
 # Training
 
-The next run is B1, a no-tool speech diagnostic. Its prepared data contains 11 training sessions and six held-out sessions. Check that the assistant can hear a choice, say the corresponding word and remain quiet on listening controls. The larger speech corpus and its splits are still under review. [B1 launcher and scoring](../experiments/phase_b/b1_speech/README.md) · [Dataset inventory](../datasets/README.md)
+The next run is B1, a no-tool speech diagnostic. Its prepared data contains 11 training sessions and six held-out sessions. Check that the assistant can hear a choice, say the corresponding word and remain quiet on listening controls. The first human-speech continuation corpus now has 85.01 training hours and separate development and test manifests. The single-voice and duplex training selections remain open. [Frozen splits and codec preparation](../datasets/librispeech/README.md) [B1 launcher and scoring](../experiments/phase_b/b1_speech/README.md) · [Dataset inventory](../datasets/README.md)
 
 ## Inputs and learning signals
 
