@@ -27,6 +27,8 @@ The launcher uses one GPU on either a four- or eight-H100 host. It checks the da
 
 The launcher generates both splits from user PCM with tool dispatch disabled. It saves blind WAV files, voicing decisions, processing time and missed playout deadlines. Give the listener only the split's `blind/` directory. For every clip, record whether the speech is intelligible and a verbatim transcript in `reviews.json`. For silence or unintelligible audio, use `false` and an empty transcript. Keep the answer key and training tracks outside the listening session.
 
+Use `blind/listening/` for transcription and the full `blind/clip-*.wav` files for timing. Listening copies keep 250 ms before the first voiced tick and 500 ms after the last when available. They retain the full recording if clipping would remove any nonzero sample or if the policy marked no voiced ticks.
+
 ```bash
 python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/step-550-train
 python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/step-550-heldout
@@ -44,3 +46,5 @@ python -m experiments.phase_b.b1_speech.code.verify --data work/b1-new
 ```
 
 A random small policy processed all 328 held-out frames on CPU with its own feedback. It emitted codes on both silence/listening controls and voiced before all four questions ended. The timing and activity metrics exercise the evaluation harness. GPU timing and listener scores require a remote run. [Smoke scores](results/random-small-01/scores.json)
+
+The 88M pilot at step zero generated all six held-out replies using its own predictions. Blind English Whisper transcription matched **0/4** answer words, and both quiet controls contained nonzero output. As a codec control, Whisper and GPT-4o Transcribe each recovered **2/2** known-correct decoded words on the listening copies. Whisper scored **0/2** exact matches on their full-length tracks. Repeat the policy comparison on the trained checkpoint using the same inputs and listening windows derived from predicted voicing. Record human judgments separately. [Pre-training transcripts and waveform hashes](results/pretraining-control-01/report.json)

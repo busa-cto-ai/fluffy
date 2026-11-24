@@ -1,0 +1,185 @@
+{
+  "base_commit": "271faa661f677adf980836f4d3b7abd60c616c57",
+  "transcription": {
+    "language": "en",
+    "prompt": null,
+    "filename_sent": "clip.wav",
+    "input": "assistant waveform only"
+  },
+  "policy": {
+    "architecture": "fluffy-0.3",
+    "preset": "src/presets/pilot.json",
+    "parameters": 88238470,
+    "seed": 41,
+    "training_steps": 0,
+    "device": "cpu",
+    "paced": false,
+    "tools_enabled": false,
+    "input": "held-out user waveform and own output history",
+    "checkpoint_sha256": "97d13e68dc85cbb47d91de3a53533de6ddf560f57ea04cd1909d813b1746b50e",
+    "manifest_sha256": "bc61caebd5a478adee131ec5fc62ab32391ac43beec9c28b5194346644f8f9bf",
+    "torch_version": "2.9.1+cu128",
+    "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+    "exact_answers": 0,
+    "answer_cases": 4,
+    "silent_controls": 0,
+    "control_cases": 2,
+    "cases": [
+      {
+        "session": "awb-favorite-red",
+        "expected": "red",
+        "whisper": "It's up to you. It's up to you.",
+        "model_voiced_ticks": 9,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          132480
+        ],
+        "wav_sha256": "5253b727ce04381bbd29135d5cbfffc16bb8dd021eeca706c62b35ef32930cb7"
+      },
+      {
+        "session": "awb-favorite-blue",
+        "expected": "blue",
+        "whisper": "",
+        "model_voiced_ticks": 6,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          132480
+        ],
+        "wav_sha256": "80f0aa9a98f0d6280a5eea013008b50458a6cde2b1487f548337f99a768c9c88"
+      },
+      {
+        "session": "awb-remember-red",
+        "expected": "red",
+        "whisper": "",
+        "model_voiced_ticks": 8,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          119040
+        ],
+        "wav_sha256": "1ae285ded3b67713891d51da205d09241670cced2f18f695d1fc08cc9b28f221"
+      },
+      {
+        "session": "awb-listen",
+        "expected": null,
+        "whisper": "The.",
+        "model_voiced_ticks": 2,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          67200
+        ],
+        "wav_sha256": "70fca6b6ccf65cd74543be1e6a44bb6cebf6f9e1c19cad1ebb2a6fda09972304"
+      },
+      {
+        "session": "silence-heldout",
+        "expected": null,
+        "whisper": "The",
+        "model_voiced_ticks": 1,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          15840
+        ],
+        "wav_sha256": "af6f73d1f952afb5c4bb3ce84a182e3972bd3c5b608d83981a3d19d4d37d31de"
+      },
+      {
+        "session": "awb-remember-blue",
+        "expected": "blue",
+        "whisper": "",
+        "model_voiced_ticks": 5,
+        "has_nonzero_audio": true,
+        "listening_sample_interval": [
+          0,
+          119040
+        ],
+        "wav_sha256": "3fbdadc58fd2a63cfb8b13a5247dc4a1c1a489dac9a582b85f97ec13a94aa441"
+      }
+    ]
+  },
+  "codec_control": {
+    "source": "held-out Flite SLT assistant reference",
+    "decoded": "known-correct assistant codes and gold voicing through streaming Mimi replay",
+    "listening_window": "Retain 250 ms before the first active tick and 500 ms after the last, where available. Only digital zeros were removed.",
+    "transcripts": [
+      {
+        "audio": "source",
+        "word": "blue",
+        "presentation": "full",
+        "wav_sha256": "ff4d7a24eea3ce60d4cfb0e223624284efa5e39a55afbfbccf204c951ff540f8",
+        "whisper-1": "Blue",
+        "gpt-4o-transcribe": "Blue"
+      },
+      {
+        "audio": "source",
+        "word": "red",
+        "presentation": "full",
+        "wav_sha256": "3e6765179fb5b2691c37e7eff645ee8310d119ae57b8fa5b8b773fd7580aeb95",
+        "whisper-1": "Red",
+        "gpt-4o-transcribe": "Red"
+      },
+      {
+        "audio": "decoded",
+        "word": "red",
+        "presentation": "full",
+        "wav_sha256": "921d8e4e0624c707b920fed17e1bbc20927acd6d214b543edc8bc2f3be12d836",
+        "whisper-1": "You have a minute here.",
+        "gpt-4o-transcribe": "Fred"
+      },
+      {
+        "audio": "decoded",
+        "word": "blue",
+        "presentation": "full",
+        "wav_sha256": "92105e6df9d85e6deeffdeb4c996591f817acb5fa1459f3029ed662c3c95c1c3",
+        "whisper-1": "Blue. That's it for this video.",
+        "gpt-4o-transcribe": "blue"
+      },
+      {
+        "audio": "source",
+        "word": "red",
+        "presentation": "listening",
+        "wav_sha256": "4b70030ec6480c7e8765f21be2126656f8324e83c3028390e97855a59f42b244",
+        "whisper-1": "Red",
+        "gpt-4o-transcribe": "Red"
+      },
+      {
+        "audio": "source",
+        "word": "blue",
+        "presentation": "listening",
+        "wav_sha256": "bf6c8c522d3bbfbe7e7e4fd22c72f10a63fe998fdc45bf18a184ef66f16ad5be",
+        "whisper-1": "Blue",
+        "gpt-4o-transcribe": "Blue"
+      },
+      {
+        "audio": "decoded",
+        "word": "blue",
+        "presentation": "listening",
+        "wav_sha256": "6f10b48a844468e6106d3606406d0e7d170ea054889c7c598f4d16de0fc1654f",
+        "whisper-1": "Blue",
+        "sample_interval": [
+          74640,
+          108000
+        ],
+        "gpt-4o-transcribe": "Blue"
+      },
+      {
+        "audio": "decoded",
+        "word": "red",
+        "presentation": "listening",
+        "wav_sha256": "27bcf747357b858e5f30c7a131ea2bdf306b40c02b75a4dd70865e00a8ff0a3a",
+        "whisper-1": "red",
+        "sample_interval": [
+          74640,
+          102240
+        ],
+        "gpt-4o-transcribe": "Red"
+      }
+    ],
+    "post_boundary_energy_fraction_next_four_ticks": {
+      "blue": 1.0299909741319065e-06,
+      "red": 1.835543818223285e-06
+    }
+  }
+}

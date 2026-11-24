@@ -11,12 +11,31 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from experiments.phase_b.b1_speech.code.verify import verify_prompts
-from src.codec import MimiCodec
+from src.codec import FRAME, RATE, MimiCodec
 from src.replay import load_policy, replay_session
 
 
 def write(path, data):
     path.write_text(json.dumps(data, indent=2) + "\n")
+
+
+def listening_copy(source, dest, voiced_ticks):
+    """Keep the rendered reply intact and shorten only digital silence at the edges."""
+    with wave.open(str(source)) as f:
+        channels, width, rate, frames = f.getparams()[:4]
+        if (channels, width, rate) != (1, 2, RATE):
+            raise ValueError("Expected a 24 kHz mono PCM16 replay")
+        pcm = f.readframes(frames)
+    start, end = 0, frames
+    if voiced_ticks:
+        start = max(0, min(voiced_ticks) * FRAME - rate // 4)
+        end = min(frames, (max(voiced_ticks) + 1) * FRAME + rate // 2)
+        if any(pcm[: start * width]) or any(pcm[end * width :]):
+            start, end = 0, frames
+    with wave.open(str(dest), "wb") as f:
+        f.setparams((channels, width, rate, 0, "NONE", "PCM"))
+        f.writeframes(pcm[start * width : end * width])
+    return [start, end]
 
 
 def render(args):
@@ -38,6 +57,8 @@ def render(args):
     args.out.mkdir(parents=True, exist_ok=False)
     blind = args.out / "blind"
     blind.mkdir()
+    listening = blind / "listening"
+    listening.mkdir()
     pack = args.out / "pack.json"
     write(pack, {"scope": "b1", "documents": []})
     cases = []
@@ -51,6 +72,9 @@ def render(args):
         opts = SimpleNamespace(**vars(base), input=path, pack=pack, out=out)
         log = replay_session(opts, model, codec)
         shutil.copyfile(out / "output.wav", blind / f"{key}.wav")
+        window = listening_copy(
+            out / "output.wav", listening / f"{key}.wav", log["voiced_ticks"]
+        )
         review.append({"clip": key, "intelligible": None, "transcript": None})
         with wave.open(str(out / "output.wav")) as f, wave.open(str(path)) as user:
             assert f.getparams()[:4] == user.getparams()[:4]
@@ -62,6 +86,7 @@ def render(args):
                 "prompt_end_tick": row["prompt_end_tick"],
                 "frames": log["frames"],
                 "voiced_ticks": log["voiced_ticks"],
+                "listening_sample_interval": window,
                 "deadline_misses": log["paced_deadline_misses"],
                 "processing_over_period": log["processing_over_period"],
                 "p95_ms": log["p95_processing_ms"],
