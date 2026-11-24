@@ -1,6 +1,6 @@
 # Training
 
-**0.3 B3 training.** Transfer a matching 0.2 speech checkpoint, then train the pretrained passage backbone and learned K/V projection through grounded speech losses. Match the two arms on source splits, exposure and evaluation. [Transfer and staged training](../../src/fluffy/README.md)
+**0.3 B3 training.** Transfer a matching 0.2 speech checkpoint, then train the pretrained passage backbone and learned K/V projection through grounded speech losses. Match the two arms on source splits, exposure and evaluation. [Transfer and staged training](../src/README.md)
 
 For the first substantial fit, use the staged trainer and compare 84M and 275M at matched audio exposure. Corpus budgets, stage commands, checkpointing and scaling criteria (`git show 5e54b47:src/fluffy/0.2/docs/scaling.md`)
 
@@ -8,7 +8,7 @@ For the first substantial fit, use the staged trainer and compare 84M and 275M a
 
 ## Fluffy 0.1 baseline
 
-**Status at 0.1.** The owned policy has zero optimizer steps. The laptop is used for architecture and data checks. The first fit is planned for a separate GPU machine. [Verified baseline](../../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json)
+**Status at 0.1.** The owned policy has zero optimizer steps. The laptop is used for architecture and data checks. The first fit is planned for a separate GPU machine. [Verified baseline](../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json)
 
 ## Inputs and objective
 
@@ -18,4 +18,4 @@ Each trajectory contains synchronized user and assistant codec tracks, speech in
 
 1. Use the four wiring sessions for a remote four-step allocation and checkpoint test. Resume to eight steps to check continuity. Keep the five-session held-out panel for evaluation. Wiring data (`git show fluffy-v0.1-source:src/fluffy/0.1/datasets/fixture/index.json`) · Evaluation data (`git show fluffy-v0.1-source:src/fluffy/0.1/datasets/heldout/index.json`)
 2. Before a substantive fit, select the core initialization and build speaker- and wording-disjoint splits. Keep each recording and its fact-swap variants together. Include many input voices, one assistant voice, no-search turns and corrections during speech.
-3. Establish intelligible no-tool speech and silence (B1). Exercise interruption during actual output (B2), test supplied evidence with a matched fact swap (B3), then enable learned asynchronous calls (B4). Retain the no-tool control throughout. Curriculum and GPU commands (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [Milestones](../../plan.md)
+3. Establish intelligible no-tool speech and silence (B1). Exercise interruption during actual output (B2), test supplied evidence with a matched fact swap (B3), then enable learned asynchronous calls (B4). Retain the no-tool control throughout. Curriculum and GPU commands (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [Milestones](../plan.md)

@@ -22,7 +22,7 @@ ENCODER_ID = f"{REPO}@{REVISION}"
 def asset_dir():
     return Path(
         os.environ.get(
-            "FLUFFY_BERT_DIR", Path(__file__).resolve().parents[2] / "work/bert-tiny"
+            "FLUFFY_BERT_DIR", Path(__file__).resolve().parents[1] / "work/bert-tiny"
         )
     )
 
@@ -32,7 +32,7 @@ def verify(directory):
         path = directory / name
         if not path.is_file():
             raise FileNotFoundError(
-                f"Missing {path}. Run python -m fluffy.evidence to prepare the pinned encoder."
+                f"Missing {path}. Run python -m src.evidence to prepare the pinned encoder."
             )
         with path.open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != expected:

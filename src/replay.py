@@ -141,7 +141,7 @@ if __name__ == "__main__":
     p.add_argument(
         "--pack",
         type=Path,
-        default=Path(__file__).resolve().parents[2] / "datasets/fluffy/catalog.json",
+        default=Path(__file__).resolve().parents[1] / "datasets/catalog.json",
     )
     p.add_argument("--role", default="Answer from authorized documents.")
     p.add_argument("--concepts", default="")

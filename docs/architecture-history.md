@@ -1,6 +1,6 @@
-# Architecture
+# Architecture history and design rationale
 
-**Fluffy 0.3.** Working READ results and retained passages use pretrained bidirectional self-attention over the bounded excerpt and its typed source, title and section. [0.3 tensor contract](tensor-architecture.md)
+**Fluffy 0.3.** Working READ results and retained passages use pretrained bidirectional self-attention over the bounded excerpt and its typed source, title and section. [0.3 tensor contract](architecture.md)
 
 **Fluffy 0.2.** The owned PyTorch pilot implements the context lifetimes below. The versioned contract lists each tensor, its writer, direct consumers, and the scope of the checks. 0.2 tensor contract (`git show fluffy-v0.2:src/fluffy/0.2/docs/architecture.md`) · Numerical audit (`git show fluffy-v0.2:src/fluffy/0.2/evals/context-01/report.json`)
 
@@ -23,7 +23,7 @@ The pilot has **83,222,663 trainable policy parameters** and **79,308,609 frozen
 
 ## Context lifetimes in Fluffy 0.2
 
-The text side keeps an explicit account of the role, reference knowledge and available evidence. The speech side carries the history needed to understand the next utterance. The same causal policy uses both. Fluffy 0.2 implements the following write and read rules. Learning to use them remains a Phase B experiment. [Dialogue state in §5.4](../../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#54-dialogue-state-organization)
+The text side keeps an explicit account of the role, reference knowledge and available evidence. The speech side carries the history needed to understand the next utterance. The same causal policy uses both. Fluffy 0.2 implements the following write and read rules. Learning to use them remains a Phase B experiment. [Dialogue state in §5.4](../Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md#54-dialogue-state-organization)
 
 | Context | Who writes it and when it changes | What the policy uses it for |
 | --- | --- | --- |

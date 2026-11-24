@@ -10,8 +10,8 @@ import wave
 from pathlib import Path
 from types import SimpleNamespace
 
-from fluffy.codec import MimiCodec
-from fluffy.replay import load_policy, replay_session
+from src.codec import MimiCodec
+from src.replay import load_policy, replay_session
 
 
 def write(path, data):

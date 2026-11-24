@@ -1,8 +1,9 @@
-"""Render matched spoken READ interventions using the release selected by PYTHONPATH."""
+"""Render matched spoken READ interventions using the current policy or a historical comparison checkout."""
 
 import argparse
 import hashlib
 import json
+import os
 import random
 import subprocess
 import time
@@ -12,16 +13,15 @@ from zipfile import is_zipfile
 
 import torch
 
-import fluffy
-from fluffy.codec import FRAME, RATE, MimiCodec
-from fluffy.context import Pack, Role
-from fluffy.prepare import encode
-from fluffy.replay import load_policy
-from fluffy.stream import Stream
+# Historical worktrees expose the policy under the original "fluffy" package.
+if os.environ.get("FLUFFY_PANEL_LEGACY") == "1":
+    from fluffy import codec as audio
+    from fluffy import context, prepare, replay, stream
+else:
+    from src import codec as audio
+    from src import context, prepare, replay, stream
 
-PANEL = (
-    Path(__file__).resolve().parents[2] / "datasets/fluffy/evidence-panel/panel.json"
-)
+PANEL = Path(__file__).resolve().parents[1] / "datasets/evidence-panel/panel.json"
 
 
 def digest(path):
@@ -36,7 +36,7 @@ def model_commit():
             [
                 "git",
                 "-C",
-                str(Path(fluffy.__file__).resolve().parent),
+                str(Path(replay.__file__).resolve().parent),
                 "rev-parse",
                 "HEAD",
             ],
@@ -47,7 +47,7 @@ def model_commit():
         return None
 
 
-class TimedStream(Stream):
+class TimedStream(stream.Stream):
     first_visible = None
 
     def _context(self):
@@ -72,7 +72,7 @@ def oracle(stream, op, cmd, scene):
 
 @torch.inference_mode()
 def render(model, codec, frames, case, passage, out, tail_ticks, paced):
-    pack = Pack(
+    pack = context.Pack(
         {
             "scope": "panel",
             "documents": [
@@ -85,7 +85,7 @@ def render(model, codec, frames, case, passage, out, tail_ticks, paced):
             ],
         }
     )
-    stream = TimedStream(model, pack, Role(1, "", ""))
+    stream = TimedStream(model, pack, context.Role(1, "", ""))
     device = model.book_offsets.device
     arrived = None
     misses = 0
@@ -104,14 +104,19 @@ def render(model, codec, frames, case, passage, out, tail_ticks, paced):
         )
         stream.encoded = stream.publisher.encode(stream.ledger.scene)
         with codec.stream():
-            silence = codec.model.encode(torch.zeros(1, 1, FRAME, device=device))
+            silence = codec.model.encode(torch.zeros(1, 1, audio.FRAME, device=device))
         with codec.stream(), wave.open(str(out), "wb") as wav:
-            wav.setparams((1, 2, RATE, 0, "NONE", "PCM"))
+            wav.setparams((1, 2, audio.RATE, 0, "NONE", "PCM"))
             start = time.perf_counter()
             for tick in range(len(frames) + tail_ticks):
                 if paced:
                     time.sleep(
-                        max(0, start + tick * FRAME / RATE - time.perf_counter())
+                        max(
+                            0,
+                            start
+                            + tick * audio.FRAME / audio.RATE
+                            - time.perf_counter(),
+                        )
                     )
                 if tick == len(frames) and passage is not None:
                     arrived = oracle(
@@ -132,7 +137,11 @@ def render(model, codec, frames, case, passage, out, tail_ticks, paced):
                 if not active:
                     pcm.zero_()
                 wav.writeframesraw(pcm.numpy().astype("<i2").tobytes())
-                if paced and time.perf_counter() > start + (tick + 1) * FRAME / RATE:
+                if (
+                    paced
+                    and time.perf_counter()
+                    > start + (tick + 1) * audio.FRAME / audio.RATE
+                ):
                     misses += 1
         visible = stream.first_visible
         if (visible is None) != (passage is None):
@@ -165,11 +174,11 @@ def main():
     a = p.parse_args()
     if a.tail_ticks < 1:
         p.error("Provide a positive response window")
-    model = load_policy(a)
-    codec = MimiCodec(a.device)
+    model = replay.load_policy(a)
+    codec = audio.MimiCodec(a.device)
     cases = json.loads(a.panel.read_text())
     frames = {
-        c["wav"]: encode(codec, a.panel.parent / c["wav"])[0].to(a.device)
+        c["wav"]: prepare.encode(codec, a.panel.parent / c["wav"])[0].to(a.device)
         for c in cases
     }
     trials = [

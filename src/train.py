@@ -137,9 +137,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--data", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
-    p.add_argument(
-        "--config", type=Path, default=ROOT / "experiments/fluffy/pilot.json"
-    )
+    p.add_argument("--config", type=Path, default=ROOT / "src/presets/pilot.json")
     p.add_argument("--device", default="cuda")
     p.add_argument("--steps", type=int, required=True)
     p.add_argument("--chunk", type=int, default=64)

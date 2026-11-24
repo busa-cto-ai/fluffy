@@ -7,13 +7,13 @@ from threading import Event
 
 import torch
 
-from fluffy.context import STATUS, Ledger, Pack, Role, resolve
-from fluffy.fixtures import sample
-from fluffy.model import Config, Policy
-from fluffy.query import EOS
-from fluffy.stream import Stream, usable
-from fluffy.text import Publisher
-from fluffy.trajectory import Observation, compile_session, segment
+from src.context import STATUS, Ledger, Pack, Role, resolve
+from src.fixtures import sample
+from src.model import Config, Policy
+from src.query import EOS
+from src.stream import Stream, usable
+from src.text import Publisher
+from src.trajectory import Observation, compile_session, segment
 
 from .tensors import close, gru_step, linear
 
@@ -390,7 +390,7 @@ def context_interventions():
 
 
 def failures():
-    from fluffy.context import Scene
+    from src.context import Scene
 
     s = sample()
     pack = Pack(s["pack"])

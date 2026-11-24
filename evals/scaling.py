@@ -9,11 +9,11 @@ import torch
 import torch.distributed as dist
 from torch.nn.parallel import DistributedDataParallel as DDP
 
-from fluffy.fixtures import sample
-from fluffy.model import Config
-from fluffy.stages import STAGES, StageModel, compile_record, counts
-from fluffy.train_stage import statistics, update_batch, weights
-from fluffy.trajectory import segment, terms
+from src.fixtures import sample
+from src.model import Config
+from src.stages import STAGES, StageModel, compile_record, counts
+from src.train_stage import statistics, update_batch, weights
+from src.trajectory import segment, terms
 
 
 def raw_records(stage):

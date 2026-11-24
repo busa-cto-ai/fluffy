@@ -11,9 +11,7 @@ import wave
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-PANEL = (
-    Path(__file__).resolve().parents[2] / "datasets/fluffy/evidence-panel/panel.json"
-)
+PANEL = Path(__file__).resolve().parents[1] / "datasets/evidence-panel/panel.json"
 MODEL = "gpt-4o-mini-tts"
 VOICE = "marin"
 RATE_HZ = 24_000

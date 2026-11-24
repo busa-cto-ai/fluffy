@@ -8,10 +8,11 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from fluffy.codec import FRAME, RATE
-from fluffy.model import Config
-from fluffy.prepare import CODEC
-from fluffy.trajectory import compile_session
+
+from src.codec import FRAME, RATE
+from src.model import Config
+from src.prepare import CODEC
+from src.trajectory import compile_session
 
 
 def digest(path):

@@ -1,6 +1,6 @@
 # Inference
 
-**0.3 publication.** One background pass over a full READ creates token-level K/V. Every subsequent eligible audio tick can query the cached bank. [Runtime contract](tensor-architecture.md)
+**0.3 publication.** One background pass over a full READ creates token-level K/V. Every subsequent eligible audio tick can query the cached bank. [Runtime contract](architecture.md)
 
 **0.2 session loop.** Each tick samples device-ready text banks, advances the speech-only recurrent summary and temporal cache, and predicts speech and an optional tool action. Two workers handle commands and a separate publisher packs text K/V. Revision clears the working set while eligible pins and dialogue survive. Streaming code (`git show fluffy-v0.2:src/fluffy/0.2/fluffy/stream.py`) · State and cutoffs (`git show fluffy-v0.2:src/fluffy/0.2/docs/architecture.md`)
 
@@ -16,4 +16,4 @@
 
 A revision in the WAV harness mutes that tick with a short fade, invalidates earlier requests and keeps dialogue history. The harness supplies the revision tick. Learned interruption detection, acoustic echo control and tracking audio already played by a speaker remain open.
 
-Use `python -m fluffy.replay --help` from `src/fluffy/0.1/` inside a checkout of `fluffy-v0.1-source` for the replay arguments. The first GPU timing trial should record the checkpoint, device, per-run deadline misses and peak frame time with retrieval active. The versioned CPU replay provides the starting comparison. Replay examples (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [CPU timing](../../experiments/phase_b/remote_policy/results/pcm-01/report.json)
+Use `python -m fluffy.replay --help` from `src/fluffy/0.1/` inside a checkout of `fluffy-v0.1-source` for the replay arguments. The first GPU timing trial should record the checkpoint, device, per-run deadline misses and peak frame time with retrieval active. The versioned CPU replay provides the starting comparison. Replay examples (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [CPU timing](../experiments/phase_b/remote_policy/results/pcm-01/report.json)

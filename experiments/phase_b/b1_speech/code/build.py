@@ -9,7 +9,8 @@ from functools import cache
 from pathlib import Path
 
 import numpy as np
-from fluffy.prepare import FRAME, RATE, prepare
+
+from src.prepare import FRAME, RATE, prepare
 
 # Assign voices and wording before producing any counterfactual pair.
 SPLITS = {

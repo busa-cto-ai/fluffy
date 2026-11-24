@@ -8,12 +8,12 @@ from unittest.mock import patch
 
 import torch
 
-from fluffy import train_stage
-from fluffy.budget import budget
-from fluffy.fixtures import CODEC
-from fluffy.model import Config
-from fluffy.shards import Corpus, write_shards
-from fluffy.stages import STAGES
+from src import train_stage
+from src.budget import budget
+from src.fixtures import CODEC
+from src.model import Config
+from src.shards import Corpus, write_shards
+from src.stages import STAGES
 
 from .scaling import raw_records
 

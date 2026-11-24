@@ -398,7 +398,7 @@ def run(a, rank, world, device):
                             out=dest,
                             device=str(device),
                             checkpoint=dest / "policy.pt",
-                            pack=ROOT / "datasets/fluffy/catalog.json",
+                            pack=ROOT / "datasets/catalog.json",
                             role="",
                             concepts="",
                             paced=False,
@@ -436,7 +436,7 @@ def main():
     p.add_argument("--stage", choices=STAGES, required=True)
     p.add_argument("--train-data", type=Path, nargs="+", required=True)
     p.add_argument("--val-data", type=Path, nargs="+", required=True)
-    p.add_argument("--config", type=Path, default=ROOT / "experiments/fluffy/275m.json")
+    p.add_argument("--config", type=Path, default=ROOT / "src/presets/275m.json")
     p.add_argument("--vocab", type=Path)
     p.add_argument("--alignment-weight", type=float, default=1.0)
     p.add_argument("--out", type=Path, required=True)

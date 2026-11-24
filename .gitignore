@@ -32,13 +32,13 @@ runs/
 
 # Small WAV inputs used by the versioned datasets and experiment panels.
 *.wav
-!/datasets/fluffy/**/*.wav
+!/datasets/**/*.wav
 !/experiments/*/*/data/**/*.wav
 experiments/**/data/local/
 experiments/**/results/*/timing.json
 
 # These exact session ranges back the shipped manifests and offline checks.
-!/datasets/fluffy/fixture/session-000000.pt
+!/datasets/fixture/session-000000.pt
 !/experiments/phase_b/remote_policy/data/fixture/session-00000[0-3].pt
 !/experiments/phase_b/remote_policy/data/heldout/session-00000[0-4].pt
 !/experiments/phase_b/b1_speech/data/paired-v1/train/codec/session-00000[0-9].pt

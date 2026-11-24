@@ -17,20 +17,19 @@ Run the current model from the repository root. To reproduce the original 0.2 fi
 
 ```bash
 python -m pip install -r requirements-audio.txt
-PYTHONPATH=src python -m fluffy.evidence
+python -m src.evidence
 CUDA_VISIBLE_DEVICES=0 bash experiments/phase_b/b1_speech/code/run_gpu.sh runs/b1-01
 ```
 
-The launcher uses one GPU on either a four- or eight-H100 host. It checks the data, fits four steps from random initialization, restores the checkpoint and continues to 550 total steps (50 passes through 11 training sessions). This is an initial diagnostic budget. The current 0.3 launcher uses the 88,238,470-parameter preset, seed 41, AdamW at 0.0003 and 64-tick chunks. The remaining GPUs are available for other jobs. Run the same command after an interruption to resume the last completed save. To extend a run, supply a higher total step count as the second argument. Use a fresh run directory when changing the data or initialization. [Launcher](code/run_gpu.sh) · [Trainer](../../../src/fluffy/train.py)
+The launcher uses one GPU on either a four- or eight-H100 host. It checks the data, fits four steps from random initialization, restores the checkpoint and continues to 550 total steps (50 passes through 11 training sessions). This is an initial diagnostic budget. The current 0.3 launcher uses the 88,238,470-parameter preset, seed 41, AdamW at 0.0003 and 64-tick chunks. The remaining GPUs are available for other jobs. Run the same command after an interruption to resume the last completed save. To extend a run, supply a higher total step count as the second argument. Use a fresh run directory when changing the data or initialization. [Launcher](code/run_gpu.sh) · [Trainer](../../../src/train.py)
 
 ## Evaluate the actual speech
 
 The launcher generates both splits from user PCM with tool dispatch disabled. It saves blind WAV files, voicing decisions, processing time and missed playout deadlines. Give the listener only the split's `blind/` directory. For every clip, record whether the speech is intelligible and a verbatim transcript in `reviews.json`. For silence or unintelligible audio, use `false` and an empty transcript. Keep the answer key and training tracks outside the listening session.
 
 ```bash
-export PYTHONPATH="$PWD/src"
-python experiments/phase_b/b1_speech/code/evaluate.py score --out runs/b1-01/step-550-train
-python experiments/phase_b/b1_speech/code/evaluate.py score --out runs/b1-01/step-550-heldout
+python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/step-550-train
+python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/step-550-heldout
 ```
 
 The answer target is one word. Case and punctuation are ignored. Report intelligibility, exact answer, premature speech, silence-control accuracy and deadline misses separately. Look at the train replay first. If the model cannot reproduce its training answers with its own feedback, diagnose that before interpreting held-out performance. Preserve the held-out set across runs and use a new blind panel for confirmation after tuning. [Scorer](code/evaluate.py)
@@ -40,9 +39,8 @@ The answer target is one word. Case and punctuation are ignored. Report intellig
 The prepared data includes all paired WAVs, timestamped manifests, Mimi code shards and hashes. To regenerate into a new directory, use the environment above and an FFmpeg build with Flite.
 
 ```bash
-export PYTHONPATH="$PWD/src"
-python experiments/phase_b/b1_speech/code/build.py --out /tmp/b1-new
-python experiments/phase_b/b1_speech/code/verify.py --data /tmp/b1-new
+python -m experiments.phase_b.b1_speech.code.build --out /tmp/b1-new
+python -m experiments.phase_b.b1_speech.code.verify --data /tmp/b1-new
 ```
 
 A random small policy processed all 328 held-out frames on CPU with its own feedback. It emitted codes on both silence/listening controls and voiced before all four questions ended. The timing and activity metrics exercise the evaluation harness. GPU timing and listener scores require a remote run. [Smoke scores](results/random-small-01/scores.json)

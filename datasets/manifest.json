@@ -5,8 +5,8 @@
   "local_data": [
     {"id": "library-pack", "path": "catalog.json", "role": "runtime retrieval fixture", "documents": 2},
     {"id": "synthetic-trajectory", "path": "fixture/index.json", "role": "compiler and optimizer fixture", "sessions": 1, "synthetic_ticks": 36},
-    {"id": "b1-flite-train", "path": "../../experiments/phase_b/b1_speech/data/paired-v1/train/manifest.jsonl", "codec_index": "../../experiments/phase_b/b1_speech/data/paired-v1/train/codec/index.json", "role": "historical diagnostic training", "sessions": 11, "seconds": 46.64, "assistant_voiced_seconds": 4.16},
-    {"id": "b1-flite-heldout", "path": "../../experiments/phase_b/b1_speech/data/paired-v1/heldout/manifest.jsonl", "codec_index": "../../experiments/phase_b/b1_speech/data/paired-v1/heldout/codec/index.json", "role": "historical diagnostic evaluation", "sessions": 6, "seconds": 26.24, "assistant_voiced_seconds": 2.08},
+    {"id": "b1-flite-train", "path": "../experiments/phase_b/b1_speech/data/paired-v1/train/manifest.jsonl", "codec_index": "../experiments/phase_b/b1_speech/data/paired-v1/train/codec/index.json", "role": "historical diagnostic training", "sessions": 11, "seconds": 46.64, "assistant_voiced_seconds": 4.16},
+    {"id": "b1-flite-heldout", "path": "../experiments/phase_b/b1_speech/data/paired-v1/heldout/manifest.jsonl", "codec_index": "../experiments/phase_b/b1_speech/data/paired-v1/heldout/codec/index.json", "role": "historical diagnostic evaluation", "sessions": 6, "seconds": 26.24, "assistant_voiced_seconds": 2.08},
     {"id": "b3-flite", "path": "evidence-panel/panel.json", "provenance": "evidence-panel/provenance.json", "role": "B3 diagnostic with regenerated prompts", "user_wavs": 3, "cases": 9},
     {"id": "b3-openai", "path": "evidence-panel-openai-v1/panel.json", "provenance": "evidence-panel-openai-v1/provenance.json", "role": "AI-generated listening reference candidate", "user_wavs": 3, "cases": 9},
     {"id": "human-listening-sample", "path": "review/listening-sources.json", "role": "fetchable source review clips", "clips": 5}

@@ -1,12 +1,12 @@
 # Fluffy 0.3 dataset review
 
-**Review status.** The only prepared speech training split is the tiny historical B1 diagnostic. The substantial v0.3 training, development and final-test selections are empty. The 5,000-hour figure is an acquisition proposal. The canonical data directory is `datasets/fluffy/`. [Dataset inventory, candidate sources and split status](manifest.json)
+**Review status.** The only prepared speech training split is the tiny historical B1 diagnostic. The substantial v0.3 training, development and final-test selections are empty. The 5,000-hour figure is an acquisition proposal. The canonical data directory is `datasets/`. [Dataset inventory, candidate sources and split status](manifest.json)
 
 ## What is already here?
 
 | Material | Contents | Current use |
 | --- | --- | --- |
-| B1 paired Flite audio | 11 training sessions (46.64 s) and six held-out sessions (26.24 s). The assistant speaks for just 4.16 s and 2.08 s respectively. Two answer words, one synthetic assistant voice. | Check overfitting, silence and generated feedback. Each JSONL row points to synchronized user/assistant WAVs. [Training manifest](../../experiments/phase_b/b1_speech/data/paired-v1/train/manifest.jsonl) · [Held-out manifest](../../experiments/phase_b/b1_speech/data/paired-v1/heldout/manifest.jsonl) |
+| B1 paired Flite audio | 11 training sessions (46.64 s) and six held-out sessions (26.24 s). The assistant speaks for just 4.16 s and 2.08 s respectively. Two answer words, one synthetic assistant voice. | Check overfitting, silence and generated feedback. Each JSONL row points to synchronized user/assistant WAVs. [Training manifest](../experiments/phase_b/b1_speech/data/paired-v1/train/manifest.jsonl) · [Held-out manifest](../experiments/phase_b/b1_speech/data/paired-v1/heldout/manifest.jsonl) |
 | B3 spoken questions | Three Flite/SLT questions. Original/swapped/withheld conditions reuse the same audio, giving nine trials. The three OpenAI versions repeat those exact questions. | Both voices include a one-second silent tail. Compare voices for intelligibility. All variants of one question belong together. The files are user prompts. Assistant replies are produced by the policy during replay. [Panel cases](evidence-panel/panel.json) · [Flite provenance](evidence-panel/provenance.json) · [OpenAI reference provenance](evidence-panel-openai-v1/provenance.json) |
 | Tool wiring | One 36-tick artificial codec trajectory and a two-document library pack. | Check training machinery and evidence visibility. [Fixture index](fixture/index.json) · [Searchable documents](catalog.json) |
 | Human source previews | Two LibriSpeech and three People's Speech recordings from publisher training partitions. | Local listening and transcript inspection. Fluffy split unassigned. [Pinned rows and checksums](review/listening-sources.json) |
@@ -15,9 +15,9 @@ The B1 manifests live in the repository-level experiment. Include the experiment
 
 ## Listen before selecting
 
-Start with the same question in [Flite](evidence-panel/friday.wav) and [OpenAI Marin](evidence-panel-openai-v1/friday.wav). The OpenAI files are **AI-generated** with the speech API. Use them as prospective reference prompts. Target-voice training needs a separate source selection and rights decision. To audition these prompts in the release replay, pass `--panel datasets/fluffy/evidence-panel-openai-v1/panel.json` from the repository root. Replay schedules READ after the last input frame, including the silent tail. For the published timing experiment, use the original Flite WAVs from commit `fa94b07`. [Speech API](https://developers.openai.com/api/docs/guides/text-to-speech) · [Replay](../../evals/fluffy/evidence_panel.py)
+Start with the same question in [Flite](evidence-panel/friday.wav) and [OpenAI Marin](evidence-panel-openai-v1/friday.wav). The OpenAI files are **AI-generated** with the speech API. Use them as prospective reference prompts. Target-voice training needs a separate source selection and rights decision. To audition these prompts in the release replay, pass `--panel datasets/evidence-panel-openai-v1/panel.json` from the repository root. Replay schedules READ after the last input frame, including the silent tail. For the published timing experiment, use the original Flite WAVs from commit `fa94b07`. [Speech API](https://developers.openai.com/api/docs/guides/text-to-speech) · [Replay](../evals/evidence_panel.py)
 
-Both sets can be replayed offline. From the repository root, render a fresh set with `python evals/fluffy/make_reference_panel.py --engine flite --out work/data-review/new-flite` (requires FFmpeg with Flite), or use `--engine openai --out work/data-review/new-openai` with a configured API key. Each render keeps the complete waveform and appends 24,000 zero samples. Per-voice provenance records the original sample count and the shipped WAV hash.
+Both sets can be replayed offline. From the repository root, render a fresh set with `python evals/make_reference_panel.py --engine flite --out work/data-review/new-flite` (requires FFmpeg with Flite), or use `--engine openai --out work/data-review/new-openai` with a configured API key. Each render keeps the complete waveform and appends 24,000 zero samples. Per-voice provenance records the original sample count and the shipped WAV hash.
 
 Blind Whisper transcription recovered every word in all six regenerated questions, including “Friday”, “badge” and “code”. Each file decoded as 24 kHz mono PCM16, had zero full-scale samples, and ended with at least one second of digital silence. Whole-clip Friday RMS was −16.83 dBFS for Flite and −26.24 dBFS for OpenAI. Match listening volume when comparing the final consonants, pacing and naturalness. Listener acceptance of the regenerated recordings is pending. [Per-file transcripts, measurements and hashes](review/audio-audit.json)
 
@@ -25,10 +25,10 @@ The human samples total 72.35 seconds. The LibriSpeech transcripts are narration
 
 ## Acquisition strategy
 
-Run from the repository root with `PYTHONPATH="$PWD/src"` exported. This review fetch retrieves five original-format FLAC clips, verifies the pinned source IDs, revisions and SHA-256 digests, and writes `manifest.jsonl` with local paths, available speaker metadata and transcripts. The ignored `work/` directory holds the media. Use a fresh output path for a repeat.
+Run from the repository root. This review fetch retrieves five original-format FLAC clips, verifies the pinned source IDs, revisions and SHA-256 digests, and writes `manifest.jsonl` with local paths, available speaker metadata and transcripts. The ignored `work/` directory holds the media. Use a fresh output path for a repeat.
 
 ```bash
-python datasets/fluffy/review/fetch_listening.py --out work/data-review/human-v1
+python datasets/review/fetch_listening.py --out work/data-review/human-v1
 ```
 
 | Candidate | First acquisition unit if selected | What to resolve |
@@ -56,4 +56,4 @@ hf download MLCommons/peoples_speech clean/train-00000-of-00804.parquet --repo-t
 1. Keep the native media, upstream split, corpus revision, recording ID, speaker, transcript, duration, attribution, license/consent and file hash. For paired tasks also record channel identities, task family and evidence variants. Mark unknown speakers explicitly.
 2. After listening, document accepted and rejected sources and why. Group by source recording, speaker or dialogue participants and prompt family as appropriate. Deduplicate across corpora and keep synthetic re-voicings, swapped facts and augmentations of the same example together. Keep any reviewed/tuned panel out of a fresh blind confirmation set.
 3. Freeze split membership, then derive 24 kHz mono PCM16 tracks. Resample each duplex channel on the same time base. Write one mono JSONL row per clip with `session_id`, `group`, `wav` and optional aligned `words`. A plain transcript supplies no word-end ticks. Paired JSONL uses two synchronized WAVs, speech intervals and timestamped events. Report unique hours, assistant-voiced hours and overlap separately.
-4. Encode each approved split independently with `python -m fluffy.shards --mono-manifest <split.jsonl> --out <codes>` or `python -m fluffy.prepare <paired.jsonl> --out <codes>`. Record the resulting `index.json` under its split in the inventory. The trainer consumes those codec indices. [Mono encoder](../../src/fluffy/shards.py) · [Paired compiler](../../src/fluffy/prepare.py)
+4. Encode each approved split independently with `python -m src.shards --mono-manifest <split.jsonl> --out <codes>` or `python -m src.prepare <paired.jsonl> --out <codes>`. Record the resulting `index.json` under its split in the inventory. The trainer consumes those codec indices. [Mono encoder](../src/shards.py) · [Paired compiler](../src/prepare.py)

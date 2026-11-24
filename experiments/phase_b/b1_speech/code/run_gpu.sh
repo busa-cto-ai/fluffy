@@ -3,7 +3,7 @@
 set -euo pipefail
 experiment=$(cd -- "$(dirname -- "$0")/.." && pwd)
 repo=$(cd -- "$experiment/../../.." && pwd)
-export PYTHONPATH="$repo/src${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$repo${PYTHONPATH:+:$PYTHONPATH}"
 run_dir=${1:?usage: run_gpu.sh RUN_DIRECTORY [TOTAL_STEPS]}
 steps=${2:-550}
 if ! [[ $steps =~ ^[1-9][0-9]*$ ]] || (( steps <= 4 )); then
@@ -16,10 +16,10 @@ mkdir -p "$run_dir"
 python "$experiment/code/verify.py" --data "$data" --out "$run_dir/data-audit.json"
 fit="$run_dir/fit"
 if [[ ! -f "$fit/last.pt" ]]; then
-    python -m fluffy.train --config "$repo/experiments/fluffy/pilot.json" --data "$data/train/codec" \
+    python -m src.train --config "$repo/src/presets/pilot.json" --data "$data/train/codec" \
         --device cuda --steps 4 --save-every 4 --out "$fit" | tee "$run_dir/smoke.log"
 fi
-python -m fluffy.train --config "$repo/experiments/fluffy/pilot.json" --data "$data/train/codec" \
+python -m src.train --config "$repo/src/presets/pilot.json" --data "$data/train/codec" \
     --device cuda --steps "$steps" --save-every 55 --out "$fit" --resume | tee -a "$run_dir/fit.log"
 actual=$(python -c 'import sys,torch; print(torch.load(sys.argv[1],weights_only=True,map_location="cpu",mmap=True)["step"])' "$fit/last.pt")
 if [[ $actual != "$steps" ]]; then

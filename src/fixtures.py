@@ -7,12 +7,12 @@ from pathlib import Path
 
 import torch
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CODEC = "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors"
 
 
 def sample():
-    pack = json.loads((ROOT / "datasets/fluffy/catalog.json").read_text())
+    pack = json.loads((ROOT / "datasets/catalog.json").read_text())
     g = torch.Generator().manual_seed(41)
     n = 36
     actions = [

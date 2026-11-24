@@ -2,7 +2,7 @@
 
 **Feasibility question.** Can one causal speech model keep listening and speaking while evidence arrives, then use that evidence to answer correctly? First establish a full-duplex speech reference. Next change one architectural feature at a time. Record parameters, memory and latency throughout. Apply the v0.2 size and efficiency targets during scaling, once the behavior works.
 
-[Current Fluffy 0.3 pilot](src/fluffy/README.md) · Fluffy 0.2 speech and GRU baseline (`git show fluffy-v0.2:src/fluffy/0.2/README.md`) · Fluffy 0.1 source release (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [Fluffy engineering records and version history](docs/fluffy/README.md) · [Architecture specification](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md) · [B1 scope and exit criteria](B1.md) · [Experiment index, commands and results](experiments/README.md)
+[Current Fluffy 0.3 pilot](src/README.md) · Fluffy 0.2 speech and GRU baseline (`git show fluffy-v0.2:src/fluffy/0.2/README.md`) · Fluffy 0.1 source release (`git show fluffy-v0.1-source:src/fluffy/0.1/README.md`) · [Fluffy engineering records and version history](docs/README.md) · [Architecture specification](Retargetable_Speech_Native_Tool_Models_Consolidated_v0.2.md) · [B1 scope and exit criteria](B1.md) · [Experiment index, commands and results](experiments/README.md)
 
 ## Current phase — B, pre-training architecture pilot
 
@@ -20,11 +20,11 @@ Keep the architecture fixed for the first training runs. Use five capability che
 | 4 · B3 | Use supplied evidence in conversation | Replay the same spoken question with an original fact, a swapped fact and a withheld passage. Score what the listener hears and whether the model acknowledges missing evidence. |
 | 5 · B4 | Retrieve evidence autonomously and use it | Repeat the B3 task with the model choosing whether to search, what query to emit and which document and section to read. Score the accepted source and spoken fact together. Include turns answerable without a lookup. |
 
-ASR and TTS provide independently testable references for listening and speaking. In the deployed v0.3 loop the user supplies audio, the speech head consumes the causal policy state, and assistant audio codes feed the next tick. [Training objectives](src/fluffy/stages.py) · [Speech head](src/fluffy/model.py) · [Matched evidence panel](src/fluffy/README.md)
+ASR and TTS provide independently testable references for listening and speaking. In the deployed v0.3 loop the user supplies audio, the speech head consumes the causal policy state, and assistant audio codes feed the next tick. [Training objectives](src/stages.py) · [Speech head](src/model.py) · [Matched evidence panel](src/README.md)
 
 ### Fluffy 0.3 evidence encoder
 
-Use the pretrained bidirectional BERT-Tiny passage encoder for the B3 candidate. Its token-level K/V bank is published as a unit and read by the existing causal speech branch. Fluffy 0.2 supplies the byte-GRU control. The current learning milestone is still B1; B3 has a verified structural path and a matched audio panel ready for evaluation after training. Compare the fact actually spoken and result-to-visible latency on exception, paraphrase, identifier-swap and withheld cases. [0.3 implementation, transfer and evaluation](src/fluffy/README.md) · [Release audit](evals/fluffy/evidence-01/report.json)
+Use the pretrained bidirectional BERT-Tiny passage encoder for the B3 candidate. Its token-level K/V bank is published as a unit and read by the existing causal speech branch. Fluffy 0.2 supplies the byte-GRU control. The current learning milestone is still B1; B3 has a verified structural path and a matched audio panel ready for evaluation after training. Compare the fact actually spoken and result-to-visible latency on exception, paraphrase, identifier-swap and withheld cases. [0.3 implementation, transfer and evaluation](src/README.md) · [Release audit](evals/evidence-01/report.json)
 
 ### Fluffy 0.2 architecture checkpoint
 
@@ -52,7 +52,7 @@ The staged PyTorch trainer now supports independent session batches, indexed cod
 
 ### Fluffy 0.1 coverage of the complete end-to-end system
 
-The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. The proposed interface retains eight searches with up to 32 encoded hits each. A read selects a search and a document within it, giving a one-byte address backed by a versioned runtime binding. Before training the tool heads, test source selection under candidate swaps and slot reuse across consecutive searches. [Proposed SEARCH and READ protocol](docs/fluffy/tool-protocol.md)
+The remote reference exercises part of each §3 subsection. Its tool fixture validates scheduling and evidence transport. General query generation and selection from candidate descriptions remain design work. The proposed interface retains eight searches with up to 32 encoded hits each. A read selects a search and a document within it, giving a one-byte address backed by a versioned runtime binding. Before training the tool heads, test source selection under candidate swaps and slot reuse across consecutive searches. [Proposed SEARCH and READ protocol](docs/tool-protocol.md)
 
 | Section | Implemented and exercised | Still open on this policy |
 | --- | --- | --- |

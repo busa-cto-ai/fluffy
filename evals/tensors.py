@@ -5,10 +5,10 @@ import math
 import torch
 from torch.nn import functional as F
 
-from fluffy.context import Pack, Role, Scene, Table
-from fluffy.fixtures import sample
-from fluffy.model import Config, Policy
-from fluffy.text import Mark, Publisher, field
+from src.context import Pack, Role, Scene, Table
+from src.fixtures import sample
+from src.model import Config, Policy
+from src.text import Mark, Publisher, field
 
 
 def close(actual, expected, tol=1e-10):

@@ -10,10 +10,10 @@ from types import SimpleNamespace
 import numpy as np
 import torch
 
-from fluffy.codec import FRAME, RATE
-from fluffy.fixtures import ROOT, sample
-from fluffy.prepare import prepare
-from fluffy.replay import replay
+from src.codec import FRAME, RATE
+from src.fixtures import ROOT, sample
+from src.prepare import prepare
+from src.replay import replay
 
 
 def audit():
@@ -53,7 +53,7 @@ def audit():
             SimpleNamespace(
                 checkpoint=None,
                 device="cpu",
-                pack=ROOT / "datasets/fluffy/catalog.json",
+                pack=ROOT / "datasets/catalog.json",
                 role=s["role"]["instruction"],
                 concepts=s["role"]["concepts"],
                 input=root / "user.wav",

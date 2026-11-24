@@ -7,4 +7,4 @@ from uuid import uuid4
 
 def new_run_path(entry):
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    return Path(entry).resolve().parents[2] / "runs" / f"{stamp}-{uuid4().hex[:8]}"
+    return Path(entry).resolve().parents[1] / "runs" / f"{stamp}-{uuid4().hex[:8]}"

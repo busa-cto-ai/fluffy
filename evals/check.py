@@ -10,12 +10,12 @@ from pathlib import Path
 
 import torch
 
-from fluffy.checkpoint import restore_checkpoint, save_checkpoint
-from fluffy.evidence import ENCODER_ID
-from fluffy.fixtures import CODEC, ROOT
-from fluffy.model import Config, Policy
-from fluffy.train import session_backward
-from fluffy.trajectory import compile_session, segment, terms
+from src.checkpoint import restore_checkpoint, save_checkpoint
+from src.evidence import ENCODER_ID
+from src.fixtures import CODEC, ROOT
+from src.model import Config, Policy
+from src.train import session_backward
+from src.trajectory import compile_session, segment, terms
 
 from .protocol import (
     addresses,
@@ -34,7 +34,7 @@ def digest(path):
 
 
 def training_path():
-    manifest = ROOT / "datasets/fluffy/fixture/index.json"
+    manifest = ROOT / "datasets/fixture/index.json"
     index = json.loads(manifest.read_text())
     row = index["sessions"][0]
     shard = manifest.parent / row["file"]
@@ -120,7 +120,7 @@ def training_path():
 
 @torch.inference_mode()
 def full_preset():
-    config = Config(**json.loads((ROOT / "experiments/fluffy/pilot.json").read_text()))
+    config = Config(**json.loads((ROOT / "src/presets/pilot.json").read_text()))
     m = Policy(config)
     n = config.window + 3
     user = torch.randint(config.vocab, (n, config.books))
@@ -142,10 +142,10 @@ def full_preset():
         config.window - 1,
         config.width // config.heads,
     )
-    manifest = json.loads((ROOT / "datasets/fluffy/fixture/index.json").read_text())
+    manifest = json.loads((ROOT / "datasets/fixture/index.json").read_text())
     row = manifest["sessions"][0]
     batch = compile_session(
-        torch.load(ROOT / "datasets/fluffy/fixture" / row["file"], weights_only=True),
+        torch.load(ROOT / "datasets/fixture" / row["file"], weights_only=True),
         config,
     )
     out, loss, _, _ = segment(m, batch, 0, len(batch["user"]))

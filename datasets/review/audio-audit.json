@@ -2,7 +2,7 @@
   "measurement": "Decoded PCM16; full-scale count and whole-clip RMS including silence. Review only.",
   "files": [
     {
-      "file": "datasets/fluffy/evidence-panel/access.wav",
+      "file": "datasets/evidence-panel/access.wav",
       "sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
       "rate_hz": 24000,
       "channels": 1,
@@ -14,7 +14,7 @@
       "appended_silence_s": 1.0
     },
     {
-      "file": "datasets/fluffy/evidence-panel/friday.wav",
+      "file": "datasets/evidence-panel/friday.wav",
       "sha256": "098349370bb9d5574243bf615b79d90bd7462321f42438e8c0ffe035793ae190",
       "rate_hz": 24000,
       "channels": 1,
@@ -26,7 +26,7 @@
       "appended_silence_s": 1.0
     },
     {
-      "file": "datasets/fluffy/evidence-panel/pickup.wav",
+      "file": "datasets/evidence-panel/pickup.wav",
       "sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
       "rate_hz": 24000,
       "channels": 1,
@@ -38,7 +38,7 @@
       "appended_silence_s": 1.0
     },
     {
-      "file": "datasets/fluffy/evidence-panel-openai-v1/access.wav",
+      "file": "datasets/evidence-panel-openai-v1/access.wav",
       "sha256": "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533",
       "rate_hz": 24000,
       "channels": 1,
@@ -50,7 +50,7 @@
       "appended_silence_s": 1.0
     },
     {
-      "file": "datasets/fluffy/evidence-panel-openai-v1/friday.wav",
+      "file": "datasets/evidence-panel-openai-v1/friday.wav",
       "sha256": "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6",
       "rate_hz": 24000,
       "channels": 1,
@@ -62,7 +62,7 @@
       "appended_silence_s": 1.0
     },
     {
-      "file": "datasets/fluffy/evidence-panel-openai-v1/pickup.wav",
+      "file": "datasets/evidence-panel-openai-v1/pickup.wav",
       "sha256": "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737",
       "rate_hz": 24000,
       "channels": 1,
