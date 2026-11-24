@@ -17,6 +17,13 @@ B1 = ROOT / "experiments/phase_b/b1_speech/data/paired-v1"
 
 
 class SpeechAdmission(unittest.TestCase):
+    def test_b1_training_waveforms_excluded_from_reserved_splits(self):
+        for entries in Admission().inputs.values():
+            if any(
+                r["source"] == "b1-flite" and r["split"] == "train" for r in entries
+            ):
+                self.assertEqual({r["split"] for r in entries}, {"train"}, entries)
+
     def test_released_splits_and_repacking(self):
         reviews = Admission()
         for folder, split in (("train", "train"), ("heldout", "evaluation")):

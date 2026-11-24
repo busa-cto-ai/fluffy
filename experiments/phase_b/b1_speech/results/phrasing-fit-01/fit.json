@@ -1,0 +1,83 @@
+{
+  "fit": {
+    "architecture": "fluffy-0.3",
+    "evidence_encoder": "google/bert_uncased_L-2_H-128_A-2@30b0a37ccaaa32f332884b96992754e246e48c5f",
+    "config": {
+      "width": 768,
+      "layers": 12,
+      "heads": 12,
+      "kv_heads": 4,
+      "window": 128,
+      "embedding": 128,
+      "books": 8,
+      "vocab": 2048,
+      "records": 2,
+      "excerpt_bytes": 96,
+      "pins": 2,
+      "role_bytes": 128,
+      "memory": 128
+    },
+    "dataset_sha256": "37e577a9f8ffbdb3d77fe7a07cabd19c45ad138cbc89146a5c0d4cff40ba18f5",
+    "seed": 41,
+    "chunk": 64,
+    "lr": 0.0003,
+    "codec": "kyutai/moshiko-pytorch-bf16@2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/tokenizer-e351c8d8-checkpoint125.safetensors",
+    "sampler": "shuffled_passes",
+    "parameters": 88238470,
+    "device": "cuda",
+    "target_voice": "flite/slt",
+    "torch": "2.9.1+cu128"
+  },
+  "steps": 550,
+  "checkpoint_sha256": "82bf55afcae131a0522d07692201fc8cf1bfb4f253d47e93f3890ccfeee39a7b",
+  "train_sessions": 43,
+  "train_unique_session_ticks": 2699,
+  "train_manifest_additions_sha256": "95a437414cdd533455fb871c5ca74191f25f91dd08a71ea7ce6ece9b4fb41d99",
+  "reserved_manifest_sha256": "e82df0f27bc43588b70ae217cc5e8599eab39f0cea18f665618dd5898b095837",
+  "fit_log": [
+    {
+      "step": 1,
+      "session": "b1v2-rms-today-gap3-red",
+      "loss": 8.818439483642578
+    },
+    {
+      "step": 110,
+      "session": "b1v2-rms-select-gap3-blue",
+      "loss": 0.3127082443238578
+    },
+    {
+      "step": 220,
+      "session": "b1v2-kal-answer-gap9-red",
+      "loss": 0.034922461956739426
+    },
+    {
+      "step": 330,
+      "session": "rms-pick-red",
+      "loss": 0.05640502646565437
+    },
+    {
+      "step": 440,
+      "session": "b1v2-kal-answer-gap9-blue",
+      "loss": 0.11130429059267044
+    },
+    {
+      "step": 550,
+      "session": "kal-pick-red",
+      "loss": 0.1699872463941574
+    }
+  ],
+  "heldout_quiet_controls": [
+    {
+      "session": "awb-listen",
+      "rendered_frames": 35,
+      "pcm_all_zero": true,
+      "wav_sha256": "8a04215232c83a82779bf222f860737a773fe586441b63e7d6209a43a63ee190"
+    },
+    {
+      "session": "silence-heldout",
+      "rendered_frames": 31,
+      "pcm_all_zero": true,
+      "wav_sha256": "34811067f3daaf76a2bcb28e78440e9021706a4ff960a0c8446b88569be268a1"
+    }
+  ]
+}

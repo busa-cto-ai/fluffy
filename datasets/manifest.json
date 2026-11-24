@@ -14,7 +14,8 @@
     "b1_reference_voice": "flite/slt",
     "production_voice": null,
     "review_manifests": [
-      "review/admitted.jsonl"
+      "review/admitted.jsonl",
+      "review/b1-phrasing.jsonl"
     ],
     "replay_contexts": [
       {

@@ -14,6 +14,7 @@ from src.replay import load_policy, replay_session
 
 from .build import COLORS, SPLITS, answer_pairs, speech, ticks, write_wav
 from .evaluate import listening_copy, write
+from .phrasing_fit import build as build_phrasing
 
 EXPERIMENT = Path(__file__).resolve().parents[1]
 
@@ -127,6 +128,9 @@ def crossed_statements(out, panel):
 
 
 def build(out, panel):
+    if panel == "reserved-phrasing":
+        build_phrasing(out, train=False)
+        return
     out.mkdir(parents=True, exist_ok=False)
     rows = (
         timed_statements(out) if panel == "timing" else crossed_statements(out, panel)
@@ -134,15 +138,22 @@ def build(out, panel):
     (out / "manifest.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
 
 
-def render(checkpoint, out, device, panel):
-    source = EXPERIMENT / "data" / panel
+def render(checkpoint, out, device, panel, training_manifest=None):
+    manifest = training_manifest or EXPERIMENT / "data" / panel / "manifest.jsonl"
+    source = manifest.parent
     admission = Admission()
-    rows = [
-        json.loads(line)
-        for line in (source / "manifest.jsonl").read_text().splitlines()
-    ]
-    for row in rows:
-        admission.source(source, row, {"input"}, {"evaluation"})
+    rows = [json.loads(line) for line in manifest.read_text().splitlines()]
+    if training_manifest:
+        for row in rows:
+            admission.source(source, row, {"paired"}, {"train"})
+        rows = [
+            row | {"wav": row["user_wav"], "changed": "train-" + row["speaker"]}
+            for row in rows
+            if row["expected"] is not None
+        ]
+    else:
+        for row in rows:
+            admission.source(source, row, {"input"}, {"evaluation"})
     out.mkdir(parents=True, exist_ok=False)
     pack = out / "pack.json"
     write(pack, {"scope": "b1", "documents": []})
@@ -181,7 +192,7 @@ def render(checkpoint, out, device, panel):
         out / "panel.json",
         {
             "checkpoint_sha256": file_hash(checkpoint),
-            "manifest_sha256": file_hash(source / "manifest.jsonl"),
+            "manifest_sha256": file_hash(manifest),
             "cases": cases,
         },
     )
@@ -195,14 +206,26 @@ if __name__ == "__main__":
     replay.add_argument("--out", type=Path, required=True)
     replay.add_argument("--checkpoint", type=Path, required=True)
     replay.add_argument("--device", default="cuda")
+    replay.add_argument(
+        "--training-manifest",
+        type=Path,
+        help="Replay answer pairs from an admitted training manifest",
+    )
     for sub in subs.choices.values():
         sub.add_argument(
             "--panel",
-            choices=("speaker-wording", "statement-question", "timing"),
+            choices=(
+                "speaker-wording",
+                "statement-question",
+                "timing",
+                "reserved-phrasing",
+            ),
             default="speaker-wording",
         )
     args = parser.parse_args()
     if args.action == "build":
         build(args.out, args.panel)
     else:
-        render(args.checkpoint, args.out, args.device, args.panel)
+        render(
+            args.checkpoint, args.out, args.device, args.panel, args.training_manifest
+        )

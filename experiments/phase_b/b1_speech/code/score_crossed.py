@@ -49,7 +49,7 @@ def samples(path, start):
 def score(args):
     prior = read(EXPERIMENT / "results/laptop-5090-01/report.json")
     crossed = read(args.crossed / "panel.json")
-    if crossed["checkpoint_sha256"] != prior["checkpoint_sha256"]:
+    if args.baseline and crossed["checkpoint_sha256"] != prior["checkpoint_sha256"]:
         raise ValueError(
             "Crossed and baseline predictions must use the same frozen weights"
         )
@@ -114,14 +114,23 @@ def score(args):
         calibration[word] = transcribe(wav)
 
     admission = Admission()
-    manifests = [
-        p
-        for p in (EXPERIMENT / "data").glob("*/manifest.jsonl")
-        if file_hash(p) == crossed["manifest_sha256"]
-    ]
+    candidates = (
+        [args.manifest]
+        if args.manifest
+        else (EXPERIMENT / "data").glob("*/manifest.jsonl")
+    )
+    manifests = [p for p in candidates if file_hash(p) == crossed["manifest_sha256"]]
     if len(manifests) != 1:
         raise ValueError("Cannot identify the reviewed input manifest")
     cross_root = manifests[0].parent
+    expected_rows = {
+        row["session_id"]: row
+        for row in map(json.loads, manifests[0].read_text().splitlines())
+        if row["expected"] is not None
+    }
+    case_ids = [case["session_id"] for case in crossed["cases"]]
+    if len(case_ids) != len(expected_rows) or set(case_ids) != expected_rows.keys():
+        raise ValueError("Rendered cases differ from the input manifest")
     clips = []
     for split, group in (
         [("train", "familiar"), ("heldout", "both")] if args.baseline else []
@@ -150,6 +159,14 @@ def score(args):
                     )
                 )
     for case in crossed["cases"]:
+        source = expected_rows[case["session_id"]]
+        source_wav = source.get("user_wav", source.get("wav"))
+        if case["wav"] != source_wav or any(
+            case[key] != source[key] for key in ("expected", "prompt_end_tick")
+        ):
+            raise ValueError(
+                f"Rendered case differs from its source: {case['session_id']}"
+            )
         wav = args.crossed / case["clip"] / "listening.wav"
         clips.append(
             (
@@ -254,4 +271,7 @@ if __name__ == "__main__":
         "--baseline", type=Path, help="Also rescore the original train/held-out replies"
     )
     parser.add_argument("--device", default="cuda")
+    parser.add_argument(
+        "--manifest", type=Path, help="Source manifest for a generated training panel"
+    )
     score(parser.parse_args())

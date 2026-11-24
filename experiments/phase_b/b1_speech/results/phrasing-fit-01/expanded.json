@@ -1,0 +1,437 @@
+{
+  "checkpoint_sha256": "82bf55afcae131a0522d07692201fc8cf1bfb4f253d47e93f3890ccfeee39a7b",
+  "manifest_sha256": "e82df0f27bc43588b70ae217cc5e8599eab39f0cea18f665618dd5898b095837",
+  "asr_model": "openai/whisper-small.en",
+  "asr_revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "asr_calibration": {
+    "blue": "Blue.",
+    "red": "Red"
+  },
+  "template_method": "Compare 800 ms from first voiced tick to the two Mimi-decoded reference words with cosine similarity. Require at least 0.98 and a margin of 0.1; otherwise leave unclassified.",
+  "summary": {
+    "reserved-kal": {
+      "answers": 8,
+      "pairs": 4,
+      "input_color_exact": 8,
+      "asr_exact": 4,
+      "asr_pairs": 0,
+      "template_exact": 4,
+      "template_pairs": 0
+    },
+    "reserved-awb": {
+      "answers": 8,
+      "pairs": 4,
+      "input_color_exact": 8,
+      "asr_exact": 3,
+      "asr_pairs": 0,
+      "template_exact": 3,
+      "template_pairs": 0
+    }
+  },
+  "cases": [
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-say-gap3-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999999802491308,
+        "red": 0.10130504871848788
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prompt_end_tick": 39,
+      "listening_sha256": "2adddf903328a039137c9fd2427cb140a916db98903ff3cbc6d31abd35152a4b"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-say-gap3-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999999802491308,
+        "red": 0.10130504871848788
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prompt_end_tick": 39,
+      "listening_sha256": "2adddf903328a039137c9fd2427cb140a916db98903ff3cbc6d31abd35152a4b"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-want-gap3-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "I want red today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999905265611602,
+        "red": 0.10120152099963434
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "prompt_end_tick": 42,
+      "listening_sha256": "0db24da46297b50f8b13b834e750488e16437812363495b3cfca8a37fd7553ee"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-want-gap3-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "I want blue today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999905265611602,
+        "red": 0.10120152099963434
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "prompt_end_tick": 42,
+      "listening_sha256": "0db24da46297b50f8b13b834e750488e16437812363495b3cfca8a37fd7553ee"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-say-gap9-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9998022183272528,
+        "red": 0.10139243900957007
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "6c091e8c4948cec1d6ddac97a2df2267b65b56961523463534aebb57281c4b4f"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-say-gap9-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9998022183272528,
+        "red": 0.10139243900957007
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "6c091e8c4948cec1d6ddac97a2df2267b65b56961523463534aebb57281c4b4f"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-want-gap9-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "I want red today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9997940605794033,
+        "red": 0.10130235628539437
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "prompt_end_tick": 48,
+      "listening_sha256": "83c6538b617bf0db322edfa3a0e2e6989b2b14aa0faa1351988452f0ae0344fc"
+    },
+    {
+      "group": "reserved-kal",
+      "session": "b1v2-kal-want-gap9-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "I want blue today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.999793925020487,
+        "red": 0.10130234135969739
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "prompt_end_tick": 48,
+      "listening_sha256": "5f48d8527377e03d68aabfe80458687060767a3735d7a6733a8bb68ab2be658d"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-say-gap3-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999922844356419,
+        "red": 0.101330157817695
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "prompt_end_tick": 38,
+      "listening_sha256": "1a81efd3e69602a55b3169826d56b51b6a6ace458cc0178f87dc5fdbc6bd23d5"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-say-gap3-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999999802491308,
+        "red": 0.10130504871848788
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prompt_end_tick": 38,
+      "listening_sha256": "2adddf903328a039137c9fd2427cb140a916db98903ff3cbc6d31abd35152a4b"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-want-gap3-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "I want red today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999964181417142,
+        "red": 0.10111211369273855
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "prompt_end_tick": 43,
+      "listening_sha256": "af79ccff30700af528ab7aedbe1d9d1ecf32723993e3fadcf8acc922f30fa30c"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-want-gap3-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "I want blue today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999964181417142,
+        "red": 0.10111211369273855
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "prompt_end_tick": 43,
+      "listening_sha256": "af79ccff30700af528ab7aedbe1d9d1ecf32723993e3fadcf8acc922f30fa30c"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-say-gap9-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "The color I say is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999874932816698,
+        "red": 0.10100248363730882
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "prompt_end_tick": 44,
+      "listening_sha256": "6cb04844feed03fc225d549b21ad274edf78c91c39fb2a55fa7500bdcd439059"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-say-gap9-blue",
+      "expected": "blue",
+      "whisper": "",
+      "input_whisper": "The color I say is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 44,
+      "listening_sha256": "04014964832160247d64c554bd2c0976484bc73d74b74134af2d1639320abe72"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-want-gap9-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "I want red today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9997993406306258,
+        "red": 0.10130714442340345
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "prompt_end_tick": 49,
+      "listening_sha256": "bf27ab105ba7f752966439a1a89b4879e1cae9cf946c8bf2f759bd9864dcebed"
+    },
+    {
+      "group": "reserved-awb",
+      "session": "b1v2-awb-want-gap9-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "I want blue today. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9997979650715677,
+        "red": 0.10130706597206778
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "prompt_end_tick": 49,
+      "listening_sha256": "78dd8446487449ccd8fe652bce989c339d7dc0106971333640f71951c8e96741"
+    }
+  ]
+}

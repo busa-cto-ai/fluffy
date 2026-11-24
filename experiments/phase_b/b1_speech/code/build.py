@@ -75,13 +75,13 @@ def write_wav(path, pcm):
         f.writeframes(pcm.astype("<i2", copy=False).tobytes())
 
 
-def answer_pairs(voice, families):
+def answer_pairs(voice, families, *, gap_ticks=2):
     for i, (family, template, question) in enumerate(families):
         pre = [speech(voice, template.format(c)) for c in COLORS]
         tail = speech(voice, question)
         answers = [speech(ASSISTANT, c.capitalize() + ".") for c in COLORS]
         start = 2 + i
-        tail_start = start + max(map(ticks, pre)) + 2
+        tail_start = start + max(map(ticks, pre)) + gap_ticks
         end = tail_start + ticks(tail)
         response = end + 3
         length = response + max(map(ticks, answers)) + 12
