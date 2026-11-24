@@ -1,15 +1,43 @@
 {
   "release": "0.3",
   "purpose": "Corpus inventory and review decisions. Paths are relative to this manifest.",
+  "speech_policy": {
+    "language": "en",
+    "splits": [
+      "train",
+      "development",
+      "test",
+      "evaluation"
+    ],
+    "input_speakers": "multiple",
+    "assistant_voices_per_model": 1,
+    "b1_reference_voice": "flite/slt",
+    "production_voice": null,
+    "review_manifests": [
+      "review/admitted.jsonl"
+    ],
+    "replay_contexts": [
+      {
+        "sha256": "d1a7a9e50349ad73308e54b529e3cfe5220f80635b373119a80cbce834ee646c",
+        "language": "en",
+        "review": "Reviewed English role and library fixture in datasets/catalog.json"
+      },
+      {
+        "sha256": "a81078026a81ebe76e601a0ccacf09069baf9db002b738b059efe2956d9ce00b",
+        "language": "en",
+        "review": "Reviewed English role and library fixture in datasets/catalog.json"
+      }
+    ]
+  },
   "substantial_fit": {
-    "stage": "mono codec continuation",
+    "stage": "input-side corpus selection",
     "train_manifest": "librispeech/train.jsonl",
     "development_manifest": "librispeech/dev.jsonl",
     "final_test_manifest": "librispeech/test.jsonl",
     "split_summary": "librispeech/summary.json",
     "review": "review/first-fit.json",
     "train_indices": [], "development_indices": [], "final_test_indices": [],
-    "status": "First human-speech WAV manifests frozen and materialized. Full codec indices pending remote preparation. Single-voice adaptation and duplex training splits unassigned."
+    "status": "Source WAV manifests frozen and materialized. Held from training and evaluation pending English utterance screening. Multiple readers are ineligible as assistant output targets. Single-voice adaptation and duplex training splits unassigned."
   },
   "local_data": [
     {"id": "library-pack", "path": "catalog.json", "role": "runtime retrieval fixture", "documents": 2},
@@ -21,8 +49,8 @@
     {"id": "human-listening-sample", "path": "review/listening-sources.json", "role": "fetchable source review clips", "clips": 5}
   ],
   "candidate_sources": [
-    {"id": "librispeech", "status": "selected and prepared for first codec continuation stage", "capability": "listening and continuation", "source": "https://www.openslr.org/12/", "release": "SLR12 train-clean-100", "sample_manifest": "review/listening-sources.json", "bulk_url": "https://www.openslr.org/resources/12/train-clean-100.tar.gz", "publisher_md5": "2a93770f6d5c6c964bc36631d331a522"},
-    {"id": "peoples-speech", "status": "selected and prepared for first codec continuation stage", "capability": "listening and continuation", "source": "https://huggingface.co/datasets/MLCommons/peoples_speech", "revision": "f10597c5d3d3a63f8b6827701297c3afdf178272", "subset": "clean", "sample_manifest": "review/listening-sources.json", "first_shard": "clean/train-00000-of-00804.parquet"},
+    {"id": "librispeech", "status": "source partitions prepared; held for utterance-level English review and input-side use", "capability": "listening and continuation", "source": "https://www.openslr.org/12/", "release": "SLR12 train-clean-100", "sample_manifest": "review/listening-sources.json", "bulk_url": "https://www.openslr.org/resources/12/train-clean-100.tar.gz", "publisher_md5": "2a93770f6d5c6c964bc36631d331a522"},
+    {"id": "peoples-speech", "status": "deferred pending speaker and source separation", "capability": "listening and continuation", "source": "https://huggingface.co/datasets/MLCommons/peoples_speech", "revision": "f10597c5d3d3a63f8b6827701297c3afdf178272", "subset": "clean", "sample_manifest": "review/listening-sources.json", "first_shard": "clean/train-00000-of-00804.parquet"},
     {"id": "libri-light", "status": "deferred for source overlap and scale review", "capability": "broad acoustic continuation", "source": "https://github.com/facebookresearch/libri-light"},
     {"id": "hifi-tts", "status": "candidate, unsampled", "capability": "single-voice speech output", "source": "https://www.openslr.org/109/", "release": "SLR109 hi_fi_tts_v0"},
     {"id": "lj-speech", "status": "two publisher samples reviewed; single-voice research reference only", "capability": "consistent spoken output", "source": "https://keithito.com/LJ-Speech-Dataset/", "release": "1.1", "review": "review/first-fit.json"},

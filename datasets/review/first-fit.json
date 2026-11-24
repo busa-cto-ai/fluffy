@@ -1,5 +1,12 @@
 {
   "b1": {
+    "language": "en",
+    "assistant_voice": "flite/slt",
+    "english_prompt_check": "All 34 user and assistant WAVs across the two splits matched regeneration from the English B1 scripts byte for byte. The split digests below bind each sorted session ID to its user WAV digest; the reviewed assistant PCM digests are listed in samples.",
+    "english_prompt_sha256": {
+      "train": "3dcff56f074b73b4cfe4a932565aa0de6fd01a9832c1b2d2621f35139374474e",
+      "heldout": "0903ee7829d39a4baa80e796be4c2486873735df521b2b163669606a4827a4e4"
+    },
     "listener": "Operator confirmed the two held-out SLT answers were clear enough for the two-word diagnostic.",
     "blind_asr_model": "whisper-1",
     "procedure": "One copy per distinct nonzero assistant waveform and all four held-out answer-bearing question waveforms. Neutral filenames, English, no text prompt. Zero padding around speech.",

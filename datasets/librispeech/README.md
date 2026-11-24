@@ -1,10 +1,10 @@
-# First speech continuation corpus
+# LibriSpeech source pool
 
-The first substantive data selection uses English audiobook speech from LibriSpeech. Use it to learn and validate prediction of subsequent Mimi codes. Each recording has an utterance transcript. Word alignment and conversational responses require separate supervision.
+These English audiobook partitions contain occasional other-language dialogue. For example, training utterance `2136-5147-0014` starts with “Vous savez les malades”. Hold all three splits for utterance-level language review before admitting examples to a training or evaluation set. Each recording has an utterance transcript. Word alignment and conversational responses require separate supervision.
 
 ## Frozen splits
 
-The three JSONL files are the actual training inputs, one utterance per line. Each row names the speaker group, LibriVox project, Gutenberg book, transcript, source sample count, native PCM digest and derived WAV path. The speaker and chapter are also encoded in the utterance ID. The paths resolve relative to the manifest.
+The three JSONL files freeze the source candidates, one utterance per line. Each row names the speaker group, LibriVox project, Gutenberg book, transcript, source sample count, native PCM digest and derived WAV path. The speaker and chapter are also encoded in the utterance ID. The paths resolve relative to the manifest.
 
 | Split | Manifest | Audio | Readers | Source |
 | --- | --- | ---: | ---: | --- |
@@ -29,19 +29,9 @@ python datasets/librispeech/prepare.py
 python datasets/librispeech/verify.py
 ```
 
-## Prepare the training rig
+## Eligible use
 
-Install the model's audio requirements and prepare its pinned evidence weights as described in the [run guide](../../src/README.md). Transfer the materialized `work/librispeech-clean/audio/` directory with its relative layout intact or regenerate it on the host. For a full run, encode the training and development splits once with frozen Mimi. Each output directory must be new. Keep the test archive out of training and checkpoint selection.
-
-```bash
-python -m src.shards --mono-manifest datasets/librispeech/train.jsonl --device cuda --out work/librispeech-codes/train
-python -m src.shards --mono-manifest datasets/librispeech/dev.jsonl --device cuda --out work/librispeech-codes/dev
-python -m src.train_stage --stage continuation --config src/presets/pilot.json \
-  --train-data work/librispeech-codes/train --val-data work/librispeech-codes/dev \
-  --steps 1 --batch 1 --val-sessions 2 --check-only --out runs/librispeech-preflight
-```
-
-The check runs forward/backward and validation with zero optimizer updates. Select the actual run budget from measured valid ticks per second and desired exposure. The transcripts have no word-end timestamps in these manifests, so this setup trains codec continuation. The separate [two-word B1 diagnostic](../../experiments/phase_b/b1_speech/README.md) already has encoded inputs and can run on one remote GPU independently.
+The training partition has 221 readers. After English review, use diverse speakers on the listening side. The current continuation objective sends each reader’s next codec frame to the speech output head. Using this whole partition as continuation targets would train that head to reproduce many voices. For output training and voice evaluation, choose recordings from the same approved English target speaker across splits, keeping recording sessions and text disjoint. The earlier six-clip continuation preflight performed zero optimizer updates. [Objective](../../src/stages.py) · [B1 single-voice diagnostic](../../experiments/phase_b/b1_speech/README.md)
 
 ## Attribution
 

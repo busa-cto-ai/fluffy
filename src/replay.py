@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from .admission import Admission
 from .codec import FRAME, RATE, MimiCodec
 from .context import Pack, Role
 from .evidence import ENCODER_ID
@@ -38,6 +39,9 @@ def load_policy(args):
 
 @torch.inference_mode()
 def replay(args):
+    admission = Admission()
+    admission.replay_context(args.pack, args.role, args.concepts)
+    admission.prompt(args.input, {"train", "development", "evaluation", "test"})
     model = load_policy(args)
     return replay_session(args, model, MimiCodec(args.device))
 

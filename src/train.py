@@ -1,7 +1,6 @@
 """Train on remote hardware from paired codec tracks and tick-indexed tool events."""
 
 import argparse
-import hashlib
 import json
 import random
 from dataclasses import asdict
@@ -9,15 +8,13 @@ from pathlib import Path
 
 import torch
 
+from .admission import Admission
 from .checkpoint import restore_checkpoint, save_checkpoint
 from .evidence import ENCODER_ID
 from .fixtures import CODEC, ROOT
 from .model import Config, Policy
+from .shards import Corpus
 from .trajectory import compile_session, segment, terms
-
-
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def session_order(entries, seed, start_step):
@@ -62,21 +59,18 @@ def train(args):
     if c.vocab != 2048 or c.books != 8:
         raise ValueError("Prepared Mimi data requires eight 2048-way codebooks")
     device = torch.device(args.device)
-    index_path = args.data / "index.json"
-    index = json.loads(index_path.read_text())
-    if index["codec"] != CODEC:
-        raise ValueError("Expected pinned frozen Mimi codec")
-    if not index["sessions"]:
-        raise ValueError("Dataset is empty")
+    corpus = Corpus([args.data])
+    admission = Admission()
+    corpus.admit(admission, "train", "paired")
     provenance = {
         "architecture": "fluffy-0.3",
         "evidence_encoder": ENCODER_ID,
         "config": asdict(c),
-        "dataset_sha256": digest(index_path),
+        "dataset_sha256": corpus.fingerprints[0],
         "seed": args.seed,
         "chunk": args.chunk,
         "lr": args.lr,
-        "codec": index["codec"],
+        "codec": CODEC,
         "sampler": "shuffled_passes",
     }
     torch.manual_seed(args.seed)
@@ -94,24 +88,16 @@ def train(args):
                 | {
                     "parameters": sum(p.numel() for p in model.parameters()),
                     "device": str(device),
+                    "target_voice": admission.voice,
                     "torch": str(torch.__version__),
                 },
                 indent=2,
             )
             + "\n"
         )
-    order = session_order(index["sessions"], args.seed, step)
+    order = session_order(range(len(corpus)), args.seed, step)
     while step < args.steps:
-        entry = next(order)
-        path = args.data / entry["file"]
-        if digest(path) != entry["sha256"]:
-            raise ValueError(f"Changed training session: {path}")
-        sample = torch.load(path, weights_only=True, map_location="cpu")
-        if (
-            sample["codec"] != index["codec"]
-            or sample["session_id"] != entry["session_id"]
-        ):
-            raise ValueError("Codec or session identity mismatch")
+        sample = corpus[next(order)]
         batch = compile_session(sample, c)
         optimizer.zero_grad(set_to_none=True)
         total = session_backward(

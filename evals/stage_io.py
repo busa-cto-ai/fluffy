@@ -9,6 +9,7 @@ from unittest.mock import patch
 import torch
 
 from src import train_stage
+from src.admission import Admission
 from src.budget import budget
 from src.fixtures import CODEC
 from src.model import Config
@@ -37,6 +38,11 @@ def audit(root):
                 for i, r in enumerate(rows)
             ]
             write_shards(samples, dest, 1000)
+        # Supply a test-only review of these exact random tensors for the I/O audit.
+        fixture_rows = {
+            split: [(r["session_id"], r["sha256"]) for _, r in Corpus([dest]).entries]
+            for split, dest in (("train", train), ("development", val))
+        }
         assert Corpus([train])[0]["session_id"] == "train-0"
         assert budget([train], 1, 2, 1, 1, None)["steps"] == 2
         args = [
@@ -65,8 +71,14 @@ def audit(root):
             vocab.write_text(json.dumps(["<unk>", "hello"]))
             args += ["--vocab", str(vocab)]
 
+        def check_fixtures(rows, split, kind, expected=fixture_rows):
+            assert [(r["session_id"], r["sha256"]) for r in rows] == expected[split]
+
         def invoke(extra, args=args):
-            with patch.object(sys, "argv", [*args, *extra]):
+            with (
+                patch.object(sys, "argv", [*args, *extra]),
+                patch.object(Admission, "codec", side_effect=check_fixtures),
+            ):
                 train_stage.main()
 
         # Capture stepped optimizer state without touching a policy parameter.

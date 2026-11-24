@@ -17,6 +17,7 @@ import torch
 import torch.distributed as dist
 from torch.nn.parallel import DistributedDataParallel as DDP
 
+from .admission import Admission
 from .evidence import ENCODER_ID
 from .fixtures import CODEC, ROOT
 from .model import Config
@@ -157,10 +158,31 @@ def run(a, rank, world, device):
     if (c.books, c.vocab) != (8, 2048):
         raise ValueError("Expected Mimi policy dimensions")
     train, val = Corpus(a.train_data), Corpus(a.val_data)
+    admission = Admission()
+    kind = "mono_target" if a.stage == "continuation" else "paired"
+    for split, corpus in (("train", train), ("development", val)):
+        corpus.admit(admission, split, kind)
+    if a.sample_wav:
+        if kind == "paired":
+            admission.replay_context(ROOT / "datasets/catalog.json", "", "")
+        admission.prompt(
+            a.sample_wav,
+            {"train", "development"},
+            continuation=a.stage == "continuation",
+        )
     if train.groups & val.groups or {r["session_id"] for _, r in train.entries} & {
         r["session_id"] for _, r in val.entries
     }:
         raise ValueError("Train/validation source groups or sessions overlap")
+    if rank == 0 and not a.resume:
+        a.out.mkdir(parents=True, exist_ok=False)
+    with (a.out / ".writer").open("a") if rank == 0 else nullcontext() as lock:
+        if lock is not None:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        _fit(a, rank, world, device, c, train, val, admission.voice)
+
+
+def _fit(a, rank, world, device, c, train, val, target_voice):
     words = json.loads(a.vocab.read_text()) if a.vocab else []
     if a.vocab and (
         not isinstance(words, list)
@@ -251,6 +273,7 @@ def run(a, rank, world, device):
                     ),
                     "device": str(device),
                     "check_only": a.check_only,
+                    "target_voice": target_voice,
                 },
                 indent=2,
             )
@@ -502,12 +525,7 @@ def main():
     if world > 1:
         dist.init_process_group("nccl" if device.type == "cuda" else "gloo")
     try:
-        if rank == 0 and not a.resume:
-            a.out.mkdir(parents=True, exist_ok=False)
-        with (a.out / ".writer").open("a") if rank == 0 else nullcontext() as lock:
-            if lock is not None:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            run(a, rank, world, device)
+        run(a, rank, world, device)
     finally:
         if world > 1:
             dist.destroy_process_group()

@@ -10,6 +10,7 @@ import wave
 from pathlib import Path
 from types import SimpleNamespace
 
+from experiments.phase_b.b1_speech.code.verify import verify_prompts
 from src.codec import MimiCodec
 from src.replay import load_policy, replay_session
 
@@ -21,6 +22,7 @@ def write(path, data):
 def render(args):
     manifest = args.data / args.split / "manifest.jsonl"
     rows = [json.loads(line) for line in manifest.read_text().splitlines()]
+    verify_prompts(manifest.parent, args.split, rows)
     random.Random(117).shuffle(rows)
     base = SimpleNamespace(
         checkpoint=args.checkpoint,

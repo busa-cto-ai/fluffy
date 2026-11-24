@@ -10,6 +10,7 @@ from pathlib import Path
 
 import torch
 
+from .admission import Admission
 from .fixtures import CODEC
 
 
@@ -41,10 +42,15 @@ class Corpus:
         if not self.entries:
             raise ValueError("Empty corpus")
 
+    def admit(self, admission, split, kind):
+        admission.codec((row for _, row in self.entries), split, kind)
+        for i in range(len(self.entries)):
+            self.raw(i)
+
     def __len__(self):
         return len(self.entries)
 
-    def __getitem__(self, idx):
+    def raw(self, idx):
         root, row = self.entries[idx]
         with (root / row["file"]).open("rb") as f:
             if "offset" in row:
@@ -54,6 +60,14 @@ class Corpus:
                 raw = f.read()
         if digest(raw) != row["sha256"]:
             raise ValueError(f"Changed session {row['session_id']}")
+        return raw
+
+    def __getitem__(self, idx):
+        _, row = self.entries[idx]
+        return self.decode(self.raw(idx), row)
+
+    @staticmethod
+    def decode(raw, row):
         s = torch.load(io.BytesIO(raw), weights_only=True, map_location="cpu")
         if (
             s["codec"] != CODEC
@@ -65,6 +79,27 @@ class Corpus:
 
 
 def write_shards(samples, out, limit):
+    def records():
+        for sample in samples:
+            if sample["codec"] != CODEC:
+                raise ValueError(f"Unexpected codec for {sample['session_id']}")
+            buf = io.BytesIO()
+            torch.save(sample, buf)
+            yield (
+                {
+                    "session_id": sample["session_id"],
+                    "group": sample.get("group", sample["session_id"]),
+                    "ticks": len(
+                        sample["mono"] if "mono" in sample else sample["user"]
+                    ),
+                },
+                buf.getbuffer(),
+            )
+
+    write_records(records(), out, limit)
+
+
+def write_records(records, out, limit):
     out = Path(out)
     if out.exists() or limit < 1:
         raise ValueError("Choose a new output directory and a positive shard size")
@@ -77,14 +112,11 @@ def write_shards(samples, out, limit):
         file = None
         shard = 0
         try:
-            for sample in samples:
-                sid = sample["session_id"]
-                if sample["codec"] != CODEC or sid in ids:
+            for meta, raw in records:
+                sid = meta["session_id"]
+                if sid in ids:
                     raise ValueError(f"Invalid or duplicate session {sid}")
                 ids.add(sid)
-                buf = io.BytesIO()
-                torch.save(sample, buf)
-                raw = buf.getbuffer()
                 if file is None or file.tell() + len(raw) > limit:
                     if file is not None:
                         file.close()
@@ -97,11 +129,7 @@ def write_shards(samples, out, limit):
                         "offset": file.tell(),
                         "bytes": len(raw),
                         "sha256": digest(raw),
-                        "session_id": sid,
-                        "group": sample.get("group", sid),
-                        "ticks": len(
-                            sample["mono"] if "mono" in sample else sample["user"]
-                        ),
+                        **meta,
                     }
                 )
                 file.write(raw)
@@ -120,11 +148,15 @@ def mono_samples(manifest, device):
     from .codec import MimiCodec
     from .prepare import encode
 
-    codec = MimiCodec(device, threads=2 if device == "cpu" else None)
+    admission = Admission()
+    codec = None
     with manifest.open() as f:
         for line in f:
             if line.strip():
                 row = json.loads(line)
+                admission.source(manifest.parent, row, {"input", "mono_target"})
+                if codec is None:
+                    codec = MimiCodec(device, threads=2 if device == "cpu" else None)
                 codes, _ = encode(codec, manifest.parent / row["wav"])
                 yield {
                     key: row[key]
@@ -133,13 +165,33 @@ def mono_samples(manifest, device):
                 } | {"mono": codes, "codec": CODEC}
 
 
-def packed_samples(indices):
+def _packed_records(indices):
     corpus = Corpus(indices)
     for i, (_, row) in enumerate(corpus.entries):
-        sample = corpus[i]
-        yield sample | {
-            "group": row.get("group", sample.get("group", row["session_id"]))
-        }
+        raw = corpus.raw(i)
+        sample = corpus.decode(raw, row)
+        group = row.get("group", sample.get("group", row["session_id"]))
+        yield sample | {"group": group}, row["ticks"], raw
+
+
+def packed_samples(indices):
+    for sample, _, _ in _packed_records(indices):
+        yield sample
+
+
+def repack(indices, out, limit):
+    records = (
+        (
+            {
+                "session_id": sample["session_id"],
+                "ticks": ticks,
+                "group": sample["group"],
+            },
+            raw,
+        )
+        for sample, ticks, raw in _packed_records(indices)
+    )
+    write_records(records, out, limit)
 
 
 if __name__ == "__main__":
@@ -151,7 +203,8 @@ if __name__ == "__main__":
     p.add_argument("--shard-mib", type=int, default=128)
     p.add_argument("--device", default="cpu")
     a = p.parse_args()
-    samples = (
-        packed_samples(a.index) if a.index else mono_samples(a.mono_manifest, a.device)
-    )
-    write_shards(samples, a.out, a.shard_mib * 1024**2)
+    limit = a.shard_mib * 1024**2
+    if a.index:
+        repack(a.index, a.out, limit)
+    else:
+        write_shards(mono_samples(a.mono_manifest, a.device), a.out, limit)

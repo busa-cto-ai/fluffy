@@ -10,6 +10,6 @@ The session advances once per 1,920 samples of 24 kHz user audio. A tool worker 
 
 ## Replay and interruption
 
-Run `python -m src.replay --help` from the repository root. Use a mono PCM16 WAV at 24 kHz. The replay accepts a scripted revision tick, mutes that tick and invalidates superseded work while retaining dialogue history. Verify learned interruption detection, echo handling and actual speaker playout separately in a live trial. [WAV replay](../src/replay.py)
+Run `python -m src.replay --help` from the repository root. Use an admitted 24 kHz mono PCM16 input and reviewed English role, concepts and pack. [Offline replay admission](../datasets/review/README.md) The replay accepts a scripted revision tick, mutes that tick and invalidates superseded work while retaining dialogue history. Verify learned interruption detection, echo handling and actual speaker playout separately in a live trial. [WAV replay](../src/replay.py)
 
 For timing, record the device, checkpoint, missed deadlines and processing times with retrieval active. For evidence, record backend completion and the first tick that acquired its bank. These measure different parts of the delay. [Evidence replay](../evals/evidence_panel.py)

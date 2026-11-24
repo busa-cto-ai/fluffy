@@ -32,7 +32,7 @@ python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/ste
 python -m experiments.phase_b.b1_speech.code.evaluate score --out runs/b1-01/step-550-heldout
 ```
 
-The answer target is one word. Case and punctuation are ignored. Report intelligibility, exact answer, premature speech, silence-control accuracy and deadline misses separately. Look at the train replay first. If the model cannot reproduce its training answers with its own feedback, diagnose that before interpreting held-out performance. Preserve the held-out set across runs and use a new blind panel for confirmation after tuning. [Scorer](code/evaluate.py)
+Compare generated speech with the SLT reference when judging the assistant voice. The transcript scorer measures answer correctness; it does not measure speaker identity. The answer target is one word. Case and punctuation are ignored. Report intelligibility, exact answer, premature speech, silence-control accuracy and deadline misses separately. Look at the train replay first. If the model cannot reproduce its training answers with its own feedback, diagnose that before interpreting held-out performance. Preserve the held-out set across runs and use a new blind panel for confirmation after tuning. [Scorer](code/evaluate.py)
 
 ## Local checks and reproduction
 

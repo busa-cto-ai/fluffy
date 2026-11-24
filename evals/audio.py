@@ -10,10 +10,10 @@ from types import SimpleNamespace
 import numpy as np
 import torch
 
-from src.codec import FRAME, RATE
+from src.codec import FRAME, RATE, MimiCodec
 from src.fixtures import ROOT, sample
-from src.prepare import prepare
-from src.replay import replay
+from src.prepare import _encode_pairs
+from src.replay import load_policy, replay_session
 
 
 def audit():
@@ -38,10 +38,10 @@ def audit():
             "role": s["role"],
             "pack": s["pack"],
         }
-        (root / "audio.jsonl").write_text(json.dumps(manifest) + "\n")
         prepared = root / "data"
         prepared.mkdir()
-        prepare(root / "audio.jsonl", prepared, "cpu")
+        # These generated tones exercise partial-frame handling outside the speech corpus.
+        _encode_pairs([manifest], root, prepared, "cpu")
         shard = torch.load(prepared / "session-000000.pt", weights_only=True)
         assert shard["user"].shape == shard["assistant"].shape == (5, 8)
         assert (shard["user"] != shard["assistant"]).any() and shard[
@@ -49,19 +49,18 @@ def audit():
         ].tolist() == [True, True, False, True, True]
         replay_dir = root / "replay"
         replay_dir.mkdir()
-        replay(
-            SimpleNamespace(
-                checkpoint=None,
-                device="cpu",
-                pack=ROOT / "datasets/catalog.json",
-                role=s["role"]["instruction"],
-                concepts=s["role"]["concepts"],
-                input=root / "user.wav",
-                out=replay_dir,
-                paced=False,
-                revision_tick=[2],
-            )
+        args = SimpleNamespace(
+            checkpoint=None,
+            device="cpu",
+            pack=ROOT / "datasets/catalog.json",
+            role=s["role"]["instruction"],
+            concepts=s["role"]["concepts"],
+            input=root / "user.wav",
+            out=replay_dir,
+            paced=False,
+            revision_tick=[2],
         )
+        replay_session(args, load_policy(args), MimiCodec("cpu"))
         stats = json.loads((replay_dir / "report.json").read_text())
         with wave.open(str(replay_dir / "output.wav")) as f:
             assert f.getparams()[:4] == (1, 2, RATE, n)

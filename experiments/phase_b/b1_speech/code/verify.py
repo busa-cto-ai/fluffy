@@ -9,15 +9,35 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from src.admission import Admission
 from src.codec import FRAME, RATE
 from src.model import Config
 from src.prepare import CODEC
 from src.trajectory import compile_session
 
+REVIEW = Path(__file__).resolve().parents[4] / "datasets/review/first-fit.json"
+
 
 def digest(path):
     with path.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def verify_prompts(path, split, rows):
+    admission = Admission()
+    for row in rows:
+        admission.source(
+            path, row, {"paired"}, {"evaluation" if split == "heldout" else split}
+        )
+    reviewed = json.loads(REVIEW.read_text())["b1"]["english_prompt_sha256"][split]
+    combined = hashlib.sha256()
+    for row in sorted(rows, key=lambda r: r["session_id"]):
+        combined.update(row["session_id"].encode() + b"\0")
+        combined.update(bytes.fromhex(digest(path / row["user_wav"])))
+    if combined.hexdigest() != reviewed:
+        raise ValueError(
+            f"{split} user audio differs from the reviewed English scripts"
+        )
 
 
 def audio(path):
@@ -29,12 +49,25 @@ def audio(path):
 
 def verify(root):
     split_hashes = {}
-    result = {"codec": CODEC, "assistant_voice": "slt", "splits": {}}
+    admission = Admission()
+    reviewed = json.loads(REVIEW.read_text())["b1"]["samples"]
+    answers = {
+        row["expected_color"]: row["unique_pcm_sha256"]
+        for row in reviewed
+        if row["role"] == "assistant"
+    }
+    if set(answers) != {"red", "blue"}:
+        raise ValueError("Missing reviewed SLT answer waveforms")
+    result = {"codec": CODEC, "language": "en", "assistant_voice": "slt", "splits": {}}
     for split in ("train", "heldout"):
         path = root / split
         manifest = path / "manifest.jsonl"
         rows = [json.loads(line) for line in manifest.read_text().splitlines()]
+        verify_prompts(path, split, rows)
         index = json.loads((path / "codec/index.json").read_text())
+        admission.codec(
+            index["sessions"], "evaluation" if split == "heldout" else split, "paired"
+        )
         assert index["codec"] == CODEC
         entries = {entry["session_id"]: entry for entry in index["sessions"]}
         assert len(rows) == len(entries) == len(index["sessions"]) and set(entries) == {
@@ -70,6 +103,14 @@ def verify(root):
                 assert not assistant.any()
                 controls += 1
             else:
+                pcm = assistant.ravel()
+                indices = np.flatnonzero(pcm)
+                if not len(indices) or hashlib.sha256(
+                    pcm[indices[0] : indices[-1] + 1].tobytes()
+                ).hexdigest() != answers.get(row["expected"]):
+                    raise ValueError(
+                        f"Unreviewed assistant waveform in {row['session_id']}"
+                    )
                 end = row["prompt_end_tick"]
                 assert (
                     end > 0

@@ -13,6 +13,8 @@ from zipfile import is_zipfile
 
 import torch
 
+from src.admission import Admission
+
 # Historical worktrees expose the policy under the original "fluffy" package.
 if os.environ.get("FLUFFY_PANEL_LEGACY") == "1":
     from fluffy import codec as audio
@@ -174,9 +176,16 @@ def main():
     a = p.parse_args()
     if a.tail_ticks < 1:
         p.error("Provide a positive response window")
+    cases = json.loads(a.panel.read_text())
+    if not cases:
+        raise ValueError("Empty evidence panel")
+    admission = Admission()
+    for case in cases:
+        admission.source(
+            a.panel.parent, case, {"panel"}, {"development", "evaluation", "test"}
+        )
     model = replay.load_policy(a)
     codec = audio.MimiCodec(a.device)
-    cases = json.loads(a.panel.read_text())
     frames = {
         c["wav"]: prepare.encode(codec, a.panel.parent / c["wav"])[0].to(a.device)
         for c in cases
@@ -191,6 +200,7 @@ def main():
     report = {
         "checkpoint_sha256": digest(a.checkpoint),
         "panel_sha256": digest(a.panel),
+        "target_voice": admission.voice,
         "device": a.device,
         "release": torch.load(
             a.checkpoint,

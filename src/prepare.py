@@ -3,12 +3,14 @@
 import argparse
 import hashlib
 import json
+import tempfile
 import wave
 from pathlib import Path
 
 import numpy as np
 import torch
 
+from .admission import Admission
 from .codec import (
     FRAME,
     RATE,
@@ -52,11 +54,18 @@ def prepare(manifest, out, device):
     ids = [r["session_id"] for r in rows]
     if not ids or len(ids) != len(set(ids)):
         raise ValueError("Expected unique session IDs")
+    admission = Admission()
+    for row in rows:
+        admission.source(manifest.parent, row, {"paired"})
+    _encode_pairs(rows, manifest.parent, out, device)
+
+
+def _encode_pairs(rows, root, out, device):
     codec = MimiCodec(device, threads=2 if device == "cpu" else None)
     index = []
     for row in rows:
-        user, n = encode(codec, manifest.parent / row["user_wav"])
-        assistant, m = encode(codec, manifest.parent / row["assistant_wav"])
+        user, n = encode(codec, root / row["user_wav"])
+        assistant, m = encode(codec, root / row["assistant_wav"])
         if n != m:
             raise ValueError("Track sample counts must match")
         sample = {
@@ -97,5 +106,11 @@ if __name__ == "__main__":
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     args = p.parse_args()
-    args.out.mkdir(parents=True, exist_ok=False)
-    prepare(args.manifest, args.out, args.device)
+    if args.out.exists():
+        p.error("--out must be a new directory")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=args.out.parent) as temp:
+        dest = Path(temp) / "ready"
+        dest.mkdir()
+        prepare(args.manifest, dest, args.device)
+        dest.rename(args.out)
