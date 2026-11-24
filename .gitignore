@@ -1,21 +1,52 @@
 .env
 __pycache__/
+*.pyc
 .venv/
 .pytest_cache/
 .ruff_cache/
+.cache/
+runs/
 
-# Downloaded speech corpora and dataset shards. WAV fixtures are tracked.
+# Keep recipes, manifests and reviewed reports in Git. Ignore bulk artifacts
+# wherever they are produced. Add narrow exceptions for published fixtures.
 *.[fF][lL][aA][cC]
 *.parquet
+*.arrow
+*.tar
 *.tar.gz
 *.tgz
+*.zip
 
-# Downloaded weights and generated experiment checkpoints.
+# Tensor data, model weights, codec shards and exports.
+*.pt
+*.pth
+*.tensor
 *.safetensors
 *.ckpt
-experiments/**/results/**/*.pt
+*.npy
+*.npz
+*.onnx
+*.bin
 
-# Local experiment inputs and replay outputs.
+# Small WAV inputs used by the versioned datasets and experiment panels.
+*.wav
+!/src/fluffy/*/datasets/**/*.wav
+!/experiments/*/*/data/**/*.wav
 experiments/**/data/local/
 experiments/**/results/*/timing.json
-experiments/**/results/**/*.wav
+
+# These exact session ranges back the shipped manifests and offline checks.
+!/src/fluffy/0.1/datasets/fixture/session-00000[0-3].pt
+!/src/fluffy/0.1/datasets/heldout/session-00000[0-4].pt
+!/src/fluffy/0.2/datasets/fixture/session-000000.pt
+!/src/fluffy/0.3/datasets/fixture/session-000000.pt
+!/experiments/phase_b/remote_policy/data/fixture/session-00000[0-3].pt
+!/experiments/phase_b/remote_policy/data/heldout/session-00000[0-4].pt
+!/experiments/phase_b/b1_speech/data/paired-v1/train/codec/session-00000[0-9].pt
+!/experiments/phase_b/b1_speech/data/paired-v1/train/codec/session-000010.pt
+!/experiments/phase_b/b1_speech/data/paired-v1/heldout/codec/session-00000[0-5].pt
+
+# Published remote kits have recorded digests. New builds are ignored.
+!/experiments/phase_b/b1_speech/results/remote-kit/fluffy-b1-93b9cfd.tar.gz
+!/experiments/phase_b/remote_policy/results/remote-kit/remote-policy.tar.gz
+!/experiments/phase_b/remote_policy/results/source-keys-kit/remote-policy.tar.gz
