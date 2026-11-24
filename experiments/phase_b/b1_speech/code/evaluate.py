@@ -4,8 +4,8 @@ import argparse
 import hashlib
 import json
 import random
-import re
 import shutil
+import unicodedata
 import wave
 from pathlib import Path
 from types import SimpleNamespace
@@ -112,7 +112,10 @@ def score(out):
         reviewed += 1
         intelligible += row["intelligible"]
         # Predeclared narrow task: score only an unambiguous single-word color.
-        words = re.findall(r"[a-z]+", row["transcript"].casefold())
+        words = "".join(
+            " " if unicodedata.category(ch).startswith("P") else ch
+            for ch in row["transcript"].casefold()
+        ).split()
         correct += row["intelligible"] and words == [c["expected"]]
     deadlines = [c["deadline_misses"] for c in cases]
     result = {
