@@ -10,6 +10,8 @@ Fluffy is an owned PyTorch policy for duplex speech with asynchronous document r
 | [datasets/](datasets/fluffy/0.3/) | Catalog and synthetic trajectory for the wiring checks |
 | [evals/](evals/fluffy/0.3/) | Numerical references, async replay checks and measured results |
 
+For guidance on committing datasets, checkpoints and reference fixtures, see [Which artifacts belong in Git?](docs/fluffy/processes.md#which-artifacts-belong-in-git).
+
 Run the architecture audit from the versioned directory in a Python 3.12 environment.
 
 ```bash

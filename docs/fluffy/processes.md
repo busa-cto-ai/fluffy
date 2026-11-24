@@ -6,6 +6,18 @@ Update the relevant topic page when an interface, data split, inference behavior
 
 For a result, record the Git revision, preset, input manifest, checkpoint or initialization, device and command. Link the run’s report from the topic page. For the 0.1 remote kit, the verification report includes the archive SHA-256 and the checks reproduced after unpacking. [Bundle](../../experiments/phase_b/remote_policy/results/source-keys-kit/remote-policy.tar.gz) · [Verification](../../experiments/phase_b/remote_policy/results/source-keys-kit/verification.json)
 
+## Which artifacts belong in Git?
+
+Keep code, acquisition and generation recipes, manifests, checksums and reviewed reports in Git. If a file can be downloaded or regenerated, leave it out by default. Record the source revision or generation command alongside the manifest so another contributor can reproduce it. The root ignore rules cover tensor files such as `*.pt` anywhere in the tree, model weights, codec shards, corpus downloads, archives and run outputs. [Repository ignore rules](../../.gitignore)
+
+The following exceptions support reproducible runs.
+
+- Small WAV inputs under versioned datasets and experiment data let contributors replay the same audio. Put local experiment recordings under `data/local/` and generated replay audio under `results/`.
+- The 37 named tensor fixtures back the shipped manifests and let offline checks run from a fresh checkout. New shards beside them are ignored.
+- Three published remote kits have recorded digests so earlier transfers can be verified. New archive names are ignored.
+
+For a new exception, add the narrowest matching path to the root `.gitignore` and document why the fixture or release needs those exact bytes. Use `git check-ignore -v --no-index -- path/to/file` to inspect the matching rule, even for a tracked file. A pattern beginning with `!` marks an exception.
+
 ## Compare and publish baselines
 
 Edit these pages in place between releases. When a new baseline is ready, update the release table in the index, commit the affected pages with their supporting changes, and create an annotated tag such as `fluffy-v0.2`. Use a new tag for each baseline so earlier decisions and results remain retrievable. [Release history](README.md)
