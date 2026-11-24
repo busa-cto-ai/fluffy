@@ -1,7 +1,0 @@
-{
-  "scope": "library",
-  "documents": [
-    {"id":"guide", "version":1, "title":"Access guide", "preview":"Normal hours and evening exceptions.", "sections":{"overview":"Enter through the east door.", "exceptions":"After dusk the west door opens."}},
-    {"id":"notes", "version":2, "title":"Access changes", "preview":"Maintenance fees and waivers.", "sections":{"overview":"There is a fee.", "exceptions":"Members are exempt on Tuesdays."}}
-  ]
-}

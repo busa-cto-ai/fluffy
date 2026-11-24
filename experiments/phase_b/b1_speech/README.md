@@ -13,21 +13,22 @@ All replies use Flite slt. The train and held-out sets share the two answer word
 
 ## Launch on the remote GPU host
 
-Run from the repository root or extracted kit. Use Python 3.12 and the release's pinned dependencies with a CUDA-capable PyTorch build. Training consumes the included codec shards. Waveform evaluation needs the pinned Mimi checkpoint, which the loader downloads on first use unless already cached.
+Run the current model from the repository root. To reproduce the original 0.2 fit, use the archived B1 kit with its bundled instructions and source. Use Python 3.12 and the release's pinned dependencies with a CUDA-capable PyTorch build. Training consumes the included codec shards. Waveform evaluation needs the pinned Mimi checkpoint, which the loader downloads on first use unless already cached.
 
 ```bash
-python -m pip install -r src/fluffy/0.2/requirements-audio.txt
+python -m pip install -r requirements-audio.txt
+PYTHONPATH=src python -m fluffy.evidence
 CUDA_VISIBLE_DEVICES=0 bash experiments/phase_b/b1_speech/code/run_gpu.sh runs/b1-01
 ```
 
-The launcher uses one GPU on either a four- or eight-H100 host. It checks the data, fits four steps from random initialization, restores the checkpoint and continues to 550 total steps (50 passes through 11 training sessions). This is an initial diagnostic budget. It uses the 83,967,366-parameter preset, seed 41, AdamW at 0.0003 and 64-tick chunks. The remaining GPUs are available for other jobs. Run the same command after an interruption to resume the last completed save. To extend a run, supply a higher total step count as the second argument. Use a fresh run directory when changing the data or initialization. [Launcher](code/run_gpu.sh) · [Trainer](../../../src/fluffy/0.2/fluffy/train.py)
+The launcher uses one GPU on either a four- or eight-H100 host. It checks the data, fits four steps from random initialization, restores the checkpoint and continues to 550 total steps (50 passes through 11 training sessions). This is an initial diagnostic budget. The current 0.3 launcher uses the 88,238,470-parameter preset, seed 41, AdamW at 0.0003 and 64-tick chunks. The remaining GPUs are available for other jobs. Run the same command after an interruption to resume the last completed save. To extend a run, supply a higher total step count as the second argument. Use a fresh run directory when changing the data or initialization. [Launcher](code/run_gpu.sh) · [Trainer](../../../src/fluffy/train.py)
 
 ## Evaluate the actual speech
 
 The launcher generates both splits from user PCM with tool dispatch disabled. It saves blind WAV files, voicing decisions, processing time and missed playout deadlines. Give the listener only the split's `blind/` directory. For every clip, record whether the speech is intelligible and a verbatim transcript in `reviews.json`. For silence or unintelligible audio, use `false` and an empty transcript. Keep the answer key and training tracks outside the listening session.
 
 ```bash
-export PYTHONPATH="$PWD/src/fluffy/0.2"
+export PYTHONPATH="$PWD/src"
 python experiments/phase_b/b1_speech/code/evaluate.py score --out runs/b1-01/step-550-train
 python experiments/phase_b/b1_speech/code/evaluate.py score --out runs/b1-01/step-550-heldout
 ```
@@ -39,7 +40,7 @@ The answer target is one word. Case and punctuation are ignored. Report intellig
 The prepared data includes all paired WAVs, timestamped manifests, Mimi code shards and hashes. To regenerate into a new directory, use the environment above and an FFmpeg build with Flite.
 
 ```bash
-export PYTHONPATH="$PWD/src/fluffy/0.2"
+export PYTHONPATH="$PWD/src"
 python experiments/phase_b/b1_speech/code/build.py --out /tmp/b1-new
 python experiments/phase_b/b1_speech/code/verify.py --data /tmp/b1-new
 ```

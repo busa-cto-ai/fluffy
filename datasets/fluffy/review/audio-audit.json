@@ -1,0 +1,123 @@
+{
+  "measurement": "Decoded PCM16; full-scale count and whole-clip RMS including silence. Review only.",
+  "files": [
+    {
+      "file": "datasets/fluffy/evidence-panel/access.wav",
+      "sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 2.71,
+      "rms_dbfs": -18.01,
+      "full_scale_samples": 0,
+      "blind_transcript": "What is my access code?",
+      "asr_last_word_end_s": 1.5,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "datasets/fluffy/evidence-panel/friday.wav",
+      "sha256": "098349370bb9d5574243bf615b79d90bd7462321f42438e8c0ffe035793ae190",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 3.465,
+      "rms_dbfs": -16.83,
+      "full_scale_samples": 0,
+      "blind_transcript": "What time does the office open on Friday?",
+      "asr_last_word_end_s": 2.08,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "datasets/fluffy/evidence-panel/pickup.wav",
+      "sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 3.55,
+      "rms_dbfs": -17.51,
+      "full_scale_samples": 0,
+      "blind_transcript": "Where do I go to collect my badge?",
+      "asr_last_word_end_s": 2.24,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "datasets/fluffy/evidence-panel-openai-v1/access.wav",
+      "sha256": "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 3.15,
+      "rms_dbfs": -23.72,
+      "full_scale_samples": 0,
+      "blind_transcript": "What is my access code?",
+      "asr_last_word_end_s": 1.78,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "datasets/fluffy/evidence-panel-openai-v1/friday.wav",
+      "sha256": "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 4.7,
+      "rms_dbfs": -26.24,
+      "full_scale_samples": 0,
+      "blind_transcript": "What time does the office open on Friday?",
+      "asr_last_word_end_s": 2.44,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "datasets/fluffy/evidence-panel-openai-v1/pickup.wav",
+      "sha256": "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737",
+      "rate_hz": 24000,
+      "channels": 1,
+      "seconds": 3.65,
+      "rms_dbfs": -24.57,
+      "full_scale_samples": 0,
+      "blind_transcript": "Where do I go to collect my badge?",
+      "asr_last_word_end_s": 2.16,
+      "appended_silence_s": 1.0
+    },
+    {
+      "file": "work/data-review/human-v1/librispeech-0.flac",
+      "sha256": "86baa11fd8abd6f5dd08207833f00602f4fd5e01ee80757ee12745bf14cf6c5c",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.53,
+      "rms_dbfs": -24.21,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/librispeech-10000.flac",
+      "sha256": "af472a5fafd3533b56a034665fa1dda55364a99cca555fd81e3b1bbc421a1234",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 13.305,
+      "rms_dbfs": -23.76,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-0.flac",
+      "sha256": "53d4379619bc52231bba4afe8aac5a4e506d665f0888e2a9ffab82d35050dce2",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.92,
+      "rms_dbfs": -22.08,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-10000.flac",
+      "sha256": "46ca30e77dd03ad24b0532afd67213f9c4d7fc5e370ec2cdb2d395bd9705d451",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.76,
+      "rms_dbfs": -29.77,
+      "full_scale_samples": 0
+    },
+    {
+      "file": "work/data-review/human-v1/peoples-speech-50000.flac",
+      "sha256": "e1f08a7bd12d55f1928c0aff87b3c0702919b53e28e5f8427c38d5c92995285e",
+      "rate_hz": 16000,
+      "channels": 1,
+      "seconds": 14.83,
+      "rms_dbfs": -32.75,
+      "full_scale_samples": 0
+    }
+  ],
+  "reference_prompt_check": "Blind OpenAI whisper-1 transcription with no supplied prompt. Word sequences matched after case and punctuation normalization. Final word end times are ASR estimates. Appended silence was verified directly on decoded PCM."
+}

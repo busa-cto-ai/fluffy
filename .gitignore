@@ -6,6 +6,8 @@ __pycache__/
 .ruff_cache/
 .cache/
 runs/
+/work/
+/results/
 
 # Keep recipes, manifests and reviewed reports in Git. Ignore bulk artifacts
 # wherever they are produced. Add narrow exceptions for published fixtures.
@@ -30,16 +32,13 @@ runs/
 
 # Small WAV inputs used by the versioned datasets and experiment panels.
 *.wav
-!/src/fluffy/*/datasets/**/*.wav
+!/datasets/fluffy/**/*.wav
 !/experiments/*/*/data/**/*.wav
 experiments/**/data/local/
 experiments/**/results/*/timing.json
 
 # These exact session ranges back the shipped manifests and offline checks.
-!/src/fluffy/0.1/datasets/fixture/session-00000[0-3].pt
-!/src/fluffy/0.1/datasets/heldout/session-00000[0-4].pt
-!/src/fluffy/0.2/datasets/fixture/session-000000.pt
-!/src/fluffy/0.3/datasets/fixture/session-000000.pt
+!/datasets/fluffy/fixture/session-000000.pt
 !/experiments/phase_b/remote_policy/data/fixture/session-00000[0-3].pt
 !/experiments/phase_b/remote_policy/data/heldout/session-00000[0-4].pt
 !/experiments/phase_b/b1_speech/data/paired-v1/train/codec/session-00000[0-9].pt

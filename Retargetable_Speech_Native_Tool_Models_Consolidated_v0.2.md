@@ -99,7 +99,7 @@ This does **not** mean the public web search engine, permission checks, document
 
 ## 3. Complete end-to-end system
 
-**Executable pilot.** The Fluffy 0.2 engineering baseline instantiates the pathways below at smaller dimensions. Its versioned contract describes speech history, standing role and retained facts, working evidence and their tensor operations. [Pilot architecture](src/fluffy/0.2/docs/architecture.md) · [Structural results](src/fluffy/0.2/evals/context-01/report.json)
+**Executable pilot.** The Fluffy 0.2 engineering baseline instantiates the pathways below at smaller dimensions. Its versioned contract describes speech history, standing role and retained facts, working evidence and their tensor operations. Pilot architecture (`git show fluffy-v0.2:src/fluffy/0.2/docs/architecture.md`) · Structural results (`git show fluffy-v0.2:src/fluffy/0.2/evals/context-01/report.json`)
 
 ```mermaid
 flowchart TD

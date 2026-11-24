@@ -1,8 +1,8 @@
 # Evaluation
 
-**0.3 evidence comparison.** Render the same recorded prompt with original, swapped and withheld passages. Score blind spoken facts and first-visible latency, using 0.2 as the GRU control. [Panel instructions](../../src/fluffy/0.3/README.md) · [CPU wiring comparison](../../src/fluffy/0.3/evals/evidence-01/panel-smoke.json)
+**0.3 evidence comparison.** Render the same recorded prompt with original, swapped and withheld passages. Score blind spoken facts and first-visible latency, using 0.2 as the GRU control. [Panel instructions](../../src/fluffy/README.md) · [CPU wiring comparison](../../evals/fluffy/evidence-01/panel-smoke.json)
 
-**0.2 checks.** The CPU audit compares tensor calculations against independent references, exercises publication races and tests all document addresses. The separate waveform check measures actual frozen Mimi timing and verifies the final partial frame. [Audit and commands](../../src/fluffy/0.2/README.md) · [Results](../../src/fluffy/0.2/evals/context-01/report.json) · [PCM timing](../../src/fluffy/0.2/evals/audio-01/report.json)
+**0.2 checks.** The CPU audit compares tensor calculations against independent references, exercises publication races and tests all document addresses. The separate waveform check measures actual frozen Mimi timing and verifies the final partial frame. Audit and commands (`git show fluffy-v0.2:src/fluffy/0.2/README.md`) · Results (`git show fluffy-v0.2:src/fluffy/0.2/evals/context-01/report.json`) · PCM timing (`git show fluffy-v0.2:src/fluffy/0.2/evals/audio-01/report.json`)
 
 ## Fluffy 0.1 baseline
 
@@ -13,7 +13,7 @@
 | Does the untrained policy prefer matching evidence? | With recorded speech history fixed, matching evidence beat swapped evidence on one of two held-out answers. [Paired scores](../../experiments/phase_b/remote_policy/results/heldout-pair-01/report.json) | A numerical baseline for later checkpoints. Generated speech requires separate scoring. |
 | Did the waveform replay meet the deadline? | The earlier small CPU preset emitted 88 frames and exceeded 80 ms on 85. [Timing trace](../../experiments/phase_b/remote_policy/results/pcm-01/report.json) | Real-time performance on the training GPU remains unmeasured. |
 
-Run the following from `src/fluffy/0.1/` in the pilot’s PyTorch environment. Both commands write a new result directory and take zero optimizer steps.
+Run the following from `src/fluffy/0.1/` inside a checkout of `fluffy-v0.1-source` in the pilot’s PyTorch environment. Both commands write a new result directory and take zero optimizer steps.
 
 ```bash
 python -m evals.check
