@@ -1,7 +1,21 @@
 .env
 __pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded speech corpora and dataset shards. WAV fixtures are tracked.
+*.[fF][lL][aA][cC]
+*.parquet
+*.tar.gz
+*.tgz
+
+# Downloaded weights and generated experiment checkpoints.
+*.safetensors
+*.ckpt
+experiments/**/results/**/*.pt
+
+# Local experiment inputs and replay outputs.
 experiments/**/data/local/
-experiments/**/results/*/*.wav
-experiments/**/results/*/*.pt
 experiments/**/results/*/timing.json
 experiments/**/results/**/*.wav
