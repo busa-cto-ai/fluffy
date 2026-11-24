@@ -18,10 +18,16 @@ RESERVED = (
 )
 
 
-def build(out, train):
+ONSET_CONFIRMATION = (
+    ("vote", "My vote is {}.", "Tell me my color."),
+    ("went", "I went with {} this time.", "Which color did I choose?"),
+)
+
+
+def build(out, train, *, reserved=RESERVED, prefix="b1v2"):
     out.mkdir(parents=True, exist_ok=False)
     voices = ("kal", "rms") if train else ("kal", "awb")
-    forms = TRAIN if train else RESERVED
+    forms = TRAIN if train else reserved
     rows = []
     for voice in voices:
         for gap in (3, 9):
@@ -30,7 +36,7 @@ def build(out, train):
                 for family, color, user, reply, response, duration, end in answer_pairs(
                     voice, [form], gap_ticks=gap
                 ):
-                    name = f"b1v2-{voice}-{family}-gap{gap}-{color}"
+                    name = f"{prefix}-{voice}-{family}-gap{gap}-{color}"
                     wav = name + "-user.wav"
                     write_wav(out / wav, user)
                     row = {

@@ -84,6 +84,8 @@ python -m experiments.phase_b.b1_speech.code.score_crossed --crossed runs/timing
 
 The follow-up fit added 32 balanced recordings and tested both checkpoints and step zero on the same 16 reserved prompts. The expanded fit passed 1/16 added training pairs and 0/8 reserved pairs. [Matched phrasing experiment](results/phrasing-fit-01/README.md)
 
+The next fit changed only the first codebook output head. Both ordinary and onset-weighted supervision recovered both words on 2/8 fresh pairs. [Head-only fits and replay](results/onset-head-01/README.md)
+
 ## Laptop training capacity
 
 Each profile ran two passes of 11 AdamW updates on the same 46.64 seconds of B1 audio, one session per step, with 64-tick chunks and BF16 autocast. The table reports warm-pass throughput and PyTorch peak allocated memory. Input codec shards were precomputed. The profiles exclude checkpoint I/O and exercise the parameters active in the no-tool objective.
