@@ -32,7 +32,9 @@ The pilot implements a persistent speech GRU, a standing bank for role and expli
 
 **Next learning gate.** Establish that spoken answers follow the user’s choice on unfamiliar prompts, then measure B2 interruption during actual output. For B3/B4, vary the earlier spoken referent, standing role, pin and latest source independently. Score resuming the interrupted task, role adherence, source freshness and audio timing. [Replay and timing checks](docs/evaluation.md)
 
-**Immediate B1 diagnostic.** On a fresh red/blue panel, vary the input speaker and the question wording independently. The first held-out panel changed both together. Score both members of each contrast pair. [B1 experiment](B1.md#next-b1-experiment)
+**Immediate B1 experiment.** Keep the 88M policy, laptop, two English answer words and single assistant voice. The step-550 checkpoint answered both colors correctly on 3/4 pairs with a reworded question and 0/4 with a reworded color statement. For the next fit, cross several statement forms with both colors and vary pauses independently of the label. Reserve fresh phrasings and an input voice before fitting. Compare step zero, step 550 of the original fit and the new fit on identical prompts. Count a pair only if both spoken answers follow the input. [Controlled replays](experiments/phase_b/b1_speech/README.md#what-the-color-pairs-show)
+
+**Architecture validation on the laptop.** Use the same two spoken answer words to isolate each learned path. For B3, hold the question audio fixed and swap the color in an injected READ. Score both spoken words and an explicit abstention on withheld evidence. For B4, remove the injected READ, permute SEARCH candidates and require the model to issue a valid query, read the correct source and speak its fact. Include a no-lookup question. Run B2 with an audible correction for the same referent. Save the command trace, evidence publication tick and generated waveform with each case. Improve voice quality, retrieval breadth and model size after these behaviors are reproducible on reserved examples.
 
 **Dataset admission implemented.** Training, checkpoint validation and speech panels require versioned English and speaker reviews. The prepared B1 pairs and B3 prompts pass. LibriSpeech remains a listening source pool pending per-utterance review. [Preflight and onboarding](datasets/review/README.md)
 
@@ -40,9 +42,9 @@ The pilot implements a persistent speech GRU, a standing bank for role and expli
 
 **First human-speech tranche prepared.** LibriSpeech provides 85.01 hours of mono training audio after removing held-out source overlap. These source manifests require utterance-level English review. The 221 training readers are candidates for input supervision. The zero-update continuation preflight demonstrated wiring only. Keep every spoken output target in the same approved English voice across all splits. [Data review](datasets/README.md) · [Source splits and usage limits](datasets/librispeech/README.md)
 
-### Proposed first substantial speech training
+### Later scaling options
 
-Keep the 11-session run as a regression check. The next capability target is an English assistant that can produce previously unheard sentences in one voice, answer short requests from unfamiliar speakers and accept a correction during its own speech. Evaluate tools after establishing this no-tool baseline.
+Keep the 11-session run as a regression check. The budgets below apply to a future effort to broaden speech quality and coverage after the small speech, evidence and action experiments succeed.
 
 | Stage | Proposed starting data | Learning signal |
 | --- | --- | --- |

@@ -1,0 +1,365 @@
+{
+  "checkpoint_sha256": "cf5c1290a5867ce1f2f1525cddb6da249845d911e3158b6d41e23b40276642c7",
+  "manifest_sha256": "9c5cd6a6fac0c7c46c51264666fcbc9748d31808ef2523bcde6f5ed1d127f418",
+  "asr_model": "openai/whisper-small.en",
+  "asr_revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "asr_calibration": {
+    "blue": "Blue.",
+    "red": "Red"
+  },
+  "template_method": "Compare 800 ms from first voiced tick to the two Mimi-decoded reference words with cosine similarity. Require at least 0.98 and a margin of 0.1; otherwise leave unclassified.",
+  "summary": {
+    "aligned-familiar": {
+      "answers": 8,
+      "pairs": 4,
+      "input_color_exact": 8,
+      "asr_exact": 4,
+      "asr_pairs": 2,
+      "template_exact": 4,
+      "template_pairs": 2
+    },
+    "aligned-novel": {
+      "answers": 8,
+      "pairs": 4,
+      "input_color_exact": 7,
+      "asr_exact": 3,
+      "asr_pairs": 0,
+      "template_exact": 3,
+      "template_pairs": 0
+    }
+  },
+  "cases": [
+    {
+      "group": "aligned-familiar",
+      "session": "kal-chosen-aligned-red",
+      "expected": "red",
+      "whisper": "Red.",
+      "input_whisper": "My chosen color is red. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10160973469038241,
+        "red": 0.9999833556821245
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "4e74f58ff534a25bbb63b14a63e03adfbeba916c8bdd8a28529d3bd53afba9a0"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "kal-chosen-aligned-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "My chosen color is blue. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999874932816698,
+        "red": 0.10100248363730882
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "6cb04844feed03fc225d549b21ad274edf78c91c39fb2a55fa7500bdcd439059"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "kal-remember-ask-chosen-aligned-red",
+      "expected": "red",
+      "whisper": "Red.",
+      "input_whisper": "Please remember it. Which color did I choose?",
+      "input_color_exact": false,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10176563791744433,
+        "red": 0.999968504671258
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "3f4bce74cb097b18d4ccb1dd25e53454b5ae7f6d3c72e7c05a972a18b6ff70f1"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "kal-remember-ask-chosen-aligned-blue",
+      "expected": "blue",
+      "whisper": "Red.",
+      "input_whisper": "Please remember blue. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10176563791744433,
+        "red": 0.999968504671258
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "prompt_end_tick": 45,
+      "listening_sha256": "3f4bce74cb097b18d4ccb1dd25e53454b5ae7f6d3c72e7c05a972a18b6ff70f1"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "kal-pick-aligned-red",
+      "expected": "red",
+      "whisper": "",
+      "input_whisper": "I pick red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 43,
+      "listening_sha256": "90d6c8c3855e1d98ecc6bedea6fd1e0bc60f5ac30898403f89793d2329d5f4af"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "kal-pick-aligned-blue",
+      "expected": "blue",
+      "whisper": "",
+      "input_whisper": "I pick blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 43,
+      "listening_sha256": "90d6c8c3855e1d98ecc6bedea6fd1e0bc60f5ac30898403f89793d2329d5f4af"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "kal-favorite-ask-pick-aligned-red",
+      "expected": "red",
+      "whisper": "Red.",
+      "input_whisper": "My favorite color is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10153213599210317,
+        "red": 0.9999912419295633
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "prompt_end_tick": 43,
+      "listening_sha256": "9226f647de08832dd939b5341a341ebe8ad38893d67b7a9ec7d2ab5d65860dee"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "kal-favorite-ask-pick-aligned-blue",
+      "expected": "blue",
+      "whisper": "Red.",
+      "input_whisper": "My favorite color is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10153213599210317,
+        "red": 0.9999912419295633
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "prompt_end_tick": 43,
+      "listening_sha256": "9226f647de08832dd939b5341a341ebe8ad38893d67b7a9ec7d2ab5d65860dee"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "rms-chosen-aligned-red",
+      "expected": "red",
+      "whisper": "Red.",
+      "input_whisper": "My chosen color is red. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "red",
+      "similarity": {
+        "blue": 0.10178729057784736,
+        "red": 0.9999710883611156
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "prompt_end_tick": 47,
+      "listening_sha256": "85e089505ada3da5476f124ca6c68007609e7cd4c9180418b458749a34e65caa"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "rms-chosen-aligned-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "My chosen color is blue. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999795413664592,
+        "red": 0.10089086354877423
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "prompt_end_tick": 47,
+      "listening_sha256": "c21fda25bf483c2c9469ef1bc93f3013959f73f24c3669bd3574a78ba9e26269"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "rms-remember-ask-chosen-aligned-red",
+      "expected": "red",
+      "whisper": "",
+      "input_whisper": "Please remember red. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 47,
+      "listening_sha256": "d56ed46b565d3713b7b58c9f5d1cd0a1caa3af48e1bbbf8b3f3db31bd42d7071"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "rms-remember-ask-chosen-aligned-blue",
+      "expected": "blue",
+      "whisper": "",
+      "input_whisper": "Please remember blue. Which color did I choose?",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 47,
+      "listening_sha256": "d56ed46b565d3713b7b58c9f5d1cd0a1caa3af48e1bbbf8b3f3db31bd42d7071"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "rms-pick-aligned-red",
+      "expected": "red",
+      "whisper": "",
+      "input_whisper": "I pick red Tell me my color",
+      "input_color_exact": true,
+      "template": "silence",
+      "similarity": {},
+      "asr_exact": false,
+      "voiced_ticks": [],
+      "prompt_end_tick": 46,
+      "listening_sha256": "87b27a59af540225b56a19b8faaa80a92d8a9ba116133bf255806219fd0b14fe"
+    },
+    {
+      "group": "aligned-familiar",
+      "session": "rms-pick-aligned-blue",
+      "expected": "blue",
+      "whisper": "Raph.",
+      "input_whisper": "I pick blue Tell me my color",
+      "input_color_exact": true,
+      "template": "unclassified",
+      "similarity": {
+        "blue": 0.04448324786956845,
+        "red": 0.7671071570217799
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        50,
+        51
+      ],
+      "prompt_end_tick": 46,
+      "listening_sha256": "da0647424ea4d9c176a13ebc09ac74c7045c18c7744ff2c5f6e942c40cb8aba4"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "rms-favorite-ask-pick-aligned-red",
+      "expected": "red",
+      "whisper": "Blue.",
+      "input_whisper": "My favorite color is red. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999894040846751,
+        "red": 0.10092050799306647
+      },
+      "asr_exact": false,
+      "voiced_ticks": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "prompt_end_tick": 46,
+      "listening_sha256": "a11efe2fdedbb108ed59e3c5332dbb43c174dddca97e1334fa29541e94037f39"
+    },
+    {
+      "group": "aligned-novel",
+      "session": "rms-favorite-ask-pick-aligned-blue",
+      "expected": "blue",
+      "whisper": "Blue.",
+      "input_whisper": "My favorite color is blue. Tell me my color.",
+      "input_color_exact": true,
+      "template": "blue",
+      "similarity": {
+        "blue": 0.9999830661227799,
+        "red": 0.10094375941037895
+      },
+      "asr_exact": true,
+      "voiced_ticks": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "prompt_end_tick": 46,
+      "listening_sha256": "249c9cdddf05e4802c90628e51a860b52b7890d99f4c9a2e617c42f35c6d05ee"
+    }
+  ]
+}

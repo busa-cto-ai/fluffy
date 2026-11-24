@@ -75,6 +75,25 @@ def write_wav(path, pcm):
         f.writeframes(pcm.astype("<i2", copy=False).tobytes())
 
 
+def answer_pairs(voice, families):
+    for i, (family, template, question) in enumerate(families):
+        pre = [speech(voice, template.format(c)) for c in COLORS]
+        tail = speech(voice, question)
+        answers = [speech(ASSISTANT, c.capitalize() + ".") for c in COLORS]
+        start = 2 + i
+        tail_start = start + max(map(ticks, pre)) + 2
+        end = tail_start + ticks(tail)
+        response = end + 3
+        length = response + max(map(ticks, answers)) + 12
+        for color, prompt, reply in zip(COLORS, pre, answers, strict=True):
+            user = np.zeros(length * FRAME, dtype="<i2")
+            assistant = np.zeros_like(user)
+            user[start * FRAME : start * FRAME + len(prompt)] = prompt
+            user[tail_start * FRAME : tail_start * FRAME + len(tail)] = tail
+            assistant[response * FRAME : response * FRAME + len(reply)] = reply
+            yield family, color, user, assistant, response, ticks(reply), end
+
+
 def build_split(out, split, voices, families):
     dest = out / split
     dest.mkdir()
@@ -101,31 +120,19 @@ def build_split(out, split, voices, families):
         )
 
     for voice in voices:
-        for i, (family, template, question) in enumerate(families):
-            pre = [speech(voice, template.format(c)) for c in COLORS]
-            tail = speech(voice, question)
-            answers = [speech(ASSISTANT, c.capitalize() + ".") for c in COLORS]
-            start = 2 + i
-            tail_start = start + max(map(ticks, pre)) + 2
-            end = tail_start + ticks(tail)
-            response = end + 3
-            length = response + max(map(ticks, answers)) + 12
-            for color, prompt, reply in zip(COLORS, pre, answers, strict=True):
-                user = np.zeros(length * FRAME, dtype="<i2")
-                assistant = np.zeros_like(user)
-                user[start * FRAME : start * FRAME + len(prompt)] = prompt
-                user[tail_start * FRAME : tail_start * FRAME + len(tail)] = tail
-                assistant[response * FRAME : response * FRAME + len(reply)] = reply
-                save(
-                    f"{voice}-{family}-{color}",
-                    voice,
-                    family,
-                    user,
-                    assistant,
-                    [[response, response + ticks(reply)]],
-                    color,
-                    end,
-                )
+        for family, color, user, assistant, response, duration, end in answer_pairs(
+            voice, families
+        ):
+            save(
+                f"{voice}-{family}-{color}",
+                voice,
+                family,
+                user,
+                assistant,
+                [[response, response + duration]],
+                color,
+                end,
+            )
         # A user speaks without asking a question. Include a pure silence control too.
         note = "Give me a moment." if split == "train" else "I am still thinking."
         pcm = speech(voice, note)

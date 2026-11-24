@@ -26,6 +26,11 @@
         "sha256": "a81078026a81ebe76e601a0ccacf09069baf9db002b738b059efe2956d9ce00b",
         "language": "en",
         "review": "Reviewed English role and library fixture in datasets/catalog.json"
+      },
+      {
+        "sha256": "b6527f810c0a2e34f1625546a0e4edc1726dfceba3fe3c535731b7ce82e95589",
+        "language": "en",
+        "review": "Empty role, concepts and document list in the reviewed B1 no-tool pairs."
       }
     ]
   },

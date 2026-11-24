@@ -1,0 +1,35 @@
+{
+  "preset": "490m.json",
+  "layers": 56,
+  "width": 1280,
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "bf16_autocast": true,
+  "parameter_dtype": "torch.float32",
+  "parameters": 971715462,
+  "parameters_with_adam_state": 959995525,
+  "data_sha256": "d15aa00dddd3170f521f74114e1717ac598ccd418e3862e3e7c01fd9618a9b09",
+  "seed": 41,
+  "chunk_ticks": 64,
+  "optimizer": "AdamW",
+  "checkpoint_io": false,
+  "passes": [
+    {
+      "steps": 11,
+      "ticks": 583,
+      "seconds": 6.55284963899976,
+      "audio_seconds_per_wall_second": 7.117514145665522,
+      "peak_allocated_gib": 18.489219188690186,
+      "peak_reserved_gib": 20.083984375
+    },
+    {
+      "steps": 11,
+      "ticks": 583,
+      "seconds": 4.388530100000025,
+      "audio_seconds_per_wall_second": 10.627704251134048,
+      "peak_allocated_gib": 18.489219188690186,
+      "peak_reserved_gib": 20.083984375
+    }
+  ]
+}

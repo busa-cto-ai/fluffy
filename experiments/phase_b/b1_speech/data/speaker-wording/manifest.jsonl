@@ -1,0 +1,12 @@
+{"session_id": "kal-remember-red", "wav": "kal-remember-red.wav", "language": "en", "speaker": "kal", "family": "remember", "expected": "red", "prompt_end_tick": 37, "changed": "wording"}
+{"session_id": "kal-remember-blue", "wav": "kal-remember-blue.wav", "language": "en", "speaker": "kal", "family": "remember", "expected": "blue", "prompt_end_tick": 37, "changed": "wording"}
+{"session_id": "kal-favorite-red", "wav": "kal-favorite-red.wav", "language": "en", "speaker": "kal", "family": "favorite", "expected": "red", "prompt_end_tick": 39, "changed": "wording"}
+{"session_id": "kal-favorite-blue", "wav": "kal-favorite-blue.wav", "language": "en", "speaker": "kal", "family": "favorite", "expected": "blue", "prompt_end_tick": 39, "changed": "wording"}
+{"session_id": "rms-remember-red", "wav": "rms-remember-red.wav", "language": "en", "speaker": "rms", "family": "remember", "expected": "red", "prompt_end_tick": 41, "changed": "wording"}
+{"session_id": "rms-remember-blue", "wav": "rms-remember-blue.wav", "language": "en", "speaker": "rms", "family": "remember", "expected": "blue", "prompt_end_tick": 41, "changed": "wording"}
+{"session_id": "rms-favorite-red", "wav": "rms-favorite-red.wav", "language": "en", "speaker": "rms", "family": "favorite", "expected": "red", "prompt_end_tick": 44, "changed": "wording"}
+{"session_id": "rms-favorite-blue", "wav": "rms-favorite-blue.wav", "language": "en", "speaker": "rms", "family": "favorite", "expected": "blue", "prompt_end_tick": 44, "changed": "wording"}
+{"session_id": "awb-chosen-red", "wav": "awb-chosen-red.wav", "language": "en", "speaker": "awb", "family": "chosen", "expected": "red", "prompt_end_tick": 49, "changed": "speaker"}
+{"session_id": "awb-chosen-blue", "wav": "awb-chosen-blue.wav", "language": "en", "speaker": "awb", "family": "chosen", "expected": "blue", "prompt_end_tick": 49, "changed": "speaker"}
+{"session_id": "awb-pick-red", "wav": "awb-pick-red.wav", "language": "en", "speaker": "awb", "family": "pick", "expected": "red", "prompt_end_tick": 32, "changed": "speaker"}
+{"session_id": "awb-pick-blue", "wav": "awb-pick-blue.wav", "language": "en", "speaker": "awb", "family": "pick", "expected": "blue", "prompt_end_tick": 32, "changed": "speaker"}

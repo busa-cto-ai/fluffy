@@ -55,3 +55,42 @@ The 88M pilot at step zero generated all six held-out replies using its own pred
 At step 550, Whisper recovered 7/8 training answers and transcribed “Fred” for one red target. It transcribed “blue” on all four held-out prompts, matching the two blue targets. When aligned at speech onset, each held-out waveform had cosine similarity above 0.9999 to a generated training blue reply over the first 800 ms. All five controls contained only zeros. Human intelligibility and voice identity remain unscored.
 
 On the RTX 5090 Laptop GPU under WSL 2, warm training steps averaged 0.1165 s excluding checkpoint writes. Resuming from step 22 through 550, including launcher preflight, took 83.1 s. GPU telemetry sampled every two seconds peaked at 2,068 MiB and 58°C. Paced replay missed 15/583 training deadlines and 16/328 held-out deadlines. Each split’s first clip accounted for 14 misses. [Case-level transcripts, timings and waveform hashes](results/laptop-5090-01/report.json)
+
+## What the color pairs show
+
+We replayed 44 new synthetic English prompts through the frozen step-550 checkpoint with tool dispatch disabled. Each pair asks for red and blue with the same follow-up question. A pair passes only when the generated speech says both words correctly. Local Whisper small.en scored the assistant WAVs and separately transcribed the user inputs. An independent comparison with two Mimi-decoded reference waveforms agreed on the answer scores.
+
+| Change from training prompts | Correct words | Both words correct |
+| --- | ---: | ---: |
+| Familiar recordings, rescored locally | 8/8 | 4/4 |
+| New speaker only | 3/4 | 1/2 |
+| New statement and question, familiar speakers | 3/8 | 0/4 |
+| New statement, question and speaker | 2/4 | 0/2 |
+| New question only | 6/8 | 3/4 |
+| New statement only | 4/8 | 0/4 |
+| Familiar statement, question delayed | 4/8 | 2/4 |
+| New statement, same delayed question | 3/8 | 0/4 |
+
+With a new statement and familiar question, the model gave the same answer twice in every pair. In the final two rows the question waveform, absolute onset and entire subsequent input match within each speaker/template group. The result is sensitive to pauses even with familiar wording. Matching question timing also leaves the novel-statement failure intact. One input recording of “Please remember red” repeatedly transcribed as “Please remember it.” Other pairs failed with both input colors recognized. These panels support debugging. Reserve fresh examples for confirmation after tuning. [Speaker and wording](results/speaker-wording-01/report.json) · [Statement and question](results/statement-question-01/report.json) · [Timing](results/timing-01/report.json)
+
+To reproduce the timing replay and its scores, use the local step-550 checkpoint and Whisper revision recorded in the report. Use `--panel speaker-wording` or `--panel statement-question` for the other inputs. The speaker/wording score also takes `--baseline runs/b1-laptop-5090-01` to include the original train and held-out replies.
+
+```bash
+python -m experiments.phase_b.b1_speech.code.crossed_panel render --panel timing \
+  --checkpoint runs/b1-laptop-5090-01/fit/last.pt --out runs/timing-replay
+python -m experiments.phase_b.b1_speech.code.score_crossed --crossed runs/timing-replay \
+  --whisper work/whisper-small.en --out runs/timing-replay/score.json
+```
+
+## Laptop training capacity
+
+Each profile ran two passes of 11 AdamW updates on the same 46.64 seconds of B1 audio, one session per step, with 64-tick chunks and BF16 autocast. The table reports warm-pass throughput and PyTorch peak allocated memory. Input codec shards were precomputed. The profiles exclude checkpoint I/O and exercise the parameters active in the no-tool objective.
+
+| Policy parameters | Peak allocated | Audio seconds per wall second |
+| ---: | ---: | ---: |
+| [88M](results/laptop-scaling-01/pilot.json) | 1.56 GiB | 45.0 |
+| [279M](results/laptop-scaling-01/275m.json) | 5.08 GiB | 23.5 |
+| [494M](results/laptop-scaling-01/490m.json) | 9.32 GiB | 18.4 |
+| [972M](results/laptop-scaling-01/depth-56.json) | 18.49 GiB | 10.6 |
+
+The 972M profile doubled the 494M preset to 56 layers and reserved 20.08 GiB at peak. The 88M policy remains the trained speech reference. Reproduce a profile with `python -m experiments.phase_b.b1_speech.code.profile_fit --config src/presets/490m.json --layers 56 --out runs/profile-56.json`.
