@@ -1,13 +1,13 @@
 <h1>Conversation with supplied evidence</h1>
-<p>Start the microphone and ask “What time do they open on Friday?” Change or withhold the notes, then ask “And now?” You can also ask where to collect a badge.</p>
+<p>Start the microphone and ask “What time does the office open on Fridays?” Swap or withhold the notes, then ask the same question again. For a follow-up, try “And now?” You can also ask where to collect a badge.</p>
 <fieldset><legend>English notes</legend>
-<label>First excerpt<br><textarea id="note1" rows="2" cols="48" maxlength="256">The office opens at nine, except on Fridays when it opens at seven.</textarea></label><br>
+<label>First excerpt<br><textarea id="note1" rows="2" cols="48" maxlength="256">The office opens on Fridays at seven.</textarea></label><br>
 <label>Second excerpt<br><textarea id="note2" rows="2" cols="48" maxlength="256">Credentials are issued at the east entrance.</textarea></label><br>
 <button id="publish" type="button">Supply notes</button> <button id="swap" type="button">Swap facts</button> <button id="withhold" type="button">Withhold notes</button>
 <p id="publication" role="status">Notes will be supplied when the microphone starts.</p></fieldset>
 <script type="module">
 const el=id=>document.getElementById(id);
-const office=value=>"The office opens at nine, except on Fridays when it opens at "+value+".";
+const office=value=>"The office opens on Fridays at "+value+".";
 const entrance=value=>"Credentials are issued at the "+value+" entrance.";
 function send(texts){document.dispatchEvent(new CustomEvent("duplex-control",{detail:{kind:"supply",texts}}));}
 function publish(){send([el("note1").value.trim(),el("note2").value.trim()].filter(Boolean));}

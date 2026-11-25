@@ -2,7 +2,7 @@
   "hours": {
     "title":"Office schedule", "values":["seven","eleven"],
     "train":["Weekdays start at nine. On Friday the doors open at {}.", "The office opens at {} on Fridays, and nine on other days.", "On Fridays only, the opening time is {} in the morning.", "Nine is the usual opening hour. The Friday exception is {}.", "Friday opening: {}. Regular opening: nine."],
-    "heldout":"The office opens at nine, except on Fridays when it opens at {}."
+    "heldout":"The office opens on Fridays at {}."
   },
   "badge": {
     "title":"Badge collection", "values":["east","west"],

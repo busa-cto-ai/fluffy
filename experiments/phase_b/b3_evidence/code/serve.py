@@ -31,6 +31,35 @@ def control(session, body):
     }
 
 
+def ready_session(engine):
+    # The first codec tick after idle can exceed the playout budget. Warm a
+    # disposable stream before advertising readiness, then reset all turn state.
+    warm = Session(engine)
+    try:
+        warm.supply(["The office opens on Fridays at seven."])
+        warm.notes.future.result()
+        quiet = np.zeros(FRAME, dtype="<i2")
+        warm.step(quiet)
+        with torch.inference_mode():
+            for length in (8, 16, 24, 32):
+                seq = torch.zeros(1, length, 1024, device=engine.device)
+                n = torch.tensor([length], device=engine.device)
+                engine.questions(seq, n)
+                engine.listener(seq, n)
+                if engine.temporal_route:
+                    engine.route(seq, n)
+            for label in ("east", "blue"):
+                warm.stream = engine.say_fact(label)
+                for _ in range(8):
+                    warm.step(quiet)
+                if warm.stream is not None:
+                    warm.stream.close()
+                    warm.stream = None
+    finally:
+        warm.close()
+    return Session(engine)
+
+
 def app(engine, root):
     async def index(_):
         html = (DUPLEX / "index.html").read_text()
@@ -45,7 +74,11 @@ def app(engine, root):
         )
 
     return make_app(
-        engine, root, session_factory=Session, index_handler=index, control=control
+        engine,
+        root,
+        session_factory=ready_session,
+        index_handler=index,
+        control=control,
     )
 
 
@@ -62,23 +95,4 @@ if __name__ == "__main__":
     a = p.parse_args()
     torch.set_num_threads(2)
     engine = Engine(a.reader, a.audio, "cuda", a.voice, a.route)
-    warm = Session(engine)
-    try:
-        warm.supply(["The office opens at seven on Fridays."])
-        warm.notes.future.result()
-        for _ in range(4):
-            warm.step(np.zeros(FRAME, dtype="<i2"))
-        with torch.inference_mode():
-            for length in (8, 16, 24):
-                seq = torch.zeros(1, length, 1024, device=engine.device)
-                n = torch.tensor([length], device=engine.device)
-                engine.questions(seq, n)
-                engine.listener(seq, n)
-            for label in ("east", "blue"):
-                reply = engine.say_fact(label)
-                for _ in range(6):
-                    next(reply)
-                reply.close()
-    finally:
-        warm.close()
     web.run_app(app(engine, a.traces), host="127.0.0.1", port=a.port)

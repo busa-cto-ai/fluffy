@@ -1,0 +1,521 @@
+[
+  {
+    "case": "friday-only",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true,
+      "identical_pcm_at_socket": true,
+      "full_capture": true,
+      "matched_questions": true,
+      "supplied_notes": true,
+      "active_revision": true
+    },
+    "summary": {
+      "session": "2a8293b60d0746d3883e24f1f4aea20e",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 262,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 17,
+        "encoded_to_visible_ms": 74.033,
+        "encode_ms": 12.135,
+        "result_to_visible_ms": 86.169,
+        "tick": 0
+      },
+      {
+        "kind": "visible",
+        "revision": 2,
+        "rows": 17,
+        "encoded_to_visible_ms": 23.769,
+        "encode_ms": 13.567,
+        "result_to_visible_ms": 37.336,
+        "tick": 85
+      },
+      {
+        "kind": "visible",
+        "revision": 3,
+        "rows": 0,
+        "encoded_to_visible_ms": 49.477,
+        "encode_ms": 0.723,
+        "result_to_visible_ms": 50.2,
+        "tick": 167
+      }
+    ],
+    "supplied": [
+      {
+        "kind": "supplied",
+        "revision": 1,
+        "texts": [
+          "The office opens on Fridays at seven.",
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 0
+      },
+      {
+        "kind": "supplied",
+        "revision": 2,
+        "texts": [
+          "The office opens on Fridays at eleven.",
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 85
+      },
+      {
+        "kind": "supplied",
+        "revision": 3,
+        "texts": [],
+        "tick": 167
+      }
+    ],
+    "question_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1",
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1",
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "captured_question_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1",
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1",
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "input": "clocked PCM to browser AudioWorklet",
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 49,
+        "last_rendered_sample": 140905,
+        "first_rendered_sample": 99840,
+        "transcript": "The office opens at 7.",
+        "spoken": "seven"
+      },
+      {
+        "label": "eleven",
+        "revision": 2,
+        "tick": 131,
+        "last_rendered_sample": 301226,
+        "first_rendered_sample": 257280,
+        "transcript": "The office opens at 11.",
+        "spoken": "eleven"
+      },
+      {
+        "label": "unknown",
+        "revision": 3,
+        "tick": 213,
+        "last_rendered_sample": 440328,
+        "first_rendered_sample": 414720,
+        "transcript": "I do not know.",
+        "spoken": "unknown"
+      }
+    ]
+  },
+  {
+    "case": "swap-withhold",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true
+    },
+    "summary": {
+      "session": "3a281783a4874f6081f6b5b339ffe06a",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 244,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 17,
+        "encoded_to_visible_ms": 79.82,
+        "encode_ms": 14.762,
+        "result_to_visible_ms": 94.582,
+        "tick": 0
+      },
+      {
+        "kind": "visible",
+        "revision": 2,
+        "rows": 17,
+        "encoded_to_visible_ms": 30.92,
+        "encode_ms": 9.895,
+        "result_to_visible_ms": 40.815,
+        "tick": 78
+      },
+      {
+        "kind": "visible",
+        "revision": 3,
+        "rows": 0,
+        "encoded_to_visible_ms": 49.157,
+        "encode_ms": 0.454,
+        "result_to_visible_ms": 49.611,
+        "tick": 156
+      }
+    ],
+    "supplied": [
+      {
+        "kind": "supplied",
+        "revision": 1,
+        "texts": [
+          "The office opens on Fridays at seven.",
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 0
+      },
+      {
+        "kind": "supplied",
+        "revision": 2,
+        "texts": [
+          "The office opens on Fridays at eleven.",
+          "Credentials are issued at the west entrance."
+        ],
+        "tick": 78
+      },
+      {
+        "kind": "supplied",
+        "revision": 3,
+        "texts": [],
+        "tick": 156
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 42,
+        "last_rendered_sample": 127465,
+        "first_rendered_sample": 86400,
+        "transcript": "The office opens at 7.",
+        "spoken": "seven"
+      },
+      {
+        "label": "eleven",
+        "revision": 2,
+        "tick": 120,
+        "last_rendered_sample": 280106,
+        "first_rendered_sample": 236160,
+        "transcript": "The office opens at 11.",
+        "spoken": "eleven"
+      },
+      {
+        "label": "unknown",
+        "revision": 3,
+        "tick": 192,
+        "last_rendered_sample": 400008,
+        "first_rendered_sample": 374400,
+        "transcript": "I do not know.",
+        "spoken": "unknown"
+      }
+    ]
+  },
+  {
+    "case": "badge-note-only",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true,
+      "identical_pcm_at_socket": true,
+      "full_capture": true,
+      "matched_questions": true,
+      "supplied_notes": true,
+      "active_revision": true
+    },
+    "summary": {
+      "session": "0abbcd1ffb62456e91c9eb214fa93252",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 98,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 9,
+        "encoded_to_visible_ms": 81.212,
+        "encode_ms": 8.495,
+        "result_to_visible_ms": 89.707,
+        "tick": 0
+      }
+    ],
+    "supplied": [
+      {
+        "kind": "supplied",
+        "revision": 1,
+        "texts": [
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 0
+      }
+    ],
+    "question_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "captured_question_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "input": "clocked PCM to browser AudioWorklet",
+    "replies": [
+      {
+        "label": "unknown",
+        "revision": 1,
+        "tick": 49,
+        "last_rendered_sample": 125448,
+        "first_rendered_sample": 99840,
+        "transcript": "I do not know.",
+        "spoken": "unknown"
+      }
+    ]
+  },
+  {
+    "case": "barge",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true
+    },
+    "summary": {
+      "session": "919159a0004b4589a03dc2e52da4b399",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 136,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [
+        {
+          "old_epoch": 1,
+          "onset_sample": 102171,
+          "last_audible_sample": 103784,
+          "audible_overlap": true,
+          "stop_ms": 67.21
+        }
+      ],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 17,
+        "encoded_to_visible_ms": 77.118,
+        "encode_ms": 11.465,
+        "result_to_visible_ms": 88.583,
+        "tick": 0
+      }
+    ],
+    "supplied": [
+      {
+        "kind": "supplied",
+        "revision": 1,
+        "texts": [
+          "The office opens on Fridays at seven.",
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 0
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 41,
+        "last_rendered_sample": 103784,
+        "first_rendered_sample": 84480,
+        "transcript": "the office.",
+        "spoken": null
+      },
+      {
+        "label": "east",
+        "revision": 1,
+        "tick": 83,
+        "last_rendered_sample": 202622,
+        "first_rendered_sample": 165120,
+        "transcript": "Use the East entrance.",
+        "spoken": "east"
+      }
+    ]
+  },
+  {
+    "case": "mid-speech-swap",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true,
+      "changed_during_answer": true
+    },
+    "summary": {
+      "session": "5acc5b8be56548f59908f4fb0fecb05d",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 119,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 17,
+        "encoded_to_visible_ms": 85.857,
+        "encode_ms": 10.553,
+        "result_to_visible_ms": 96.41,
+        "tick": 0
+      },
+      {
+        "kind": "visible",
+        "revision": 2,
+        "rows": 17,
+        "encoded_to_visible_ms": 28.492,
+        "encode_ms": 9.111,
+        "result_to_visible_ms": 37.603,
+        "tick": 52
+      }
+    ],
+    "supplied": [
+      {
+        "kind": "supplied",
+        "revision": 1,
+        "texts": [
+          "The office opens on Fridays at seven.",
+          "Credentials are issued at the east entrance."
+        ],
+        "tick": 0
+      },
+      {
+        "kind": "supplied",
+        "revision": 2,
+        "texts": [
+          "The office opens on Fridays at eleven.",
+          "Credentials are issued at the west entrance."
+        ],
+        "tick": 52
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 41,
+        "last_rendered_sample": 102494,
+        "first_rendered_sample": 84480,
+        "transcript": "the office",
+        "spoken": null
+      },
+      {
+        "label": "eleven",
+        "revision": 2,
+        "tick": 52,
+        "last_rendered_sample": 149546,
+        "first_rendered_sample": 105600,
+        "transcript": "The office opens at 11.",
+        "spoken": "eleven"
+      }
+    ]
+  }
+]

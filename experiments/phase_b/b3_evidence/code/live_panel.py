@@ -1,6 +1,7 @@
 """Compose a continuous microphone fixture and score the actual browser-rendered epochs."""
 
 import argparse
+import hashlib
 import json
 import wave
 from pathlib import Path
@@ -11,12 +12,14 @@ from experiments.phase_b.b1_speech.code.build import write_wav
 from experiments.phase_b.b1_speech.code.score_crossed import load_transcriber
 from src.codec import FRAME, RATE
 
-from .evaluate import GENERATED, ORIGINAL, sound, transcript_fact
+from .data import ROOT
+from .evaluate import GENERATED, ORIGINAL, note, sound, transcript_fact
 
 
 def build(out):
     out.mkdir(parents=True, exist_ok=False)
     original = sound(ORIGINAL / "friday.wav").flatten()
+    fridays = sound(ROOT / "data/friday-only/fridays.wav").flatten()
     badge = sound(ORIGINAL / "pickup.wav").flatten()
     follow = sound(GENERATED / "b3-awb-repeat-0.wav").flatten()
 
@@ -27,14 +30,20 @@ def build(out):
     def silence(seconds):
         return np.zeros(round(RATE * seconds), dtype="<i2")
 
-    # First and second question audio are byte-identical. The third is referential.
     cases = [
+        (
+            "friday-only",
+            [fridays] * 3,
+            [4.2] * 2,
+            ["seven", "eleven", "unknown"],
+        ),
         (
             "swap-withhold",
             [original, original, follow],
             [4.2, 4.2],
             ["seven", "eleven", "unknown"],
         ),
+        ("badge-note-only", [fridays], [], ["unknown"]),
         ("barge", [original, badge], [1.15], ["seven", "east"]),
         ("mid-speech-swap", [original], [], ["seven", "eleven"]),
     ]
@@ -52,7 +61,26 @@ def build(out):
             )
         audio = np.concatenate(parts)
         write_wav(out / (name + ".wav"), audio)
-        panel.append({"name": name, "targets": targets, "seconds": len(audio) / RATE})
+        trial = {"name": name, "targets": targets, "seconds": len(audio) / RATE}
+        if name in ("friday-only", "badge-note-only"):
+            east = note("badge", "east")
+            trial["expected_notes"] = (
+                [
+                    [note("hours", "seven"), east],
+                    [note("hours", "eleven"), east],
+                    [],
+                ]
+                if name == "friday-only"
+                else [[east]]
+            )
+            offsets = np.cumsum([0] + [len(part) for part in parts]).tolist()
+            trial["question_ranges"] = [
+                [offsets[i], offsets[i + 1]] for i in range(1, len(parts), 2)
+            ]
+            trial["question_sha256"] = [
+                hashlib.sha256(trimmed(q).tobytes()).hexdigest() for q in questions
+            ]
+        panel.append(trial)
     (out / "panel.json").write_text(json.dumps(panel, indent=2) + "\n")
 
 
@@ -129,6 +157,23 @@ def score(panel, traces, out):
             ),
             "stopped": summary["stopped_by_client"],
         }
+        supplied = [e for e in events if e["kind"] == "supplied"]
+        if "expected_notes" in case:
+            checks["identical_pcm_at_socket"] = (
+                handle.get("captured_question_sha256") == case["question_sha256"]
+            )
+            checks["full_capture"] = summary["frames"] >= int(
+                np.ceil(case["seconds"] * RATE / FRAME)
+            )
+            checks["matched_questions"] = len(set(case["question_sha256"])) == 1 and [
+                e["intent"] for e in events if e["kind"] == "question"
+            ] == ["hours"] * len(case["targets"])
+            checks["supplied_notes"] = [e["texts"] for e in supplied] == case[
+                "expected_notes"
+            ]
+            checks["active_revision"] = [r["revision"] for r in replies] == [
+                e["revision"] for e in supplied
+            ]
         if mid_swap:
             checks["changed_during_answer"] = (
                 len(replies) == 2
@@ -145,6 +190,18 @@ def score(panel, traces, out):
                 "checks": checks,
                 "summary": summary,
                 "publications": list(publications.values()),
+                "supplied": supplied,
+                **(
+                    {
+                        "question_sha256": case["question_sha256"],
+                        "captured_question_sha256": handle.get(
+                            "captured_question_sha256"
+                        ),
+                        "input": "clocked PCM to browser AudioWorklet",
+                    }
+                    if "question_sha256" in case
+                    else {}
+                ),
                 "replies": replies,
             }
         )

@@ -1,6 +1,18 @@
 # B3 · Conversation with supplied English evidence
 
-Fluffy answers four bounded spoken questions about office hours, badge collection, an access code and a light. Start the local microphone, ask “What time does the office open on Friday?”, click **Swap facts**, and ask again. Click **Withhold notes** and ask “And now?” to hear the abstention. You can also interrupt an answer with “Where can I pick up my badge?” The browser accepts up to two plain English excerpts and saves its rendered audio and timing locally.
+Fluffy answers four bounded spoken questions about office hours, badge collection, an access code and a light. Start the local microphone, ask “What time does the office open on Fridays?”, click **Swap facts**, and ask again. Click **Withhold notes** and repeat the same question to hear the abstention. “And now?” also tests whether the listener retains the prior question. You can also interrupt an answer with “Where can I pick up my badge?” The browser accepts up to two plain English excerpts and saves its rendered audio and timing locally.
+
+## Friday-only retest
+
+Use “The office opens on Fridays at seven.” and “The office opens on Fridays at eleven.” The badge excerpt keeps its tested wording, “Credentials are issued at the east entrance.” To isolate the office fact manually, edit the first excerpt and click **Supply notes**. The **Swap facts** button still swaps both examples, including east and west.
+
+The same released checkpoint passed the 18-case primary speech replay with these simpler notes. With the badge excerpt held fixed, Whisper transcribed “The office opens at 7” and “The office opens at 11.” Removing the office note produced “I do not know” both with the badge note present and with the bank empty. [Primary retest](results/friday-only/primary.json)
+
+For the matched browser check, the AudioWorklet receives the same 24 kHz question three times on its capture clock. The test hashes outgoing WebSocket PCM for each turn, checks the exact note revision, and scores the rendered reply with local English Whisper. A separate run uses just the badge note with the same question. The follow-up, spoken interruption and mid-answer revision controls use Chromium’s file-backed microphone. [Recorded question and script](data/friday-only/manifest.jsonl) · [Browser retest](results/friday-only/browser.json)
+
+All five browser scenarios passed across 859 continuous capture frames with zero missing samples, late packets or missed playout slots. Interrupting the office answer stopped the old audio in 67.21 ms and produced “Use the east entrance.”
+
+The first replay exposed a slow first codec tick after the laptop GPU had been idle. The server now warms simultaneous capture and synthesis in a disposable session before signaling microphone readiness. The new conversation starts with fresh turn state.
 
 ## What changes the answer
 
