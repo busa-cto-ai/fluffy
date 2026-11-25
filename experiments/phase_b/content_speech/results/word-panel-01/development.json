@@ -1,0 +1,238 @@
+{
+  "isolated": {
+    "fit": {
+      "seed": 43,
+      "parameters": 4417936,
+      "training_words": 32,
+      "training_ticks": 370,
+      "history": [
+        {
+          "step": 100,
+          "loss": 0.05607805401086807,
+          "exact_word_code_sequences": 29
+        },
+        {
+          "step": 200,
+          "loss": 0.010763583704829216,
+          "exact_word_code_sequences": 32
+        }
+      ],
+      "checkpoint_sha256": "318c55066006192716edf10875c2cf55fb27f046ee1ea303de645396c2eae21a",
+      "manifest_sha256": "2ba6f31b1b5abb1ee82c78d000e1ff69d3455ec4a2e212978519a6e1915faa14"
+    },
+    "development": {
+      "split": "development",
+      "panel_sha256": "c0ad7864766f25c372a16cf3273387b45a989b24805e90cdc23aa2c4369a8925",
+      "checkpoint_sha256": "318c55066006192716edf10875c2cf55fb27f046ee1ea303de645396c2eae21a",
+      "metrics": {
+        "sample": {
+          "exact_phrases": 2,
+          "word_errors": 2,
+          "reference_words": 9
+        },
+        "control": {
+          "exact_phrases": 3,
+          "word_errors": 0,
+          "reference_words": 9
+        }
+      },
+      "cases": [
+        {
+          "text": "Open the door",
+          "sample": {
+            "transcript": "Open the door.",
+            "sha256": "20b07e7fde644c70230b0bf1db84cb425cc3397a975f3920d2ffcbc3b6ef195e",
+            "errors": 0
+          },
+          "control": {
+            "transcript": "Open the door.",
+            "sha256": "db1d0e6ba058de77399b8616a8735d54f037fca82defbcf5934e581608b35d88",
+            "errors": 0
+          }
+        },
+        {
+          "text": "Turn right now",
+          "sample": {
+            "transcript": "Turn right now.",
+            "sha256": "e642ded5a4b8b07f5234cff79357adb79c03e0f42ea8305a1508afa6632672c5",
+            "errors": 0
+          },
+          "control": {
+            "transcript": "Turn right now.",
+            "sha256": "f858d1d97a7ce4d935dd7617966c78ba74c7dfa138a265c6c335522e6ff6930e",
+            "errors": 0
+          }
+        },
+        {
+          "text": "Bring two boxes",
+          "sample": {
+            "transcript": "Bring. Do. Doxes.",
+            "sha256": "1e96ed4cb34b496ba39afecefece02bebb81b29f98c35d47a08bba85e16f85c8",
+            "errors": 2
+          },
+          "control": {
+            "transcript": "Bring two boxes.",
+            "sha256": "835787c56d5a2f451192b5031c291671460e65c1bb57099e6575a85d17a7d3d7",
+            "errors": 0
+          }
+        }
+      ]
+    }
+  },
+  "carrier": {
+    "fit": {
+      "seed": 43,
+      "parameters": 4415623,
+      "training_words": 32,
+      "training_ticks": 140,
+      "history": [
+        {
+          "step": 100,
+          "loss": 0.016812175512313843,
+          "exact_word_code_sequences": 32
+        }
+      ],
+      "checkpoint_sha256": "0d6248e3b5feed903cafb5f8f9a74922e99fd29a1044b2b7c08e94be9cd65cf6",
+      "manifest_sha256": "9739bb8e3e3bc3a11b6b119badbf4a13c73c174454568567728b393bd82eea5f"
+    },
+    "development": {
+      "split": "development",
+      "panel_sha256": "c0ad7864766f25c372a16cf3273387b45a989b24805e90cdc23aa2c4369a8925",
+      "checkpoint_sha256": "0d6248e3b5feed903cafb5f8f9a74922e99fd29a1044b2b7c08e94be9cd65cf6",
+      "metrics": {
+        "sample": {
+          "exact_phrases": 1,
+          "word_errors": 5,
+          "reference_words": 9
+        },
+        "control": {
+          "exact_phrases": 3,
+          "word_errors": 0,
+          "reference_words": 9
+        }
+      },
+      "cases": [
+        {
+          "text": "Open the door",
+          "sample": {
+            "transcript": "So can the dark",
+            "sha256": "9bec29ae64fb20cbb4d15918bb617155cc31dbd8034d0af3f32ddb5b3fccf353",
+            "errors": 3
+          },
+          "control": {
+            "transcript": "Open the door.",
+            "sha256": "db1d0e6ba058de77399b8616a8735d54f037fca82defbcf5934e581608b35d88",
+            "errors": 0
+          }
+        },
+        {
+          "text": "Turn right now",
+          "sample": {
+            "transcript": "turn right now.",
+            "sha256": "6a3fe92a8265eb86e6555983b9469f433b011d2752d622ecd29d97d996fb565d",
+            "errors": 0
+          },
+          "control": {
+            "transcript": "Turn right now.",
+            "sha256": "f858d1d97a7ce4d935dd7617966c78ba74c7dfa138a265c6c335522e6ff6930e",
+            "errors": 0
+          }
+        },
+        {
+          "text": "Bring two boxes",
+          "sample": {
+            "transcript": "main view boxes.",
+            "sha256": "3ec04ff9e06a4070374899dc7bce5fc4636be6c92047cdad309c0f4a9a46adce",
+            "errors": 2
+          },
+          "control": {
+            "transcript": "Bring two boxes.",
+            "sha256": "835787c56d5a2f451192b5031c291671460e65c1bb57099e6575a85d17a7d3d7",
+            "errors": 0
+          }
+        }
+      ]
+    }
+  },
+  "aligned_isolated": {
+    "fit": {
+      "seed": 43,
+      "parameters": 4416651,
+      "training_words": 32,
+      "training_ticks": 215,
+      "history": [
+        {
+          "step": 100,
+          "loss": 0.024306219071149826,
+          "exact_word_code_sequences": 32
+        }
+      ],
+      "checkpoint_sha256": "791536871514edb2c5d0afaecf9245254600f66e8a92b26df72f08e2f7a0adfb",
+      "manifest_sha256": "3d5122a85a98df1b4d613c1fe1e0b05430cca85f5db64e51514263fe718ea8fb"
+    },
+    "development": {
+      "split": "development",
+      "panel_sha256": "c0ad7864766f25c372a16cf3273387b45a989b24805e90cdc23aa2c4369a8925",
+      "checkpoint_sha256": "791536871514edb2c5d0afaecf9245254600f66e8a92b26df72f08e2f7a0adfb",
+      "metrics": {
+        "sample": {
+          "exact_phrases": 2,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        "control": {
+          "exact_phrases": 3,
+          "word_errors": 0,
+          "reference_words": 9
+        }
+      },
+      "cases": [
+        {
+          "text": "Open the door",
+          "sample": {
+            "transcript": "Open the door.",
+            "sha256": "46732ee90e63faa4b5ea1b027a95defb0f5a8008e4893a51b092e557ac76bb1f",
+            "errors": 0,
+            "orthographic_errors": 0
+          },
+          "control": {
+            "transcript": "Open the door.",
+            "sha256": "db1d0e6ba058de77399b8616a8735d54f037fca82defbcf5934e581608b35d88",
+            "errors": 0,
+            "orthographic_errors": 0
+          }
+        },
+        {
+          "text": "Turn right now",
+          "sample": {
+            "transcript": "turn right now.",
+            "sha256": "8c629bbb74e4ab2fae3ac244e61758853fafaeb2fe17dce59eb94c4d0130324d",
+            "errors": 0,
+            "orthographic_errors": 0
+          },
+          "control": {
+            "transcript": "Turn right now.",
+            "sha256": "f858d1d97a7ce4d935dd7617966c78ba74c7dfa138a265c6c335522e6ff6930e",
+            "errors": 0,
+            "orthographic_errors": 0
+          }
+        },
+        {
+          "text": "Bring two boxes",
+          "sample": {
+            "transcript": "Bring few boxes.",
+            "sha256": "7560b3cb2e468a7136d2a87ba4082090da372031fa36cd5276b5c93664586d90",
+            "errors": 1,
+            "orthographic_errors": 1
+          },
+          "control": {
+            "transcript": "Bring two boxes.",
+            "sha256": "835787c56d5a2f451192b5031c291671460e65c1bb57099e6575a85d17a7d3d7",
+            "errors": 0,
+            "orthographic_errors": 0
+          }
+        }
+      ]
+    }
+  }
+}

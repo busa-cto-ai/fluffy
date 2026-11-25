@@ -1,0 +1,48 @@
+{
+  "exact": {
+    "continuous": 7,
+    "joined": 5
+  },
+  "cases": [
+    {
+      "text": "Press the green button",
+      "continuous": "Press the green button.",
+      "joined": "Press the green button."
+    },
+    {
+      "text": "Move the blue box",
+      "continuous": "Move the blue box.",
+      "joined": "You've picked Leo Dox."
+    },
+    {
+      "text": "Please turn left",
+      "continuous": "Please turn left.",
+      "joined": "Please turn left."
+    },
+    {
+      "text": "Find the yellow lamp",
+      "continuous": "Find the yellow lamp.",
+      "joined": "Find the yellow lamp."
+    },
+    {
+      "text": "Open room five",
+      "continuous": "Open Room 5",
+      "joined": "Open rune 5."
+    },
+    {
+      "text": "Close room seven",
+      "continuous": "plus room seven",
+      "joined": "Glows, rune, summon."
+    },
+    {
+      "text": "Push the red button",
+      "continuous": "Push the red button.",
+      "joined": "push the red button."
+    },
+    {
+      "text": "Please wait",
+      "continuous": "Please wait.",
+      "joined": "Please wait."
+    }
+  ]
+}

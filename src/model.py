@@ -226,12 +226,24 @@ class Policy(nn.Module):
         return (sid << 5) | doc, row.sections[idx], (search_logits, docs, sections), idx
 
     def speech(self, state, targets=None):
-        depth = self.depth_start(state)
-        logits = []
-        for i, head in enumerate(self.book_heads):
-            pred = head(depth)
-            logits.append(pred)
-            if i + 1 < len(self.book_heads):
-                token = pred.argmax(-1) if targets is None else targets[:, i]
-                depth = self.depth(self.codes(token + self.book_offsets[i]), depth)
-        return self.voice(state), torch.stack(logits, 1)
+        logits = decode_books(
+            self.depth_start(state),
+            self.codes,
+            self.book_offsets,
+            self.depth,
+            self.book_heads,
+            targets,
+        )
+        return self.voice(state), logits
+
+
+def decode_books(depth, codes, offsets, recurrent, heads, targets=None):
+    """Predict Mimi books in order, conditioning each on the preceding book."""
+    logits = []
+    for i, head in enumerate(heads):
+        pred = head(depth)
+        logits.append(pred)
+        if i + 1 < len(heads):
+            token = pred.argmax(-1) if targets is None else targets[:, i]
+            depth = recurrent(codes(token + offsets[i]), depth)
+    return torch.stack(logits, 1)

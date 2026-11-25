@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Open the door",
+    "exact_reference_codes": true,
+    "joined": "Open the door",
+    "codec": "Open the door."
+  },
+  {
+    "text": "Turn right now",
+    "exact_reference_codes": true,
+    "joined": "Turn right now",
+    "codec": "Turn right now."
+  },
+  {
+    "text": "Bring two boxes",
+    "exact_reference_codes": true,
+    "joined": "Bring, do, doxes.",
+    "codec": "Bring. Do. Doxes."
+  }
+]

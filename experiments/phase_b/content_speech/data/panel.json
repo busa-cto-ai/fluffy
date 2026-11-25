@@ -1,0 +1,8 @@
+{
+  "language": "en",
+  "voice": "flite/slt",
+  "train_words": ["blue", "box", "boxes", "bring", "button", "close", "door", "find", "five", "green", "keep", "lamp", "left", "light", "move", "now", "one", "open", "please", "press", "push", "red", "right", "room", "seven", "stop", "the", "three", "turn", "two", "wait", "yellow"],
+  "development": ["Open the door", "Turn right now", "Bring two boxes"],
+  "test": ["Press the green button", "Move the blue box", "Please turn left", "Find the yellow lamp", "Open room five", "Close room seven", "Push the red button", "Please wait"],
+  "reference": "Keep the light blue"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Press the green button",
+    "exact_reference_codes": true,
+    "joined": "Press the green button.",
+    "codec": "dress big green pudding."
+  },
+  {
+    "text": "Move the blue box",
+    "exact_reference_codes": true,
+    "joined": "Noov, the blue box.",
+    "codec": "You big blue ducks."
+  },
+  {
+    "text": "Please turn left",
+    "exact_reference_codes": true,
+    "joined": "Please turn left.",
+    "codec": "Please turn left."
+  },
+  {
+    "text": "Find the yellow lamp",
+    "exact_reference_codes": true,
+    "joined": "Find the yellow lamp.",
+    "codec": "Find pink yellow lamp."
+  },
+  {
+    "text": "Open room five",
+    "exact_reference_codes": true,
+    "joined": "Open Room 5",
+    "codec": "Open room 5."
+  },
+  {
+    "text": "Close room seven",
+    "exact_reference_codes": true,
+    "joined": "Glows, room, seven.",
+    "codec": "Glow, Sprune, 7."
+  },
+  {
+    "text": "Push the red button",
+    "exact_reference_codes": true,
+    "joined": "Push the red button.",
+    "codec": "Push the bread pudding."
+  },
+  {
+    "text": "Please wait",
+    "exact_reference_codes": true,
+    "joined": "Please, wait.",
+    "codec": "Please, wait."
+  }
+]

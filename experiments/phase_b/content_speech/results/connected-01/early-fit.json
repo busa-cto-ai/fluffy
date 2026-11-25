@@ -1,0 +1,15 @@
+{
+  "seed": 43,
+  "steps": 250,
+  "phrase_count": 93,
+  "training_ticks": 1839,
+  "parameters": 4479625,
+  "checkpoint_sha256": "fe906abd7fabb10bb792706655f8df33025129aa2ffb01768f72b4689beaf252",
+  "manifest_sha256": "bdb2a9c4167a507adc70e6e4943fd83525439145e569a0b3528528965213579b",
+  "history": [
+    {
+      "step": 250,
+      "sample_token_loss": 0.5806982517242432
+    }
+  ]
+}

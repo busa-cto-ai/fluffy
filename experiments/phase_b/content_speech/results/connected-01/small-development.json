@@ -1,0 +1,259 @@
+{
+  "split": "development",
+  "panel_sha256": "04e8acffaeb096076a443a05c917e40401b318d77ddd3b1bc5b6122ecd50f899",
+  "checkpoint_sha256": "8c97a295d605775e51ac8e35b12a72d5c65019ebff1e3fbd1973ba34d5dae653",
+  "metrics": {
+    "sample": {
+      "exact_phrases": 13,
+      "word_errors": 10,
+      "reference_words": 72
+    },
+    "control": {
+      "exact_phrases": 16,
+      "word_errors": 0,
+      "reference_words": 72
+    }
+  },
+  "cases": [
+    {
+      "text": "Move the blue light",
+      "sample": {
+        "transcript": "Move the blue light.",
+        "sha256": "5983aee8f1181f28b53b6f3c74e782811bf771d709e18e221489901827166cc0",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Move the blue light.",
+        "sha256": "e9a077018a9c06c7fa84a6563b8a39787d54074d1247d2c7d758f863aab0b79e",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please move the blue light",
+      "sample": {
+        "transcript": "Please move the blue light.",
+        "sha256": "6beee718114321fbfb4b77967b04f23260b7f620dc7fee1528b5c83a46023989",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please move the blue light.",
+        "sha256": "cdd0629792cfd77d5875b3e738854a54d31b9c9183e21c4c53bc2fe65b6060ab",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Move the yellow lamp",
+      "sample": {
+        "transcript": "Move the yellow lamp.",
+        "sha256": "ddc1cb00477c7461c8f51497b09c031011128659dddee607a67f07f70c138f32",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Move the yellow lamp.",
+        "sha256": "d8b089d7adb35d00cd9db82537fcdbbf2d5761fa1e6dda4f9b1bef2e8749515a",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please move the yellow lamp",
+      "sample": {
+        "transcript": "Please move the yellow lamp.",
+        "sha256": "9c52ef38d96e515b2db494bc69b71434d69ae6d4363c9fe59bd9b202d1fe4d6b",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please move the yellow lamp.",
+        "sha256": "a715b18b276ba052a8457f38600cd2f988a115bd23026efac7f0b6b50383c6fd",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Find the blue button",
+      "sample": {
+        "transcript": "Find the bu-duh-dah-dun.",
+        "sha256": "2ec6a1003df660b5a13664abe128f4f6663a46158c507cc3086081477ddfdb5c",
+        "errors": 4,
+        "orthographic_errors": 4
+      },
+      "control": {
+        "transcript": "Find the blue button.",
+        "sha256": "403d5966c1b0a75213d3a612c480f4e73e264d626587029f45471997881596bc",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please find the blue button",
+      "sample": {
+        "transcript": "Please find the blue button.",
+        "sha256": "23e869d5acf1f3dec1bd4f58c6601c663ebd3846a29c74e32b615c0b66ac9f57",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please find the blue button.",
+        "sha256": "e435433e0a5c2024cc3687cdbfa6f727dcd9de676af63e117a4d05d244889bce",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Find the yellow box",
+      "sample": {
+        "transcript": "Find the yellow box.",
+        "sha256": "3f6f0854a037f32b8786bd00e1699181fd6395f1f519e2a320f9b6b6ad3c39fd",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Find the yellow box.",
+        "sha256": "825a2cc58c0fc9be870104bc9bb92ec9c21f4d713986bd8f5951347f2102171e",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please find the yellow box",
+      "sample": {
+        "transcript": "Please find the yellow box.",
+        "sha256": "d357bc0760f04c3c6abdee5609e1217806b9cd71860f24e8ccff0ef93497c933",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please find the yellow box.",
+        "sha256": "373b3bf6f7498ee3d7ef287cae6a5e7d961611ef2de2dff7f3edaa5289e773b0",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Bring the blue lamp",
+      "sample": {
+        "transcript": "Bring the blue lamp.",
+        "sha256": "c5fe0bffd470c322dc5e1a01444cde576347b85c9f8cffa500fec79e81e43faf",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Bring the blue lamp.",
+        "sha256": "0bcb299882a6d32b6863ead7bb6834df0c60e50b76c86b6c46fd1675db3820a4",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please bring the blue lamp",
+      "sample": {
+        "transcript": "Please ring the bell icon.",
+        "sha256": "968cd97a49083c16b0b5bf2b5893c2b8ab4f9767289eba4246b10df873ff9fd7",
+        "errors": 3,
+        "orthographic_errors": 3
+      },
+      "control": {
+        "transcript": "Please bring the blue lamp.",
+        "sha256": "4bd7905daefd15b0e0ead1bb36a3354c9a5b8ca378909faa8b638d946d060175",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Bring the yellow light",
+      "sample": {
+        "transcript": "Bring the yellow light.",
+        "sha256": "e4e32c7b705e9ba2c9d472123ee7bf8dad38dee122c3e84ad539c80bc3a624f2",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Bring the yellow light.",
+        "sha256": "15dc1b5b7829eb2adaf8581e007afb9a638042b3f52ff8908e5788d2506a403c",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please bring the yellow light",
+      "sample": {
+        "transcript": "Please bring the yellow light.",
+        "sha256": "3c763e20095ef9bcf1639a3e54659db5330bebcdcce6e4f63bf448330d62b58d",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please bring the yellow light.",
+        "sha256": "366d41c52a3f6ae57e44ca5572a778ccb182d7a3c026c00c119c0eca72b1b9cd",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Push the blue box",
+      "sample": {
+        "transcript": "a simple box.",
+        "sha256": "c1851b99222b67760c5e179ccb2c188deff87ad2e5dacff7d511fdcafd54de03",
+        "errors": 3,
+        "orthographic_errors": 3
+      },
+      "control": {
+        "transcript": "Push the blue box.",
+        "sha256": "87da610dabd85512fdbad111203509b41627cb8217d61a6ec04b672612eb9d7d",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please push the blue box",
+      "sample": {
+        "transcript": "Please push the blue box.",
+        "sha256": "1c073a41192ba7e2ce792a01bcf0947c90e65f726cdf92bdba6ee4c0c6819940",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please push the blue box.",
+        "sha256": "0848bc712ade378935a5b1f33ab57b03c326146316c617630e6fff9128f77f5f",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Push the yellow button",
+      "sample": {
+        "transcript": "push the yellow button",
+        "sha256": "3bed1b54a0901bac4885630a4396211b5967a09f00b76ae3bd6525ec2e50653b",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Push the yellow button.",
+        "sha256": "3ede8473ee984b2374f7d6359a0a3e00e38750b3609bf5d427ebfe881c8c450e",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please push the yellow button",
+      "sample": {
+        "transcript": "Please push the yellow button.",
+        "sha256": "c193a3d4afec0577ec011620b3698ee308af28b3317b6a931143776694e9fbd8",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please push the yellow button.",
+        "sha256": "9f04670085f87353c38fa69ac99a99c1576f80fceeef6a0f8282d4e45af88a88",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 43,
+  "steps": 2000,
+  "phrase_count": 93,
+  "training_ticks": 1839,
+  "parameters": 2182473,
+  "checkpoint_sha256": "8c97a295d605775e51ac8e35b12a72d5c65019ebff1e3fbd1973ba34d5dae653",
+  "manifest_sha256": "bdb2a9c4167a507adc70e6e4943fd83525439145e569a0b3528528965213579b",
+  "history": [
+    {
+      "step": 250,
+      "sample_token_loss": 1.3093504905700684
+    },
+    {
+      "step": 500,
+      "sample_token_loss": 0.7633916139602661
+    },
+    {
+      "step": 750,
+      "sample_token_loss": 0.3220791220664978
+    },
+    {
+      "step": 1000,
+      "sample_token_loss": 0.6490032076835632
+    },
+    {
+      "step": 1250,
+      "sample_token_loss": 0.22172515094280243
+    },
+    {
+      "step": 1500,
+      "sample_token_loss": 0.6543553471565247
+    },
+    {
+      "step": 1750,
+      "sample_token_loss": 0.2011583149433136
+    },
+    {
+      "step": 2000,
+      "sample_token_loss": 0.6253164410591125
+    }
+  ]
+}

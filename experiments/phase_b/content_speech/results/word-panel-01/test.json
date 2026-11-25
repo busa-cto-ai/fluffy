@@ -1,0 +1,139 @@
+{
+  "split": "test",
+  "panel_sha256": "c0ad7864766f25c372a16cf3273387b45a989b24805e90cdc23aa2c4369a8925",
+  "checkpoint_sha256": "791536871514edb2c5d0afaecf9245254600f66e8a92b26df72f08e2f7a0adfb",
+  "metrics": {
+    "sample": {
+      "exact_phrases": 3,
+      "word_errors": 11,
+      "reference_words": 27
+    },
+    "control": {
+      "exact_phrases": 8,
+      "word_errors": 0,
+      "reference_words": 27
+    }
+  },
+  "cases": [
+    {
+      "text": "Press the green button",
+      "sample": {
+        "transcript": "dress big green pudding.",
+        "sha256": "736cb61f615fc8861f80fbf48e6ab225bfefda0deb4acd18665614389f20b2e2",
+        "errors": 3,
+        "orthographic_errors": 3
+      },
+      "control": {
+        "transcript": "Press the green button.",
+        "sha256": "61d0856cd77ec49a0f12c264e58aff1ea8f6f212a49356b8d80a4094c7af477f",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Move the blue box",
+      "sample": {
+        "transcript": "You big blue ducks.",
+        "sha256": "95d35233e98ab98b94b3197feef10b3458e809ecc001b86b51a64263ef6b6432",
+        "errors": 3,
+        "orthographic_errors": 3
+      },
+      "control": {
+        "transcript": "Move the blue box.",
+        "sha256": "1a660b9d93fe23eeb8ed466822150e9bc30deed298f9f630e602fb3efa4a9bf7",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please turn left",
+      "sample": {
+        "transcript": "Please turn left.",
+        "sha256": "bf929d27075f9ce5c6d1834bb76f3cf959467d7715e2a4f2859f07e139a3ead7",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please turn left.",
+        "sha256": "805a38a8a31c50fdd92e1187f6dfa43438663cea61f2a13896ed9bbbc060e6e0",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Find the yellow lamp",
+      "sample": {
+        "transcript": "Find pink yellow lamp.",
+        "sha256": "815f577a99b08dfc59a2e5d50ceb64e63f295f009f54e80cd93bc71227ae52dc",
+        "errors": 1,
+        "orthographic_errors": 1
+      },
+      "control": {
+        "transcript": "Find the yellow lamp.",
+        "sha256": "4c68f6a0be954cc05d23c53f3260d55f74de675ec1d4f261e444245819632239",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Open room five",
+      "sample": {
+        "transcript": "Open room 5.",
+        "sha256": "660eef098586eb39fe908920e7870f0a826fd8f8ec58411a9c4e278782861f79",
+        "errors": 0,
+        "orthographic_errors": 1
+      },
+      "control": {
+        "transcript": "Open room 5.",
+        "sha256": "68b720ffec44f8d425f0e7a3398b6fd2659419021261aa449075bb749f6274d7",
+        "errors": 0,
+        "orthographic_errors": 1
+      }
+    },
+    {
+      "text": "Close room seven",
+      "sample": {
+        "transcript": "Glow, Sprune, 7.",
+        "sha256": "df70c05b469cc32ca9f20a9187cd2112efbae964751d21c78ea6ada4acd6ddfe",
+        "errors": 2,
+        "orthographic_errors": 3
+      },
+      "control": {
+        "transcript": "Close Room 7",
+        "sha256": "ee6b07028b3d7d09e9734a9c94671241de919f6df425ce3cf764a27ce0ca5a40",
+        "errors": 0,
+        "orthographic_errors": 1
+      }
+    },
+    {
+      "text": "Push the red button",
+      "sample": {
+        "transcript": "Push the bread pudding.",
+        "sha256": "c04f09175bd160d3c4e0e3c5ba75bf8d39e84a64fc911713920f69d89b6ae6ee",
+        "errors": 2,
+        "orthographic_errors": 2
+      },
+      "control": {
+        "transcript": "Push the red button.",
+        "sha256": "daef4ffa90485a2c1ad98d2376c76c6cfffdb6e4d8bca93c62bd31b1d6302f34",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    },
+    {
+      "text": "Please wait",
+      "sample": {
+        "transcript": "Please, wait.",
+        "sha256": "1c655923614a08c507aa175e3759b424e0574a9491e5cd2a82276678d30104cb",
+        "errors": 0,
+        "orthographic_errors": 0
+      },
+      "control": {
+        "transcript": "Please wait.",
+        "sha256": "63894ba5bdd28f989f1877ffed3e7c9ffedeffe06ea6b3816c35e86f4a054048",
+        "errors": 0,
+        "orthographic_errors": 0
+      }
+    }
+  ]
+}
