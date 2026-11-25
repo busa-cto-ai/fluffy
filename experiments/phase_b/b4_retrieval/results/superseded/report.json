@@ -1,0 +1,193 @@
+{
+  "checks": {
+    "query": true,
+    "source": true,
+    "read_count": true,
+    "spoken": true,
+    "action_count": true,
+    "scope": true,
+    "search_request": true,
+    "binding": true,
+    "causal": true,
+    "held_read": true,
+    "held_ticks": true,
+    "accepted_only_current": true,
+    "silent_until_return": true
+  },
+  "events": [
+    {
+      "kind": "onset",
+      "sample": 5381,
+      "tick": 2
+    },
+    {
+      "kind": "question",
+      "intent": "hours",
+      "confidence": 0.9579,
+      "tick": 34
+    },
+    {
+      "kind": "lookup",
+      "request": 1,
+      "revision": 0,
+      "tick": 34
+    },
+    {
+      "kind": "search",
+      "request": 1,
+      "revision": 0,
+      "query": "office hours",
+      "limit": 4,
+      "scope": "visitor-handbook",
+      "search_id": 0,
+      "candidates": [
+        {
+          "source": "h17",
+          "version": 1,
+          "title": "Office hours for visitors",
+          "preview": "Current handbook edition"
+        },
+        {
+          "source": "q62",
+          "version": 1,
+          "title": "Office hours for visitors",
+          "preview": "Archived handbook edition"
+        },
+        {
+          "source": "a08",
+          "version": 1,
+          "title": "Office badge service",
+          "preview": "Archived handbook edition"
+        },
+        {
+          "source": "d93",
+          "version": 1,
+          "title": "Office badge service",
+          "preview": "Current handbook edition"
+        }
+      ],
+      "tick": 35
+    },
+    {
+      "kind": "read",
+      "request": 2,
+      "revision": 0,
+      "address": 0,
+      "section": "entry",
+      "search_id": 0,
+      "doc_slot": 0,
+      "source": "h17",
+      "version": 1,
+      "tick": 36
+    },
+    {
+      "kind": "onset",
+      "sample": 112944,
+      "tick": 58
+    },
+    {
+      "kind": "superseded",
+      "stage": "read",
+      "request": 2,
+      "revision": 0,
+      "tick": 58
+    },
+    {
+      "kind": "question",
+      "intent": "badge",
+      "confidence": 0.9992,
+      "tick": 89
+    },
+    {
+      "kind": "lookup",
+      "request": 3,
+      "revision": 1,
+      "tick": 89
+    },
+    {
+      "kind": "search",
+      "request": 3,
+      "revision": 1,
+      "query": "office badge",
+      "limit": 4,
+      "scope": "visitor-handbook",
+      "search_id": 0,
+      "candidates": [
+        {
+          "source": "a08",
+          "version": 1,
+          "title": "Office badge service",
+          "preview": "Archived handbook edition"
+        },
+        {
+          "source": "d93",
+          "version": 1,
+          "title": "Office badge service",
+          "preview": "Current handbook edition"
+        },
+        {
+          "source": "h17",
+          "version": 1,
+          "title": "Office hours for visitors",
+          "preview": "Current handbook edition"
+        },
+        {
+          "source": "q62",
+          "version": 1,
+          "title": "Office hours for visitors",
+          "preview": "Archived handbook edition"
+        }
+      ],
+      "tick": 90
+    },
+    {
+      "kind": "read",
+      "request": 4,
+      "revision": 1,
+      "address": 1,
+      "section": "entry",
+      "search_id": 0,
+      "doc_slot": 1,
+      "source": "d93",
+      "version": 1,
+      "tick": 91
+    },
+    {
+      "kind": "accepted",
+      "request": 4,
+      "revision": 1,
+      "source": "d93",
+      "version": 1,
+      "section": "entry",
+      "text": "Credentials are issued at the east entrance.",
+      "tick": 92
+    },
+    {
+      "kind": "evidence_ready",
+      "request": 4,
+      "revision": 1,
+      "source": "d93",
+      "version": 1,
+      "rows": 9,
+      "tick": 93
+    },
+    {
+      "kind": "grounded",
+      "label": "east",
+      "revision": 1,
+      "epoch": 1,
+      "confidence": 0.9977,
+      "tick": 93
+    }
+  ],
+  "transcript": "Use the East entrance",
+  "held_tick": 48,
+  "waveform_sha256": "b9afcb4680f8c98c5fb60c3f1dad0f5ed2c13048e1c932ed2a3c5c7eb56f3d86",
+  "checkpoints": {
+    "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+    "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+    "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+    "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+    "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+  }
+}

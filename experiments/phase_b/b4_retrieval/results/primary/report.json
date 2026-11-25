@@ -1,0 +1,2789 @@
+{
+  "checkpoints": {
+    "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+    "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+    "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+    "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+    "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+  },
+  "passed": 29,
+  "total": 29,
+  "cases": [
+    {
+      "case": "hours-standard",
+      "profile": "standard",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": "h17",
+      "target": "seven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "h17",
+          "version": 1,
+          "tick": 36
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "section": "entry",
+          "text": "The office opens on Fridays at seven.",
+          "tick": 37
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "rows": 9,
+          "tick": 38
+        },
+        {
+          "kind": "grounded",
+          "label": "seven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9923,
+          "tick": 38
+        }
+      ],
+      "waveform_sha256": "8abca316a88c9dfd80e4437ab8337690a0b26022303be733b91c3e39e3eec8c8",
+      "transcript": "The office opens at 7.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "hours-reversed",
+      "profile": "reversed",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": "h17",
+      "target": "seven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 3,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 3,
+          "source": "h17",
+          "version": 1,
+          "tick": 36
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "section": "entry",
+          "text": "The office opens on Fridays at seven.",
+          "tick": 37
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "rows": 9,
+          "tick": 38
+        },
+        {
+          "kind": "grounded",
+          "label": "seven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9923,
+          "tick": 38
+        }
+      ],
+      "waveform_sha256": "8abca316a88c9dfd80e4437ab8337690a0b26022303be733b91c3e39e3eec8c8",
+      "transcript": "The office opens at 7.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "hours-shuffled",
+      "profile": "shuffled",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": "h17",
+      "target": "seven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "h17",
+          "version": 1,
+          "tick": 36
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "section": "entry",
+          "text": "The office opens on Fridays at seven.",
+          "tick": 37
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 1,
+          "rows": 9,
+          "tick": 38
+        },
+        {
+          "kind": "grounded",
+          "label": "seven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9923,
+          "tick": 38
+        }
+      ],
+      "waveform_sha256": "8abca316a88c9dfd80e4437ab8337690a0b26022303be733b91c3e39e3eec8c8",
+      "transcript": "The office opens at 7.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "hours-alternate",
+      "profile": "alternate",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": "h17",
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "h17",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "h17",
+          "version": 2,
+          "tick": 36
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 2,
+          "section": "entry",
+          "text": "The office opens on Fridays at eleven.",
+          "tick": 37
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "h17",
+          "version": 2,
+          "rows": 9,
+          "tick": 38
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9931,
+          "tick": 38
+        }
+      ],
+      "waveform_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "hours-relabeled",
+      "profile": "relabeled",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": "q62",
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "h17",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "q62",
+          "version": 2,
+          "tick": 36
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "q62",
+          "version": 2,
+          "section": "entry",
+          "text": "The office opens on Fridays at eleven.",
+          "tick": 37
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "q62",
+          "version": 2,
+          "rows": 9,
+          "tick": 38
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9961,
+          "tick": 38
+        }
+      ],
+      "waveform_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "hours-archive-only",
+      "profile": "archive-only",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 35
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "no relevant description",
+          "tick": 36
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 36
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "hours-empty",
+      "profile": "empty",
+      "input_sha256": "335796791081d425a1c0d20af86d8f0dcf0b47494fc9cf135facb368fa3c9030",
+      "expected_query": "office hours",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9579,
+          "tick": 34
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 34
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [],
+          "tick": 35
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "empty",
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 35
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "badge-standard",
+      "profile": "standard",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": "d93",
+      "target": "east",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "d93",
+          "version": 1,
+          "tick": 35
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "section": "entry",
+          "text": "Credentials are issued at the east entrance.",
+          "tick": 36
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "rows": 9,
+          "tick": 37
+        },
+        {
+          "kind": "grounded",
+          "label": "east",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9977,
+          "tick": 37
+        }
+      ],
+      "waveform_sha256": "209b8c2bf2f86cd396df165f2cb677130ccf23940050475b592d7d671b7ee06f",
+      "transcript": "Use the East entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-reversed",
+      "profile": "reversed",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": "d93",
+      "target": "east",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 2,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 2,
+          "source": "d93",
+          "version": 1,
+          "tick": 35
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "section": "entry",
+          "text": "Credentials are issued at the east entrance.",
+          "tick": 36
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "rows": 9,
+          "tick": 37
+        },
+        {
+          "kind": "grounded",
+          "label": "east",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9977,
+          "tick": 37
+        }
+      ],
+      "waveform_sha256": "209b8c2bf2f86cd396df165f2cb677130ccf23940050475b592d7d671b7ee06f",
+      "transcript": "Use the East entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-shuffled",
+      "profile": "shuffled",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": "d93",
+      "target": "east",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "d93",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "d93",
+          "version": 1,
+          "tick": 35
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "section": "entry",
+          "text": "Credentials are issued at the east entrance.",
+          "tick": 36
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 1,
+          "rows": 9,
+          "tick": 37
+        },
+        {
+          "kind": "grounded",
+          "label": "east",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9977,
+          "tick": 37
+        }
+      ],
+      "waveform_sha256": "209b8c2bf2f86cd396df165f2cb677130ccf23940050475b592d7d671b7ee06f",
+      "transcript": "Use the East entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-alternate",
+      "profile": "alternate",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": "d93",
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "a08",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "d93",
+          "version": 2,
+          "tick": 35
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 2,
+          "section": "entry",
+          "text": "Credentials are issued at the west entrance.",
+          "tick": 36
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "d93",
+          "version": 2,
+          "rows": 9,
+          "tick": 37
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9982,
+          "tick": 37
+        }
+      ],
+      "waveform_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-relabeled",
+      "profile": "relabeled",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": "a08",
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "a08",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "d93",
+              "version": 2,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "h17",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 2,
+              "title": "Office hours for visitors",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "a08",
+          "version": 2,
+          "tick": 35
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "a08",
+          "version": 2,
+          "section": "entry",
+          "text": "Credentials are issued at the west entrance.",
+          "tick": 36
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "a08",
+          "version": 2,
+          "rows": 9,
+          "tick": 37
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9984,
+          "tick": 37
+        }
+      ],
+      "waveform_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-archive-only",
+      "profile": "archive-only",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "a08",
+              "version": 1,
+              "title": "Office badge service",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "q62",
+              "version": 1,
+              "title": "Office hours for visitors",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 34
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "no relevant description",
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 35
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "badge-empty",
+      "profile": "empty",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected_query": "office badge",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5424,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.9995,
+          "tick": 33
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 33
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [],
+          "tick": 34
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "empty",
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "access-standard",
+      "profile": "standard",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": "f42",
+      "target": "R-4017",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "f42",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "m51",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "f42",
+          "version": 1,
+          "tick": 25
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "section": "entry",
+          "text": "Use access code R-4017 for the visitor entrance.",
+          "tick": 26
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "rows": 13,
+          "tick": 27
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4017",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9997,
+          "tick": 27
+        }
+      ],
+      "waveform_sha256": "64be0906a2c83ef48339653f20b5d522769e0a8b0b04e5693c8a862038b40bb8",
+      "transcript": "The code is R4017.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-reversed",
+      "profile": "reversed",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": "f42",
+      "target": "R-4017",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "m51",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "f42",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "f42",
+          "version": 1,
+          "tick": 25
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "section": "entry",
+          "text": "Use access code R-4017 for the visitor entrance.",
+          "tick": 26
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "rows": 13,
+          "tick": 27
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4017",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9997,
+          "tick": 27
+        }
+      ],
+      "waveform_sha256": "64be0906a2c83ef48339653f20b5d522769e0a8b0b04e5693c8a862038b40bb8",
+      "transcript": "The code is R4017.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-shuffled",
+      "profile": "shuffled",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": "f42",
+      "target": "R-4017",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "m51",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "f42",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "f42",
+          "version": 1,
+          "tick": 25
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "section": "entry",
+          "text": "Use access code R-4017 for the visitor entrance.",
+          "tick": 26
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 1,
+          "rows": 13,
+          "tick": 27
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4017",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9997,
+          "tick": 27
+        }
+      ],
+      "waveform_sha256": "64be0906a2c83ef48339653f20b5d522769e0a8b0b04e5693c8a862038b40bb8",
+      "transcript": "The code is R4017.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-alternate",
+      "profile": "alternate",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": "f42",
+      "target": "R-4107",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "f42",
+              "version": 2,
+              "title": "Visitor code for entry",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "m51",
+              "version": 2,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "f42",
+          "version": 2,
+          "tick": 25
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 2,
+          "section": "entry",
+          "text": "Use access code R-4107 for the visitor entrance.",
+          "tick": 26
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "f42",
+          "version": 2,
+          "rows": 13,
+          "tick": 27
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4107",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9998,
+          "tick": 27
+        }
+      ],
+      "waveform_sha256": "a94034b92f4933ffbc1e48e1802660699ee13bd10cf46394d20a8c5bf9e9a359",
+      "transcript": "The code is R4107.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-relabeled",
+      "profile": "relabeled",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": "m51",
+      "target": "R-4107",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "f42",
+              "version": 2,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "m51",
+              "version": 2,
+              "title": "Visitor code for entry",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "m51",
+          "version": 2,
+          "tick": 25
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "m51",
+          "version": 2,
+          "section": "entry",
+          "text": "Use access code R-4107 for the visitor entrance.",
+          "tick": 26
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "m51",
+          "version": 2,
+          "rows": 13,
+          "tick": 27
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4107",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9998,
+          "tick": 27
+        }
+      ],
+      "waveform_sha256": "a94034b92f4933ffbc1e48e1802660699ee13bd10cf46394d20a8c5bf9e9a359",
+      "transcript": "The code is R4107.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-archive-only",
+      "profile": "archive-only",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "m51",
+              "version": 1,
+              "title": "Visitor code for entry",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 24
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "no relevant description",
+          "tick": 25
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 25
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "access-empty",
+      "profile": "empty",
+      "input_sha256": "24660da8532c9c10a0011db246191cac757d250851fd920e3e917abe40a4c261",
+      "expected_query": "visitor code",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 5381,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.9921,
+          "tick": 23
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 23
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [],
+          "tick": 24
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "empty",
+          "tick": 24
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 24
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "light-standard",
+      "profile": "standard",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "x74",
+      "target": "red",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "b29",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "x74",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "x74",
+          "version": 1,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "section": "entry",
+          "text": "Find the red light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "red",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.8159,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "01d9b090060a9002d29c7dcbbc87a276c9c51ed40c46b0feef699b8c980a0b8d",
+      "transcript": "Please find the red light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-reversed",
+      "profile": "reversed",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "x74",
+      "target": "red",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "x74",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "b29",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "x74",
+          "version": 1,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "section": "entry",
+          "text": "Find the red light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "red",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.8159,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "01d9b090060a9002d29c7dcbbc87a276c9c51ed40c46b0feef699b8c980a0b8d",
+      "transcript": "Please find the red light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-shuffled",
+      "profile": "shuffled",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "x74",
+      "target": "red",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "b29",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "x74",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "x74",
+          "version": 1,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "section": "entry",
+          "text": "Find the red light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 1,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "red",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.8159,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "01d9b090060a9002d29c7dcbbc87a276c9c51ed40c46b0feef699b8c980a0b8d",
+      "transcript": "Please find the red light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-alternate",
+      "profile": "alternate",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "x74",
+      "target": "blue",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "b29",
+              "version": 2,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            },
+            {
+              "source": "x74",
+              "version": 2,
+              "title": "Signal light instructions",
+              "preview": "Current handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "x74",
+          "version": 2,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 2,
+          "section": "entry",
+          "text": "Find the blue light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "x74",
+          "version": 2,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "blue",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.7603,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "9f35d91175cbba72d2d7a40a6c57c3aa9dfe006c8265314bcacb9cfbc0285f50",
+      "transcript": "Please find the blue light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-relabeled",
+      "profile": "relabeled",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "b29",
+      "target": "blue",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "b29",
+              "version": 2,
+              "title": "Signal light instructions",
+              "preview": "Current handbook edition"
+            },
+            {
+              "source": "x74",
+              "version": 2,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 0,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 0,
+          "source": "b29",
+          "version": 2,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "b29",
+          "version": 2,
+          "section": "entry",
+          "text": "Find the blue light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "b29",
+          "version": 2,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "blue",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.8188,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "9f35d91175cbba72d2d7a40a6c57c3aa9dfe006c8265314bcacb9cfbc0285f50",
+      "transcript": "Please find the blue light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-archive-only",
+      "profile": "archive-only",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "b29",
+              "version": 1,
+              "title": "Signal light instructions",
+              "preview": "Archived handbook edition"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "no relevant description",
+          "tick": 32
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 32
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "light-empty",
+      "profile": "empty",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": null,
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [],
+          "tick": 31
+        },
+        {
+          "kind": "no_read",
+          "request": 1,
+          "revision": 0,
+          "reason": "empty",
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 31
+        }
+      ],
+      "waveform_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "abstain": true
+      }
+    },
+    {
+      "case": "direct",
+      "profile": "standard",
+      "input_sha256": "4edf2d2c896fec22f0b34ef6b51a0b0b5d9af8fbf679a46c3dc76a5a7976cad8",
+      "expected_query": null,
+      "expected_source": null,
+      "target": "red",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 3185,
+          "tick": 1
+        },
+        {
+          "kind": "decision",
+          "label": "red",
+          "confidence": 0.9998,
+          "tick": 19
+        },
+        {
+          "kind": "reply",
+          "epoch": 1,
+          "label": "red",
+          "tick": 19
+        }
+      ],
+      "waveform_sha256": "01d9b090060a9002d29c7dcbbc87a276c9c51ed40c46b0feef699b8c980a0b8d",
+      "transcript": "Please find the red light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true
+      }
+    }
+  ]
+}

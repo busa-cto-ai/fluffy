@@ -1,0 +1,60 @@
+<h1>Conversation with handbook retrieval</h1>
+<p>Ask “What time does the office open on Fridays?” While Fluffy answers, ask “Where do I go to collect my badge?” Say “red” for a turn without a lookup.</p>
+<label>Handbook for this session <select id="handbook">
+  <option value="standard">Visitor handbook</option>
+  <option value="reversed">Same handbook, reversed results</option>
+  <option value="alternate">Updated facts</option>
+  <option value="archive-only">Archive only</option>
+  <option value="empty">Empty handbook</option>
+</select></label>
+<p id="tools" role="status">Ready to search</p>
+<ol id="actions" aria-label="Tool activity"></ol>
+<script type="module">
+const handbook = document.querySelector("#handbook");
+const status = document.querySelector("#tools");
+const actions = document.querySelector("#actions");
+function record(message) {
+  const item = document.createElement("li");
+  item.textContent = message;
+  actions.append(item);
+  while (actions.children.length > 12) actions.firstElementChild.remove();
+}
+document.addEventListener("duplex-event", ({detail: e}) => {
+  switch (e.kind) {
+    case "ready":
+      actions.replaceChildren();
+      status.textContent = "Listening";
+      handbook.disabled = true;
+      setTimeout(() => document.dispatchEvent(new CustomEvent("duplex-control", {
+        detail: {kind: "handbook", profile: handbook.value}
+      })), 0);
+      break;
+    case "finished":
+      handbook.disabled = false;
+      status.textContent = "Session finished";
+      break;
+    case "search":
+      status.textContent = "Choosing a result";
+      record("SEARCH “" + e.query + "” · " + e.candidates.length + " results");
+      e.candidates.forEach((row, slot) => record(slot + " · " + row.title + " · " + row.preview));
+      break;
+    case "read":
+      record("READ " + e.search_id + "/" + e.doc_slot + " · " + e.source + " v" + e.version);
+      break;
+    case "accepted":
+      record("Accepted excerpt · “" + e.text + "”");
+      break;
+    case "evidence_ready":
+      status.textContent = "Evidence ready from " + e.source;
+      break;
+    case "no_read":
+    case "tool_failure":
+      status.textContent = e.reason;
+      record(e.reason);
+      break;
+    case "superseded":
+      record("Correction superseded the pending " + e.stage);
+      break;
+  }
+});
+</script>

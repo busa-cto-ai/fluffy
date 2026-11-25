@@ -7,6 +7,7 @@ plain passage text and the user's acoustic state.
 import torch
 from torch import nn
 
+from src.context import Passage
 from src.evidence import PassageEncoder
 from src.text import pack
 
@@ -87,7 +88,7 @@ class SpanReader(nn.Module):
             raise ValueError("Supply at most two passages")
         entries = []
         for slot, text in enumerate(texts):
-            record = passage(text, slot)
+            record = text if isinstance(text, Passage) else passage(text, slot)
             key = (text, slot)
             if cache is None:
                 h = self.encoder.contextual_states(record, 256, False)

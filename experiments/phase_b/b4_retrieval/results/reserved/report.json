@@ -1,0 +1,449 @@
+{
+  "checkpoints": {
+    "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+    "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+    "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+    "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+    "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+  },
+  "passed": 4,
+  "total": 4,
+  "cases": [
+    {
+      "case": "hours-reserved",
+      "profile": "reserved",
+      "input_sha256": "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6",
+      "expected_query": "office hours",
+      "expected_source": "w15",
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 35
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office hours",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "e92",
+              "version": 4,
+              "title": "Office hours reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "w15",
+              "version": 4,
+              "title": "Office hours reference sheet",
+              "preview": "Current release for this location"
+            },
+            {
+              "source": "a39",
+              "version": 4,
+              "title": "Office badge reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "c51",
+              "version": 4,
+              "title": "Office badge reference sheet",
+              "preview": "Current release for this location"
+            }
+          ],
+          "tick": 36
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "w15",
+          "version": 4,
+          "tick": 37
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "w15",
+          "version": 4,
+          "section": "entry",
+          "text": "The office opens on Fridays at eleven.",
+          "tick": 38
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "w15",
+          "version": 4,
+          "rows": 9,
+          "tick": 39
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9904,
+          "tick": 39
+        }
+      ],
+      "waveform_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "badge-reserved",
+      "profile": "reserved",
+      "input_sha256": "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737",
+      "expected_query": "office badge",
+      "expected_source": "c51",
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 31
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "office badge",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "a39",
+              "version": 4,
+              "title": "Office badge reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "c51",
+              "version": 4,
+              "title": "Office badge reference sheet",
+              "preview": "Current release for this location"
+            },
+            {
+              "source": "e92",
+              "version": 4,
+              "title": "Office hours reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "w15",
+              "version": 4,
+              "title": "Office hours reference sheet",
+              "preview": "Current release for this location"
+            }
+          ],
+          "tick": 32
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "c51",
+          "version": 4,
+          "tick": 33
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "c51",
+          "version": 4,
+          "section": "entry",
+          "text": "Credentials are issued at the west entrance.",
+          "tick": 34
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "c51",
+          "version": 4,
+          "rows": 9,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9984,
+          "tick": 35
+        }
+      ],
+      "waveform_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "access-reserved",
+      "profile": "reserved",
+      "input_sha256": "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533",
+      "expected_query": "visitor code",
+      "expected_source": "m83",
+      "target": "R-4107",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 26
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "visitor code",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "k80",
+              "version": 4,
+              "title": "Visitor code reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "m83",
+              "version": 4,
+              "title": "Visitor code reference sheet",
+              "preview": "Current release for this location"
+            }
+          ],
+          "tick": 27
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "m83",
+          "version": 4,
+          "tick": 28
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "m83",
+          "version": 4,
+          "section": "entry",
+          "text": "Use access code R-4107 for the visitor entrance.",
+          "tick": 29
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "m83",
+          "version": 4,
+          "rows": 13,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4107",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.9993,
+          "tick": 30
+        }
+      ],
+      "waveform_sha256": "a94034b92f4933ffbc1e48e1802660699ee13bd10cf46394d20a8c5bf9e9a359",
+      "transcript": "The code is R4107.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    },
+    {
+      "case": "light-reserved",
+      "profile": "reserved",
+      "input_sha256": "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4",
+      "expected_query": "signal light",
+      "expected_source": "t04",
+      "target": "blue",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "lookup",
+          "request": 1,
+          "revision": 0,
+          "tick": 30
+        },
+        {
+          "kind": "search",
+          "request": 1,
+          "revision": 0,
+          "query": "signal light",
+          "limit": 4,
+          "scope": "visitor-handbook",
+          "search_id": 0,
+          "candidates": [
+            {
+              "source": "d76",
+              "version": 4,
+              "title": "Signal light reference sheet",
+              "preview": "Archived release for this location"
+            },
+            {
+              "source": "t04",
+              "version": 4,
+              "title": "Signal light reference sheet",
+              "preview": "Current release for this location"
+            }
+          ],
+          "tick": 31
+        },
+        {
+          "kind": "read",
+          "request": 2,
+          "revision": 0,
+          "address": 1,
+          "section": "entry",
+          "search_id": 0,
+          "doc_slot": 1,
+          "source": "t04",
+          "version": 4,
+          "tick": 32
+        },
+        {
+          "kind": "accepted",
+          "request": 2,
+          "revision": 0,
+          "source": "t04",
+          "version": 4,
+          "section": "entry",
+          "text": "Find the blue light.",
+          "tick": 33
+        },
+        {
+          "kind": "evidence_ready",
+          "request": 2,
+          "revision": 0,
+          "source": "t04",
+          "version": 4,
+          "rows": 6,
+          "tick": 34
+        },
+        {
+          "kind": "grounded",
+          "label": "blue",
+          "revision": 0,
+          "epoch": 1,
+          "confidence": 0.7535,
+          "tick": 34
+        }
+      ],
+      "waveform_sha256": "9f35d91175cbba72d2d7a40a6c57c3aa9dfe006c8265314bcacb9cfbc0285f50",
+      "transcript": "Please find the blue light.",
+      "checks": {
+        "query": true,
+        "source": true,
+        "read_count": true,
+        "spoken": true,
+        "action_count": true,
+        "scope": true,
+        "search_request": true,
+        "binding": true,
+        "causal": true
+      }
+    }
+  ]
+}

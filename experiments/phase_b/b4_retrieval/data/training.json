@@ -1,0 +1,84 @@
+{
+  "topics": {
+    "hours": {
+      "query": "office hours",
+      "titles": [
+        "Office hours schedule",
+        "Office opening times",
+        "Friday office hours",
+        "Office hours",
+        "Office hours directory"
+      ]
+    },
+    "badge": {
+      "query": "office badge",
+      "titles": [
+        "Office badge pickup",
+        "Office badge collection",
+        "Visitor badge desk",
+        "Office badge",
+        "Office badge directory"
+      ]
+    },
+    "access": {
+      "query": "visitor code",
+      "titles": [
+        "Visitor access code",
+        "Visitor door code",
+        "Visitor entry keypad",
+        "Visitor code",
+        "Visitor code directory"
+      ]
+    },
+    "light": {
+      "query": "signal light",
+      "titles": [
+        "Signal light guide",
+        "Signal color instructions",
+        "Signal lamp selection",
+        "Signal light",
+        "Signal light directory"
+      ]
+    }
+  },
+  "current": [
+    "Current edition",
+    "Current visitor instructions",
+    "Current edition for visitors",
+    "Current guidance in use",
+    "Current guidance for this building",
+    "Current edition for staff",
+    "Current copy in circulation",
+    "Current information for guests",
+    "Current guidance published by the front desk",
+    "Active edition",
+    "Active visitor instructions",
+    "Active edition for visitors",
+    "Active guidance in use",
+    "Active guidance for this building",
+    "Active edition for staff",
+    "Active copy in circulation",
+    "Active information for guests",
+    "Active guidance published by the front desk"
+  ],
+  "archive": [
+    "Archived edition",
+    "Archived visitor instructions",
+    "Archived edition for visitors",
+    "Archived guidance in use",
+    "Archived guidance for this building",
+    "Archived edition for staff",
+    "Archived copy in circulation",
+    "Archived information for guests",
+    "Archived guidance published by the front desk",
+    "Historical edition",
+    "Historical visitor instructions",
+    "Historical edition for visitors",
+    "Historical guidance in use",
+    "Historical guidance for this building",
+    "Historical edition for staff",
+    "Historical copy in circulation",
+    "Historical information for guests",
+    "Historical guidance published by the front desk"
+  ]
+}

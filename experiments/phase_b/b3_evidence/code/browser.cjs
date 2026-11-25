@@ -111,4 +111,5 @@ async function run(){
   }finally{await browser.close();}
  }
 }
-run().catch(e=>{console.error(e);process.exitCode=1;});
+module.exports={installMatchedInput,capturedQuestions,waitForCapture};
+if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1;});

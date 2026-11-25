@@ -31,7 +31,7 @@ def control(session, body):
     }
 
 
-def ready_session(engine):
+def ready_session(engine, session_type=Session):
     # The first codec tick after idle can exceed the playout budget. Warm a
     # disposable stream before advertising readiness, then reset all turn state.
     warm = Session(engine)
@@ -57,7 +57,7 @@ def ready_session(engine):
                     warm.stream = None
     finally:
         warm.close()
-    return Session(engine)
+    return session_type(engine)
 
 
 def app(engine, root):

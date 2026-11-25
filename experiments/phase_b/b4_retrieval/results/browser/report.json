@@ -1,0 +1,1201 @@
+[
+  {
+    "case": "matched",
+    "profile": "standard",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true
+    },
+    "turns": [
+      {
+        "topic": "hours",
+        "transcript": "The office opens at 7.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "hours",
+            "confidence": 0.9488,
+            "tick": 52
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 52
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office hours",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              }
+            ],
+            "tick": 53
+          },
+          {
+            "kind": "read",
+            "request": 2,
+            "revision": 0,
+            "address": 0,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 0,
+            "source": "h17",
+            "version": 1,
+            "tick": 54
+          },
+          {
+            "kind": "accepted",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "section": "entry",
+            "text": "The office opens on Fridays at seven.",
+            "tick": 55
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "rows": 9,
+            "tick": 56
+          },
+          {
+            "kind": "grounded",
+            "label": "seven",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 0.9923,
+            "tick": 56
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "7a1d4fe30b4a47198dedac2eb21fa2e4",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 106,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "playout_sha256": "9ebbc5bddb58c03e7d93072ca70a0be7636fd99d0896c25422a5731ba13a0394"
+  },
+  {
+    "case": "shuffled",
+    "profile": "reversed",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true
+    },
+    "turns": [
+      {
+        "topic": "hours",
+        "transcript": "The office opens at 7.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "hours",
+            "confidence": 0.9488,
+            "tick": 52
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 52
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office hours",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              }
+            ],
+            "tick": 53
+          },
+          {
+            "kind": "read",
+            "request": 2,
+            "revision": 0,
+            "address": 3,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 3,
+            "source": "h17",
+            "version": 1,
+            "tick": 54
+          },
+          {
+            "kind": "accepted",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "section": "entry",
+            "text": "The office opens on Fridays at seven.",
+            "tick": 55
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "rows": 9,
+            "tick": 56
+          },
+          {
+            "kind": "grounded",
+            "label": "seven",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 0.9923,
+            "tick": 56
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "78b7b4814d63449387174aa514407cdf",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 106,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "playout_sha256": "9ebbc5bddb58c03e7d93072ca70a0be7636fd99d0896c25422a5731ba13a0394"
+  },
+  {
+    "case": "changed-fact",
+    "profile": "alternate",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true
+    },
+    "turns": [
+      {
+        "topic": "hours",
+        "transcript": "The office opens at 11.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "hours",
+            "confidence": 0.9488,
+            "tick": 52
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 52
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office hours",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "h17",
+                "version": 2,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 2,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 2,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "d93",
+                "version": 2,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              }
+            ],
+            "tick": 53
+          },
+          {
+            "kind": "read",
+            "request": 2,
+            "revision": 0,
+            "address": 0,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 0,
+            "source": "h17",
+            "version": 2,
+            "tick": 54
+          },
+          {
+            "kind": "accepted",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 2,
+            "section": "entry",
+            "text": "The office opens on Fridays at eleven.",
+            "tick": 55
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 2,
+            "rows": 9,
+            "tick": 56
+          },
+          {
+            "kind": "grounded",
+            "label": "eleven",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 0.993,
+            "tick": 56
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "88a6803d94f5484d9805765f31322a29",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 106,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "playout_sha256": "4d98e29494c2f6ab67b48b3098102043f78b39c20242bafb6362df86b55b0b9e"
+  },
+  {
+    "case": "archive",
+    "profile": "archive-only",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true
+    },
+    "turns": [
+      {
+        "topic": "hours",
+        "transcript": "I do not know.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "abstain": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "hours",
+            "confidence": 0.9488,
+            "tick": 52
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 52
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office hours",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              }
+            ],
+            "tick": 53
+          },
+          {
+            "kind": "no_read",
+            "request": 1,
+            "revision": 0,
+            "reason": "no relevant description",
+            "tick": 54
+          },
+          {
+            "kind": "grounded",
+            "label": "unknown",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 1.0,
+            "tick": 54
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "1cc9854b14c54fdb86560748d3bc566f",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 106,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1"
+    ],
+    "playout_sha256": "c9c770804cbdbed0c75bca693c4e8d3ba15e6ca704201512d0f1dea24b275246"
+  },
+  {
+    "case": "no-lookup",
+    "profile": "standard",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true
+    },
+    "turns": [
+      {
+        "topic": "direct",
+        "transcript": "Please find the red light.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "decision",
+            "label": "red",
+            "confidence": 0.9991,
+            "tick": 37
+          },
+          {
+            "kind": "reply",
+            "epoch": 1,
+            "label": "red",
+            "tick": 37
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "166c74f5e6524e25b6615d3b64e27689",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 91,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "8b768ed20969bfeae3f91db1247ad7ac9e669fd046f797a86b13fc5044d461b8"
+    ],
+    "playout_sha256": "bd5c8c65165cae067f8994cabc8406f9097f0cb276deef7ff224f2becd1d57f6"
+  },
+  {
+    "case": "followup",
+    "profile": "standard",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true,
+      "turn_1": true
+    },
+    "turns": [
+      {
+        "topic": "badge",
+        "transcript": "Use the East entrance.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "badge",
+            "confidence": 0.9992,
+            "tick": 50
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 50
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office badge",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              }
+            ],
+            "tick": 51
+          },
+          {
+            "kind": "read",
+            "request": 2,
+            "revision": 0,
+            "address": 1,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 1,
+            "source": "d93",
+            "version": 1,
+            "tick": 52
+          },
+          {
+            "kind": "accepted",
+            "request": 2,
+            "revision": 0,
+            "source": "d93",
+            "version": 1,
+            "section": "entry",
+            "text": "Credentials are issued at the east entrance.",
+            "tick": 53
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 2,
+            "revision": 0,
+            "source": "d93",
+            "version": 1,
+            "rows": 9,
+            "tick": 54
+          },
+          {
+            "kind": "grounded",
+            "label": "east",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 0.9977,
+            "tick": 54
+          }
+        ]
+      },
+      {
+        "topic": "repeat",
+        "transcript": "Use the East entrance.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 201607,
+            "tick": 105
+          },
+          {
+            "kind": "question",
+            "intent": "repeat",
+            "confidence": 0.9588,
+            "tick": 125
+          },
+          {
+            "kind": "lookup",
+            "request": 3,
+            "revision": 0,
+            "tick": 125
+          },
+          {
+            "kind": "search",
+            "request": 3,
+            "revision": 0,
+            "query": "office badge",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 1,
+            "candidates": [
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              }
+            ],
+            "tick": 126
+          },
+          {
+            "kind": "read",
+            "request": 4,
+            "revision": 0,
+            "address": 33,
+            "section": "entry",
+            "search_id": 1,
+            "doc_slot": 1,
+            "source": "d93",
+            "version": 1,
+            "tick": 127
+          },
+          {
+            "kind": "accepted",
+            "request": 4,
+            "revision": 0,
+            "source": "d93",
+            "version": 1,
+            "section": "entry",
+            "text": "Credentials are issued at the east entrance.",
+            "tick": 128
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 4,
+            "revision": 0,
+            "source": "d93",
+            "version": 1,
+            "rows": 9,
+            "tick": 129
+          },
+          {
+            "kind": "grounded",
+            "label": "east",
+            "revision": 0,
+            "epoch": 2,
+            "confidence": 0.9977,
+            "tick": 129
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "4522e83666f04da3a9b361483d3fd435",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 179,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "74229214f2c6613daff7f63ef9276cea7be580277d43af9b90fb4d2c55e4e0b2",
+      "13382b78585f24862041814260a15db302d93fff886a25382c2453dea6590e97"
+    ],
+    "playout_sha256": "ea04237ea4ff71cd164b516fb7a7587a3beb560c717b690e1a4e61b9cd517416"
+  },
+  {
+    "case": "barge",
+    "profile": "reversed",
+    "checks": {
+      "capture": true,
+      "input": true,
+      "playout": true,
+      "stopped": true,
+      "turns": true,
+      "catalog": true,
+      "interruption": true,
+      "turn_0": true,
+      "turn_1": true
+    },
+    "turns": [
+      {
+        "topic": "hours",
+        "transcript": "the office",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true,
+          "interrupted_answer": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 38880,
+            "tick": 20
+          },
+          {
+            "kind": "question",
+            "intent": "hours",
+            "confidence": 0.9488,
+            "tick": 52
+          },
+          {
+            "kind": "lookup",
+            "request": 1,
+            "revision": 0,
+            "tick": 52
+          },
+          {
+            "kind": "search",
+            "request": 1,
+            "revision": 0,
+            "query": "office hours",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              }
+            ],
+            "tick": 53
+          },
+          {
+            "kind": "read",
+            "request": 2,
+            "revision": 0,
+            "address": 3,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 3,
+            "source": "h17",
+            "version": 1,
+            "tick": 54
+          },
+          {
+            "kind": "accepted",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "section": "entry",
+            "text": "The office opens on Fridays at seven.",
+            "tick": 55
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 2,
+            "revision": 0,
+            "source": "h17",
+            "version": 1,
+            "rows": 9,
+            "tick": 56
+          },
+          {
+            "kind": "grounded",
+            "label": "seven",
+            "revision": 0,
+            "epoch": 1,
+            "confidence": 0.9923,
+            "tick": 56
+          }
+        ]
+      },
+      {
+        "topic": "badge",
+        "transcript": "Use the East entrance.",
+        "checks": {
+          "query": true,
+          "source": true,
+          "read_count": true,
+          "spoken": true,
+          "action_count": true,
+          "scope": true,
+          "search_request": true,
+          "binding": true,
+          "causal": true
+        },
+        "events": [
+          {
+            "kind": "onset",
+            "sample": 132766,
+            "tick": 69
+          },
+          {
+            "kind": "interrupt",
+            "old_epoch": 1,
+            "epoch": 2,
+            "sample": 132766,
+            "tick": 69
+          },
+          {
+            "kind": "question",
+            "intent": "badge",
+            "confidence": 0.9989,
+            "tick": 99
+          },
+          {
+            "kind": "lookup",
+            "request": 3,
+            "revision": 1,
+            "tick": 99
+          },
+          {
+            "kind": "search",
+            "request": 3,
+            "revision": 1,
+            "query": "office badge",
+            "limit": 4,
+            "scope": "visitor-handbook",
+            "search_id": 0,
+            "candidates": [
+              {
+                "source": "q62",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Archived handbook edition"
+              },
+              {
+                "source": "h17",
+                "version": 1,
+                "title": "Office hours for visitors",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "d93",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Current handbook edition"
+              },
+              {
+                "source": "a08",
+                "version": 1,
+                "title": "Office badge service",
+                "preview": "Archived handbook edition"
+              }
+            ],
+            "tick": 100
+          },
+          {
+            "kind": "read",
+            "request": 4,
+            "revision": 1,
+            "address": 2,
+            "section": "entry",
+            "search_id": 0,
+            "doc_slot": 2,
+            "source": "d93",
+            "version": 1,
+            "tick": 101
+          },
+          {
+            "kind": "accepted",
+            "request": 4,
+            "revision": 1,
+            "source": "d93",
+            "version": 1,
+            "section": "entry",
+            "text": "Credentials are issued at the east entrance.",
+            "tick": 102
+          },
+          {
+            "kind": "evidence_ready",
+            "request": 4,
+            "revision": 1,
+            "source": "d93",
+            "version": 1,
+            "rows": 9,
+            "tick": 103
+          },
+          {
+            "kind": "grounded",
+            "label": "east",
+            "revision": 1,
+            "epoch": 3,
+            "confidence": 0.9977,
+            "tick": 103
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "session": "47c88625920d4ab987c210d1af02cf95",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+        "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      },
+      "stopped_by_client": true,
+      "frames": 153,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [
+        {
+          "old_epoch": 1,
+          "onset_sample": 132766,
+          "last_audible_sample": 134878,
+          "audible_overlap": true,
+          "stop_ms": 88.0
+        }
+      ],
+      "audio_device": {
+        "baseLatency": 0.010041666666666667,
+        "outputLatency": 0.03,
+        "echoCancellation": true
+      }
+    },
+    "input_sha256": [
+      "7c010fa1da67821a66e53e7117b7918b71ff140707ba06620e7579e7bde6bbb1",
+      "74229214f2c6613daff7f63ef9276cea7be580277d43af9b90fb4d2c55e4e0b2"
+    ],
+    "playout_sha256": "120b97f428a74d0e80359cc2affce6f3d65944b092cad4a3b77f967cacca05fc"
+  }
+]

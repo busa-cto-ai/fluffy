@@ -1,0 +1,13 @@
+{
+  "scope":"visitor-handbook",
+  "documents":[
+    {"id":"n46","version":3,"title":"Office hours bulletin","preview":"Historical instructions from the handbook","sections":{"entry":"The office opens on Fridays at seven."}},
+    {"id":"z34","version":3,"title":"Office badge bulletin","preview":"Active instructions from the handbook","sections":{"entry":"Credentials are issued at the west entrance."}},
+    {"id":"u30","version":3,"title":"Visitor code bulletin","preview":"Historical instructions from the handbook","sections":{"entry":"Use access code R-4017 for the visitor entrance."}},
+    {"id":"v48","version":3,"title":"Signal light bulletin","preview":"Active instructions from the handbook","sections":{"entry":"Find the blue light."}},
+    {"id":"p18","version":3,"title":"Office hours bulletin","preview":"Active instructions from the handbook","sections":{"entry":"The office opens on Fridays at eleven."}},
+    {"id":"g72","version":3,"title":"Signal light bulletin","preview":"Historical instructions from the handbook","sections":{"entry":"Find the red light."}},
+    {"id":"j55","version":3,"title":"Visitor code bulletin","preview":"Active instructions from the handbook","sections":{"entry":"Use access code R-4107 for the visitor entrance."}},
+    {"id":"k63","version":3,"title":"Office badge bulletin","preview":"Historical instructions from the handbook","sections":{"entry":"Credentials are issued at the east entrance."}}
+  ]
+}

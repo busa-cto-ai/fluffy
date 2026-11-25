@@ -1,0 +1,29 @@
+{
+  "checkpoint": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6",
+  "primary": {
+    "passed": 29,
+    "total": 29,
+    "positive_source_choices": 20,
+    "correct_source_choices": 20,
+    "correct_if_always_opened_first_hit": 9,
+    "description": "First-hit comparison scores source identity on the same positive candidate lists."
+  },
+  "browser": {
+    "sessions": 7,
+    "scenarios_passed": 7,
+    "frames": 847,
+    "timing_totals": {
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0
+    },
+    "interruption_stop_ms": 88.0,
+    "interruption_transcripts": [
+      "the office",
+      "Use the East entrance."
+    ],
+    "playout_sha256": "120b97f428a74d0e80359cc2affce6f3d65944b092cad4a3b77f967cacca05fc",
+    "listening_excerpt_sha256": "7be45d32b6154f723a9b2e242d5e1dfa658c9cb6ebbbb1ec958b3066fe2aac49"
+  }
+}

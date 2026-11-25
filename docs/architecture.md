@@ -2,6 +2,8 @@
 
 The B3 experiment changes the encoder for a completed READ, including passages explicitly pinned for later use. It keeps the 80 ms causal audio schedule and gated speech cross-attention. Each retrieved passage undergoes full self-attention in its own text sequence. The audio query subsequently attends across all eligible published passage rows. [PassageEncoder](../src/evidence.py) · [Publisher](../src/text.py) · [Policy.branches](../src/model.py)
 
+The trained B4 laptop experiment exercises this interface with the B2/B3 listener and single-voice speaker. A learned turn router, byte query decoder and title/preview pointer drive a real handbook lookup. The B4 pointer selects from the latest table, with one allowed section and one bounded excerpt. The complete 0.3 preset below also defines cross-table and section heads for future training. [Live architecture and measured results](../experiments/phase_b/b4_retrieval/README.md)
+
 ## Context capacity and layer count
 
 | Limit | Fluffy 0.3 |

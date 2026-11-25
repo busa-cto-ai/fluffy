@@ -14,6 +14,7 @@ Each implemented experiment owns a directory under its phase. `code/` contains i
 
 | Phase B experiment | Question | Inputs and results |
 | --- | --- | --- |
+| [B4 autonomous handbook retrieval](phase_b/b4_retrieval/README.md) | Can spoken questions drive SEARCH and a source-bound READ during duplex conversation? | Matched rank, preview and body swaps, archived and missing sources, no-lookup turns, follow-up and interrupted playback. |
 | [B3 conversational evidence](phase_b/b3_evidence/README.md) | Does changing a supplied passage change the spoken answer while the microphone stays live? | Counterfactual answers, withheld and irrelevant notes, follow-ups, mid-speech revisions, and no-tool controls. |
 | [B2 live streaming correction](phase_b/b2_duplex/README.md) | Can the reviewed speech head stop during audible output and speak the corrected color? | Human microphone trial, rendered audio, measured stop latency and held-out browser controls. |
 | [Known content to speech](phase_b/content_speech/README.md) | Can an owned head speak held-out English phrases when given the words directly? | Single-voice training, free-running code generation, independent codec controls and blind listening. |

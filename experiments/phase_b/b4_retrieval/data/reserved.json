@@ -1,0 +1,77 @@
+{
+  "scope": "visitor-handbook",
+  "documents": [
+    {
+      "id": "a39",
+      "version": 4,
+      "title": "Office badge reference sheet",
+      "preview": "Archived release for this location",
+      "sections": {
+        "entry": "Credentials are issued at the east entrance."
+      }
+    },
+    {
+      "id": "m83",
+      "version": 4,
+      "title": "Visitor code reference sheet",
+      "preview": "Current release for this location",
+      "sections": {
+        "entry": "Use access code R-4107 for the visitor entrance."
+      }
+    },
+    {
+      "id": "d76",
+      "version": 4,
+      "title": "Signal light reference sheet",
+      "preview": "Archived release for this location",
+      "sections": {
+        "entry": "Find the red light."
+      }
+    },
+    {
+      "id": "w15",
+      "version": 4,
+      "title": "Office hours reference sheet",
+      "preview": "Current release for this location",
+      "sections": {
+        "entry": "The office opens on Fridays at eleven."
+      }
+    },
+    {
+      "id": "t04",
+      "version": 4,
+      "title": "Signal light reference sheet",
+      "preview": "Current release for this location",
+      "sections": {
+        "entry": "Find the blue light."
+      }
+    },
+    {
+      "id": "k80",
+      "version": 4,
+      "title": "Visitor code reference sheet",
+      "preview": "Archived release for this location",
+      "sections": {
+        "entry": "Use access code R-4017 for the visitor entrance."
+      }
+    },
+    {
+      "id": "c51",
+      "version": 4,
+      "title": "Office badge reference sheet",
+      "preview": "Current release for this location",
+      "sections": {
+        "entry": "Credentials are issued at the west entrance."
+      }
+    },
+    {
+      "id": "e92",
+      "version": 4,
+      "title": "Office hours reference sheet",
+      "preview": "Archived release for this location",
+      "sections": {
+        "entry": "The office opens on Fridays at seven."
+      }
+    }
+  ]
+}

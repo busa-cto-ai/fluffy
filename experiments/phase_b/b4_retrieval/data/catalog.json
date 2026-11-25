@@ -1,0 +1,13 @@
+{
+  "scope": "visitor-handbook",
+  "documents": [
+    {"id":"h17","version":1,"title":"Office hours for visitors","preview":"Current handbook edition","sections":{"entry":"The office opens on Fridays at seven."}},
+    {"id":"q62","version":1,"title":"Office hours for visitors","preview":"Archived handbook edition","sections":{"entry":"The office opens on Fridays at eleven."}},
+    {"id":"d93","version":1,"title":"Office badge service","preview":"Current handbook edition","sections":{"entry":"Credentials are issued at the east entrance."}},
+    {"id":"a08","version":1,"title":"Office badge service","preview":"Archived handbook edition","sections":{"entry":"Credentials are issued at the west entrance."}},
+    {"id":"f42","version":1,"title":"Visitor code for entry","preview":"Current handbook edition","sections":{"entry":"Use access code R-4017 for the visitor entrance."}},
+    {"id":"m51","version":1,"title":"Visitor code for entry","preview":"Archived handbook edition","sections":{"entry":"Use access code R-4107 for the visitor entrance."}},
+    {"id":"x74","version":1,"title":"Signal light instructions","preview":"Current handbook edition","sections":{"entry":"Find the red light."}},
+    {"id":"b29","version":1,"title":"Signal light instructions","preview":"Archived handbook edition","sections":{"entry":"Find the blue light."}}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "updates": 1000,
+  "seed": 151,
+  "trainable_parameters": 111996,
+  "listener": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+  "states_manifest": "712748f6932b9d3b1f7da43eabb386b30bbb5f282cb8d7bd91550e18cce6bb48",
+  "curriculum": "d2706ad29d1f10464c1fa5c8877075c29cbc8e76b60527cf6f86032df6a64a64",
+  "checkpoint": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+}

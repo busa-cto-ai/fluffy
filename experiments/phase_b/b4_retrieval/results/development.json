@@ -1,0 +1,138 @@
+[
+  {
+    "run": "b4-panel-01",
+    "recipe": "Initial joint pointer and decoder conditioned only at initialization",
+    "checkpoint": "e36ec3ee833760d6db545a5800d36df0a93031f180a1873ae60776d1877a0c01",
+    "passed": 15,
+    "total": 25,
+    "failures": {
+      "badge-standard": [
+        "query"
+      ],
+      "badge-reversed": [
+        "query"
+      ],
+      "badge-alternate": [
+        "query"
+      ],
+      "badge-relabeled": [
+        "query"
+      ],
+      "badge-archive-only": [
+        "query"
+      ],
+      "badge-empty": [
+        "query"
+      ],
+      "light-standard": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "light-reversed": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "light-alternate": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "light-relabeled": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ]
+    }
+  },
+  {
+    "run": "b4-panel-02",
+    "recipe": "Acoustic conditioning at every query byte, mixed acoustic features",
+    "checkpoint": "b449b2d8fc92ab0ec651d24d492ce3733b8ab4ed0bcb9c9900d1884d38bb9e45",
+    "passed": 25,
+    "total": 25,
+    "failures": {}
+  },
+  {
+    "run": "b4-confirmation-01",
+    "recipe": "Same joint pointer tested on reworded descriptions",
+    "checkpoint": "b449b2d8fc92ab0ec651d24d492ce3733b8ab4ed0bcb9c9900d1884d38bb9e45",
+    "passed": 2,
+    "total": 4,
+    "failures": {
+      "access-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "light-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ]
+    }
+  },
+  {
+    "run": "b4-confirmation-02",
+    "recipe": "Separate topic and edition supervision",
+    "checkpoint": "b224ab764771ce7b544603af5dccfa9ec2f555fb9f9cf24810a80be784a3585b",
+    "passed": 3,
+    "total": 4,
+    "failures": {
+      "access-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ]
+    }
+  },
+  {
+    "run": "b4-confirmation-03",
+    "recipe": "Independent field encoding, matched edition templates",
+    "checkpoint": "7d409c72117e8a05a0f3f90adcbad9ef3834b7c5e05e4ccd605cf71c9e7b65b1",
+    "passed": 0,
+    "total": 4,
+    "failures": {
+      "hours-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "badge-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "access-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ],
+      "light-confirmation": [
+        "source",
+        "read_count",
+        "spoken",
+        "causal"
+      ]
+    }
+  },
+  {
+    "run": "b4-confirmation-04",
+    "recipe": "Additional learned edition-token weights",
+    "checkpoint": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6",
+    "passed": 4,
+    "total": 4,
+    "failures": {}
+  }
+]

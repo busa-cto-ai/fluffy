@@ -50,8 +50,9 @@ class Grammar:
 
 
 class QueryHead(nn.Module):
-    def __init__(self, width, d):
+    def __init__(self, width, d, *, condition_each_step=False):
         super().__init__()
+        self.condition_each_step = condition_each_step
         self.init = nn.Linear(width, d)
         self.tokens = nn.Embedding(258, d)
         self.cell = nn.GRUCell(d, d)
@@ -60,12 +61,16 @@ class QueryHead(nn.Module):
     def forward(self, state, target=None, cap=256):
         labels = None if target is None else [*target.encode(), EOS]
         grammar = Grammar()
-        hidden = self.init(state)
+        context = self.init(state)
+        hidden = context
         token = BOS
         logits = []
         for i in range(cap + 1):
             idx = torch.tensor([token], device=hidden.device)
-            hidden = self.cell(self.tokens(idx), hidden)
+            embedding = self.tokens(idx)
+            hidden = self.cell(
+                embedding + context if self.condition_each_step else embedding, hidden
+            )
             valid = grammar.allowed(hidden.device, cap)
             # A Unicode whitespace scalar can itself occupy the last bytes.
             # Constrain new queries to a non-space ASCII or non-whitespace scalar.
