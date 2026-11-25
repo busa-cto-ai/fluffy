@@ -1,0 +1,18 @@
+{
+  "hours": {
+    "support": ["Friday opening time is {}.", "The doors unlock at {} each Friday.", "On Friday mornings the staff start at {}.", "{} is the Friday opening hour."],
+    "foil": ["On Thursdays opening time is {}.", "The weekend starts at {}.", "{} is the hour for ordinary weekdays.", "The usual opening time stays at {}."]
+  },
+  "badge": {
+    "support": ["The {} desk issues badges.", "For a pass go {}.", "Credentials come from the {} side.", "Get a badge from the {} office."],
+    "foil": ["The exit is to the {}.", "The {} office issues refunds.", "Reservations are handled on the {} side.", "Go {} for lost property."]
+  },
+  "access": {
+    "support": ["The visitor credential is {}.", "Guests must enter {}.", "{} admits visitors.", "Guest entry requires {}."],
+    "foil": ["Employees enter {}.", "The personnel code is {}.", "{} is the obsolete code.", "Maintenance uses {}."]
+  },
+  "light": {
+    "support": ["Please choose {}.", "Find a light colored {}.", "A {} lamp is the one to seek.", "Look for the {} signal."],
+    "foil": ["Avoid the {} light.", "Disregard the {} beacon.", "The {} signal is broken.", "Do not follow {}."]
+  }
+}

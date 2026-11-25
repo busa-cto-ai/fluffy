@@ -29,6 +29,7 @@ class Trace:
         self.events = []
         self.frames = []
         self.listener_hash = engine.listener_hash
+        self.checkpoints = getattr(engine, "checkpoints", {})
 
     def add(self, header, played, events, ms, rms):
         tick, clock, epoch, misses, missing, late = header
@@ -98,6 +99,7 @@ class Trace:
             "session": self.path.name,
             "speech_sha256": REVIEWED,
             "listener_sha256": self.listener_hash,
+            **({"grounding_checkpoints": self.checkpoints} if self.checkpoints else {}),
             "stopped_by_client": stopped,
             "frames": len(self.frames),
             "capture_contiguous": bool(self.frames)
@@ -118,7 +120,9 @@ class Trace:
         return summary
 
 
-def make_app(engine, root):
+def make_app(
+    engine, root, *, session_factory=Session, index_handler=None, control=None
+):
     busy = False
 
     async def chat(request):
@@ -132,7 +136,7 @@ def make_app(engine, root):
         ws = web.WebSocketResponse(max_msg_size=HEADER.size + 4 * FRAME)
         try:
             await ws.prepare(request)
-            session = Session(engine)
+            session = session_factory(engine)
             trace = Trace(root, engine)
             await ws.send_json(
                 {
@@ -148,6 +152,11 @@ def make_app(engine, root):
             async for msg in ws:
                 if msg.type == WSMsgType.TEXT:
                     body = json.loads(msg.data)
+                    if control is not None and body.get("kind") != "stop":
+                        event = control(session, body)
+                        trace.events.append(event)
+                        await ws.send_json(event)
+                        continue
                     if body.get("kind") != "stop":
                         raise ValueError("Unexpected control message")
                     hardware = {
@@ -202,7 +211,11 @@ def make_app(engine, root):
 
     app = web.Application()
     app.add_routes(
-        [web.get("/", index), web.get("/audio.js", audio), web.get("/chat", chat)]
+        [
+            web.get("/", index_handler or index),
+            web.get("/audio.js", audio),
+            web.get("/chat", chat),
+        ]
     )
     return app
 

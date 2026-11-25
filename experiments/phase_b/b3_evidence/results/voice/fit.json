@@ -1,0 +1,15 @@
+{
+  "seed": 72,
+  "parameters": 4418591,
+  "training_words": 7,
+  "training_ticks": 174,
+  "history": [
+    {
+      "step": 100,
+      "loss": 0.01190277561545372,
+      "exact_word_code_sequences": 7
+    }
+  ],
+  "checkpoint_sha256": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+  "manifest_sha256": "d4dafd3310d6be24e58bb4b652f0b9512eb12e74997fa57e41a9513b98d2357e"
+}

@@ -1,0 +1,26 @@
+<h1>Conversation with supplied evidence</h1>
+<p>Start the microphone and ask “What time do they open on Friday?” Change or withhold the notes, then ask “And now?” You can also ask where to collect a badge.</p>
+<fieldset><legend>English notes</legend>
+<label>First excerpt<br><textarea id="note1" rows="2" cols="48" maxlength="256">The office opens at nine, except on Fridays when it opens at seven.</textarea></label><br>
+<label>Second excerpt<br><textarea id="note2" rows="2" cols="48" maxlength="256">Credentials are issued at the east entrance.</textarea></label><br>
+<button id="publish" type="button">Supply notes</button> <button id="swap" type="button">Swap facts</button> <button id="withhold" type="button">Withhold notes</button>
+<p id="publication" role="status">Notes will be supplied when the microphone starts.</p></fieldset>
+<script type="module">
+const el=id=>document.getElementById(id);
+const office=value=>"The office opens at nine, except on Fridays when it opens at "+value+".";
+const entrance=value=>"Credentials are issued at the "+value+" entrance.";
+function send(texts){document.dispatchEvent(new CustomEvent("duplex-control",{detail:{kind:"supply",texts}}));}
+function publish(){send([el("note1").value.trim(),el("note2").value.trim()].filter(Boolean));}
+let swapped=false;
+el("publish").onclick=publish;
+el("swap").onclick=()=>{swapped=!swapped;el("note1").value=office(swapped?"eleven":"seven");el("note2").value=entrance(swapped?"west":"east");publish();};
+el("withhold").onclick=()=>send([]);
+document.addEventListener("duplex-event",({detail:e})=>{
+ if(e.kind==="ready")setTimeout(publish,0);
+ if(e.kind==="visible")el("publication").textContent=e.rows?`Note revision ${e.revision} available to speech`:"Evidence withheld";
+ if(e.kind==="invalid_note")el("publication").textContent=e.message;
+ if(e.kind==="question" || e.kind==="grounded"){
+   const li=document.createElement("li");li.textContent=e.kind==="question"?"Question heard: "+e.intent:"Speaking the grounded answer";el("events").prepend(li);
+ }
+});
+</script>

@@ -1,0 +1,8 @@
+{
+  "hours": ["When do the doors open on Friday", "What time do they open", "Tell me the Friday opening time", "When does the office open", "Which hour on Friday", "What time on Friday"],
+  "badge": ["Where can I pick up my badge", "Which entrance has the badges", "Where are credentials issued", "Where should I collect my pass", "I need the badge pickup location", "Where do I get my badge"],
+  "access": ["What is the entry code", "Tell me the access code", "Which code opens the door", "Read me the visitor code", "What's the code", "What is the access code"],
+  "light": ["Which light should I find", "Which color is the light", "Tell me the light color", "Which light does the note say", "What color should I look for", "What color is the lamp"],
+  "repeat": ["What does the note say", "And now", "What about now", "Check again", "What does it say now", "Tell me again"],
+  "other": ["Hello there", "Thank you", "Good morning", "Stop", "Red", "Blue", "I meant red", "I meant blue", "Choose red", "Choose blue", "The red light please", "The blue light please", "I don't know", "Goodbye", "Thanks for your help"]
+}

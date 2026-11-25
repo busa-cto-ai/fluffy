@@ -1,0 +1,248 @@
+[
+  {
+    "case": "swap-withhold",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true
+    },
+    "summary": {
+      "session": "f9fac107a962440c82f7ddf79d32fe7d",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 258,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 2,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.011625,
+        "outputLatency": 0.748,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 24,
+        "encode_ms": 15.091,
+        "result_to_visible_ms": 83.738,
+        "tick": 0,
+        "encoded_to_visible_ms": 68.647
+      },
+      {
+        "kind": "visible",
+        "revision": 2,
+        "rows": 24,
+        "encode_ms": 14.89,
+        "result_to_visible_ms": 54.853,
+        "tick": 86,
+        "encoded_to_visible_ms": 39.963
+      },
+      {
+        "kind": "visible",
+        "revision": 3,
+        "rows": 0,
+        "encode_ms": 0.386,
+        "result_to_visible_ms": 90.292,
+        "tick": 165,
+        "encoded_to_visible_ms": 89.906
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 47,
+        "last_rendered_sample": 137065,
+        "first_rendered_sample": 96000,
+        "transcript": "The office opens at 7.",
+        "spoken": "seven"
+      },
+      {
+        "label": "eleven",
+        "revision": 2,
+        "tick": 126,
+        "last_rendered_sample": 291626,
+        "first_rendered_sample": 247680,
+        "transcript": "The office opens at 11.",
+        "spoken": "eleven"
+      },
+      {
+        "label": "unknown",
+        "revision": 3,
+        "tick": 197,
+        "last_rendered_sample": 409608,
+        "first_rendered_sample": 384000,
+        "transcript": "I do not know.",
+        "spoken": "unknown"
+      }
+    ]
+  },
+  {
+    "case": "barge",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true
+    },
+    "summary": {
+      "session": "6d2f1923fb024da182bd158a54f2b244",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 137,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [
+        {
+          "old_epoch": 1,
+          "onset_sample": 113566,
+          "last_audible_sample": 115304,
+          "audible_overlap": true,
+          "stop_ms": 72.42
+        }
+      ],
+      "audio_device": {
+        "baseLatency": 0.011625,
+        "outputLatency": 0.809,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 24,
+        "encode_ms": 14.825,
+        "result_to_visible_ms": 86.925,
+        "tick": 0,
+        "encoded_to_visible_ms": 72.1
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 47,
+        "last_rendered_sample": 115304,
+        "first_rendered_sample": 96000,
+        "transcript": "the office.",
+        "spoken": null
+      },
+      {
+        "label": "east",
+        "revision": 1,
+        "tick": 89,
+        "last_rendered_sample": 214142,
+        "first_rendered_sample": 176640,
+        "transcript": "Use the East entrance.",
+        "spoken": "east"
+      }
+    ]
+  },
+  {
+    "case": "mid-speech-swap",
+    "checks": {
+      "capture": true,
+      "playout": true,
+      "labels": true,
+      "spoken": true,
+      "causal": true,
+      "cuts": true,
+      "stopped": true,
+      "changed_during_answer": true
+    },
+    "summary": {
+      "session": "6c2695b079a244b680f37097c796d00e",
+      "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "grounding_checkpoints": {
+        "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+        "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+        "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+        "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      },
+      "stopped_by_client": true,
+      "frames": 119,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "late_packets": 0,
+      "compute_over_80ms": 0,
+      "corrections": [],
+      "audio_device": {
+        "baseLatency": 0.011625,
+        "outputLatency": 0.501,
+        "echoCancellation": true
+      }
+    },
+    "publications": [
+      {
+        "kind": "visible",
+        "revision": 1,
+        "rows": 24,
+        "encode_ms": 10.513,
+        "result_to_visible_ms": 97.327,
+        "tick": 0,
+        "encoded_to_visible_ms": 86.814
+      },
+      {
+        "kind": "visible",
+        "revision": 2,
+        "rows": 24,
+        "encode_ms": 10.955,
+        "result_to_visible_ms": 79.342,
+        "tick": 60,
+        "encoded_to_visible_ms": 68.387
+      }
+    ],
+    "replies": [
+      {
+        "label": "seven",
+        "revision": 1,
+        "tick": 47,
+        "last_rendered_sample": 118110,
+        "first_rendered_sample": 96000,
+        "transcript": "The office can",
+        "spoken": null
+      },
+      {
+        "label": "eleven",
+        "revision": 2,
+        "tick": 60,
+        "last_rendered_sample": 164906,
+        "first_rendered_sample": 120960,
+        "transcript": "The office opens at 11.",
+        "spoken": "eleven"
+      }
+    ]
+  }
+]

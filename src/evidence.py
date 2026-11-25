@@ -101,11 +101,14 @@ class PassageEncoder(nn.Module):
             slice(len(prefix), len(ids) - 1),
         )
 
-    def forward(self, record, byte_limit, pinned):
+    def contextual_states(self, record, byte_limit, pinned):
         ids, segments, body = self.inputs(record, byte_limit, pinned)
         # Single unpadded sequence; encoder self-attention sees every position.
         states = self.bert(input_ids=ids, token_type_ids=segments).last_hidden_state
-        return self.kv(states[0, body]).chunk(2, -1)
+        return states[0, body]
+
+    def forward(self, record, byte_limit, pinned):
+        return self.kv(self.contextual_states(record, byte_limit, pinned)).chunk(2, -1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,29 @@
+{
+  "checkpoint": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+  "seed": 72,
+  "train_examples": 1080,
+  "heldout_targets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "heldout_predictions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "intents": [
+    "hours",
+    "badge",
+    "access",
+    "light",
+    "repeat",
+    "other"
+  ]
+}

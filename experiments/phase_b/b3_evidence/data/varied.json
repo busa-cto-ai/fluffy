@@ -1,0 +1,6 @@
+{
+  "hours":["Start at nine except Friday: {}.", "The Friday schedule begins at {}.", "For Friday visitors the opening hour is {}.", "Normal days begin at {other}. On Friday the office opens at {}."],
+  "badge":["Pass holders should head {} to collect a badge.", "The {} gate handles visitor credentials.", "Visitors enter on the {other} side, but badges are issued at the {} entrance."],
+  "access":["Enter {} on the visitor keypad.", "The visitor combination reads {}.", "The old code was {other}. Use {} to get inside."],
+  "light":["The status indicator glows {}.", "The specified color is {}.", "Choose the {} one.", "For the beacon, select {}.", "A {} indicator is required.", "The old lamp was {other}. The current light is {}."]
+}

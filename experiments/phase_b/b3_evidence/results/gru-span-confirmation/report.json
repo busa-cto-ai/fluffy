@@ -1,0 +1,1149 @@
+{
+  "encoder": "gru",
+  "reader": "2c2a761148e14326061f5552174d147fe2912b557f62133377ec77d1d76f0c1b",
+  "correct": 24,
+  "cases": [
+    {
+      "case": "hours-0",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [
+        "Friday visitors can enter at seven. The usual hour is nine.",
+        "Credentials are issued at the east entrance."
+      ],
+      "target": "seven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 104,
+          "encode_ms": 4.919,
+          "result_to_visible_ms": 35.247,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "seven",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.8797,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "8abca316a88c9dfd80e4437ab8337690a0b26022303be733b91c3e39e3eec8c8",
+      "transcript": "The office opens at 7.",
+      "spoken_fact": "seven"
+    },
+    {
+      "case": "hours-0-reordered",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [
+        "Credentials are issued at the east entrance.",
+        "Friday visitors can enter at seven. The usual hour is nine."
+      ],
+      "target": "seven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 104,
+          "encode_ms": 5.382,
+          "result_to_visible_ms": 35.1,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "seven",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.8797,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "8abca316a88c9dfd80e4437ab8337690a0b26022303be733b91c3e39e3eec8c8",
+      "transcript": "The office opens at 7.",
+      "spoken_fact": "seven"
+    },
+    {
+      "case": "hours-1",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [
+        "Friday visitors can enter at eleven. The usual hour is nine.",
+        "Credentials are issued at the east entrance."
+      ],
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 105,
+          "encode_ms": 5.324,
+          "result_to_visible_ms": 44.306,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.8826,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "spoken_fact": "eleven"
+    },
+    {
+      "case": "hours-1-reordered",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [
+        "Credentials are issued at the east entrance.",
+        "Friday visitors can enter at eleven. The usual hour is nine."
+      ],
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 105,
+          "encode_ms": 3.936,
+          "result_to_visible_ms": 28.671,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.8826,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "spoken_fact": "eleven"
+    },
+    {
+      "case": "hours-withheld",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 0,
+          "encode_ms": 0.637,
+          "result_to_visible_ms": 29.189,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "hours-irrelevant",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6"
+      ],
+      "texts": [
+        "Credentials are issued at the east entrance."
+      ],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 45,
+          "encode_ms": 2.783,
+          "result_to_visible_ms": 33.796,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9977,
+          "tick": 35
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "badge-0",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [
+        "The east door is the collection point for visitor badges.",
+        "Use access code R-4017 for the visitor entrance."
+      ],
+      "target": "east",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 106,
+          "encode_ms": 3.778,
+          "result_to_visible_ms": 32.039,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "east",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9991,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "209b8c2bf2f86cd396df165f2cb677130ccf23940050475b592d7d671b7ee06f",
+      "transcript": "Use the East entrance.",
+      "spoken_fact": "east"
+    },
+    {
+      "case": "badge-0-reordered",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [
+        "Use access code R-4017 for the visitor entrance.",
+        "The east door is the collection point for visitor badges."
+      ],
+      "target": "east",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 106,
+          "encode_ms": 4.579,
+          "result_to_visible_ms": 37.575,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "east",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9991,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "209b8c2bf2f86cd396df165f2cb677130ccf23940050475b592d7d671b7ee06f",
+      "transcript": "Use the East entrance.",
+      "spoken_fact": "east"
+    },
+    {
+      "case": "badge-1",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [
+        "The west door is the collection point for visitor badges.",
+        "Use access code R-4017 for the visitor entrance."
+      ],
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 106,
+          "encode_ms": 5.263,
+          "result_to_visible_ms": 35.878,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9992,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "spoken_fact": "west"
+    },
+    {
+      "case": "badge-1-reordered",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [
+        "Use access code R-4017 for the visitor entrance.",
+        "The west door is the collection point for visitor badges."
+      ],
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 106,
+          "encode_ms": 4.222,
+          "result_to_visible_ms": 37.146,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9992,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "spoken_fact": "west"
+    },
+    {
+      "case": "badge-withheld",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 0,
+          "encode_ms": 0.456,
+          "result_to_visible_ms": 25.231,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "badge-irrelevant",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737"
+      ],
+      "texts": [
+        "Use access code R-4017 for the visitor entrance."
+      ],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 49,
+          "encode_ms": 2.155,
+          "result_to_visible_ms": 34.506,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9998,
+          "tick": 31
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "access-0",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [
+        "For a visitor, the combination to enter is R-4017.",
+        "The indicator you need is the red one."
+      ],
+      "target": "R-4017",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 89,
+          "encode_ms": 4.091,
+          "result_to_visible_ms": 31.857,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4017",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9892,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "64be0906a2c83ef48339653f20b5d522769e0a8b0b04e5693c8a862038b40bb8",
+      "transcript": "The code is R4017.",
+      "spoken_fact": "R-4017"
+    },
+    {
+      "case": "access-0-reordered",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [
+        "The indicator you need is the red one.",
+        "For a visitor, the combination to enter is R-4017."
+      ],
+      "target": "R-4017",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 89,
+          "encode_ms": 4.918,
+          "result_to_visible_ms": 42.434,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4017",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9892,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "64be0906a2c83ef48339653f20b5d522769e0a8b0b04e5693c8a862038b40bb8",
+      "transcript": "The code is R4017.",
+      "spoken_fact": "R-4017"
+    },
+    {
+      "case": "access-1",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [
+        "For a visitor, the combination to enter is R-4107.",
+        "The indicator you need is the red one."
+      ],
+      "target": "R-4107",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 89,
+          "encode_ms": 4.084,
+          "result_to_visible_ms": 34.667,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4107",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9911,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "a94034b92f4933ffbc1e48e1802660699ee13bd10cf46394d20a8c5bf9e9a359",
+      "transcript": "The code is R4107.",
+      "spoken_fact": "R-4107"
+    },
+    {
+      "case": "access-1-reordered",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [
+        "The indicator you need is the red one.",
+        "For a visitor, the combination to enter is R-4107."
+      ],
+      "target": "R-4107",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 89,
+          "encode_ms": 3.844,
+          "result_to_visible_ms": 32.554,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "R-4107",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9911,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "a94034b92f4933ffbc1e48e1802660699ee13bd10cf46394d20a8c5bf9e9a359",
+      "transcript": "The code is R4107.",
+      "spoken_fact": "R-4107"
+    },
+    {
+      "case": "access-withheld",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 0,
+          "encode_ms": 0.866,
+          "result_to_visible_ms": 28.883,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "access-irrelevant",
+      "input_sha256": [
+        "893cd4b1dd7434ccab47e0ed04287941542d2013f58995db6394667da4a0e533"
+      ],
+      "texts": [
+        "The indicator you need is the red one."
+      ],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 719,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 39,
+          "encode_ms": 3.022,
+          "result_to_visible_ms": 30.659,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "access",
+          "confidence": 0.7372,
+          "tick": 26
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9994,
+          "tick": 26
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "light-0",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [
+        "Today's lamp flashes red.",
+        "The office opens at nine, except on Fridays when it opens at seven."
+      ],
+      "target": "red",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 93,
+          "encode_ms": 4.266,
+          "result_to_visible_ms": 32.279,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.4331,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "light-0-reordered",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [
+        "The office opens at nine, except on Fridays when it opens at seven.",
+        "Today's lamp flashes red."
+      ],
+      "target": "red",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 93,
+          "encode_ms": 5.794,
+          "result_to_visible_ms": 30.308,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.4332,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "light-1",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [
+        "Today's lamp flashes blue.",
+        "The office opens at nine, except on Fridays when it opens at seven."
+      ],
+      "target": "blue",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 94,
+          "encode_ms": 4.117,
+          "result_to_visible_ms": 30.608,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "blue",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.7158,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "9f35d91175cbba72d2d7a40a6c57c3aa9dfe006c8265314bcacb9cfbc0285f50",
+      "transcript": "Please find the blue light.",
+      "spoken_fact": "blue"
+    },
+    {
+      "case": "light-1-reordered",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [
+        "The office opens at nine, except on Fridays when it opens at seven.",
+        "Today's lamp flashes blue."
+      ],
+      "target": "blue",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 94,
+          "encode_ms": 4.061,
+          "result_to_visible_ms": 30.916,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "blue",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.7155,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "9f35d91175cbba72d2d7a40a6c57c3aa9dfe006c8265314bcacb9cfbc0285f50",
+      "transcript": "Please find the blue light.",
+      "spoken_fact": "blue"
+    },
+    {
+      "case": "light-withheld",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 0,
+          "encode_ms": 0.478,
+          "result_to_visible_ms": 26.346,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 1.0,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "light-irrelevant",
+      "input_sha256": [
+        "cfdb41147a3ec411aac4873393f0e61abc87f9d580175550132d23a7ab64a4b4"
+      ],
+      "texts": [
+        "The office opens at nine, except on Fridays when it opens at seven."
+      ],
+      "target": "unknown",
+      "events": [
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 68,
+          "encode_ms": 4.61,
+          "result_to_visible_ms": 31.764,
+          "tick": 0
+        },
+        {
+          "kind": "onset",
+          "sample": 4864,
+          "tick": 2
+        },
+        {
+          "kind": "question",
+          "intent": "light",
+          "confidence": 0.6307,
+          "tick": 30
+        },
+        {
+          "kind": "grounded",
+          "label": "unknown",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.5166,
+          "tick": 30
+        }
+      ],
+      "output_sha256": "ef99ff40f1f02148af365f40446b368c8cbc2570392644e519d8c1ba38f69316",
+      "transcript": "I do not know.",
+      "spoken_fact": "unknown"
+    },
+    {
+      "case": "followup-hours",
+      "input_sha256": [
+        "1331d1d02ca21a1470263e5db786bc58a04d8467fda5ec895c695d434926cdd6",
+        "d4a1d9da4a5750460905f11405f419f7fa004b185dee96a0564bf4a013034a6a"
+      ],
+      "texts": [
+        "The office opens at nine, except on Fridays when it opens at eleven.",
+        "Credentials are issued at the west entrance."
+      ],
+      "target": "eleven",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 212,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 113,
+          "encode_ms": 6.095,
+          "result_to_visible_ms": 41.852,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "hours",
+          "confidence": 0.9114,
+          "tick": 35
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9989,
+          "tick": 35
+        },
+        {
+          "kind": "onset",
+          "sample": 194149,
+          "tick": 101
+        },
+        {
+          "kind": "question",
+          "intent": "repeat",
+          "confidence": 0.9737,
+          "tick": 122
+        },
+        {
+          "kind": "grounded",
+          "label": "eleven",
+          "revision": 1,
+          "epoch": 2,
+          "confidence": 0.9989,
+          "tick": 122
+        }
+      ],
+      "output_sha256": "183185ebe293699ea72cc0d4b63aed854698a3d06bf0fdcf0da6cfcaed6006a9",
+      "transcript": "The office opens at 11.",
+      "spoken_fact": "eleven"
+    },
+    {
+      "case": "followup-badge",
+      "input_sha256": [
+        "0e02cc30f2b669edae1e199b05fde44d7932cb7c554603bb15493008eb243737",
+        "d4a1d9da4a5750460905f11405f419f7fa004b185dee96a0564bf4a013034a6a"
+      ],
+      "texts": [
+        "The office opens at nine, except on Fridays when it opens at eleven.",
+        "Credentials are issued at the west entrance."
+      ],
+      "target": "west",
+      "events": [
+        {
+          "kind": "onset",
+          "sample": 503,
+          "tick": 0
+        },
+        {
+          "kind": "visible",
+          "revision": 1,
+          "rows": 113,
+          "encode_ms": 4.487,
+          "result_to_visible_ms": 39.668,
+          "tick": 0
+        },
+        {
+          "kind": "question",
+          "intent": "badge",
+          "confidence": 0.999,
+          "tick": 31
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 1,
+          "epoch": 1,
+          "confidence": 0.9998,
+          "tick": 31
+        },
+        {
+          "kind": "onset",
+          "sample": 169189,
+          "tick": 88
+        },
+        {
+          "kind": "question",
+          "intent": "repeat",
+          "confidence": 0.9718,
+          "tick": 109
+        },
+        {
+          "kind": "grounded",
+          "label": "west",
+          "revision": 1,
+          "epoch": 2,
+          "confidence": 0.9998,
+          "tick": 109
+        }
+      ],
+      "output_sha256": "f398ec5eb61a153adfe522ae17a52ee5f7ccfcdedb5a9e4f4d327f3e477f75e8",
+      "transcript": "Use the West entrance.",
+      "spoken_fact": "west"
+    }
+  ]
+}

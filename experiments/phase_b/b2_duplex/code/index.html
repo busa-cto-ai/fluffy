@@ -13,6 +13,7 @@ const button=get("toggle"), state=get("state");
 let ctx,mic,node,ws,active=false,session="",sent=0,returned=0,voiced=0,misses=0;
 function log(message){const item=document.createElement("li"); item.textContent=message; get("events").prepend(item); if(get("events").children.length>14)get("events").lastChild.remove();}
 function cleanup(){active=false;mic?.getTracks().forEach(t=>t.stop()); mic=null; node?.disconnect();node=null; if(ctx && ctx.state!=="closed")ctx.close();ctx=null;button.textContent="Start microphone";button.disabled=false;}
+document.addEventListener("duplex-control", e=>{if(active && ws?.readyState===WebSocket.OPEN)ws.send(JSON.stringify(e.detail));});
 button.onclick=async()=>{
   if(active){
     active=false;button.disabled=true;state.textContent="Saving trial…";
@@ -38,6 +39,7 @@ button.onclick=async()=>{
         return;
       }
       const e=JSON.parse(data);
+      document.dispatchEvent(new CustomEvent("duplex-event",{detail:e}));
       if(e.kind==="ready"){
         session=e.session;sent=returned=voiced=misses=0; active=true;
         node=new AudioWorkletNode(ctx,"b2-duplex",{outputChannelCount:[1],processorOptions:{frame:e.frame,delay:e.delay}});

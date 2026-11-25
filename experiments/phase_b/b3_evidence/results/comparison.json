@@ -1,0 +1,178 @@
+[
+  {
+    "reader": "paired",
+    "fit": {
+      "seed": 103,
+      "paired": true,
+      "lexical_dropout": false,
+      "steps": 2400,
+      "encoder": "bert",
+      "architecture": "span",
+      "weights": "c55ad861f3b12a39358fe159b1cd55d4b538472702e777f0348422a61a4d0109",
+      "listener": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+      "learned_parameters": 46280
+    },
+    "spoken_scores": {
+      "primary": {
+        "correct": 18,
+        "total": 18,
+        "misses": []
+      },
+      "confirmation": {
+        "correct": 26,
+        "total": 26,
+        "misses": []
+      },
+      "challenge": {
+        "correct": 1,
+        "total": 8,
+        "misses": [
+          [
+            "hours-seven",
+            "seven",
+            "The office opens at 11."
+          ],
+          [
+            "hours-eleven",
+            "eleven",
+            "The office opens at 7."
+          ],
+          [
+            "badge-east",
+            "east",
+            "Use the West entrance."
+          ],
+          [
+            "badge-west",
+            "west",
+            "Use the East entrance."
+          ],
+          [
+            "access-R-4017",
+            "R-4017",
+            "The code is R4107."
+          ],
+          [
+            "access-R-4107",
+            "R-4107",
+            "The code is R4017."
+          ],
+          [
+            "light-red",
+            "red",
+            "Please find the blue light."
+          ]
+        ]
+      },
+      "transfer": {
+        "correct": 7,
+        "total": 8,
+        "misses": [
+          [
+            "light-red",
+            "red",
+            "Please find the blue light."
+          ]
+        ]
+      },
+      "mirrored": {
+        "correct": 8,
+        "total": 16,
+        "misses": [
+          [
+            "hours-seven",
+            "seven",
+            "The office opens at 11."
+          ],
+          [
+            "hours-eleven",
+            "eleven",
+            "The office opens at 7."
+          ],
+          [
+            "badge-east",
+            "east",
+            "Use the West entrance."
+          ],
+          [
+            "badge-west",
+            "west",
+            "Use the East entrance."
+          ],
+          [
+            "access-R-4017",
+            "R-4017",
+            "The code is R4107."
+          ],
+          [
+            "access-R-4107",
+            "R-4107",
+            "The code is R4017."
+          ],
+          [
+            "light-red",
+            "red",
+            "Please find the blue light."
+          ],
+          [
+            "light-red-reversed",
+            "red",
+            "Please find the blue light."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "reader": "paired with role and sentence supervision",
+    "fit": {
+      "seed": 103,
+      "paired": true,
+      "relations": true,
+      "lexical_dropout": false,
+      "averaged": true,
+      "steps": 5200,
+      "encoder": "bert",
+      "architecture": "span",
+      "sentence": true,
+      "semantic": true,
+      "roles": true,
+      "weights": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+      "listener": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+      "learned_parameters": 99528
+    },
+    "spoken_scores": {
+      "primary": {
+        "correct": 18,
+        "total": 18,
+        "misses": []
+      },
+      "confirmation": {
+        "correct": 26,
+        "total": 26,
+        "misses": []
+      },
+      "challenge": {
+        "correct": 7,
+        "total": 8,
+        "misses": [
+          [
+            "hours-seven",
+            "seven",
+            "The office opens at 11."
+          ]
+        ]
+      },
+      "transfer": {
+        "correct": 8,
+        "total": 8,
+        "misses": []
+      },
+      "mirrored": {
+        "correct": 16,
+        "total": 16,
+        "misses": []
+      }
+    }
+  }
+]

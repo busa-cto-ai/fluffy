@@ -15,7 +15,7 @@ from src.synthesis import BOOKS, START, ContentSpeech
 from .prepare import PANEL
 
 
-def fit(data, out, device, steps, seed):
+def fit(data, out, device, steps, seed, inventory=None):
     torch.manual_seed(seed)
     torch.set_float32_matmul_precision("high")
     out.mkdir(parents=True, exist_ok=False)
@@ -23,7 +23,9 @@ def fit(data, out, device, steps, seed):
         json.loads(line) for line in (data / "manifest.jsonl").read_text().splitlines()
     ]
     words = [r["word"] for r in rows]
-    if words != json.loads(PANEL.read_text())["train_words"]:
+    if inventory is None:
+        inventory = json.loads(PANEL.read_text())["train_words"]
+    if words != inventory:
         raise ValueError("Training inventory differs from the reviewed panel")
     admitted = Admission()
     codec = MimiCodec(device)
@@ -70,7 +72,7 @@ def fit(data, out, device, steps, seed):
             recovered = 0
             for word, codes in zip(words, labels.split(lengths), strict=True):
                 prediction = torch.stack(
-                    [c.flatten() for _, c in model.frames(model.text_embeddings(word))]
+                    [c.flatten() for _, c in model.frames(model.content.weight[model.ids[word]][None])]
                 )
                 recovered += int(torch.equal(codes, prediction))
             history.append(

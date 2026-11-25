@@ -1,0 +1,16 @@
+{
+  "seed": 103,
+  "paired": true,
+  "relations": true,
+  "lexical_dropout": false,
+  "averaged": true,
+  "steps": 5200,
+  "encoder": "bert",
+  "architecture": "span",
+  "sentence": true,
+  "semantic": true,
+  "roles": true,
+  "weights": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+  "listener": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+  "learned_parameters": 99528
+}

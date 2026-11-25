@@ -19,7 +19,8 @@
       "review/b1-onset.jsonl",
       "review/b1-block.jsonl",
       "review/content-speech.jsonl",
-      "review/b2-duplex.jsonl"
+      "review/b2-duplex.jsonl",
+      "review/b3-evidence.jsonl"
     ],
     "replay_contexts": [
       {

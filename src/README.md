@@ -2,6 +2,8 @@
 
 The PyTorch policy adds a pretrained bidirectional passage Transformer before audio cross-attention. Its pilot policy has 88.24M parameters. The speech core still runs on an 80 ms clock. [Architecture and learnable components](../docs/architecture.md) · [Structural audit](../evals/evidence-01/report.json)
 
+For live B3 conversation on the laptop, run `python -m experiments.phase_b.b3_evidence.code.serve` and open `http://localhost:9021`. Supply, swap or withhold an English excerpt while the microphone is active. [Trained checkpoints, reproduction and spoken-answer results](../experiments/phase_b/b3_evidence/README.md)
+
 For B1 output-only synthesis, use the trained content head and frozen Mimi. The text and embedding entry points, supported English inventory, checkpoint recipe and held-out results are in the [content-to-speech experiment](../experiments/phase_b/content_speech/README.md).
 
 [Dataset inventory, listening samples, training manifests and download strategy](../datasets/README.md)

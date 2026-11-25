@@ -64,6 +64,36 @@ class Session:
             self.stream = None
         self.input_stream.__exit__(None, None, None)
 
+    def decide(self, seq):
+        engine = self.engine
+        events = []
+        scores = engine.listener(
+            seq, torch.tensor([seq.shape[1]], device=engine.device)
+        ).softmax(-1)[0]
+        which = int(scores.argmax())
+        color = (
+            LABELS[which]
+            if not self.overflow and float(scores[which]) >= 0.65
+            else "other"
+        )
+        events.append(
+            {
+                "kind": "decision",
+                "label": color,
+                "confidence": round(float(scores[which]), 4),
+            }
+        )
+        if color != "other":
+            self.epoch += 1
+            self.stream = engine.reply(color)
+            events.append(
+                {"kind": "reply", "epoch": self.epoch, "label": color}
+            )
+        return events
+
+    def before_output(self, events):
+        """Optional speech conditioning after the current input tick has been processed."""
+
     @torch.inference_mode()
     def step(self, pcm):
         engine = self.engine
@@ -103,32 +133,12 @@ class Session:
                 self.overflow = True
             if self.quiet == QUIET_TICKS:
                 seq = torch.stack(self.turn)[None]
-                scores = engine.listener(
-                    seq, torch.tensor([seq.shape[1]], device=engine.device)
-                ).softmax(-1)[0]
-                which = int(scores.argmax())
-                color = (
-                    LABELS[which]
-                    if not self.overflow and float(scores[which]) >= 0.65
-                    else "other"
-                )
-                events.append(
-                    {
-                        "kind": "decision",
-                        "label": color,
-                        "confidence": round(float(scores[which]), 4),
-                    }
-                )
-                if color != "other":
-                    self.epoch += 1
-                    self.stream = engine.reply(color)
-                    events.append(
-                        {"kind": "reply", "epoch": self.epoch, "label": color}
-                    )
+                events.extend(self.decide(seq))
                 self.turn.clear()
                 self.overflow = False
                 self.quiet = 0
         self.preroll.append(vector)
+        self.before_output(events)
         out = np.zeros(FRAME, dtype="<i2")
         if self.stream is not None:
             block = next(self.stream, None)

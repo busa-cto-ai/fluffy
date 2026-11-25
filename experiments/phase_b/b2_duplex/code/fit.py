@@ -16,9 +16,10 @@ from src.codec import FRAME, MimiCodec
 from .listener import LABELS, QUIET_TICKS, RMS_GATE, Listener, features
 
 
-def extract(codec, root, split, rng):
+def extract(codec, root, split, rng, vocabulary=LABELS, *, contextual=False):
     rows = list(map(json.loads, (root / "manifest.jsonl").read_text().splitlines()))
-    audio, labels = [], []
+    audio, labels, boundaries = [], [], []
+    previous = None
     admission = Admission()
     repeats = 8 if split == "train" else 1
     for row in rows:
@@ -43,8 +44,16 @@ def extract(codec, root, split, rng):
             )
             if k:
                 signal += rng.normal(0, rng.uniform(0, 0.002), len(signal))
+            boundary = 0
+            if contextual and previous is not None and k % 2:
+                gap = int(rng.integers(6, 15)) * FRAME
+                prefix = np.concatenate([previous, np.zeros(gap)])
+                boundary = len(prefix) // FRAME
+                signal = np.concatenate([prefix, signal])
+            boundaries.append(boundary)
             audio.append(torch.tensor(signal, dtype=torch.float32))
-            labels.append(LABELS.index(row["target"]))
+            labels.append(vocabulary.index(row["target"]))
+        previous = pcm
     samples = []
     with torch.no_grad():
         for i in range(0, len(audio), 12):
@@ -52,10 +61,16 @@ def extract(codec, root, split, rng):
             batch = F.pad(batch, (0, (-batch.shape[1]) % FRAME))
             codes = codec.model.encode(batch[:, None])
             tracks = features(codec, codes)
-            for x, track in zip(batch, tracks, strict=True):
-                active = torch.where(
-                    x.reshape(-1, FRAME).square().mean(-1).sqrt() >= RMS_GATE
-                )[0]
+            for x, track, boundary in zip(
+                batch, tracks, boundaries[i : i + len(batch)], strict=True
+            ):
+                active = (
+                    torch.where(
+                        x.reshape(-1, FRAME)[boundary:].square().mean(-1).sqrt()
+                        >= RMS_GATE
+                    )[0]
+                    + boundary
+                )
                 if not len(active):
                     raise ValueError("Silent training example")
                 samples.append(

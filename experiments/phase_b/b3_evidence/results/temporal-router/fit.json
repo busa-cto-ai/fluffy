@@ -1,0 +1,13 @@
+{
+  "seed": 31,
+  "steps": 800,
+  "contextual": true,
+  "temporal": true,
+  "positive": 720,
+  "negative": 2088,
+  "train_manifests": [
+    "712748f6932b9d3b1f7da43eabb386b30bbb5f282cb8d7bd91550e18cce6bb48",
+    "fbba360250ff8d01d31c373e95281475b501208d9257b36d29f31ae4625061ce"
+  ],
+  "weights": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+}

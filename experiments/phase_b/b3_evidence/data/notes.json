@@ -1,0 +1,22 @@
+{
+  "hours": {
+    "title":"Office schedule", "values":["seven","eleven"],
+    "train":["Weekdays start at nine. On Friday the doors open at {}.", "The office opens at {} on Fridays, and nine on other days.", "On Fridays only, the opening time is {} in the morning.", "Nine is the usual opening hour. The Friday exception is {}.", "Friday opening: {}. Regular opening: nine."],
+    "heldout":"The office opens at nine, except on Fridays when it opens at {}."
+  },
+  "badge": {
+    "title":"Badge collection", "values":["east","west"],
+    "train":["Pick up badges at the {} entrance.", "Use the {} doorway for credential collection.", "The {} side is where visitors get their passes.", "Badges can be collected from the {} desk.", "The credential office is in the {} wing."],
+    "heldout":"Credentials are issued at the {} entrance."
+  },
+  "access": {
+    "title":"Visitor entry", "values":["R-4017","R-4107"],
+    "train":["Visitor entry requires {}.", "At the door, enter the code {}.", "The keypad accepts {} for visitor access.", "The entry credential is {}.", "Door code: {}."],
+    "heldout":"Use access code {} for the visitor entrance."
+  },
+  "light": {
+    "title":"Signal instructions", "values":["red","blue"],
+    "train":["Find the {} light.", "The requested signal is {}.", "Look for a lamp colored {}.", "Today's signal color is {}.", "The light to find is {}."],
+    "heldout":"The indicator you need is the {} one."
+  }
+}
