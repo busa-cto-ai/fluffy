@@ -20,7 +20,7 @@ from .crossed_panel import EXPERIMENT
 from .evaluate import write
 
 
-def states(model, codec, path, row):
+def states(model, codec, path, row, *, include_projection=False):
     question = row["transcript"].split(". ")[1]
     question_start = row["prompt_end_tick"] - ticks(speech(row["speaker"], question))
     cutoffs = {
@@ -41,13 +41,24 @@ def states(model, codec, path, row):
         for t, codes in enumerate(user[: max(cutoffs) + 1].cuda()):
             stream.step(codes, dispatch=False)
             if t in cutoffs:
-                result[cutoffs[t]] = stream.last[5][0].double().cpu()
+                speech_state = stream.last[5]
+                point = cutoffs[t]
+                result[point] = speech_state[0].double().cpu()
+                if include_projection:
+                    depth = model.depth_start(speech_state)
+                    torch.testing.assert_close(
+                        model.book_heads[0](depth),
+                        stream.last[-1][:, 0],
+                        rtol=0,
+                        atol=0,
+                    )
+                    result[point + "_projected"] = depth[0].double().cpu()
             # Equal quiet assistant history up to each cutoff, including when the
             # model would have spoken early. No target reply enters the features.
             stream.previous = torch.full_like(stream.previous, model.c.vocab)
     finally:
         stream.close()
-    assert len(result) == len(cutoffs)
+    assert all(name in result for name in cutoffs.values())
     return result
 
 

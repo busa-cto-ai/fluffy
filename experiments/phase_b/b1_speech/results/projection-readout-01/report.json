@@ -1,0 +1,3922 @@
+{
+  "checkpoint_sha256": "33207a693eb4a980c2a1be0724318bf8e1603a4f64fa43e256c09829ca8a9e1a",
+  "input_manifests": {
+    "training": "95a437414cdd533455fb871c5ca74191f25f91dd08a71ea7ce6ece9b4fb41d99",
+    "onset-confirmation": "805a94670abe26a6ff14274256fdada6e6623e5045adbf9b9227e8faedf5fa09",
+    "reserved-phrasing": "e82df0f27bc43588b70ae217cc5e8599eab39f0cea18f665618dd5898b095837"
+  },
+  "dimensions": {
+    "speech": 768,
+    "projected": 128
+  },
+  "singular_value_range": [
+    0.242871103957327,
+    3.6956940259860924
+  ],
+  "cutoffs": {
+    "statement_end": {
+      "speech": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9124610153815759
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9237199795886191
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8872513721910746
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8937526293482058
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8858136829312
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9111991612115712
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9811492972340925
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0383418541878933
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9124610153815759
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9237199795886191
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8872513721910746
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8937526293482058
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8858136829312
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9111991612115712
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9811492972340925
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0383418541878933
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.943821107526564
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9368739226996268
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9493377386359352
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9189151021224051
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0471495605793422
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9867631020401968
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.909723548582723
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9071415718639894
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.943821107526564
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9368739226996268
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9493377386359352
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9189151021224051
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0471495605793422
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9867631020401968
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.909723548582723
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9071415718639894
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.38396815451451194
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.653813394791115
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.612409827457148
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.6262487481253696
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.38396815451451194
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.653813394791115
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.612409827457148
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.6262487481253696
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 8,
+            "pairs": 4,
+            "correct_pairs": 4,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.47745925390427585
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.5826100879112773
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8041130006804897
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.18121519338729813
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.47745925390427585
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.5826100879112773
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8041130006804897
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.18121519338729813
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5033015569391294
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.8699340635197155
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.1053898633933166
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9438342488114075
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5033015569391294
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.8699340635197155
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.1053898633933166
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9438342488114075
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 6,
+            "pairs": 4,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.7106433903044505
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.5790477483470649
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.14560155623762214
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7773804030817792
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.7106433903044505
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.5790477483470649
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.14560155623762214
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7773804030817792
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 12,
+            "pairs": 8,
+            "correct_pairs": 4,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.0483163583666055
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.8382063857419162
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5729850994180773
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9673557272890512
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3858274052492951
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8113012697560706
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3880834143035955
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8048070062411874
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.0483163583666055
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.8382063857419162
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5729850994180773
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9673557272890512
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3858274052492951
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8113012697560706
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3880834143035955
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8048070062411874
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 14,
+            "pairs": 8,
+            "correct_pairs": 6,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8677293223961533
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.09707982019315459
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8813721296731477
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.46576600203881274
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7339465464237693
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9454344502056001
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.02157855644993989
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.774438586516599
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8677293223961533
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.09707982019315459
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8813721296731477
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.46576600203881274
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7339465464237693
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9454344502056001
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.02157855644993989
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.774438586516599
+              }
+            ]
+          }
+        }
+      },
+      "projected": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6694068228596465
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.818039092047524
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8288114938473438
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7656894207693546
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6252407465655891
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8711624206975968
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9440370035401177
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0176097514313995
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6694068228596465
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.818039092047524
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8288114938473438
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7656894207693546
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6252407465655891
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8711624206975968
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9440370035401177
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0176097514313995
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.686187396271937
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7125634242433003
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7596021553298977
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.5741532817138835
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.287769944488275
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0601206584997436
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.5063946465610982
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.4881121600611016
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.686187396271937
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7125634242433003
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7596021553298977
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.5741532817138835
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.287769944488275
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0601206584997436
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.5063946465610982
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.4881121600611016
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.9401889540706516
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.1311325723482198
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.5991062525500161
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.5990975221798482
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.9401889540706516
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.1311325723482198
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.5991062525500161
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.5990975221798482
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 4,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.1644410749432389
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8788210159449563
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.952990122689684
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.704364920659743
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.1644410749432389
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8788210159449563
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.952990122689684
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.704364920659743
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.4728413089950086
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.1708405376960043
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.6758808172317905
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.3750960681509243
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.4728413089950086
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.1708405376960043
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.6758808172317905
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.3750960681509243
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 4,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9927628117915104
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.2465681490636917
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.04829958828453515
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6405097493986165
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9927628117915104
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.2465681490636917
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.04829958828453515
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6405097493986165
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 8,
+            "pairs": 8,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 5.580855262362304
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 5.946798131220292
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 3.6242693833426376
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 3.583008290057611
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.1677382700856764
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.896561798127375
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.2607817751780025
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.36975674904469025
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 5.580855262362304
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 5.946798131220292
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 3.6242693833426376
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 3.583008290057611
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.1677382700856764
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.896561798127375
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.2607817751780025
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.36975674904469025
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 14,
+            "pairs": 8,
+            "correct_pairs": 6,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3284226879345038
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0376795213645469
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1519378865029264
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.2676211140601583
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.060794941917448
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1019634722432876
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.17551473532803685
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9423851450924614
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3284226879345038
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0376795213645469
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1519378865029264
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.2676211140601583
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.060794941917448
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1019634722432876
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.17551473532803685
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9423851450924614
+              }
+            ]
+          }
+        }
+      },
+      "retained": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.851450061439302
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8950546278423217
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8781442655625369
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8688442366706175
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7948007437923211
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8995937765411229
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9662828665895749
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.075082985354765
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.851450061439302
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8950546278423217
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8781442655625369
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8688442366706175
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7948007437923211
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8995937765411229
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9662828665895749
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.075082985354765
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8490012021695768
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8552431845444717
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.880819696727808
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7756027022334739
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1668104587381014
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0292641805981595
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7364565370976734
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7250801383319576
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8490012021695768
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8552431845444717
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.880819696727808
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7756027022334739
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1668104587381014
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0292641805981595
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7364565370976734
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7250801383319576
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.7766610257476743
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.2586985295563239
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.7752834113212392
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.7727716042894037
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.7766610257476743
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.2586985295563239
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.7752834113212392
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.7727716042894037
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 4,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.07854086584800501
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9345130872231746
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9908277844056699
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.28813082147990254
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.07854086584800501
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9345130872231746
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9908277844056699
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.28813082147990254
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 2,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.4837682944482623
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.816706129529461
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.6583670579805667
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.2827820641178742
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.4837682944482623
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.816706129529461
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.6583670579805667
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.2827820641178742
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 4,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8375179616886288
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.9769301061190435
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.06788107296695367
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8755669263473626
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8375179616886288
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.9769301061190435
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.06788107296695367
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8755669263473626
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 10,
+            "pairs": 8,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 2.4307659785517037
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 3.157022174789083
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.0580659329158364
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.450144882557025
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.02665476529892996
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.6371903497235523
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.31997610696132966
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.49427815415938314
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 2.4307659785517037
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 3.157022174789083
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.0580659329158364
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.450144882557025
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.02665476529892996
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.6371903497235523
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.31997610696132966
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.49427815415938314
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 14,
+            "pairs": 8,
+            "correct_pairs": 6,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7796555770461773
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6233566452676613
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.084383629340524
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.353304909887186
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.095290983621617
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0579784348557628
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5605201442106382
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.466254499854269
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7796555770461773
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6233566452676613
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.084383629340524
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.353304909887186
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.095290983621617
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0579784348557628
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5605201442106382
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.466254499854269
+              }
+            ]
+          }
+        }
+      }
+    },
+    "response_onset": {
+      "speech": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.4356135097671081
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8525563262459855
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9030994224780684
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9845908899280347
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0231902857927155
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8432678227278316
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6279728391595067
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1281622816875596
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9247343276862778
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8003634604101653
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7668722367289411
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.0751570845442757
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1458287667975178
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1042984459053269
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8988209854373564
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.45640237110380383
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.3373140513202149
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9815634856250378
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6348573932658796
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.774230286445594
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7171349825700011
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.2436233108919508
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.36631079444322506
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8352773941428152
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.702854895362307
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.580814525337657
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0132276332347767
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7912496123820187
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9112542847497807
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8794606444826285
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7259700399106228
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.804038506843616
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 4,
+            "pairs": 4,
+            "correct_pairs": 0,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -4.73308655837298
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -4.581357139687405
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.9415134171725503
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.1717707636488868
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -4.189136280343534
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.5440266640353332
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.7361037849493122
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.1394954756207005
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 6,
+            "pairs": 4,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.4746163050489338
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.601691683211587
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.33393431909961147
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.4914187373878247
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9948468087097948
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0469756336444171
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.09888398039683058
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.44383154950486353
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 5,
+            "pairs": 4,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -3.3907466668880177
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.3516241101283857
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -4.79915811454976
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -4.571765373285243
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -4.171089652401633
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.486328316980841
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -3.343350024769536
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.0185042475031407
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 6,
+            "pairs": 4,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.32403676720397845
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8138753016362776
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7118245460676713
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.010192195547529911
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.128360441868077
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.9531959291383207
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.2663079401728927
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.3206649612810875
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 9,
+            "pairs": 8,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.23051522257622106
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.164080689594166
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.274405380967978
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.8838705490074734
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.773387974170907
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.4749006073629799
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.41194827810643087
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.8131698814159174
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.05034824818655
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6449336320067663
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.6906814966541208
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.0130234093039276
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.5277832277268844
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.20163080603068959
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.1885616806036703
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.7078431858839271
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 12,
+            "pairs": 8,
+            "correct_pairs": 4,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8368688268548733
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.21339159427865
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5984824608886835
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.37061013978584
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 3.0504680918499627
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.508641933829927
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.3499446567787552
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.1359393216818456
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.38190531083795154
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.3406561409038886
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.22708915693470538
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8973265727290667
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.003175579972675
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.9834591443473442
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.7803423034113827
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.66320348172114
+              }
+            ]
+          }
+        }
+      },
+      "projected": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 15,
+            "pairs": 8,
+            "correct_pairs": 7,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.29370334027247086
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8123071099214079
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7392944822038041
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8880732486956968
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8652609641909268
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6991551637180251
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.022131145374625016
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.6373940682842334
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8796440742728244
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.44694551123747117
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.5895185100586872
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.15916694318972904
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.2081947987365789
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6927983401656007
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.783747579882021
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.09442631466571261
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.4132300339851436
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9779918405173964
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.4537753541324414
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6350853396271208
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.40231726743067386
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.127066218980258
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.19880009177458882
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7072553833557598
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7376256063619243
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.12427241483751544
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9247901268791041
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6435530766041717
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.032357986144509
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8992313085780912
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.14736052131924104
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.4653634870208331
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 5,
+            "pairs": 4,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -3.0132644123466332
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.506701242903463
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.6058656817160992
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.7111681662273877
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.9802722945306925
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.5784674464330866
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8305379144476934
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.1826239317769687
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 7,
+            "pairs": 4,
+            "correct_pairs": 3,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0532771401111272
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.3314023402396131
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.15369473636510395
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.06363187270635545
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9021895577748391
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.594986573449947
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.12526110477064056
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.03740518959052741
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 5,
+            "pairs": 4,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9716813819470524
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.5093501636703486
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -3.106925186924392
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.4011233396100393
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8965784755537636
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 3.571895366365279
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.75064355740262
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.5365226509890912
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 5,
+            "pairs": 4,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.13167284828165865
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.938439769433387
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.031815902995351586
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.5046477596915088
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9834431983323183
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.8806141411433547
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8792037502604664
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.4637202915585483
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 9,
+            "pairs": 8,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.004784288619979343
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9627974685747345
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.8346508348154518
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.3822811838609508
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.189004590319957
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.3604965066241018
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.7338707010704364
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.2245038952557996
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.512843866786227
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.2737942395059674
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1738724564150393
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6284171622193725
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.4125517896084676
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.004962610959825892
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.7432008320150034
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6229471765166866
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 12,
+            "pairs": 8,
+            "correct_pairs": 4,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9399792994519859
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.2096020620898529
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.25267231511256605
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9814500694182116
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 1.1982760695618133
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.976175577119241
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5966099697931223
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1051199091214208
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6842503345555923
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6241720676838594
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.32900133004315657
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8055253347204117
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.4256341957565466
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0451204835434713
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.8718802816151627
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.29337059969756507
+              }
+            ]
+          }
+        }
+      },
+      "retained": {
+        "training": {
+          "kal": {
+            "words": 16,
+            "correct_words": 15,
+            "pairs": 8,
+            "correct_pairs": 7,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.3350281907336998
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.841110181684509
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7808460564726755
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9336967438464115
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.0609889565247879
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8122713144745544
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.29392571030347564
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.3869576319591328
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8932140516799729
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6504142682288365
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6904551819903009
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.13922674611410377
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.1330393416967852
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9345625032708781
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8216463919305466
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.2622559972114791
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 16,
+            "pairs": 8,
+            "correct_pairs": 8,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.4557713543719915
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0090860979366991
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.518434277597795
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7023845065682828
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.5042141382176004
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.2143814087805187
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.23958140318586038
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8035750239279116
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.7637585387515701
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.3260586319278305
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9520392634785193
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7078946658842957
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8979414231155554
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7500222149951704
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.5105056661490066
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.6559455016177562
+              }
+            ]
+          }
+        },
+        "onset-confirmation": {
+          "awb": {
+            "words": 8,
+            "correct_words": 5,
+            "pairs": 4,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1onset-awb-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.1990190206455456
+              },
+              {
+                "session": "b1onset-awb-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.8513529333802543
+              },
+              {
+                "session": "b1onset-awb-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.4196701435071075
+              },
+              {
+                "session": "b1onset-awb-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.5270789849551885
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.880157354764262
+              },
+              {
+                "session": "b1onset-awb-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 4.128867190710636
+              },
+              {
+                "session": "b1onset-awb-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.465558286668565
+              },
+              {
+                "session": "b1onset-awb-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6252699800848011
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 7,
+            "pairs": 4,
+            "correct_pairs": 3,
+            "cases": [
+              {
+                "session": "b1onset-kal-vote-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.3579189125418487
+              },
+              {
+                "session": "b1onset-kal-vote-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.4965202805880486
+              },
+              {
+                "session": "b1onset-kal-went-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.1720441545349296
+              },
+              {
+                "session": "b1onset-kal-went-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.37437195279503954
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9451273701517258
+              },
+              {
+                "session": "b1onset-kal-vote-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.863105248027402
+              },
+              {
+                "session": "b1onset-kal-went-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.06311266979543934
+              },
+              {
+                "session": "b1onset-kal-went-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.2463729657607875
+              }
+            ]
+          }
+        },
+        "reserved-phrasing": {
+          "awb": {
+            "words": 8,
+            "correct_words": 6,
+            "pairs": 4,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1v2-awb-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.013922038326258213
+              },
+              {
+                "session": "b1v2-awb-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.2968920188364406
+              },
+              {
+                "session": "b1v2-awb-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.9106694817743155
+              },
+              {
+                "session": "b1v2-awb-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -3.5420299322821975
+              },
+              {
+                "session": "b1v2-awb-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.6503051598926171
+              },
+              {
+                "session": "b1v2-awb-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 6.0000325902859935
+              },
+              {
+                "session": "b1v2-awb-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.64888876355544
+              },
+              {
+                "session": "b1v2-awb-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.3066457679235723
+              }
+            ]
+          },
+          "kal": {
+            "words": 8,
+            "correct_words": 6,
+            "pairs": 4,
+            "correct_pairs": 2,
+            "cases": [
+              {
+                "session": "b1v2-kal-say-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.013792263196845955
+              },
+              {
+                "session": "b1v2-kal-say-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.9182391391235976
+              },
+              {
+                "session": "b1v2-kal-want-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.39196853284776334
+              },
+              {
+                "session": "b1v2-kal-want-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.1473471609290654
+              },
+              {
+                "session": "b1v2-kal-say-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.9785619902425765
+              },
+              {
+                "session": "b1v2-kal-say-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.8731433547554707
+              },
+              {
+                "session": "b1v2-kal-want-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.9717592485158801
+              },
+              {
+                "session": "b1v2-kal-want-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -1.4230655799394596
+              }
+            ]
+          }
+        },
+        "leave_training_voice_out": {
+          "kal": {
+            "words": 16,
+            "correct_words": 9,
+            "pairs": 8,
+            "correct_pairs": 1,
+            "cases": [
+              {
+                "session": "b1v2-kal-today-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.25752590579436957
+              },
+              {
+                "session": "b1v2-kal-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1646665346089344
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.880262996298122
+              },
+              {
+                "session": "b1v2-kal-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -2.400123722097369
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.4873150210039334
+              },
+              {
+                "session": "b1v2-kal-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.43644258423871735
+              },
+              {
+                "session": "b1v2-kal-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5877801176964015
+              },
+              {
+                "session": "b1v2-kal-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.073760286956311
+              },
+              {
+                "session": "b1v2-kal-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.0447446030173224
+              },
+              {
+                "session": "b1v2-kal-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6102650652240125
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.453686798506568
+              },
+              {
+                "session": "b1v2-kal-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.7695012112425992
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.4904002077447465
+              },
+              {
+                "session": "b1v2-kal-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.18163538737780804
+              },
+              {
+                "session": "b1v2-kal-select-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -2.0563912252848575
+              },
+              {
+                "session": "b1v2-kal-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "red",
+                "score": -0.6572490534813533
+              }
+            ]
+          },
+          "rms": {
+            "words": 16,
+            "correct_words": 12,
+            "pairs": 8,
+            "correct_pairs": 4,
+            "cases": [
+              {
+                "session": "b1v2-rms-today-gap3-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8953994739616954
+              },
+              {
+                "session": "b1v2-rms-today-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.1578629395963715
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.5135123556051207
+              },
+              {
+                "session": "b1v2-rms-pick-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.0927215262775596
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 2.9556540319841003
+              },
+              {
+                "session": "b1v2-rms-answer-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 2.0664206021550235
+              },
+              {
+                "session": "b1v2-rms-select-gap3-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.8895070927097216
+              },
+              {
+                "session": "b1v2-rms-select-gap3-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.5676223556327957
+              },
+              {
+                "session": "b1v2-rms-today-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.8359979546558866
+              },
+              {
+                "session": "b1v2-rms-today-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.7539007104993791
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -0.2512877195893691
+              },
+              {
+                "session": "b1v2-rms-pick-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.8205694744056633
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-red",
+                "expected": "red",
+                "predicted": "red",
+                "score": -1.210218386649011
+              },
+              {
+                "session": "b1v2-rms-answer-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 1.716004314130764
+              },
+              {
+                "session": "b1v2-rms-select-gap9-red",
+                "expected": "red",
+                "predicted": "blue",
+                "score": 0.0715444619391119
+              },
+              {
+                "session": "b1v2-rms-select-gap9-blue",
+                "expected": "blue",
+                "predicted": "blue",
+                "score": 0.3879884916024725
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

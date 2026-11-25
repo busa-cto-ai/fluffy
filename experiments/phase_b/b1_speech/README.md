@@ -86,6 +86,8 @@ The follow-up fit added 32 balanced recordings and tested both checkpoints and s
 
 The next fit changed only the first codebook output head. Both ordinary and onset-weighted supervision recovered both words on 2/8 fresh pairs. [Head-only fits and replay](results/onset-head-01/README.md)
 
+A follow-up measured color decoding before and after the 128-dimensional audio projection on identical recordings, including the held-out input voice. [Paired projection readouts](results/projection-readout-01/README.md)
+
 ## Laptop training capacity
 
 Each profile ran two passes of 11 AdamW updates on the same 46.64 seconds of B1 audio, one session per step, with 64-tick chunks and BF16 autocast. The table reports warm-pass throughput and PyTorch peak allocated memory. Input codec shards were precomputed. The profiles exclude checkpoint I/O and exercise the parameters active in the no-tool objective.
