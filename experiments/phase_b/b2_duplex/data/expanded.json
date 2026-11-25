@@ -1,0 +1,10 @@
+{
+  "train": {
+    "color": ["Choose {}", "It was {}", "Actually {}", "No {}", "I said {} please", "The color is {}"],
+    "other": ["Thanks", "Thank you very much", "Many thanks", "Thank you for listening", "Thanks for your help", "Very nice", "That was enough", "Never mind", "I'm finished", "Forget it", "No", "Yes", "Okay", "Goodbye", "Sorry about that", "Just a minute", "Please hold on", "Where is the lamp", "Which one", "Could you repeat that", "That's fine", "Good afternoon", "Look over here", "The other one", "Get ready", "Bread", "True", "Read a book"]
+  },
+  "test": {
+    "color": ["Switch it to {}", "Now use {}"],
+    "other": ["All done here", "That will do", "Nothing else"]
+  }
+}

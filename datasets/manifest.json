@@ -18,7 +18,8 @@
       "review/b1-phrasing.jsonl",
       "review/b1-onset.jsonl",
       "review/b1-block.jsonl",
-      "review/content-speech.jsonl"
+      "review/content-speech.jsonl",
+      "review/b2-duplex.jsonl"
     ],
     "replay_contexts": [
       {

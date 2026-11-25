@@ -1,0 +1,14 @@
+{
+  "language": "en",
+  "colors": ["red", "blue"],
+  "train": {
+    "voices": ["kal", "rms", "slt"],
+    "color": ["{}", "{} please", "I choose {}", "Find the {} light", "I meant {}", "No I said {}", "Please use {}", "My choice is {}", "Make it {}", "I want the {} one"],
+    "other": ["Thank you", "Stop", "Which light", "Hello there", "I am done", "Wait please", "Go ahead", "Good morning", "I don't know", "Purple", "Green", "Yellow"]
+  },
+  "test": {
+    "voices": ["awb"],
+    "color": ["The {} light please", "Actually I mean {}", "Let's go with {}"],
+    "other": ["Thanks very much", "Good evening", "Wait a moment"]
+  }
+}

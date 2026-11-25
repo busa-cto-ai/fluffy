@@ -13,7 +13,7 @@ Run these modules from the repository root with the dependencies and pretrained 
 
 ## Behavioral gates
 
-**Speech and interruptions.** Replay from user audio with the policy feeding back its own emitted codes. Score answer correctness, intelligibility, premature speech and silence controls. For a live B2 trial, interrupt an audible answer with a correction. Record capture continuity, time to stop, the corrected spoken answer and missed frame deadlines. [B1 scoring](../experiments/phase_b/b1_speech/README.md) · [Phase criteria](../plan.md)
+**Speech and interruptions.** Replay from user audio with the policy feeding back its own emitted codes. Score answer correctness, intelligibility, premature speech and silence controls. For a live B2 trial, interrupt an audible answer with a correction. Record capture continuity, time to stop, the corrected spoken answer and missed frame deadlines. [B2 human microphone result](../experiments/phase_b/b2_duplex/results/operator-01/report.json) · [B1 scoring](../experiments/phase_b/b1_speech/README.md) · [Phase criteria](../plan.md)
 
 **Evidence.** Replay each of three identical questions with original, swapped and withheld evidence. Blind listeners transcribe the fact they hear. Score the spoken answer separately from the time between backend completion and first-visible tick. The published nine-trial CPU run tested wiring with random speech weights. Grounded accuracy requires trained checkpoints and unseen questions. [Panel instructions](../src/README.md#compare-what-the-two-voices-say) · [Measured wiring results](../evals/evidence-01/panel-smoke.json)
 

@@ -1,0 +1,52 @@
+{
+  "seed": 57,
+  "steps": 400,
+  "train_wavs": 216,
+  "augmented_examples": 1728,
+  "input_width": 1024,
+  "checkpoint_sha256": "2a639c3257306de11caa9655167e9e1d4929cf955d70ee928a5ec70439458ee0",
+  "parameters": 156899,
+  "train_correct": 1728,
+  "heldout_correct": 15,
+  "heldout_target": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0
+  ],
+  "heldout_prediction": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    2,
+    0
+  ],
+  "labels": [
+    "other",
+    "red",
+    "blue"
+  ]
+}

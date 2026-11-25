@@ -1,0 +1,38 @@
+{
+  "seed": 57,
+  "steps": 400,
+  "train_wavs": 96,
+  "augmented_examples": 768,
+  "input_width": 1024,
+  "checkpoint_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+  "parameters": 156899,
+  "train_correct": 768,
+  "heldout_correct": 9,
+  "heldout_target": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0
+  ],
+  "heldout_prediction": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0
+  ],
+  "labels": [
+    "other",
+    "red",
+    "blue"
+  ]
+}

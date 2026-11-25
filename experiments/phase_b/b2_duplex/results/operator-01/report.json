@@ -1,0 +1,129 @@
+{
+  "summary": {
+    "session": "bb0c035e57a14e04a6349d3cd1d66bc5",
+    "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+    "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+    "stopped_by_client": true,
+    "frames": 341,
+    "capture_contiguous": true,
+    "missing_mic_samples": 0,
+    "playout_misses": 0,
+    "late_packets": 0,
+    "compute_over_80ms": 0,
+    "corrections": [
+      {
+        "old_epoch": 1,
+        "onset_sample": 187562,
+        "last_audible_sample": 188166,
+        "audible_overlap": true,
+        "stop_ms": 25.17
+      },
+      {
+        "old_epoch": 5,
+        "onset_sample": 474773,
+        "last_audible_sample": 476509,
+        "audible_overlap": true,
+        "stop_ms": 72.33
+      }
+    ],
+    "audio_device": {
+      "baseLatency": 0.01,
+      "outputLatency": 0.041,
+      "echoCancellation": true
+    }
+  },
+  "requested_transition": [
+    "red",
+    "blue"
+  ],
+  "decisions": [
+    {
+      "kind": "decision",
+      "label": "other",
+      "confidence": 0.9991,
+      "tick": 22
+    },
+    {
+      "kind": "decision",
+      "label": "blue",
+      "confidence": 0.9998,
+      "tick": 77
+    },
+    {
+      "kind": "decision",
+      "label": "other",
+      "confidence": 0.9975,
+      "tick": 105
+    },
+    {
+      "kind": "decision",
+      "label": "red",
+      "confidence": 0.9991,
+      "tick": 121
+    },
+    {
+      "kind": "decision",
+      "label": "blue",
+      "confidence": 0.9988,
+      "tick": 186
+    },
+    {
+      "kind": "decision",
+      "label": "red",
+      "confidence": 0.9991,
+      "tick": 234
+    },
+    {
+      "kind": "decision",
+      "label": "blue",
+      "confidence": 0.9958,
+      "tick": 253
+    }
+  ],
+  "checks": {
+    "capture": true,
+    "playout": true,
+    "requested_correction_demonstrated": true,
+    "saved": true
+  },
+  "interruptions": [
+    {
+      "old_epoch": 1,
+      "onset_sample": 187562,
+      "last_audible_sample": 188166,
+      "audible_overlap": true,
+      "stop_ms": 25.17,
+      "previous_label": "blue",
+      "next_decision": "other",
+      "replacement_transcript": "",
+      "matches_requested_trial": false
+    },
+    {
+      "old_epoch": 5,
+      "onset_sample": 474773,
+      "last_audible_sample": 476509,
+      "audible_overlap": true,
+      "stop_ms": 72.33,
+      "previous_label": "red",
+      "next_decision": "blue",
+      "replacement_transcript": "Please find the blue light.",
+      "matches_requested_trial": true
+    }
+  ],
+  "playout_sha256": "3406346241d157ab7c1bb49580a16e8b8fba07760e07edc7a02ac0b7eba9b931",
+  "operator_observation": {
+    "first_spoken_color": "red",
+    "heard_before_interrupting": "please find the ...",
+    "correction_spoken": "blue",
+    "heard_after_interrupting": "please find the blue light",
+    "judgment": "The first answer stopped immediately. The operator described the switch as very intelligible and responsive."
+  },
+  "measurement": "First detected microphone sample above threshold to the last old-epoch rendered PCM sample above 128/32768. Both sample positions use the 24 kHz browser audio graph clock.",
+  "playout_excerpt": {
+    "file": "data/listening/live-red-to-blue.wav",
+    "first_sample": 449280,
+    "exclusive_end_sample": 564480,
+    "sha256": "f313aa977e0bcacd549d59ee62896976ce8edcfbe0f2695e87b9162d83b624b5",
+    "channels": "Rendered assistant output only"
+  }
+}

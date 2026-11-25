@@ -1,0 +1,249 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "case": "red-to-blue",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": true,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [
+        "red",
+        "blue"
+      ],
+      "final_transcript": "Please find the blue light.",
+      "playout_sha256": "0bb2b19b44b29b89c6b44a0c4c79fffb0346bea60b771f478cdc4555e1ebd034",
+      "summary": {
+        "session": "1da5afab117647f5b9ebdb15c965b095",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 109,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [
+          {
+            "old_epoch": 1,
+            "onset_sample": 80765,
+            "last_audible_sample": 82815,
+            "audible_overlap": true,
+            "stop_ms": 85.42
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.79,
+          "echoCancellation": true
+        }
+      }
+    },
+    {
+      "case": "blue-to-red",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": true,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [
+        "blue",
+        "red"
+      ],
+      "final_transcript": "Please find the red light.",
+      "playout_sha256": "5f8c1cc9a70eececcb98d69db9577cf85e01c7669a5032dacdda85b1e7c3d915",
+      "summary": {
+        "session": "87ca070d439942abae3d5260dad70e75",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 111,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [
+          {
+            "old_epoch": 1,
+            "onset_sample": 80643,
+            "last_audible_sample": 82815,
+            "audible_overlap": true,
+            "stop_ms": 90.5
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.249,
+          "echoCancellation": true
+        }
+      }
+    },
+    {
+      "case": "red-to-red",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": true,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [
+        "red",
+        "red"
+      ],
+      "final_transcript": "Please find the red light.",
+      "playout_sha256": "1049d40811c50425518926a23e5943d92da559f0ae77d6f14dda9a513b62d9b2",
+      "summary": {
+        "session": "fb196d7e15044e12836d1992cd248084",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 111,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [
+          {
+            "old_epoch": 1,
+            "onset_sample": 80640,
+            "last_audible_sample": 82559,
+            "audible_overlap": true,
+            "stop_ms": 79.96
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.538,
+          "echoCancellation": true
+        }
+      }
+    },
+    {
+      "case": "blue-to-other",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": true,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [
+        "blue",
+        "other"
+      ],
+      "final_transcript": "",
+      "playout_sha256": "4aade4709deef414c0359a002f01f4fed66ad1b5ee5b9c2a6c1da8f61b14de3f",
+      "summary": {
+        "session": "21feb164e5c04e06869bf49e9a223ce3",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 109,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [
+          {
+            "old_epoch": 1,
+            "onset_sample": 84485,
+            "last_audible_sample": 86527,
+            "audible_overlap": true,
+            "stop_ms": 85.08
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.34400000000000003,
+          "echoCancellation": true
+        }
+      }
+    },
+    {
+      "case": "blue-alone",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": true,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [
+        "blue"
+      ],
+      "final_transcript": "Please find the blue light.",
+      "playout_sha256": "be4e8b44edad8e0a90fa4f62b53610ed15fef2614672c15b87e5be05d6c5560e",
+      "summary": {
+        "session": "b1ce5b6658bc493bac4125c8958ccdc2",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 78,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.323,
+          "echoCancellation": true
+        }
+      }
+    },
+    {
+      "case": "quiet",
+      "checks": {
+        "decisions": true,
+        "replies": true,
+        "capture": false,
+        "deadlines": true,
+        "clean_stop": true,
+        "interruption": true,
+        "spoken_answer": true
+      },
+      "decisions": [],
+      "final_transcript": "",
+      "playout_sha256": "07d5270232673e00361785888c8f0c05851b1bb1d2aa2fd22a6101d03af3a5e7",
+      "summary": {
+        "session": "9b894e33b7ee4232a26ecfdee1e2e96e",
+        "speech_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+        "listener_sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+        "stopped_by_client": true,
+        "frames": 50,
+        "capture_contiguous": false,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.011625,
+          "outputLatency": 0.456,
+          "echoCancellation": true
+        }
+      }
+    }
+  ]
+}
