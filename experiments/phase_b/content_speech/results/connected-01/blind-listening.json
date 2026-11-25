@@ -1,0 +1,33 @@
+{
+  "checkpoint_sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+  "panel_sha256": "04e8acffaeb096076a443a05c917e40401b318d77ddd3b1bc5b6122ecd50f899",
+  "listener_count": 1,
+  "generated": [
+    {
+      "clip": "A",
+      "wav_sha256": "116f48229d147b38b940cbaae075228a45741f789c3954d649e9fc27ca2ad8a3",
+      "target": "Please move the red box",
+      "blind_transcript": "please new red boss",
+      "word_edits": 3
+    },
+    {
+      "clip": "B",
+      "wav_sha256": "45846f7085ec3dc233792691174d1be1681c1ed6c971809e3b4500a55e2e0459",
+      "target": "Find the red light",
+      "blind_transcript": "find the red light",
+      "word_edits": 0
+    }
+  ],
+  "teacher_reference": {
+    "clip": "reference",
+    "wav_sha256": "329a25e03fedcaf98b517dedb7b9a39ff49dc1893005dec455e6d5866196027d",
+    "target": "Keep the light blue",
+    "blind_transcript": "deep light blue",
+    "word_edits": 2
+  },
+  "speaker_judgment": "Both sounded like the reference speaker",
+  "exact_generated_phrases": 1,
+  "generated_phrase_count": 2,
+  "generated_word_edits": 3,
+  "generated_reference_word_count": 9
+}
