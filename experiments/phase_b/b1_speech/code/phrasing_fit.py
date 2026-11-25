@@ -24,6 +24,12 @@ ONSET_CONFIRMATION = (
 )
 
 
+BLOCK_CONFIRMATION = (
+    ("settled", "I settled on {}.", "Tell me my color."),
+    ("choice", "For this round my choice is {}.", "Which color did I choose?"),
+)
+
+
 def build(out, train, *, reserved=RESERVED, prefix="b1v2"):
     out.mkdir(parents=True, exist_ok=False)
     voices = ("kal", "rms") if train else ("kal", "awb")

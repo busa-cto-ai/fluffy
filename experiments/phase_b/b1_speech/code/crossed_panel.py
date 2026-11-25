@@ -14,7 +14,7 @@ from src.replay import load_policy, replay_session
 
 from .build import COLORS, SPLITS, answer_pairs, speech, ticks, write_wav
 from .evaluate import listening_copy, write
-from .phrasing_fit import ONSET_CONFIRMATION
+from .phrasing_fit import BLOCK_CONFIRMATION, ONSET_CONFIRMATION
 from .phrasing_fit import build as build_phrasing
 
 EXPERIMENT = Path(__file__).resolve().parents[1]
@@ -129,6 +129,9 @@ def crossed_statements(out, panel):
 
 
 def build(out, panel):
+    if panel == "block-confirmation":
+        build_phrasing(out, train=False, reserved=BLOCK_CONFIRMATION, prefix="b1block")
+        return
     if panel == "onset-confirmation":
         build_phrasing(out, train=False, reserved=ONSET_CONFIRMATION, prefix="b1onset")
         return
@@ -224,6 +227,7 @@ if __name__ == "__main__":
                 "timing",
                 "reserved-phrasing",
                 "onset-confirmation",
+                "block-confirmation",
             ),
             default="speaker-wording",
         )

@@ -88,6 +88,8 @@ The next fit changed only the first codebook output head. Both ordinary and onse
 
 A follow-up measured color decoding before and after the 128-dimensional audio projection on identical recordings, including the held-out input voice. [Paired projection readouts](results/projection-readout-01/README.md)
 
+Training only the last temporal block gained one familiar-voice pair on fresh wording. Both checkpoints scored 0/4 on the held-out voice. [Last-block adaptation](results/last-block-01/README.md)
+
 ## Laptop training capacity
 
 Each profile ran two passes of 11 AdamW updates on the same 46.64 seconds of B1 audio, one session per step, with 64-tick chunks and BF16 autocast. The table reports warm-pass throughput and PyTorch peak allocated memory. Input codec shards were precomputed. The profiles exclude checkpoint I/O and exercise the parameters active in the no-tool objective.

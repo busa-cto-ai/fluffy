@@ -16,7 +16,8 @@
     "review_manifests": [
       "review/admitted.jsonl",
       "review/b1-phrasing.jsonl",
-      "review/b1-onset.jsonl"
+      "review/b1-onset.jsonl",
+      "review/b1-block.jsonl"
     ],
     "replay_contexts": [
       {
