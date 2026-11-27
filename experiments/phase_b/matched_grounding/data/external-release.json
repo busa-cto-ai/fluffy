@@ -1,0 +1,16 @@
+{
+  "code": "8c6dfc101b7871baa428424bcdc583b74fb561d9",
+  "tokenizer_repo": "meta-llama/Llama-3.2-3B-Instruct",
+  "tokenizer_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+  "config_sha256": "caf6f8b017130941bbda1d031da416da19989139576570bcac40f7f6a6e72d5d",
+  "codec_and_speech_vocabulary": {
+    "tokenizer-e351c8d8-checkpoint125.safetensors": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "tokenizer_spm_32k_3.model": "78d4336533ddc26f9acf7250d7fb83492152196c6ea4212c841df76933f18d2d"
+  },
+  "reference_tokenizer_sha256": {
+    "config.json": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+    "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+    "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+    "tokenizer_config.json": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e"
+  }
+}

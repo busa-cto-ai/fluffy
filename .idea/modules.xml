@@ -3,6 +3,9 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/fluffy.iml" filepath="$PROJECT_DIR$/.idea/fluffy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/moshi.iml" filepath="$PROJECT_DIR$/.idea/moshi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/rustymimi.iml" filepath="$PROJECT_DIR$/.idea/rustymimi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/tts-python.iml" filepath="$PROJECT_DIR$/.idea/tts-python.iml" />
     </modules>
   </component>
 </project>

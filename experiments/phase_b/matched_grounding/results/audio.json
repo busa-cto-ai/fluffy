@@ -1,0 +1,38 @@
+{
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "day_probe": {
+    "train": {
+      "correct": 32,
+      "wavs": 32,
+      "input_tick_ms_p99": 35.3210561006563
+    },
+    "test": {
+      "correct": 24,
+      "wavs": 24,
+      "input_tick_ms_p99": 32.07332719583064
+    }
+  },
+  "voice": {
+    "seven": {
+      "wav": "seven.wav",
+      "sha256": "ad6fd4b2f3bf2ac23c4d672e800af4038c353c574c1b8d86d7218f2d1c029874",
+      "transcript": "the office opens at 7.",
+      "spoken": "seven",
+      "output_tick_ms_p99": 367.98017140303256
+    },
+    "eleven": {
+      "wav": "eleven.wav",
+      "sha256": "82251a56dcd585c33c5b88c6282445648315c8229f0aec8cc7f1430503a8a9df",
+      "transcript": "The office opens at 11.",
+      "spoken": "eleven",
+      "output_tick_ms_p99": 42.32921892195007
+    },
+    "unknown": {
+      "wav": "unknown.wav",
+      "sha256": "fdbcf0c3598adbc9009536910415bce81195e4daf28d3e79305da7a9f16a96e8",
+      "transcript": "I do not know.",
+      "spoken": "unknown",
+      "output_tick_ms_p99": 25.777219311567023
+    }
+  }
+}

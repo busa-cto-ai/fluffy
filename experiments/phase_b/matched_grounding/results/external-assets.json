@@ -1,0 +1,14 @@
+[
+  {
+    "name": "kyutai/moshika-rag-pytorch-bf16",
+    "revision": "7135a6e3c46abb66c2cd95cb04cbfcbe8376f83d",
+    "sha256": "d584e4476b4feff1a0b0b452e9fe14696dd1319b09663997db4ebd4288933058",
+    "bytes": 15409202784
+  },
+  {
+    "name": "kyutai/ARC4_Encoder_Llama",
+    "revision": "c11e53d1016cc586262ee883755410e2ca47ba3c",
+    "sha256": "e230b5afdafa6138adbaacf79b10995fc0c0d417ff735a2e55d3b7328277bc06",
+    "bytes": 12104403784
+  }
+]

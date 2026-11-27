@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="347" viewBox="0 0 800 347" role="img" aria-labelledby="title desc">
+  <title id="title">B4 speech and retrieval paths</title>
+  <desc id="desc">An acoustic turn can drive direct speech or an asynchronous SEARCH. The state also conditions the document pointer and the fact reader. Only an accepted READ is encoded into the speech evidence bank.</desc>
+  <rect width="800" height="347" fill="white" />
+  <defs>
+    <marker id="audio" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#244e72" />
+    </marker>
+    <marker id="worker" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#276553" />
+    </marker>
+  </defs>
+  <text x="18" y="27" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="650" fill="#244e72">Speech path</text>
+  <text x="177" y="27" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#425360">24 kHz audio · 80 ms per tick</text>
+  <path d="M266 92 V55 H691 V90" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <text x="489" y="48" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#244e72">Direct reply from the color decision</text>
+  <rect x="18" y="92" width="143" height="62" rx="3" fill="#eff5f9" stroke="#244e72" stroke-width="1.3" />
+  <text x="89.5" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Mimi encoder</text>
+  <text x="89.5" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">microphone PCM</text>
+  <rect x="191" y="92" width="152" height="62" rx="3" fill="#eff5f9" stroke="#244e72" stroke-width="1.3" />
+  <text x="267.0" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Acoustic state</text>
+  <text x="267.0" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">listener + router</text>
+  <rect x="419" y="92" width="142" height="62" rx="3" fill="#eff5f9" stroke="#244e72" stroke-width="1.3" />
+  <text x="490.0" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Evidence read</text>
+  <text x="490.0" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">fact or abstention</text>
+  <rect x="595" y="92" width="187" height="62" rx="3" fill="#eff5f9" stroke="#244e72" stroke-width="1.3" />
+  <text x="688.5" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Speech head + Mimi</text>
+  <text x="688.5" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">codes → playout</text>
+  <path d="M161 123 H189" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <path d="M343 123 H417" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <path d="M561 123 H593" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <text x="380" y="114" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#244e72">query</text>
+  <path d="M267 154 V219 H88 V261" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <path d="M267 219 H406 V261" fill="none" stroke="#244e72" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#audio)" />
+  <circle cx="267" cy="219" r="2.8" fill="#244e72" />
+  <text x="110" y="211" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#244e72">Issue lookup</text>
+  <text x="307" y="211" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#244e72">Intent</text>
+  <path d="M708 262 V185 H489 V156" fill="none" stroke="#276553" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#worker)" />
+  <text x="600" y="177" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="500" fill="#276553">Published token K/V</text>
+  <text x="18" y="188" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="650" fill="#276553">Retrieval worker</text>
+  <rect x="18" y="263" width="140" height="62" rx="3" fill="#f0f6f3" stroke="#276553" stroke-width="1.3" />
+  <text x="88.0" y="289" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Query decoder</text>
+  <text x="88.0" y="311" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">UTF-8 bytes</text>
+  <rect x="179" y="263" width="132" height="62" rx="3" fill="#f0f6f3" stroke="#276553" stroke-width="1.3" />
+  <text x="245.0" y="289" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">SEARCH</text>
+  <text x="245.0" y="311" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">titles + previews</text>
+  <rect x="332" y="263" width="148" height="62" rx="3" fill="#f0f6f3" stroke="#276553" stroke-width="1.3" />
+  <text x="406.0" y="289" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Result pointer</text>
+  <text x="406.0" y="311" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">slot or null</text>
+  <rect x="501" y="263" width="110" height="62" rx="3" fill="#f0f6f3" stroke="#276553" stroke-width="1.3" />
+  <text x="556.0" y="289" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">READ</text>
+  <text x="556.0" y="311" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">bound source</text>
+  <rect x="632" y="263" width="150" height="62" rx="3" fill="#f0f6f3" stroke="#276553" stroke-width="1.3" />
+  <text x="707.0" y="289" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15.2" font-weight="650" fill="#172530">Text encoder</text>
+  <text x="707.0" y="311" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#425360">full excerpt</text>
+  <path d="M158 295 H177" fill="none" stroke="#276553" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#worker)" />
+  <path d="M311 295 H330" fill="none" stroke="#276553" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#worker)" />
+  <path d="M480 295 H499" fill="none" stroke="#276553" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#worker)" />
+  <path d="M611 295 H630" fill="none" stroke="#276553" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#worker)" />
+</svg>

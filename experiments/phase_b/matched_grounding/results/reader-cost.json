@@ -1,0 +1,140 @@
+[
+  {
+    "seed": 17,
+    "mode": "pooled",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0234,
+      "p95": 0.0746,
+      "p99": 0.1401
+    },
+    "publication_ms": {
+      "p50": 1.6096,
+      "p95": 2.1777,
+      "p99": 2.3472
+    },
+    "bank_bytes": {
+      "p50": 192.0,
+      "p95": 192.0,
+      "p99": 192.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  },
+  {
+    "seed": 17,
+    "mode": "token",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0552,
+      "p95": 0.2885,
+      "p99": 0.3844
+    },
+    "publication_ms": {
+      "p50": 2.2196,
+      "p95": 3.3662,
+      "p99": 4.5099
+    },
+    "bank_bytes": {
+      "p50": 4812.5,
+      "p95": 6930.0,
+      "p99": 6930.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  },
+  {
+    "seed": 29,
+    "mode": "token",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0458,
+      "p95": 0.2257,
+      "p99": 0.3341
+    },
+    "publication_ms": {
+      "p50": 2.0517,
+      "p95": 3.477,
+      "p99": 3.9212
+    },
+    "bank_bytes": {
+      "p50": 4812.5,
+      "p95": 6930.0,
+      "p99": 6930.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  },
+  {
+    "seed": 29,
+    "mode": "pooled",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0305,
+      "p95": 0.1608,
+      "p99": 0.2571
+    },
+    "publication_ms": {
+      "p50": 2.7912,
+      "p95": 3.9662,
+      "p99": 4.8331
+    },
+    "bank_bytes": {
+      "p50": 192.0,
+      "p95": 192.0,
+      "p99": 192.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  },
+  {
+    "seed": 43,
+    "mode": "pooled",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0233,
+      "p95": 0.0819,
+      "p99": 0.1559
+    },
+    "publication_ms": {
+      "p50": 1.6038,
+      "p95": 2.0408,
+      "p99": 2.5186
+    },
+    "bank_bytes": {
+      "p50": 192.0,
+      "p95": 192.0,
+      "p99": 192.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  },
+  {
+    "seed": 43,
+    "mode": "token",
+    "params": 63651,
+    "cpu_threads": 1,
+    "cached_read_ms": {
+      "p50": 0.0459,
+      "p95": 0.1779,
+      "p99": 0.2628
+    },
+    "publication_ms": {
+      "p50": 1.8421,
+      "p95": 2.3394,
+      "p99": 2.6627
+    },
+    "bank_bytes": {
+      "p50": 4812.5,
+      "p95": 6930.0,
+      "p99": 6930.0
+    },
+    "read_measurements": 1152,
+    "publications": 144
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "method": "two-call",
+    "answerable": 576,
+    "missing": 168,
+    "source_correct": 576,
+    "abstentions": 168,
+    "spoken_answerable": 576,
+    "spoken_missing": 168,
+    "mean_calls": 1.7741935483870968,
+    "compute_ms_p50": 9.74715,
+    "compute_ms_p95": 13.307265000000001
+  },
+  {
+    "method": "one-pointer",
+    "answerable": 576,
+    "missing": 168,
+    "source_correct": 576,
+    "abstentions": 168,
+    "spoken_answerable": 576,
+    "spoken_missing": 168,
+    "mean_calls": 1.0,
+    "compute_ms_p50": 8.816,
+    "compute_ms_p95": 11.715155
+  },
+  {
+    "method": "one-lexical",
+    "answerable": 576,
+    "missing": 168,
+    "source_correct": 576,
+    "abstentions": 168,
+    "spoken_answerable": 576,
+    "spoken_missing": 168,
+    "mean_calls": 1.0,
+    "compute_ms_p50": 4.13095,
+    "compute_ms_p95": 5.94426
+  },
+  {
+    "method": "first",
+    "answerable": 576,
+    "missing": 168,
+    "source_correct": 288,
+    "abstentions": 24,
+    "spoken_answerable": 288,
+    "spoken_missing": 24,
+    "mean_calls": 1.0,
+    "compute_ms_p50": 4.237349999999999,
+    "compute_ms_p95": 6.377335
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "extra_checkpoint_keys": [
+    "embedder.cont_tok.0.weight",
+    "embedder.rec_tok.0.weight"
+  ],
+  "passages": [
+    {
+      "passage": "The first entry on Monday is at seven. The first entry on Friday is at eleven.",
+      "frames": 5,
+      "encoding_ms": 1591.8922729906626
+    },
+    {
+      "passage": "The first entry on Monday is at eleven. The first entry on Friday is at seven.",
+      "frames": 5,
+      "encoding_ms": 55.61453299014829
+    },
+    {
+      "passage": "Visitors on Friday can come in at eleven. Visitors on Monday can come in at seven.",
+      "frames": 5,
+      "encoding_ms": 55.00163498800248
+    },
+    {
+      "passage": "Visitors on Friday can come in at seven. Visitors on Monday can come in at eleven.",
+      "frames": 5,
+      "encoding_ms": 56.086488999426365
+    },
+    {
+      "passage": "At seven the doors unlock on Monday. At eleven the doors unlock on Friday.",
+      "frames": 4,
+      "encoding_ms": 166.12758400151506
+    },
+    {
+      "passage": "At eleven the doors unlock on Monday. At seven the doors unlock on Friday.",
+      "frames": 4,
+      "encoding_ms": 53.01897900062613
+    },
+    {
+      "passage": "Friday has an opening time of eleven. Monday has an opening time of seven.",
+      "frames": 4,
+      "encoding_ms": 48.09706800733693
+    },
+    {
+      "passage": "Friday has an opening time of seven. Monday has an opening time of eleven.",
+      "frames": 4,
+      "encoding_ms": 47.101361997192726
+    },
+    {
+      "passage": "According to the schedule, Monday starts at seven. According to the schedule, Friday starts at eleven.",
+      "frames": 5,
+      "encoding_ms": 45.26381302275695
+    },
+    {
+      "passage": "According to the schedule, Monday starts at eleven. According to the schedule, Friday starts at seven.",
+      "frames": 5,
+      "encoding_ms": 45.81411799881607
+    },
+    {
+      "passage": "On Friday you may enter from eleven. On Monday you may enter from seven.",
+      "frames": 4,
+      "encoding_ms": 43.27308697975241
+    },
+    {
+      "passage": "On Friday you may enter from seven. On Monday you may enter from eleven.",
+      "frames": 4,
+      "encoding_ms": 50.774461997207254
+    }
+  ]
+}

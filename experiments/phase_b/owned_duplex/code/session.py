@@ -193,6 +193,8 @@ class Session:
                 )
                 self.finished = False
                 self.event("evidence", request_id=request_id, calls=ops, record=record)
+            else:
+                self.event("lookup_empty", request_id=request_id, calls=ops)
         while self.memory and self.memory[0].expires <= self.tick:
             self.memory.popleft()
 
@@ -243,6 +245,8 @@ class Session:
         ):
             self.event("gate")
             self.seeking = False
+        elif self.seeking and self.quiet == 13:
+            self.event("no_dispatch")
         if self.memory:
             hidden = torch.cat([item.hidden for item in self.memory], 1)
             mask = torch.cat([item.padding for item in self.memory], 1)

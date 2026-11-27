@@ -1,0 +1,96 @@
+{
+  "trials": 48,
+  "recordings": 24,
+  "systems": {
+    "pooled": {
+      "correct": 48,
+      "both_assignments_correct": 24,
+      "correct_by_voice_of_24": {
+        "awb": 24,
+        "slt": 24
+      },
+      "correct_by_wording_family_of_8": {
+        "0": 8,
+        "1": 8,
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 8
+      },
+      "reviewed_transcript_correct": 48
+    },
+    "token": {
+      "correct": 42,
+      "both_assignments_correct": 20,
+      "correct_by_voice_of_24": {
+        "awb": 21,
+        "slt": 21
+      },
+      "correct_by_wording_family_of_8": {
+        "0": 8,
+        "1": 8,
+        "2": 4,
+        "3": 8,
+        "4": 6,
+        "5": 8
+      },
+      "reviewed_transcript_correct": 42
+    },
+    "MoshiRAG": {
+      "correct": 8,
+      "both_assignments_correct": 0,
+      "correct_by_voice_of_24": {
+        "awb": 3,
+        "slt": 5
+      },
+      "correct_by_wording_family_of_8": {
+        "0": 3,
+        "1": 1,
+        "2": 3,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "reviewed_transcript_correct": 25
+    },
+    "MoshiRAG withheld": {
+      "correct": 0,
+      "both_assignments_correct": 0,
+      "correct_by_voice_of_24": {
+        "awb": 0,
+        "slt": 0
+      },
+      "correct_by_wording_family_of_8": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    }
+  },
+  "paired_differences": {
+    "pooled vs grounded MoshiRAG": {
+      "both_correct": 8,
+      "only_first_correct": 40,
+      "only_MoshiRAG_correct": 0,
+      "neither_correct": 0,
+      "accuracy_difference_pp": 83.33333333333333
+    },
+    "token vs grounded MoshiRAG": {
+      "both_correct": 6,
+      "only_first_correct": 36,
+      "only_MoshiRAG_correct": 2,
+      "neither_correct": 4,
+      "accuracy_difference_pp": 70.83333333333333
+    },
+    "MoshiRAG withheld vs grounded MoshiRAG": {
+      "both_correct": 0,
+      "only_first_correct": 0,
+      "only_MoshiRAG_correct": 8,
+      "neither_correct": 40,
+      "accuracy_difference_pp": -16.666666666666668
+    }
+  }
+}

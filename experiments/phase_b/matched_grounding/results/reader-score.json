@@ -1,0 +1,179 @@
+{
+  "scores": [
+    {
+      "mode": "token",
+      "seed": 17,
+      "kind": "competing",
+      "spoken": 526,
+      "oracle": 528,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 17,
+      "kind": "single",
+      "spoken": 456,
+      "oracle": 456,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 17,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    },
+    {
+      "mode": "token",
+      "seed": 29,
+      "kind": "competing",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 29,
+      "kind": "single",
+      "spoken": 528,
+      "oracle": 528,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 29,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    },
+    {
+      "mode": "token",
+      "seed": 43,
+      "kind": "competing",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 43,
+      "kind": "single",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "token",
+      "seed": 43,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    },
+    {
+      "mode": "pooled",
+      "seed": 17,
+      "kind": "competing",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 17,
+      "kind": "single",
+      "spoken": 540,
+      "oracle": 540,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 17,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    },
+    {
+      "mode": "pooled",
+      "seed": 29,
+      "kind": "competing",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 29,
+      "kind": "single",
+      "spoken": 576,
+      "oracle": 576,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 29,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    },
+    {
+      "mode": "pooled",
+      "seed": 43,
+      "kind": "competing",
+      "spoken": 564,
+      "oracle": 564,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 43,
+      "kind": "single",
+      "spoken": 551,
+      "oracle": 552,
+      "total": 576
+    },
+    {
+      "mode": "pooled",
+      "seed": 43,
+      "kind": "unrelated",
+      "spoken": 48,
+      "oracle": 48,
+      "total": 48
+    }
+  ],
+  "paired_gain": -0.02199074074074074,
+  "seed_gains": [
+    -0.08680555555555555,
+    0.0,
+    0.020833333333333332
+  ],
+  "crossed_bootstrap_95": [
+    -0.11461226851851851,
+    0.027777777777777776
+  ],
+  "bootstrap_replications": 5000,
+  "equivalent_within_5pp": false,
+  "mean_gain_by_question_family": [
+    -0.020833333333333332,
+    -0.020833333333333332,
+    -0.020833333333333332,
+    -0.024305555555555556,
+    -0.024305555555555556,
+    -0.020833333333333332
+  ],
+  "mean_gain_by_passage_family": [
+    0.0,
+    0.0,
+    -0.09027777777777778,
+    0.0,
+    -0.041666666666666664,
+    0.0
+  ],
+  "promoted": false,
+  "b4_reader": "pooled",
+  "b4_seed": 17
+}

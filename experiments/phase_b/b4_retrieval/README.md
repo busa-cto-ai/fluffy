@@ -21,6 +21,8 @@ The primary handbook pairs identical titles with opposing facts. Reversing or sh
 
 ## Verified on the RTX 5090 Laptop
 
+On 2026-11-26 the operator confirmed retrieval in the live laptop trial: “It works. I validated the retrieval.” The timing and counts below come from the automated trials.
+
 | Test | Outcome |
 | --- | --- |
 | Matched trajectories | **29/29**. All 20 answerable turns chose the correct source. Opening rank one would select that source on 9/20 of the same lists. Eight missing or obsolete-source cases abstained and one direct turn made zero calls. [Primary traces and transcripts](results/primary/report.json) |
@@ -28,7 +30,7 @@ The primary handbook pairs identical titles with opposing facts. Reversing or sh
 | Paced browser | **7/7 scenarios**, 847 continuous 80 ms frames, zero missing mic samples, late packets or missed playout slots. The badge correction interrupted an audible office answer in **88 ms**, then Fluffy said “Use the east entrance.” The follow-up “check again” initiated a second search about the prior referent. [Rendered audio](data/listening/interrupted-answer.wav) · [Browser scorecard](results/browser/report.json) |
 | Delayed READ | The backend held the office READ across eight additional silent input ticks and the onset of a new question. Only the badge source reached the speaker. Whisper heard “Use the East entrance.” [Pending-request trace](results/superseded/report.json) |
 
-The first fit passed 15/25 primary trajectories. Its incorrect badge query could still retrieve the right document, which is why we score the action independently of speech. Conditioning every byte on the input fixed query drift. The reworded previews subsequently exposed false abstentions. Separating topic and edition supervision and learning edition-token weights on matched suffixes fixed the four development cases. The training and panels share a small vocabulary; broader semantic transfer and live performance with new human speakers remain unmeasured. [Development scores and failures](results/development.json) · [Final totals and artifact hashes](results/summary.json)
+The first fit passed 15/25 primary trajectories. Its incorrect badge query could still retrieve the right document, which is why we score the action independently of speech. Conditioning every byte on the input fixed query drift. The reworded previews subsequently exposed false abstentions. Separating topic and edition supervision and learning edition-token weights on matched suffixes fixed the four development cases. The training and panels share a small vocabulary. Transfer to unfamiliar wording and a broader range of speakers remains open. [Development scores and failures](results/development.json) · [Final totals and artifact hashes](results/summary.json)
 
 ## Reproduce
 

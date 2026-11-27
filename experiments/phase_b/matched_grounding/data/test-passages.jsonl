@@ -1,0 +1,50 @@
+{"text":"The first entry on Monday is at seven. The first entry on Friday is at eleven.","labels":[0,1],"family":0,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"The first entry on Friday is at eleven. The first entry on Monday is at seven.","labels":[0,1],"family":0,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"The first entry on Monday is at eleven. The first entry on Friday is at seven.","labels":[1,0],"family":0,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"The first entry on Friday is at seven. The first entry on Monday is at eleven.","labels":[1,0],"family":0,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"The first entry on Monday is at seven.","labels":[0,2],"family":0,"kind":"single"}
+{"text":"The first entry on Monday is at eleven.","labels":[1,2],"family":0,"kind":"single"}
+{"text":"The first entry on Friday is at seven.","labels":[2,0],"family":0,"kind":"single"}
+{"text":"The first entry on Friday is at eleven.","labels":[2,1],"family":0,"kind":"single"}
+{"text":"Visitors on Monday can come in at seven. Visitors on Friday can come in at eleven.","labels":[0,1],"family":1,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"Visitors on Friday can come in at eleven. Visitors on Monday can come in at seven.","labels":[0,1],"family":1,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"Visitors on Monday can come in at eleven. Visitors on Friday can come in at seven.","labels":[1,0],"family":1,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"Visitors on Friday can come in at seven. Visitors on Monday can come in at eleven.","labels":[1,0],"family":1,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"Visitors on Monday can come in at seven.","labels":[0,2],"family":1,"kind":"single"}
+{"text":"Visitors on Monday can come in at eleven.","labels":[1,2],"family":1,"kind":"single"}
+{"text":"Visitors on Friday can come in at seven.","labels":[2,0],"family":1,"kind":"single"}
+{"text":"Visitors on Friday can come in at eleven.","labels":[2,1],"family":1,"kind":"single"}
+{"text":"At seven the doors unlock on Monday. At eleven the doors unlock on Friday.","labels":[0,1],"family":2,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"At eleven the doors unlock on Friday. At seven the doors unlock on Monday.","labels":[0,1],"family":2,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"At eleven the doors unlock on Monday. At seven the doors unlock on Friday.","labels":[1,0],"family":2,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"At seven the doors unlock on Friday. At eleven the doors unlock on Monday.","labels":[1,0],"family":2,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"At seven the doors unlock on Monday.","labels":[0,2],"family":2,"kind":"single"}
+{"text":"At eleven the doors unlock on Monday.","labels":[1,2],"family":2,"kind":"single"}
+{"text":"At seven the doors unlock on Friday.","labels":[2,0],"family":2,"kind":"single"}
+{"text":"At eleven the doors unlock on Friday.","labels":[2,1],"family":2,"kind":"single"}
+{"text":"Monday has an opening time of seven. Friday has an opening time of eleven.","labels":[0,1],"family":3,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"Friday has an opening time of eleven. Monday has an opening time of seven.","labels":[0,1],"family":3,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"Monday has an opening time of eleven. Friday has an opening time of seven.","labels":[1,0],"family":3,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"Friday has an opening time of seven. Monday has an opening time of eleven.","labels":[1,0],"family":3,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"Monday has an opening time of seven.","labels":[0,2],"family":3,"kind":"single"}
+{"text":"Monday has an opening time of eleven.","labels":[1,2],"family":3,"kind":"single"}
+{"text":"Friday has an opening time of seven.","labels":[2,0],"family":3,"kind":"single"}
+{"text":"Friday has an opening time of eleven.","labels":[2,1],"family":3,"kind":"single"}
+{"text":"According to the schedule, Monday starts at seven. According to the schedule, Friday starts at eleven.","labels":[0,1],"family":4,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"According to the schedule, Friday starts at eleven. According to the schedule, Monday starts at seven.","labels":[0,1],"family":4,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"According to the schedule, Monday starts at eleven. According to the schedule, Friday starts at seven.","labels":[1,0],"family":4,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"According to the schedule, Friday starts at seven. According to the schedule, Monday starts at eleven.","labels":[1,0],"family":4,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"According to the schedule, Monday starts at seven.","labels":[0,2],"family":4,"kind":"single"}
+{"text":"According to the schedule, Monday starts at eleven.","labels":[1,2],"family":4,"kind":"single"}
+{"text":"According to the schedule, Friday starts at seven.","labels":[2,0],"family":4,"kind":"single"}
+{"text":"According to the schedule, Friday starts at eleven.","labels":[2,1],"family":4,"kind":"single"}
+{"text":"On Monday you may enter from seven. On Friday you may enter from eleven.","labels":[0,1],"family":5,"swap":0,"reverse":0,"kind":"competing"}
+{"text":"On Friday you may enter from eleven. On Monday you may enter from seven.","labels":[0,1],"family":5,"swap":0,"reverse":1,"kind":"competing"}
+{"text":"On Monday you may enter from eleven. On Friday you may enter from seven.","labels":[1,0],"family":5,"swap":1,"reverse":0,"kind":"competing"}
+{"text":"On Friday you may enter from seven. On Monday you may enter from eleven.","labels":[1,0],"family":5,"swap":1,"reverse":1,"kind":"competing"}
+{"text":"On Monday you may enter from seven.","labels":[0,2],"family":5,"kind":"single"}
+{"text":"On Monday you may enter from eleven.","labels":[1,2],"family":5,"kind":"single"}
+{"text":"On Friday you may enter from seven.","labels":[2,0],"family":5,"kind":"single"}
+{"text":"On Friday you may enter from eleven.","labels":[2,1],"family":5,"kind":"single"}
+{"text":"Please use the elevator.","labels":[2,2],"family":-1,"kind":"unrelated"}
+{"text":"Visitors sign the book at reception.","labels":[2,2],"family":-1,"kind":"unrelated"}

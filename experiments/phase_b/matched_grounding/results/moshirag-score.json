@@ -1,0 +1,12 @@
+{
+  "supplied_evidence": true,
+  "trials": 48,
+  "recordings": 24,
+  "correct_trials": 8,
+  "both_assignments_correct": 0,
+  "same_waveform_pairs": 0,
+  "prefixes_checked_against_withheld_control": 48,
+  "native_retrieval_signal_before_deadline": 48,
+  "missed_80ms_compute_deadlines": 4,
+  "measured_ticks": 5290
+}

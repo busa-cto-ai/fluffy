@@ -6,12 +6,28 @@ body{max-width:44rem;margin:12vh auto;padding:0 1.5rem;background:#f7f6f2;color:
 h1{font-size:2rem}button{background:#1b5b43;color:white;border:0;border-radius:.4rem;padding:.7rem 1rem;font:inherit;cursor:pointer}
 #status{font-weight:600}li{margin:.25rem 0}
 </style>
-<main><h1>Duplex speech pilot</h1><p>Wear headphones. Say <strong>Alpha</strong> to hear its departure time. While the answer is playing, say <strong>Bravo</strong> to switch shipments.</p>
-<button id="toggle">Start microphone</button><p id="status" role="status">Disconnected</p><ul id="events"></ul></main>
+<main><h1>Duplex speech pilot</h1><p>Ask for shipment Alpha’s departure time. While the answer is playing, ask for Bravo’s departure time.</p>
+<button id="toggle">Start microphone</button><p id="status" role="status">Disconnected</p>
+<p id="stream"></p><p id="checkpoint"></p><ul id="events" aria-label="Model decisions"></ul></main>
 <script type="module">
 const button = document.querySelector("#toggle"), status = document.querySelector("#status"), events = document.querySelector("#events");
 let audio, mic, ws, node;
+const stream = document.querySelector("#stream"), checkpoint = document.querySelector("#checkpoint");
+let timer, sent, received, signalFrames, lastReply, connectedAt;
+function logDecision(text) {
+  const item = document.createElement("li");
+  item.textContent = text;
+  events.prepend(item);
+  if (events.children.length > 12) events.lastElementChild.remove();
+}
+function updateStream() {
+  stream.textContent = `Audio frames sent: ${sent} · Model frames returned: ${received} · Frames with output signal: ${signalFrames}`;
+  const stalled = performance.now() - (lastReply || connectedAt) > 2000;
+  status.textContent = stalled ? (sent ? "Waiting for model frames" : "Waiting for input frames") :
+    (received ? "Listening" : "Waiting for first model frame");
+}
 function stop() {
+  clearInterval(timer);
   if (ws) { ws.onclose = null; ws.close(); ws = null; }
   mic?.getTracks().forEach(track => track.stop()); mic = null;
   if (audio) { audio.close(); audio = null; }
@@ -21,6 +37,9 @@ function stop() {
 button.onclick = async () => {
   if (ws) { stop(); return; }
   button.disabled = true;
+  events.replaceChildren();
+  stream.textContent = ""; checkpoint.textContent = "";
+  status.textContent = "Starting microphone…";
   try {
     audio = new AudioContext({sampleRate:24000}); await audio.resume();
     mic = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,autoGainControl:false,noiseSuppression:false}});
@@ -30,19 +49,29 @@ button.onclick = async () => {
     const input = audio.createMediaStreamSource(mic);
     ws = new WebSocket("ws://" + location.host + "/api/chat"); ws.binaryType = "arraybuffer";
     ws.onopen = () => { input.connect(node); node.connect(audio.destination); button.disabled = false;
-      button.textContent = "Stop microphone"; status.textContent = "Listening"; events.replaceChildren(); };
-    ws.onclose = stop;
-    node.port.onmessage = ({data}) => { if (ws?.readyState === WebSocket.OPEN) ws.send(data); };
+      button.textContent = "Stop microphone";
+      sent = received = signalFrames = lastReply = 0; connectedAt = performance.now();
+      updateStream(); timer = setInterval(updateStream, 250); };
+    ws.onclose = (e) => { stop(); status.textContent = `Model connection closed (${e.code})`; };
+    node.port.onmessage = ({data}) => { if (ws?.readyState === WebSocket.OPEN) { ws.send(data); sent++; } };
     ws.onmessage = ({data}) => {
       if (typeof data !== "string") {
         const epoch = new DataView(data).getUint32(4,true);
-        node.port.postMessage({epoch,pcm:new Int16Array(data,8)},[data]); return;
+        const pcm = new Int16Array(data,8);
+        received++; lastReply = performance.now();
+        if (pcm.some(sample => sample !== 0)) signalFrames++;
+        node.port.postMessage({epoch,pcm},[data]); return;
       }
       const e = JSON.parse(data);
+      if (e.checkpoint) {
+        checkpoint.textContent = `CPU checkpoint ${e.checkpoint.slice(0,12)} · ${e.sample_rate / 1000} kHz · ${1000 * e.frame_samples / e.sample_rate} ms per frame`;
+        return;
+      }
       const line = e.kind === "evidence" ? e.record.source_id + " — " + e.record.records[0] :
-        ({barge_in:"Playback interrupted",dispatch:"Looking up shipment",stale:"Obsolete result discarded"})[e.kind];
-      if (line) { const item = document.createElement("li"); item.textContent = line; events.prepend(item);
-        if (events.children.length > 6) events.lastElementChild.remove(); }
+        ({input_onset:"Input signal detected", no_dispatch:"Pause detected. Model did not request a lookup.",
+          lookup_empty:"Lookup returned no usable record.", tool_error:"Lookup failed: " + e.error,
+          barge_in:"Playback interrupted",dispatch:"Looking up shipment",stale:"Obsolete result discarded"})[e.kind];
+      if (line) logDecision(`${(e.tick * 0.04).toFixed(1)} s · ${line}`);
     };
   } catch (error) { stop(); status.textContent = error.message; }
 };

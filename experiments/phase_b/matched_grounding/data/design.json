@@ -1,0 +1,12 @@
+{
+  "train": {
+    "voices": ["kal", "rms"],
+    "questions": ["When does the office open on {}?", "What are the opening hours on {}?", "What time on {} does the office open?", "Tell me when the office opens on {}.", "On {}, what time does the office open?", "When can I enter on {}?", "What time do doors open on {}?", "Can you give me the opening time for {}?"],
+    "sentences": ["On {day} the office opens at {hour}.", "Opening time for {day} is {hour}.", "Doors open at {hour} on {day}.", "For {day} the opening hour is {hour}.", "{day} visitors may enter at {hour}.", "The office opens on {day} at {hour}."]
+  },
+  "test": {
+    "voices": ["awb", "slt"],
+    "questions": ["How early can I visit the office on {}?", "I'd like the opening time for {} please.", "What time will the doors open on {}?", "For {}, tell me when I can get in.", "When should I arrive for opening on {}?", "Does the handbook give an opening hour for {}?"],
+    "sentences": ["The first entry on {day} is at {hour}.", "Visitors on {day} can come in at {hour}.", "At {hour} the doors unlock on {day}.", "{day} has an opening time of {hour}.", "According to the schedule, {day} starts at {hour}.", "On {day} you may enter from {hour}."]
+  }
+}

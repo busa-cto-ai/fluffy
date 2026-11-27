@@ -20,7 +20,8 @@
       "review/b1-block.jsonl",
       "review/content-speech.jsonl",
       "review/b2-duplex.jsonl",
-      "review/b3-evidence.jsonl"
+      "review/b3-evidence.jsonl",
+      "review/matched-hours-v1.jsonl"
     ],
     "replay_contexts": [
       {

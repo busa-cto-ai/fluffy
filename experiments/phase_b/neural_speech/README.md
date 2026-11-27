@@ -20,6 +20,8 @@ Training used 18 synchronized synthetic request/reply trajectories and three no-
 
 Chromium with a synthetic microphone also observed both sources and 174 consecutive frames. Socket timing ends at client receipt. Human listening and physical playback latency remain unmeasured for this checkpoint. [Browser report](results/browser-01/report.json)
 
+The first reported human Alpha/Bravo trial on port 9004 failed to produce a reply. The operator said both names repeatedly. At 29.4 s the browser showed 735 frames sent, 735 returned and zero with a nonzero output sample. The visible trace included input onsets and three pauses without a lookup. The supplied excerpt contains no dispatch or evidence. The exact gate check that rejected each attempt is unknown. A separate synthetic-browser replay of the recorded Onyx Bravo request also reached a pause without dispatch and returned 125 silent frames at the observation point.
+
 ## Live test and reproduction
 
 Start the microphone and ask “Could you check what time shipment Alpha departs today?” Interrupt during the answer with the same question for Bravo. The demo pack gives Alpha 09:45 and Bravo 14:15. Listen for both the cut and the words after it.
