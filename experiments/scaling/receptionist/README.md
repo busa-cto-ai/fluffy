@@ -4,7 +4,7 @@ Fluffy listens for a service, weekday and requested field, searches the supplied
 
 The reader studies test whether Fluffy preserves an answer across rewordings and changes the relevant answer after a handbook revision. The acoustic studies measure factual pronunciation, intonation, voice preference, when the caller has finished speaking and which information they request. [Natural telephone requests for both hours](telephone-listener.md) · [Binding a withdrawal to its field](field-binding.md) · [Which instruction applies and which fields are current](instruction-scope.md) · [How a handbook instruction changes the spoken answer](operator.md) · [When a missing field may inherit a value](inheritance.md) · [Governing rules across sentences](governing-rules.md) · [Weekday defaults and spoken exceptions](default-rules.md) · [Human callers requesting branch hours](human-hours.md) · [Opening and closing minimal pairs](field-pairs.md) · [Turn completion on handbook requests and spontaneous dialogue](turn-completion.md) · [Word position and caller pauses](weekday-position.md) · [Recognizing weekdays across callers](weekday-speakers.md) · [Verifying proposed spans](proposal-verification.md) · [Paired handbook rewrites](paraphrase-agreement.md) · [Wording inventory](wording-scale.md) · [Factual voice and prosody](phrase-coverage.md)
 
-The [manuscript appendix](../../../Fluffy_Scaling_Study.md) brings together the parameter inventory, voice and retrieval results, and the final matched speech-to-passage attention experiment.
+The [manuscript appendix](../../../archived/Fluffy_Scaling_Study.md) brings together the parameter inventory, voice and retrieval results, and the final matched speech-to-passage attention experiment.
 
 ## Data and controls
 

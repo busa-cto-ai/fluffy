@@ -12,20 +12,21 @@ from .admission import file_hash
 MODELS = Path(__file__).resolve().parents[1] / "models"
 
 
-def release_files(release):
+def release_manifest(release):
     if Path(release).name != release:
         raise ValueError("Expected a release name from models/")
-    files = json.loads((MODELS / f"{release}.json").read_text())["files"]
+    manifest = json.loads((MODELS / f"{release}.json").read_text())
+    files = manifest["files"]
     if not files or any(
         not Path(name).name or Path(name).is_absolute() or ".." in Path(name).parts
         for name in files
     ):
         raise ValueError(f"Invalid bundle paths in {release}")
-    return files
+    return manifest
 
 
 def verify_release(release, directory):
-    files = release_files(release)
+    files = release_manifest(release)["files"]
     for name, spec in files.items():
         path = directory / name
         if not path.is_file():
@@ -40,25 +41,29 @@ def verify_release(release, directory):
         raise ValueError(f"Unexpected release files: {', '.join(sorted(extra))}")
 
 
-def prepare_release(release, directory):
+def prepare_release(release, directory, *, download=False):
     if directory.exists():
         verify_release(release, directory)
         return
-    files = release_files(release)
+    manifest = release_manifest(release)
     directory.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".prepare-", dir=directory.parent) as staging:
         bundle = Path(staging) / "weights"
-        for name, spec in files.items():
-            if "source" in spec:
+        for name, spec in manifest["files"].items():
+            if not download and "source" in spec:
                 source = MODELS.parent / spec["source"]
             else:
                 from huggingface_hub import hf_hub_download
 
+                hub = manifest.get("hub_sources", {}).get(spec.get("hub"), spec)
+                if "repo_id" not in hub:
+                    raise ValueError(f"No public download configured for {release}/{name}")
                 source = hf_hub_download(
-                    spec["repo_id"],
-                    spec["filename"],
-                    revision=spec["revision"],
-                    local_files_only=True,
+                    hub["repo_id"],
+                    spec.get("filename", Path(name).name),
+                    revision=hub["revision"],
+                    local_files_only=not download,
+                    token=False,
                 )
             target = bundle / name
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -74,16 +79,16 @@ def prepare_release(release, directory):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["prepare", "verify"])
+    parser.add_argument("command", choices=["download", "prepare", "verify"])
     parser.add_argument("release", choices=sorted(p.stem for p in MODELS.glob("*.json")))
     parser.add_argument("--directory", type=Path, help="Exact bundle directory")
     args = parser.parse_args()
     directory = args.directory or MODELS / "weights" / args.release
     try:
-        if args.command == "prepare":
-            prepare_release(args.release, directory)
-        else:
+        if args.command == "verify":
             verify_release(args.release, directory)
+        else:
+            prepare_release(args.release, directory, download=args.command == "download")
     except (OSError, ValueError) as error:
         parser.exit(1, f"{error}\n")
     print(f"Verified {args.release} in {directory}")

@@ -1,0 +1,103 @@
+{
+  "release": "b4-handbook-v1",
+  "code_revision": "1c11646",
+  "protocol": "Three fixed recorded questions, each played in Chromium against three handbooks. The server used a fresh Python 3.12 environment, a clean Git snapshot and the restored bundle with Hub access disabled. Whisper small.en transcribed the rendered answer epoch offline.",
+  "archive_sha256": "6b5470f0b560e0b2f6ebb8abc274f56e8635885790c5dc9b0977027a049dbaee",
+  "inputs": {
+    "hours": {
+      "question": "What time does the office open?",
+      "sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa"
+    },
+    "badge": {
+      "question": "Where do I go to collect my badge?",
+      "sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51"
+    },
+    "light": {
+      "question": "What color light should I follow?",
+      "sha256": "d0e6d339fa3168899673d727a7cd94127663ff0ad5a25c53d7bbb635c5a989b3"
+    }
+  },
+  "trials": [
+    {
+      "topic": "hours",
+      "handbook": "standard",
+      "source": "h17",
+      "source_version": 1,
+      "selected": "seven",
+      "transcript": "The office opens at 7.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "hours",
+      "handbook": "alternate",
+      "source": "h17",
+      "source_version": 2,
+      "selected": "eleven",
+      "transcript": "The office opens at 11.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "hours",
+      "handbook": "empty",
+      "source": null,
+      "source_version": null,
+      "selected": "unknown",
+      "transcript": "I do not know.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "badge",
+      "handbook": "standard",
+      "source": "d93",
+      "source_version": 1,
+      "selected": "east",
+      "transcript": "Use the East entrance.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "badge",
+      "handbook": "alternate",
+      "source": "d93",
+      "source_version": 2,
+      "selected": "west",
+      "transcript": "Use the West entrance.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "badge",
+      "handbook": "empty",
+      "source": null,
+      "source_version": null,
+      "selected": "unknown",
+      "transcript": "I do not know.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "light",
+      "handbook": "standard",
+      "source": "x74",
+      "source_version": 1,
+      "selected": "red",
+      "transcript": "Please find the red light.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "light",
+      "handbook": "alternate",
+      "source": "x74",
+      "source_version": 2,
+      "selected": "blue",
+      "transcript": "Please find the blue light.",
+      "playout_misses": 0
+    },
+    {
+      "topic": "light",
+      "handbook": "empty",
+      "source": null,
+      "source_version": null,
+      "selected": "unknown",
+      "transcript": "I do not know.",
+      "playout_misses": 0
+    }
+  ]
+}

@@ -9,6 +9,18 @@ An inference release has a small manifest in Git and a directory of weights outs
 
 The receptionist study keeps acoustic weights, voice identity and pronunciation lexicon in each run’s `voice.pt`. A new refinement from a parent inference checkpoint starts a fresh AdamW optimizer. The long waveform run resumes its own optimizer and random generators from `runs/receptionist-voice-long-wave-01/training/last.pt`. Its `training/voice-step-*.pt` snapshots correspond to individual development evaluations in `progress.json`. The evidence reader keeps its own `last.pt` and development-selected `reader.pt` in `runs/receptionist-reader-long-01/`. [Receptionist training and audition](../experiments/scaling/receptionist/README.md)
 
+## Download the B4 release
+
+On a machine with Python 3.12, run these commands from the checkout. The downloader fetches the seven Fluffy-fitted checkpoints (38.4 MB, MIT) from Hugging Face, the frozen Mimi codec from Kyutai (CC BY 4.0) and the three frozen BERT-Tiny files from Google (Apache 2.0). All three repositories are public. The installer pins each upstream revision and verifies all 11 SHA-256 digests before installing the bundle. [Fluffy checkpoints and model card](https://huggingface.co/natbusa/fluffy-b4-handbook-v1) · [Kyutai model card](https://huggingface.co/kyutai/moshiko-pytorch-bf16) · [Google model card](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2) · [Release manifest](b4-handbook-v1.json)
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-audio.txt
+python -m src.model_store download b4-handbook-v1
+python -m src.model_store verify b4-handbook-v1
+```
+
 ## Prepare or restore B4
 
 On the machine with the original fits, run these commands from the repository root in the audio environment. Preparation copies from the local training runs, `work/bert-tiny/` and the pinned Mimi snapshot in the Hugging Face cache. It verifies the copies before publishing the directory. Repeating the command checks the existing release. [Environment setup](../src/README.md) · [Rebuild the original fits](../experiments/phase_b/b4_retrieval/README.md#reproduce)
@@ -63,4 +75,4 @@ python -m experiments.scaling.receptionist.code.service_fusion_live
 
 Choose **Start microphone** to speak or **Run recorded question** to send the study’s Monday telephone-hours question through the same audio path. With **Original hours**, the published time is 10 a.m. Select **Swapped service hours** and repeat it for 9 a.m. Select **Empty handbook** to test abstention. The page displays the planned reply, the emitted SEARCH, the READ source and the selected excerpt. The audible-frame counter measures actual browser playout.
 
-The server loads the evaluated `speech-37` reader and lexical listener alongside candidate 05’s retrieval policy, voice and frozen assets. It checks their hashes against the replay scorecard. The default research run is `runs/receptionist-service-fusion-01/`. Its `replay/speech-37/caller-kal-0-1.wav` enables the recorded-question control. The microphone works independently. Stopped sessions save their rendered audio and timing under `live/<session>/` in that run. [Scaling appendix](../Fluffy_Scaling_Study.md) · [Launcher](../experiments/scaling/receptionist/code/service_fusion_live.py)
+The server loads the evaluated `speech-37` reader and lexical listener alongside candidate 05’s retrieval policy, voice and frozen assets. It checks their hashes against the replay scorecard. The default research run is `runs/receptionist-service-fusion-01/`. Its `replay/speech-37/caller-kal-0-1.wav` enables the recorded-question control. The microphone works independently. Stopped sessions save their rendered audio and timing under `live/<session>/` in that run. [Scaling appendix](../archived/Fluffy_Scaling_Study.md) · [Launcher](../experiments/scaling/receptionist/code/service_fusion_live.py)

@@ -5,46 +5,66 @@
   "assistant_voice": "flite/slt",
   "text_encoder": "google/bert_uncased_L-2_H-128_A-2@30b0a37ccaaa32f332884b96992754e246e48c5f",
   "scorecard": "experiments/phase_b/b4_retrieval/results/primary/report.json",
+  "hub_sources": {
+    "fluffy": {
+      "repo_id": "natbusa/fluffy-b4-handbook-v1",
+      "revision": "725b385ae53d32dc3f4882ffdb6d79ab1e26fda5"
+    },
+    "bert": {
+      "repo_id": "google/bert_uncased_L-2_H-128_A-2",
+      "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f"
+    }
+  },
   "files": {
     "direct-listener.pt": {
       "source": "runs/b2-duplex-01/listener.pt",
-      "sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7"
+      "sha256": "e63493839538fdc9b6164840062de433b2026bc011fae17bea825ff3cf4eefe7",
+      "hub": "fluffy"
     },
     "direct-voice.pt": {
       "source": "runs/content-speech-connected-01/model.pt",
-      "sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5"
+      "sha256": "10061fdf5a9d1d0c89d47eae1ced2cab5e9f99c4e81d53492a8028702bc335d5",
+      "hub": "fluffy"
     },
     "questions.pt": {
       "source": "runs/b3-audio-01/questions.pt",
-      "sha256": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587"
+      "sha256": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+      "hub": "fluffy"
     },
     "reader.pt": {
       "source": "runs/b3-averaged/reader.pt",
-      "sha256": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae"
+      "sha256": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+      "hub": "fluffy"
     },
     "fact-voice.pt": {
       "source": "runs/b3-phrase-voice/model.pt",
-      "sha256": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151"
+      "sha256": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+      "hub": "fluffy"
     },
     "route.pt": {
       "source": "runs/b3-router-temporal/route.pt",
-      "sha256": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03"
+      "sha256": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+      "hub": "fluffy"
     },
     "retrieval.pt": {
       "source": "runs/b4-retrieval-05/policy.pt",
-      "sha256": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+      "sha256": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6",
+      "hub": "fluffy"
     },
     "bert/config.json": {
       "source": "work/bert-tiny/config.json",
-      "sha256": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39"
+      "sha256": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39",
+      "hub": "bert"
     },
     "bert/vocab.txt": {
       "source": "work/bert-tiny/vocab.txt",
-      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "hub": "bert"
     },
     "bert/model.safetensors": {
       "source": "work/bert-tiny/model.safetensors",
-      "sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414"
+      "sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+      "hub": "bert"
     },
     "mimi.safetensors": {
       "repo_id": "kyutai/moshiko-pytorch-bf16",

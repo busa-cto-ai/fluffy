@@ -1,6 +1,6 @@
 # Receptionist scaling corpus
 
-The [final acoustic-query comparison](../../Fluffy_Scaling_Study.md) pairs 144 synthetic English training calls with 320 generated passages. Its held-out panel uses 16 recordings and 64 new passages with new wording and minute values. The [generator](../../experiments/scaling/receptionist/code/service_fusion_data.py) writes utterance text, speakers, waveform hashes, excerpts and frozen input weight hashes to the run’s `inputs.json`. The selected service and occurrence are supervision and scoring labels.
+The [final acoustic-query comparison](../../archived/Fluffy_Scaling_Study.md) pairs 144 synthetic English training calls with 320 generated passages. Its held-out panel uses 16 recordings and 64 new passages with new wording and minute values. The [generator](../../experiments/scaling/receptionist/code/service_fusion_data.py) writes utterance text, speakers, waveform hashes, excerpts and frozen input weight hashes to the run’s `inputs.json`. The selected service and occurrence are supervision and scoring labels.
 
 Seven additional publishers supply the joint-hours evaluation. Twenty opening and closing requests test exact occurrences and unsupported walk-in hours. The 3,840 Fluffy training passages are generated separately. [Evaluation excerpts and occurrence labels](joint-hours-confirmation.json) · [Training generator and results](../../experiments/scaling/receptionist/joint-hours.md)
 

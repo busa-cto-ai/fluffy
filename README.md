@@ -1,6 +1,22 @@
 # Fluffy
 
-Fluffy studies interruptible speech with asynchronous document retrieval. The modular B4 baseline can hear a question, select a handbook entry and speak a supported fact. A separate shared Transformer trained on no-tool speech is available for scaling experiments. [Feasibility study](Fluffy_Feasibility_Study.md) · [Receptionist scaling appendix](Fluffy_Scaling_Study.md) · [Guided B4 demo](models/README.md#guided-b4-handbook-demo) · [Live receptionist test](models/README.md#live-test-of-the-speech-conditioned-receptionist) · [Model and run instructions](src/README.md) · [Project plan](plan.md)
+Fluffy B4 is an interruptible English speech-to-speech research demo. A spoken question triggers `SEARCH`, a learned pointer selects a handbook entry for `READ`, and the speech model uses the retrieved passage to answer aloud. The microphone stays open during retrieval and playback. [Feasibility study](Fluffy_Feasibility_Study.md) · [Architecture and results](experiments/phase_b/b4_retrieval/README.md)
+
+[Listen to the recorded demo](https://busa-cto-ai.github.io/assets/fluffy/) · [Read the illustrated paper](https://busa-cto-ai.github.io/editorial/fluffy/) · [Get the fitted weights](https://huggingface.co/natbusa/fluffy-b4-handbook-v1)
+
+## Try the B4 demo
+
+On Linux or WSL with a CUDA GPU, use Python 3.12 and the verified `b4-handbook-v1` weight bundle. The setup guide covers installation, checksum verification and the local server. [Restore the weights](models/README.md#download-the-b4-release) · [Launch the demo](models/README.md#guided-b4-handbook-demo)
+
+Choose **Standard handbook**, then say one of the questions as written or use **Run recorded question**.
+
+- What time does the office open?
+- Where do I go to collect my badge?
+- What color light should I follow?
+
+Keep the microphone on, switch to **Updated handbook** and repeat the light question. The answer changes from red to blue. Switch to **Empty handbook** to hear “I do not know.” The guided demo covers these three topics. Open-ended wording can produce a missed or incorrect lookup.
+
+## Repository
 
 | Directory | Contents |
 | --- | --- |
@@ -11,7 +27,7 @@ Fluffy studies interruptible speech with asynchronous document retrieval. The mo
 | [datasets/](datasets/README.md) | Source inventory, reviewed English examples, dataset splits and admission records |
 | [evals/](evals) | Shared admission, numerical and replay checks. Each experiment keeps its behavioral scorecards alongside its recipe. |
 
-Training checkpoints live under `runs/<run-id>/`. Verified inference bundles live under `models/weights/`, including `b4-handbook-v1/` and the current receptionist development candidate, `receptionist-candidate-05/`. [Storage conventions](docs/processes.md#working-directories) · [Receptionist study](experiments/scaling/receptionist/README.md)
+Training checkpoints live under `runs/<run-id>/`. Verified inference bundles live under `models/weights/`. The archived scaling appendix describes the separate receptionist experiments and their limits. [Storage conventions](docs/processes.md#working-directories) · [Archived scaling study](archived/Fluffy_Scaling_Study.md) · [Project plan](plan.md)
 
 Run the architecture audit from the repository root in a Python 3.12 environment.
 
@@ -22,3 +38,7 @@ python -m evals.check --pilot
 ```
 
 Git tags identify earlier models. Use `git tag --list 'fluffy-v*'` to list baselines and `git rev-parse HEAD` to record the exact revision used for a run. [Release history](docs/README.md#release-history)
+
+## License
+
+Fluffy’s original code, documentation and fitted checkpoints are available under MIT. Frozen pretrained models and external datasets retain their upstream licenses. [MIT license](LICENSE) · [Model credits](models/README.md#download-the-b4-release) · [Dataset sources](datasets/README.md)

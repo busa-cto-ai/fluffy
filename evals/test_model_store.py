@@ -41,3 +41,29 @@ class ModelStoreTest(unittest.TestCase):
         self.source.write_bytes(b"reviewed voice")
         model_store.prepare_release("test", self.bundle)
         model_store.verify_release("test", self.bundle)
+
+    def test_public_download_uses_pinned_sources_and_checks_all_bytes(self):
+        spec = {"source": "missing.pt", "sha256": file_hash(self.source)}
+        manifest = {
+            "hub_sources": {"fit": {"repo_id": "author/fit", "revision": "aaa"}},
+            "files": {
+                "voice.pt": {**spec, "hub": "fit"},
+                "base/model.bin": {
+                    **spec, "repo_id": "upstream/base", "revision": "bbb", "filename": "base.bin"
+                },
+            },
+        }
+        (model_store.MODELS / "test.json").write_text(json.dumps(manifest))
+        wrong = self.source.with_suffix(".wrong")
+        wrong.write_bytes(b"wrong")
+        with patch("huggingface_hub.hf_hub_download", side_effect=[self.source, wrong]) as fetch:
+            with self.assertRaisesRegex(ValueError, "SHA-256"):
+                model_store.prepare_release("test", self.bundle, download=True)
+            self.assertFalse(self.bundle.exists())
+            self.assertEqual(
+                [(args, kwargs["revision"], kwargs["token"]) for args, kwargs in fetch.call_args_list],
+                [(("author/fit", "voice.pt"), "aaa", False), (("upstream/base", "base.bin"), "bbb", False)],
+            )
+        with patch("huggingface_hub.hf_hub_download", return_value=self.source):
+            model_store.prepare_release("test", self.bundle, download=True)
+        model_store.verify_release("test", self.bundle)
