@@ -1,0 +1,35 @@
+{
+  "study": "receptionist-v1",
+  "language": "en",
+  "single_reference_voice": "kokoro-v1.0/af_heart",
+  "production_handbooks_available_to_optimizer": false,
+  "schedule_split": "Separate seed, document namespace, wording families and disjoint literal times and room numbers for train, development and test. Current and alternative versions of a document stay in one split.",
+  "caller_split": "450 train, 90 development, 90 final synthetic English questions. Roles, field and day are balanced within each split. Caller voices and question forms are split before rendering.",
+  "selection": "Choose acoustic checkpoint, evidence encoder and renderer using training and development only. Freeze hashes before the first final replay. Report distinct question recordings as well as repeated interventions.",
+  "paired_conditions": [
+    "current",
+    "revision",
+    "empty",
+    "irrelevant",
+    "archived",
+    "swap_descriptions",
+    "missing_field"
+  ],
+  "empty_ablation": "Every factual recording also runs against an empty authorized pack. Score the spoken abstention and any unsupported spoken claim. Separately report irrelevant-body and missing-field abstentions, which require a reader decision.",
+  "measures": [
+    "acoustic slot accuracy",
+    "exact authorized source and version",
+    "selected character span",
+    "default versus day exception",
+    "both sides of a same-recording one-span revision",
+    "transcribed utterance and spoken fact",
+    "failed or late playout",
+    "pitch contour and duration against same voice reference",
+    "blinded human intelligibility, prosody and naturalness"
+  ],
+  "limits": "Synthetic American-English assistant and synthetic callers are development instruments. Keep live human calls and blind listening separate. Schedule reasoning measures default, exception, revision and abstention in this domain.",
+  "training_extensions": {
+    "caller": "675 training-only paraphrases and callers in train-extra.jsonl",
+    "voice": "The matched voice follow-up is specified in voice-scaling.json. All added recordings use the selected af_heart voice and train-only values."
+  }
+}

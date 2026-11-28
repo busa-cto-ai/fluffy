@@ -1,0 +1,100 @@
+{
+  "sources": {
+    "runs/receptionist-clock-range-01/ranges/reader.pt": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "/home/natbusa/projects/fluffy/datasets/receptionist-v1/service-entailment.json": "7713632db90a35e6449389e5641c615ac3ddf928f315c9672515ad1326704e18",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/service_pairs.py": "89a3ff09e962288567720cae2d4a45bd4911d50ca702d6a069af2c23cf148838",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/service_reader.py": "81a4bbd1a03f55843806dadbc8e71880e42bfd6c890102bc838dbf35820d3d7c",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/service_fit.py": "7784d9907dcad88b8a56bc455aa01f3a7a9de28d36ba3d5571514176ac440336",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/range_data.py": "0db5de7aa83fe789eb37a918ae2bee72b2ccaf62eff6f88399d06786f842e6a9",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/range_scope.py": "7b3af7c58d7a0bf3955b37ed03022ed9461efe5203165f75c56ee72b72b1896d",
+    "/home/natbusa/projects/fluffy/experiments/scaling/receptionist/code/range_reader.py": "7994b3118d00de9e17d063f28e27fe6fe3b22dea2e31e69f30025fbf4e4b6f8f",
+    "models/weights/receptionist-candidate-05/modernbert/model.safetensors": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+    "models/weights/receptionist-candidate-05/modernbert/tokenizer.json": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+    "/home/natbusa/projects/fluffy/work/receptionist/nli-deberta-v3-small/tokenizer.json": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964",
+    "/home/natbusa/projects/fluffy/work/receptionist/nli-deberta-v3-small/tokenizer_config.json": "f3eecd07c370ef0bf7dd3780d3cd68cf9c8b00c267e21a208ddcd8f82bfec1a6",
+    "/home/natbusa/projects/fluffy/work/receptionist/nli-deberta-v3-small/config.json": "885d0dceae8fa5c136da9209121ec9eb11160488e840de3bc1f29353674e5712",
+    "/home/natbusa/projects/fluffy/work/receptionist/nli-deberta-v3-small/model.safetensors": "ebc79588dd73ccfb6a3f6078519cfbf512c5305384c5ea1845bc71cd32216e86"
+  },
+  "bank_sha256": "5c8512853c34e19d1776e18a222797bb86d0cbbb858a1151167f4ae78b64b6bd",
+  "documents": {
+    "train": 1280,
+    "calibration": 192,
+    "test": 192
+  },
+  "proposals": {
+    "train": 4578,
+    "calibration": 669,
+    "test": 678
+  },
+  "steps": 6000,
+  "arms": {
+    "context-37": {
+      "calibration": {
+        "supported": 302,
+        "correct_span": 220,
+        "unsupported": 82,
+        "abstained": 69
+      },
+      "test": {
+        "supported": 303,
+        "correct_span": 250,
+        "unsupported": 81,
+        "abstained": 58
+      },
+      "threshold": -4,
+      "reader": "23b36a2760741d9e3ecf8e4efbe1c2f6a86c7f0c56a253eed509c77f59105443",
+      "parameters_fit": 99137
+    },
+    "nli-37": {
+      "calibration": {
+        "supported": 302,
+        "correct_span": 237,
+        "unsupported": 82,
+        "abstained": 72
+      },
+      "test": {
+        "supported": 303,
+        "correct_span": 244,
+        "unsupported": 81,
+        "abstained": 75
+      },
+      "threshold": 0,
+      "reader": "64914426ca8789b214fd44a03ac7ed366ed91b415456e0eb6e17278aa44136be",
+      "parameters_fit": 99137
+    },
+    "context-83": {
+      "calibration": {
+        "supported": 302,
+        "correct_span": 208,
+        "unsupported": 82,
+        "abstained": 70
+      },
+      "test": {
+        "supported": 303,
+        "correct_span": 256,
+        "unsupported": 81,
+        "abstained": 62
+      },
+      "threshold": -4,
+      "reader": "53941b9774654a74256c818939eab68365f3bb04d3602326d68b5fd9800598ac",
+      "parameters_fit": 99137
+    },
+    "nli-83": {
+      "calibration": {
+        "supported": 302,
+        "correct_span": 228,
+        "unsupported": 82,
+        "abstained": 71
+      },
+      "test": {
+        "supported": 303,
+        "correct_span": 235,
+        "unsupported": 81,
+        "abstained": 71
+      },
+      "threshold": 2,
+      "reader": "6913d2b79b6a7cbadf3ac73ba5888e88de854132400db49019d3fe48b99f0d26",
+      "parameters_fit": 99137
+    }
+  }
+}

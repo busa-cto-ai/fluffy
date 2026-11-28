@@ -1,0 +1,423 @@
+{
+  "arms": {
+    "parent": {
+      "af_aoede": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "all": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 176,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 10,
+          "mistranscribed_with_correct_value": 10,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 180,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 12,
+          "mistranscribed_with_correct_value": 12,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "am_eric": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 86,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 4,
+          "mistranscribed_with_correct_value": 4,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      }
+    },
+    "familiar-final": {
+      "af_aoede": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "all": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 176,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 10,
+          "mistranscribed_with_correct_value": 10,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 180,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 12,
+          "mistranscribed_with_correct_value": 12,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "am_eric": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 86,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 4,
+          "mistranscribed_with_correct_value": 4,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      }
+    },
+    "varied-final": {
+      "af_aoede": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "all": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 176,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 10,
+          "mistranscribed_with_correct_value": 10,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 180,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 12,
+          "mistranscribed_with_correct_value": 12,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "am_eric": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 86,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 4,
+          "mistranscribed_with_correct_value": 4,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      }
+    },
+    "localization-localized": {
+      "af_aoede": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "all": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 176,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 10,
+          "mistranscribed_with_correct_value": 10,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 90,
+          "same_planned_reply": 180,
+          "same_scored_pcm_and_plan": 180,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 180,
+          "incorrect_plan_with_correct_day_and_source": 2,
+          "correct_plan_mistranscribed": 12,
+          "mistranscribed_with_correct_value": 12,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      },
+      "am_eric": {
+        "weekday_first": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 86,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 4,
+          "mistranscribed_with_correct_value": 4,
+          "incorrect_day_but_correct_spoken": 0
+        },
+        "weekday_last": {
+          "weekday_gained_vs_parent": 0,
+          "weekday_lost_vs_parent": 0,
+          "weekday_correct": 45,
+          "same_planned_reply": 90,
+          "same_scored_pcm_and_plan": 90,
+          "spoken_gained_vs_parent": 0,
+          "spoken_lost_vs_parent": 0,
+          "correct_day_and_source": 90,
+          "incorrect_plan_with_correct_day_and_source": 1,
+          "correct_plan_mistranscribed": 6,
+          "mistranscribed_with_correct_value": 6,
+          "incorrect_day_but_correct_spoken": 0
+        }
+      }
+    }
+  },
+  "voice": {
+    "reference_panel": "36d3355827796b7500a98f82495cd1023f622cb8bc5213e606a6293365334c87",
+    "isolated_controls_for_misses": {
+      "Please use room three nine six.": {
+        "reference": "Please use Room 396.",
+        "codec": "Please use room 396.",
+        "generated": "Please use Room 396.",
+        "replay": {
+          "Please use ROM 396.": 2
+        }
+      },
+      "Please use room two two nine.": {
+        "reference": "Please use room 229.",
+        "codec": "Please use room 229.",
+        "generated": "Please use RUM 229.",
+        "replay": {
+          "Please use RIM 229.": 4
+        }
+      },
+      "Please use room two nine three.": {
+        "reference": "Please use room 293.",
+        "codec": "Please use room 293.",
+        "generated": "Please use ROM 293.",
+        "replay": {
+          "Please use ROM 293.": 6
+        }
+      }
+    },
+    "trace": "347d763eabc0903941effd068d7b561b8524aaec846492ffea2c2844bea3a587",
+    "correct_plans": 178,
+    "distinct_correctly_planned_replies": 36,
+    "median_over_distinct_replies": {
+      "duration_ratio": {
+        "median": 1.17275918928032,
+        "distinct": 36
+      },
+      "f0_contour_correlation": {
+        "median": 0.39582083605027096,
+        "distinct": 36
+      },
+      "median_f0_error_semitones": {
+        "median": 0.1787965571812622,
+        "distinct": 36
+      }
+    },
+    "incorrect_full_transcripts": {
+      "Please use ROM 293.": 6,
+      "Please use ROM 396.": 2,
+      "Please use RIM 229.": 4
+    }
+  }
+}

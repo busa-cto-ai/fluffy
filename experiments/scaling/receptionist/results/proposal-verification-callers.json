@@ -1,0 +1,22 @@
+{
+  "trace": "ba872c4de6f94c9ce8d47ae82077be91687db87d077fe7b1d890698cf821e20f",
+  "transcripts": "4df375e64a4558657936c9add5b499dce83ca2d7ce51998c6c286ac22c6a76f1",
+  "scores": {
+    "af_sarah": {
+      "recordings": 24,
+      "asr_exact_question": 24,
+      "asr_correct_weekday": 24,
+      "listener_correct_site": 24,
+      "listener_correct_day": 13,
+      "listener_correct_field": 24
+    },
+    "am_adam": {
+      "recordings": 24,
+      "asr_exact_question": 24,
+      "asr_correct_weekday": 24,
+      "listener_correct_site": 24,
+      "listener_correct_day": 24,
+      "listener_correct_field": 24
+    }
+  }
+}

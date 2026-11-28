@@ -1,0 +1,25 @@
+{
+  "reader": "runs/receptionist-fact-rank-01/listwise/reader-005500.pt",
+  "reader_sha256": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+  "fit": {
+    "start": 260000,
+    "count": 384
+  },
+  "calibration": {
+    "start": 270000,
+    "count": 48
+  },
+  "fresh": {
+    "start": 280000,
+    "count": 96
+  },
+  "design": "Use one explicit weekday exception in each handbook. Cycle the requested field through opening, closing and room. Preserve the rule that a missing field has no default fallback. Evaluate the original, the same text with just the requested field deleted, and the same text with just a different field deleted from that weekday entry. Keep the superseded edition in all three. The question, reader, encoder, source title and remaining facts stay fixed within a triplet.",
+  "cutoff_control": "Use the frozen reader's margin between its best written sentence and its null. On calibration retain thresholds giving no more unsupported answers than the native zero threshold. Maximize triplets with exact spans on both supported variants and abstention on requested-field deletion, then minimize unsupported answers, then absolute threshold. Apply one selected threshold to all fresh cases. This measures the reader with known day and field.",
+  "fit_support": {
+    "seed": 41735,
+    "steps": 5000,
+    "interval": 500,
+    "batch_triplets": 24,
+    "design": "Freeze the listwise reader, including written ranking and the token span heads. Learn an additive correction to the null logit from the query-weighted sentence context, passage mean and the day/field distribution. Train on 384 disjoint triplets with binary support loss, a margin between each supported variant and its deletion, and squared correction regularization. Consider a checkpoint only if it makes no more unsupported calibration answers than the native reader. Maximize complete triplets, then abstentions, then earlier step, with the frozen reader eligible at step zero. Report one trained diagnostic if step zero wins."
+  }
+}

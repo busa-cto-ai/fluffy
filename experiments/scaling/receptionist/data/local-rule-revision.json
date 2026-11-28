@@ -1,0 +1,14 @@
+{
+  "first_handbook": 348000,
+  "book_pool": 192,
+  "descriptions": [
+    ["Reception has adopted this instruction", "Reception has set this instruction aside"],
+    ["The service desk now operates on this basis", "The service desk previously operated on this basis"],
+    ["This arrangement is the one to act on", "This arrangement has been overtaken by another"],
+    ["This entry controls today's appointments", "This entry lost its authority after the review"],
+    ["The office asks visitors to rely on this notice", "The office asks visitors to disregard this notice"],
+    ["The registrar put this wording into force", "The registrar took this wording out of force"]
+  ],
+  "arms": ["original", "supervised-7643", "edition-margin"],
+  "selection": "Lock the starting reader, the supervised arm of the first prespecified seed, and the calibration-selected direct edition readout. Use different development caller recordings, new book identities and six new description pairs. Both editions contribute applicable rules to the first passage. Revise one rule only. Per description choose two affected questions, one supported question whose fact is unchanged, and one missing field. Replay each under both wordings and both revisions and with an empty corpus. Count fully correct spoken responses separately for each type."
+}

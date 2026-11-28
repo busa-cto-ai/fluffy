@@ -1,0 +1,101 @@
+{
+  "factored": {
+    "reader": "8c460e173474ab4b03e1dd20422d1493b6104b6df32d01e4e49ad96b62d566cc",
+    "confirmation": {
+      "rows": 288,
+      "ordinary_gate": null,
+      "by_edit": {
+        "complete": [
+          72,
+          18,
+          18,
+          32,
+          7
+        ],
+        "no-opening": [
+          72,
+          48,
+          15,
+          40,
+          1
+        ],
+        "no-closing": [
+          72,
+          14,
+          53,
+          32,
+          4
+        ],
+        "no-room": [
+          72,
+          15,
+          17,
+          49,
+          6
+        ]
+      },
+      "episodes": 36,
+      "full": 1,
+      "hours": 4,
+      "all_edits": 0
+    },
+    "retention": {
+      "exact": 824,
+      "supported": 3455,
+      "null": 421,
+      "missing": 865,
+      "perfect_books": 15,
+      "books": 288
+    }
+  },
+  "combined": {
+    "reader": "e22e9a86bacef1f781930ecdba9230dff0e891ce2f942a098fb3a303d549379b",
+    "confirmation": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          47,
+          43,
+          42,
+          28
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          48,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "retention": {
+      "exact": 824,
+      "supported": 3455,
+      "null": 346,
+      "missing": 865,
+      "perfect_books": 10,
+      "books": 288
+    },
+    "trainable": 72202
+  }
+}

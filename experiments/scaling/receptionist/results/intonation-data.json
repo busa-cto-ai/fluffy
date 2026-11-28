@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "reference": "kokoro-v1.0/af_heart",
+  "existing_acoustic_training_inventory": {
+    "original_utterances": 3505,
+    "distinct_existing_questions": 539,
+    "existing_word_matched_pairs": 0
+  },
+  "new_reference_audio": {
+    "train-intonation": {
+      "recordings": 512,
+      "word_matched_pairs": 256,
+      "measurable_pairs": 256,
+      "reference_contrast_at_least_one_semitone": 109,
+      "positive_at_least_one_semitone": 44,
+      "negative_at_least_one_semitone": 65,
+      "manifest_sha256": "b4a0c5ab2e1e41128184f3879951f002f78becdd94defaa6df42fad56ec74dd9"
+    },
+    "calibration-intonation": {
+      "recordings": 128,
+      "word_matched_pairs": 64,
+      "measurable_pairs": 64,
+      "reference_contrast_at_least_one_semitone": 27,
+      "positive_at_least_one_semitone": 18,
+      "negative_at_least_one_semitone": 9,
+      "manifest_sha256": "4b279c03c2f6ee415f6b120c3d363155ee1f7e6ba94fa3985218fea4722a658c"
+    }
+  },
+  "metric": "Question minus statement terminal pitch movement in the clean reference only. No candidate has trained on these audio pairs."
+}

@@ -1,0 +1,12 @@
+{
+  "fit_episodes": 120,
+  "development_episodes": 40,
+  "layouts": ["inline", "paragraph"],
+  "edits": ["default", "exception", "moved", "deleted", "revised"],
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "batch": 16,
+  "seed": 43129,
+  "comparison": "Train two copies of the same factorized reader with the same batches and initialization. Both learn from final answer-sentence or null labels. The supervised arm also learns the operative heading for each day, the heading associated with each sentence and the fields stated in each sentence. Deploy the same categorical decisions and frozen token boundaries in both arms.",
+  "evaluation": "Use separate wording, handbook identities and whole values in development. Test single-sentence and multi-sentence rules under matching edits and keep a broader earlier retention cohort. Replay the existing 20 weekday recordings on changed exceptions, a fresh paragraph panel and the 36 human branch-hours recordings on individual fresh catalogues. Score revision, exact spans, audible values and abstention. Keep the output voice, codec, listener and KV limits fixed."
+}

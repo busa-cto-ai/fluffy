@@ -1,0 +1,1363 @@
+{
+  "split": "development",
+  "voice_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "reference_manifest": "a04c2ec7a28f0a3ccd0e087b2fbf53b7821d33bba5aef6f38a6085c839348c2e",
+  "summary": {
+    "pairs": 64,
+    "qualified_controls": 12,
+    "model_measurable": 12,
+    "model_matches_direction": 4,
+    "matched_direction_and_at_least_one_semitone": 4,
+    "codec_positive": 7,
+    "codec_negative": 5,
+    "median_error_if_no_pitch_contrast_semitones": 2.1932604853914666,
+    "median_contrast_error_semitones": 3.261483355844031
+  },
+  "pairs": [
+    {
+      "words": "You can confirm the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.488131253648171,
+          "codec": 4.605099039425244,
+          "model": 1.5592602805022588
+        },
+        "question": {
+          "reference": 5.980293345641394,
+          "codec": 6.7823909507967155,
+          "model": -2.7385696402102973
+        }
+      },
+      "question_minus_statement": {
+        "reference": 2.4921620919932232,
+        "codec": 2.177291911371472,
+        "model": -4.297829920712556
+      },
+      "qualified": true
+    },
+    {
+      "words": "You can confirm the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -5.761720031832848,
+          "codec": -6.934565301558804,
+          "model": 4.693760940497485
+        },
+        "question": {
+          "reference": -6.408370831859977,
+          "codec": -6.354120652481255,
+          "model": 2.5449119523073005
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.6466508000271292,
+        "codec": 0.580444649077549,
+        "model": -2.148848988190185
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 1.9378452878945405,
+          "codec": 0.689078825084785,
+          "model": -0.9687752653542847
+        },
+        "question": {
+          "reference": 1.9553025249194596,
+          "codec": 1.959209720829409,
+          "model": -1.7072428561329853
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.01745723702491908,
+        "codec": 1.270130895744624,
+        "model": -0.7384675907787006
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.3399984128332776,
+          "codec": -0.32754995419448,
+          "model": 0.5712165516309378
+        },
+        "question": {
+          "reference": -1.0426810770558324,
+          "codec": -3.173772866963875,
+          "model": 1.3802438561144283
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.29731733577744524,
+        "codec": -2.8462229127693948,
+        "model": 0.8090273044834906
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": 4.3424891882561765,
+          "codec": 1.218354193571162,
+          "model": -4.560520422366659
+        },
+        "question": {
+          "reference": 3.602276387545385,
+          "codec": 2.7851669820929503,
+          "model": -0.471156784263284
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.7402128007107915,
+        "codec": 1.5668127885217884,
+        "model": 4.089363638103375
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.9482458748883325,
+          "codec": 4.028560204450954,
+          "model": -2.328088466119574
+        },
+        "question": {
+          "reference": 3.6247034202050212,
+          "codec": 3.847255377152181,
+          "model": 2.601082142359519
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.3235424546833112,
+        "codec": -0.1813048272987725,
+        "model": 4.929170608479094
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.181865461391679,
+          "codec": 3.2290014060791856,
+          "model": -1.1634986400649043
+        },
+        "question": {
+          "reference": 2.3655865174592625,
+          "codec": 1.6362030574288293,
+          "model": -0.5055057080721173
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.8162789439324163,
+        "codec": -1.5927983486503563,
+        "model": 0.6579929319927871
+      },
+      "qualified": false
+    },
+    {
+      "words": "You can confirm the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.9048888318962708,
+          "codec": 2.156296702867455,
+          "model": -0.7706156874986809
+        },
+        "question": {
+          "reference": -0.0011631901432605607,
+          "codec": 0.9404512188368253,
+          "model": 0.0
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.9060520220395314,
+        "codec": -1.2158454840306299,
+        "model": 0.7706156874986809
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.3946361339552735,
+          "codec": 4.918287122077964,
+          "model": -1.2368811972593148
+        },
+        "question": {
+          "reference": -1.6580254726767258,
+          "codec": -1.2516653904051662,
+          "model": -0.7442811478454237
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.2633893387214523,
+        "codec": -6.16995251248313,
+        "model": 0.49260004941389113
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -6.502109782153222,
+          "codec": -6.164154089415732,
+          "model": 1.742901223610151
+        },
+        "question": {
+          "reference": -6.3046168433576035,
+          "codec": -6.5867189521636105,
+          "model": -1.1754553932827627
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.19749293879561858,
+        "codec": -0.42256486274787886,
+        "model": -2.918356616892914
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.7817881026768845,
+          "codec": -0.14736130348197235,
+          "model": -1.484040574167011
+        },
+        "question": {
+          "reference": -0.14925078480967663,
+          "codec": -1.7698723956052462,
+          "model": -0.43854280384743205
+        }
+      },
+      "question_minus_statement": {
+        "reference": -2.931038887486561,
+        "codec": -1.622511092123274,
+        "model": 1.045497770319579
+      },
+      "qualified": true
+    },
+    {
+      "words": "I can repeat the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.165303795219101,
+          "codec": -1.2118205710246044,
+          "model": 1.4870061929315312
+        },
+        "question": {
+          "reference": -1.7690450221473095,
+          "codec": -1.1899003364343206,
+          "model": -6.584703663261614
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.6037412269282085,
+        "codec": 0.021920234590283805,
+        "model": -8.071709856193145
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.1805980574476598,
+          "codec": -0.31151220260362594,
+          "model": -0.5690877125717846
+        },
+        "question": {
+          "reference": 2.282466567330575,
+          "codec": 4.462233893093606,
+          "model": 1.3657370550848182
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.8981314901170849,
+        "codec": 4.7737460956972315,
+        "model": 1.9348247676566028
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.039849266565647,
+          "codec": 2.5512197507104455,
+          "model": 1.8582850860024362
+        },
+        "question": {
+          "reference": 2.582227719924394,
+          "codec": 3.234908284117698,
+          "model": 0.07351323356210049
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.4576215466412532,
+        "codec": 0.6836885334072527,
+        "model": -1.7847718524403358
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.5898702619343297,
+          "codec": 1.9797296321951274,
+          "model": -1.053577764407892
+        },
+        "question": {
+          "reference": 1.6535211363244646,
+          "codec": 2.507444275386219,
+          "model": -0.7753699063085767
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.936349125609865,
+        "codec": 0.5277146431910917,
+        "model": 0.27820785809931536
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can repeat the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.143007861984646,
+          "codec": 1.9360957340211127,
+          "model": 0.21271720929048238
+        },
+        "question": {
+          "reference": 0.40429433185304264,
+          "codec": 1.4771860897265006,
+          "model": 1.2877620008380999
+        }
+      },
+      "question_minus_statement": {
+        "reference": -1.7387135301316037,
+        "codec": -0.4589096442946121,
+        "model": 1.0750447915476176
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.7741017330347164,
+          "codec": -0.6791982378610708,
+          "model": 0.6939213244745146
+        },
+        "question": {
+          "reference": -2.5546390783495507,
+          "codec": -2.590900653194991,
+          "model": 2.079633430359892
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.21946265468516568,
+        "codec": -1.9117024153339202,
+        "model": 1.3857121058853774
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -5.860733523373307,
+          "codec": -6.1523155571361805,
+          "model": 0.5097946083155314
+        },
+        "question": {
+          "reference": -5.152866912479507,
+          "codec": -5.000947560626976,
+          "model": 2.854402145500138
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.7078666108938005,
+        "codec": 1.1513679965092045,
+        "model": 2.344607537184607
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.4961904213118553,
+          "codec": -0.45498025584496876,
+          "model": -5.000733270838302
+        },
+        "question": {
+          "reference": -0.1525326209946481,
+          "codec": -3.0318307110545932,
+          "model": -1.9946239698889991
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.3436578003172073,
+        "codec": -2.5768504552096245,
+        "model": 3.006109300949303
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.168069235315838,
+          "codec": -1.9301950645938282,
+          "model": 1.35635373453168
+        },
+        "question": {
+          "reference": -3.694405211753386,
+          "codec": -3.1082843044674906,
+          "model": 1.4614926859734796
+        }
+      },
+      "question_minus_statement": {
+        "reference": -1.5263359764375481,
+        "codec": -1.1780892398736624,
+        "model": 0.10513895144179952
+      },
+      "qualified": true
+    },
+    {
+      "words": "We did check the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.7669120938387097,
+          "codec": 2.284080176575472,
+          "model": 0.6172231748561823
+        },
+        "question": {
+          "reference": 4.284140711944909,
+          "codec": 0.4106498581809275,
+          "model": 1.5860804201165575
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.5172286181061994,
+        "codec": -1.8734303183945444,
+        "model": 0.9688572452603752
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.0251814389650202,
+          "codec": 3.300852320504028,
+          "model": 1.453198691679474
+        },
+        "question": {
+          "reference": 2.9874854030601155,
+          "codec": 3.734420259531646,
+          "model": 3.6724384280418576
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.03769603590490478,
+        "codec": 0.4335679390276179,
+        "model": 2.2192397363623835
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.571442049260299,
+          "codec": 1.9767645063988672,
+          "model": -2.4912857756418174
+        },
+        "question": {
+          "reference": 2.6055061662601102,
+          "codec": 0.8717436219811916,
+          "model": 2.0056764582815263
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.034064116999811045,
+        "codec": -1.1050208844176757,
+        "model": 4.496962233923344
+      },
+      "qualified": false
+    },
+    {
+      "words": "We did check the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.1173980780801744,
+          "codec": -1.0688571027992904,
+          "model": -0.2165608001424922
+        },
+        "question": {
+          "reference": -0.44455727781547627,
+          "codec": 0.26136325884226974,
+          "model": 1.1122264108555646
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.6728408002646982,
+        "codec": 1.33022036164156,
+        "model": 1.3287872109980567
+      },
+      "qualified": true
+    },
+    {
+      "words": "You didn't catch the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": 4.052344928948147,
+          "codec": 2.6440615212902427,
+          "model": -1.790763530187117
+        },
+        "question": {
+          "reference": -1.8555979593018443,
+          "codec": -3.471643878534912,
+          "model": -4.051511080767062
+        }
+      },
+      "question_minus_statement": {
+        "reference": -5.907942888249991,
+        "codec": -6.1157053998251545,
+        "model": -2.260747550579945
+      },
+      "qualified": true
+    },
+    {
+      "words": "You didn't catch the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -6.185905156079482,
+          "codec": -5.689629633213355,
+          "model": 1.656162797589753
+        },
+        "question": {
+          "reference": -6.472978604164348,
+          "codec": -6.724952922856626,
+          "model": 2.1285398554690254
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.28707344808486646,
+        "codec": -1.0353232896432711,
+        "model": 0.4723770578792723
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.07812319710457588,
+          "codec": 1.7651543951225357,
+          "model": 0.7893313963443125
+        },
+        "question": {
+          "reference": 1.2422522580251205,
+          "codec": -1.6429806089803882,
+          "model": 0.6939213244745146
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.1641290609205446,
+        "codec": -3.408135004102924,
+        "model": -0.09541007186979789
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.9639243868965188,
+          "codec": -2.4291261646915236,
+          "model": -6.47173617887727
+        },
+        "question": {
+          "reference": -2.7454899316689287,
+          "codec": -3.0735379533351512,
+          "model": -4.804792132590376
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.7815655447724099,
+        "codec": -0.6444117886436276,
+        "model": 1.6669440462868943
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.6728362645901913,
+          "codec": 0.6827554146457369,
+          "model": 0.3905315201805325
+        },
+        "question": {
+          "reference": 1.9257727229411041,
+          "codec": -4.321432406471432,
+          "model": 0.2927610648348662
+        }
+      },
+      "question_minus_statement": {
+        "reference": 4.598608987531295,
+        "codec": -5.004187821117169,
+        "model": -0.09777045534566631
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.206761199204955,
+          "codec": 2.4546847454320417,
+          "model": 4.236846103329297
+        },
+        "question": {
+          "reference": 3.037534071547296,
+          "codec": 3.0519598299315693,
+          "model": 5.514619556014722
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.8307728723423411,
+        "codec": 0.5972750844995276,
+        "model": 1.277773452685425
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": -0.13317644677038876,
+          "codec": -0.5246565291518146,
+          "model": -1.765747257835844
+        },
+        "question": {
+          "reference": -0.452823331066144,
+          "codec": -0.5740040407276223,
+          "model": 0.9393634446161396
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.3196468842957552,
+        "codec": -0.049347511575807745,
+        "model": 2.7051107024519836
+      },
+      "qualified": false
+    },
+    {
+      "words": "You didn't catch the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": 1.512956200708051,
+          "codec": -0.12314094676166609,
+          "model": -0.7680316726292783
+        },
+        "question": {
+          "reference": 1.6946492503505821,
+          "codec": -2.1830240561920466,
+          "model": -0.4194925608159961
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.18169304964253108,
+        "codec": -2.0598831094303804,
+        "model": 0.3485391118132822
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.1792025305050746,
+          "codec": -3.008263470898163,
+          "model": 2.7093239015639856
+        },
+        "question": {
+          "reference": 5.201297070665054,
+          "codec": 2.847333410061637,
+          "model": 1.2601440316926666
+        }
+      },
+      "question_minus_statement": {
+        "reference": 7.380499601170128,
+        "codec": 5.8555968809598,
+        "model": -1.449179869871319
+      },
+      "qualified": true
+    },
+    {
+      "words": "You mean the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -5.713768381083346,
+          "codec": -5.9179644531477695,
+          "model": -0.8417582051193205
+        },
+        "question": {
+          "reference": -6.093022883684931,
+          "codec": -5.893398170342538,
+          "model": 0.5232169838430432
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.3792545026015848,
+        "codec": 0.024566282805231765,
+        "model": 1.3649751889623638
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 1.1291520089731875,
+          "codec": 1.5188573388061817,
+          "model": 0.9845700048347062
+        },
+        "question": {
+          "reference": 3.098933161891625,
+          "codec": 3.588609302937017,
+          "model": 2.31174093530875
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.9697811529184377,
+        "codec": 2.0697519641308357,
+        "model": 1.3271709304740438
+      },
+      "qualified": true
+    },
+    {
+      "words": "You mean the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.9928721113604704,
+          "codec": -1.7156927014133079,
+          "model": 0.1853828947140897
+        },
+        "question": {
+          "reference": -2.592413696101008,
+          "codec": -3.994087833072899,
+          "model": -2.5817727806347346
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.5995415847405376,
+        "codec": -2.2783951316595914,
+        "model": -2.7671556753488242
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.7041351287121174,
+          "codec": -0.7056162433942315,
+          "model": -1.1611813800739184
+        },
+        "question": {
+          "reference": -1.2695900579256583,
+          "codec": -4.332165286845701,
+          "model": -6.273609954680989
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.434545070786459,
+        "codec": -3.6265490434514693,
+        "model": -5.112428574607071
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.0649456687077077,
+          "codec": 1.7164512052207455,
+          "model": -7.681038760342765
+        },
+        "question": {
+          "reference": 2.6484987853180053,
+          "codec": 0.5297025347518698,
+          "model": 0.5553659527055393
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.41644688338970237,
+        "codec": -1.1867486704688757,
+        "model": 8.236404713048303
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.0137291274915214,
+          "codec": -1.0630610710018136,
+          "model": -0.06353159603415626
+        },
+        "question": {
+          "reference": 3.9572506834926617,
+          "codec": -1.1263499362096938,
+          "model": -1.2297182753364257
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.9435215560011403,
+        "codec": -0.06328886520788024,
+        "model": -1.1661866793022695
+      },
+      "qualified": false
+    },
+    {
+      "words": "You mean the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.4355139762726346,
+          "codec": -0.26134538888781644,
+          "model": 1.6865469195842242
+        },
+        "question": {
+          "reference": -0.26948240867133894,
+          "codec": -2.3085877068706413,
+          "model": -0.13905569130254408
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.1660315676012956,
+        "codec": -2.0472423179828247,
+        "model": -1.8256026108867682
+      },
+      "qualified": false
+    },
+    {
+      "words": "You did say the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.4968268052882636,
+          "codec": -2.7509590540161746,
+          "model": -3.7784211486051773
+        },
+        "question": {
+          "reference": 0.29403125254852724,
+          "codec": 5.001544980905594,
+          "model": -1.293606181419685
+        }
+      },
+      "question_minus_statement": {
+        "reference": -3.2027955527397363,
+        "codec": 7.752504034921769,
+        "model": 2.484814967185492
+      },
+      "qualified": false
+    },
+    {
+      "words": "You did say the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -6.853699096278186,
+          "codec": -6.914619922567619,
+          "model": 1.4272928726820893
+        },
+        "question": {
+          "reference": -6.083719938768162,
+          "codec": -5.921942993463497,
+          "model": 1.126134737676705
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.7699791575100239,
+        "codec": 0.992676929104122,
+        "model": -0.30115813500538424
+      },
+      "qualified": false
+    },
+    {
+      "words": "You did say the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.2927471875747285,
+          "codec": 0.30920645490000287,
+          "model": -3.7934696784738793
+        },
+        "question": {
+          "reference": 1.8010902610904613,
+          "codec": 2.038480624434902,
+          "model": 0.9361419165683981
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.4916569264842672,
+        "codec": 1.729274169534899,
+        "model": 4.729611595042277
+      },
+      "qualified": false
+    },
+    {
+      "words": "You did say the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.27480482532094597,
+          "codec": 0.2726409180010014,
+          "model": -1.140616585508003
+        },
+        "question": {
+          "reference": -2.1489866032843388,
+          "codec": -2.0224009442423627,
+          "model": 0.43050040284541957
+        }
+      },
+      "question_minus_statement": {
+        "reference": -2.4237914286052846,
+        "codec": -2.295041862243364,
+        "model": 1.5711169883534226
+      },
+      "qualified": true
+    },
+    {
+      "words": "You did say the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": -0.30534019868956014,
+          "codec": 1.3961413474225413,
+          "model": 0.7910067991579259
+        },
+        "question": {
+          "reference": 3.6190738033606245,
+          "codec": 4.984086655678512,
+          "model": 0.4703333477728139
+        }
+      },
+      "question_minus_statement": {
+        "reference": 3.9244140020501845,
+        "codec": 3.5879453082559705,
+        "model": -0.32067345138511205
+      },
+      "qualified": true
+    },
+    {
+      "words": "You did say the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 3.1178631250178226,
+          "codec": 1.3130153673491836,
+          "model": 2.474064826537408
+        },
+        "question": {
+          "reference": 3.2216195026130636,
+          "codec": 3.6199963972071183,
+          "model": -0.2355649306203923
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.10375637759524103,
+        "codec": 2.3069810298579347,
+        "model": -2.7096297571578005
+      },
+      "qualified": false
+    },
+    {
+      "words": "You did say the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.3903702145974401,
+          "codec": -1.7112836113531666,
+          "model": 0.8586391323004051
+        },
+        "question": {
+          "reference": 2.5695854968831897,
+          "codec": 0.7239120672213581,
+          "model": 2.3150501148665743
+        }
+      },
+      "question_minus_statement": {
+        "reference": 3.95995571148063,
+        "codec": 2.435195678574525,
+        "model": 1.4564109825661693
+      },
+      "qualified": true
+    },
+    {
+      "words": "You did say the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.42926823556610516,
+          "codec": 0.0661494634448401,
+          "model": -0.2792373518741663
+        },
+        "question": {
+          "reference": -1.938429416382493,
+          "codec": -1.5347658009524463,
+          "model": 0.1436716999929113
+        }
+      },
+      "question_minus_statement": {
+        "reference": -2.3676976519485984,
+        "codec": -1.6009152643972864,
+        "model": 0.4229090518670776
+      },
+      "qualified": true
+    },
+    {
+      "words": "I can check the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.1163417100341984,
+          "codec": 3.2581391240581468,
+          "model": 0.06670206403874515
+        },
+        "question": {
+          "reference": -2.198661888669241,
+          "codec": -5.496360394763411,
+          "model": -1.216778387387353
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.08232017863504248,
+        "codec": -8.754499518821557,
+        "model": -1.2834804514260982
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -6.665554882979633,
+          "codec": -7.208384466801707,
+          "model": 1.2470674093440401
+        },
+        "question": {
+          "reference": -4.848999575369235,
+          "codec": -4.999155407390246,
+          "model": -3.271165026086372
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.8165553076103977,
+        "codec": 2.209229059411461,
+        "model": -4.518232435430412
+      },
+      "qualified": true
+    },
+    {
+      "words": "I can check the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.9777318847660343,
+          "codec": -3.288881428688143,
+          "model": -0.8955570605198501
+        },
+        "question": {
+          "reference": -0.22598388589377633,
+          "codec": 0.3132924451221061,
+          "model": 0.44451642519306084
+        }
+      },
+      "question_minus_statement": {
+        "reference": -1.2037157706598107,
+        "codec": 3.602173873810249,
+        "model": 1.3400734857129109
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.9255841376305556,
+          "codec": -1.4937221214443446,
+          "model": 0.3647972787392685
+        },
+        "question": {
+          "reference": -1.5953434382392615,
+          "codec": -2.445211728862631,
+          "model": 0.6926081521650289
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.330240699391294,
+        "codec": -0.9514896074182866,
+        "model": 0.32781087342576043
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.6042414301313657,
+          "codec": 0.7458241200636814,
+          "model": 1.5073642051455112
+        },
+        "question": {
+          "reference": 1.4166827340335324,
+          "codec": 5.315021808187166,
+          "model": -2.7514906131278605
+        }
+      },
+      "question_minus_statement": {
+        "reference": -1.1875586960978333,
+        "codec": 4.569197688123484,
+        "model": -4.258854818273372
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 1.8074388141107312,
+          "codec": -0.36272649724440037,
+          "model": 2.8621995398108377
+        },
+        "question": {
+          "reference": 2.0100261014474294,
+          "codec": 2.5393814419635867,
+          "model": 2.876965182099227
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.20258728733669829,
+        "codec": 2.902107939207987,
+        "model": 0.01476564228838928
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.6159056519074847,
+          "codec": 0.5880056431518582,
+          "model": -0.06663790255418416
+        },
+        "question": {
+          "reference": 3.3887967684086995,
+          "codec": -0.30843210681647704,
+          "model": -2.1363917389148006
+        }
+      },
+      "question_minus_statement": {
+        "reference": 2.772891116501215,
+        "codec": -0.8964377499683353,
+        "model": -2.0697538363606163
+      },
+      "qualified": false
+    },
+    {
+      "words": "I can check the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.7747800172099837,
+          "codec": -2.8774273113426734,
+          "model": 1.089510008200201
+        },
+        "question": {
+          "reference": 2.2359638706313745,
+          "codec": -2.383244775205247,
+          "model": 1.6413501781715636
+        }
+      },
+      "question_minus_statement": {
+        "reference": 1.4611838534213908,
+        "codec": 0.49418253613742635,
+        "model": 0.5518401699713626
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the time for the appointment",
+      "movement_semitones": {
+        "statement": {
+          "reference": -2.915917295737702,
+          "codec": 3.7445552051005233,
+          "model": -1.1620140299090551
+        },
+        "question": {
+          "reference": 1.4259008807490974,
+          "codec": -5.003181630403129,
+          "model": -0.3537641624021156
+        }
+      },
+      "question_minus_statement": {
+        "reference": 4.341818176486799,
+        "codec": -8.747736835503652,
+        "model": 0.8082498675069395
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the room number",
+      "movement_semitones": {
+        "statement": {
+          "reference": -5.036362107169066,
+          "codec": -4.203548902198663,
+          "model": 0.6622643627440834
+        },
+        "question": {
+          "reference": -4.25018752670387,
+          "codec": -1.7309738743599774,
+          "model": 0.41739519949620574
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.7861745804651958,
+        "codec": 2.4725750278386855,
+        "model": -0.24486916324787766
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the day you gave me",
+      "movement_semitones": {
+        "statement": {
+          "reference": -0.07770363354580256,
+          "codec": 1.1472928905959026,
+          "model": 1.4623476181039403
+        },
+        "question": {
+          "reference": 0.4484317288952072,
+          "codec": -3.9469743024416304,
+          "model": 1.6767321958052972
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.5261353624410098,
+        "codec": -5.094267193037533,
+        "model": 0.21438457770135688
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the number you heard",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.47517279396982076,
+          "codec": -0.8619491753947749,
+          "model": -2.12845952023496
+        },
+        "question": {
+          "reference": -1.611142464087161,
+          "codec": -1.1785813818038064,
+          "model": -3.7805005116254655
+        }
+      },
+      "question_minus_statement": {
+        "reference": -2.086315258056982,
+        "codec": -0.31663220640903156,
+        "model": -1.6520409913905056
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the last part",
+      "movement_semitones": {
+        "statement": {
+          "reference": -1.6544575682861664,
+          "codec": -1.8255011051468664,
+          "model": 0.8087068113972802
+        },
+        "question": {
+          "reference": -2.9411655084456934,
+          "codec": -1.674298011936545,
+          "model": 2.4029241247473165
+        }
+      },
+      "question_minus_statement": {
+        "reference": -1.286707940159527,
+        "codec": 0.15120309321032144,
+        "model": 1.5942173133500364
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the information",
+      "movement_semitones": {
+        "statement": {
+          "reference": 2.90967700021773,
+          "codec": 2.6909441264763423,
+          "model": 0.06828916840747112
+        },
+        "question": {
+          "reference": 3.5763155945588494,
+          "codec": 2.054486109437244,
+          "model": -4.593133155061054
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.6666385943411193,
+        "codec": -0.6364580170390983,
+        "model": -4.661422323468525
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the day we meet",
+      "movement_semitones": {
+        "statement": {
+          "reference": 0.7632174342889733,
+          "codec": 1.4107493773922455,
+          "model": -0.06216286926816421
+        },
+        "question": {
+          "reference": 0.5247468919660511,
+          "codec": 0.1292007681668563,
+          "model": 0.673716936450407
+        }
+      },
+      "question_minus_statement": {
+        "reference": -0.2384705423229222,
+        "codec": -1.2815486092253892,
+        "model": 0.7358798057185711
+      },
+      "qualified": false
+    },
+    {
+      "words": "You heard the appointment time",
+      "movement_semitones": {
+        "statement": {
+          "reference": -0.5113311907143858,
+          "codec": -2.593472082182647,
+          "model": 0.4989311000976945
+        },
+        "question": {
+          "reference": -0.13525747579281783,
+          "codec": 1.66395458925671,
+          "model": 2.0053198300230988
+        }
+      },
+      "question_minus_statement": {
+        "reference": 0.376073714921568,
+        "codec": 4.257426671439357,
+        "model": 1.5063887299254044
+      },
+      "qualified": false
+    }
+  ]
+}

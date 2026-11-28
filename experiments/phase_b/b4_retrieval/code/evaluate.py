@@ -10,7 +10,6 @@ from experiments.phase_b.b1_speech.code.build import write_wav
 from experiments.phase_b.b1_speech.code.score_crossed import load_transcriber
 from experiments.phase_b.b3_evidence.code.data import ROOT as B3
 from experiments.phase_b.b3_evidence.code.evaluate import (
-    GENERATED,
     ORIGINAL,
     sound,
     transcript_fact,
@@ -21,6 +20,7 @@ from src.codec import FRAME, RATE
 from .session import Engine, Session
 
 # Evaluation keys remain outside the inference and training code.
+REPLAY_INPUTS = Path(__file__).resolve().parents[1] / "data/replay"
 QUESTIONS = {
     "hours": (
         B3 / "data/friday-only/fridays.wav",
@@ -40,7 +40,7 @@ QUESTIONS = {
         "R-4107",
     ),
     "light": (
-        GENERATED / "b3-awb-light-0.wav",
+        REPLAY_INPUTS / "b3-awb-light-0.wav",
         "signal light",
         "x74",
         "b29",
@@ -48,7 +48,7 @@ QUESTIONS = {
         "blue",
     ),
 }
-DIRECT = Path("work/b2-expanded/test/b2-test-awb-00.wav")
+DIRECT = REPLAY_INPUTS / "b2-test-awb-00.wav"
 
 
 def cases(handbook=None):
@@ -154,9 +154,9 @@ def checks(events, query, source, fact, spoken, version):
     return result
 
 
-def evaluate(out, device, handbook=None):
+def evaluate(out, device, handbook=None, *, model_dir=None):
+    engine = Engine(device, model_dir=model_dir)
     out.mkdir(parents=True, exist_ok=False)
-    engine = Engine(device)
     rows = []
     for name, path, profile, query, source, target in cases(handbook):
         session = Session(engine, profile)
@@ -238,5 +238,6 @@ if __name__ == "__main__":
     p.add_argument("out", type=Path)
     p.add_argument("--device", default="cuda")
     p.add_argument("--handbook", choices=("confirmation", "reserved"))
+    p.add_argument("--model-dir", type=Path, help="Verified B4 inference weights directory")
     a = p.parse_args()
-    raise SystemExit(0 if evaluate(a.out, a.device, a.handbook) else 1)
+    raise SystemExit(0 if evaluate(a.out, a.device, a.handbook, model_dir=a.model_dir) else 1)

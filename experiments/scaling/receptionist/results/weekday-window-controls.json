@@ -1,0 +1,213 @@
+{
+  "probe": "5f40b5dd90db70cf1ec6f98c45e1d4f4d2a570ceb2dce24748ea426c061dfbd9",
+  "arms": {
+    "parent": {
+      "all": {
+        "word": {
+          "correct": 48,
+          "total": 48
+        },
+        "following": {
+          "correct": 19,
+          "total": 48
+        },
+        "fixed_same_speaker": {
+          "correct": 48,
+          "total": 48
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        }
+      },
+      "af_sarah": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "following": {
+          "correct": 12,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      },
+      "am_adam": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        },
+        "following": {
+          "correct": 7,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      }
+    },
+    "familiar-final": {
+      "all": {
+        "word": {
+          "correct": 48,
+          "total": 48
+        },
+        "following": {
+          "correct": 6,
+          "total": 48
+        },
+        "fixed_same_speaker": {
+          "correct": 48,
+          "total": 48
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        }
+      },
+      "af_sarah": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "following": {
+          "correct": 3,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      },
+      "am_adam": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        },
+        "following": {
+          "correct": 3,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      }
+    },
+    "varied-final": {
+      "all": {
+        "word": {
+          "correct": 48,
+          "total": 48
+        },
+        "following": {
+          "correct": 11,
+          "total": 48
+        },
+        "fixed_same_speaker": {
+          "correct": 48,
+          "total": 48
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        }
+      },
+      "af_sarah": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "following": {
+          "correct": 7,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      },
+      "am_adam": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "preceding": {
+          "correct": 4,
+          "total": 14
+        },
+        "following": {
+          "correct": 4,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      }
+    },
+    "localization-localized": {
+      "all": {
+        "word": {
+          "correct": 48,
+          "total": 48
+        },
+        "following": {
+          "correct": 6,
+          "total": 48
+        },
+        "fixed_same_speaker": {
+          "correct": 48,
+          "total": 48
+        },
+        "preceding": {
+          "correct": 5,
+          "total": 14
+        }
+      },
+      "af_sarah": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "following": {
+          "correct": 3,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      },
+      "am_adam": {
+        "word": {
+          "correct": 24,
+          "total": 24
+        },
+        "preceding": {
+          "correct": 5,
+          "total": 14
+        },
+        "following": {
+          "correct": 3,
+          "total": 24
+        },
+        "fixed_same_speaker": {
+          "correct": 24,
+          "total": 24
+        }
+      }
+    }
+  }
+}

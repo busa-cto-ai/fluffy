@@ -1,0 +1,12 @@
+{
+  "split": "development",
+  "source_run": "runs/receptionist-dev-voice-01",
+  "voice_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+  "intended": "We open at nine ten a.m.",
+  "conditions": {"1A": "Fluffy acoustic renderer", "1B": "Kokoro af_heart reference", "1C": "reference encoded and decoded with frozen eight-code Mimi"},
+  "listener_verbatim": ["1B and 1C are good. 1A is not good at all.", "1B and 1C are remarkably similar."],
+  "listener_count": 1,
+  "human_transcript": null,
+  "decision": "Original generated voice failed this development listen.",
+  "follow_up": "Keep the reference and codec fixed. Enlarge the single-speaker training inventory, compare timing and acoustic supervision, then evaluate new free-running output blind."
+}

@@ -1,0 +1,56 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "schedule_gate": "d48fd7315aee50b8bd2155be94962882b5bdc6fb09dd4fa6e1fe6df32751a904"
+    },
+    "scoring": "3e5801110c0ea74e68516deea18ea939b3e1d121fcc5d87f7adb170fb508dd0d",
+    "gate_runtime": "436f556502871455431c2b2ea064b84c81603cd464e03db025bfbfe912ccd9a8",
+    "edition_generator": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "scope": "office",
+    "grace": 2
+  },
+  "counts": {
+    "opening": {
+      "recordings": 2,
+      "current_dispatched": 1,
+      "current_spoke_value": 1,
+      "all_five_silent": 1,
+      "empty_abstained": 1,
+      "all_editions": 0
+    },
+    "closing": {
+      "recordings": 2,
+      "current_dispatched": 0,
+      "current_spoke_value": 0,
+      "all_five_silent": 2,
+      "empty_abstained": 0,
+      "all_editions": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "field-paired-0-0-0-af_aoede-0",
+      "record": "e8b19be58ae93df2c2d29d8e90ce32c3d527e4cea4796a2686a0fedff941e9ff",
+      "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52"
+    },
+    {
+      "id": "field-paired-0-0-0-af_aoede-1",
+      "record": "b24eed0395afc10ec938ded342c46bb1a2c6b232989b873293ab0f7d2e22e089",
+      "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8"
+    },
+    {
+      "id": "field-paired-1-0-0-af_sarah-1",
+      "record": "156d449c49184e7dede99def013021a189c9822eba5057f938755aa65516da03",
+      "input": "1624f86d5031b4522e0b3cbd821b328375f0b1328a16344f21c19e5e0a1f31a6"
+    },
+    {
+      "id": "field-paired-2-0-0-af_aoede-0",
+      "record": "7645a81bc08e7f28d9fd79776af3ca71a9af71c6fa821ca171570b167dad7fbd",
+      "input": "b3def2314f67c7cce6d661cc6752a252c01a009aa5c81bc060348d0e9bc81536"
+    }
+  ]
+}

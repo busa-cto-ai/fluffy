@@ -1,0 +1,27 @@
+{
+  "parent": "receptionist-candidate-05",
+  "question": "Can a learned passage-level sentence comparison improve spoken answers when two editions disagree or a requested field is absent?",
+  "fit": {"first_episode": 120000, "episodes": 1024, "seed": 1249, "steps": 6000, "interval": 500},
+  "calibration": {"first_episode": 130000, "episodes": 96},
+  "fresh_development": {"first_episode": 140000, "episodes": 96},
+  "extra_fit_markers": [
+    ["Confirmed for bookings", "No longer confirmed for bookings"],
+    ["The desk follows this schedule", "The desk discontinued this schedule"],
+    ["This is the operative notice", "This notice ceased to apply"],
+    ["Adopted for this period", "Cancelled for this period"],
+    ["Kept in service", "Taken out of service"],
+    ["Newly authorized", "Authorization withdrawn"]
+  ],
+  "calibration_markers": [
+    ["This notice is in operation", "This notice was rescinded"],
+    ["The office has adopted this entry", "The office has cancelled this entry"]
+  ],
+  "fresh_markers": [
+    ["Bookings follow this entry", "Bookings once followed this entry"],
+    ["The controlling notice", "A notice kept only for the record"],
+    ["This version governs visits", "This version has been set aside"]
+  ],
+  "inventory": "Each partition uses independent handbook identities. Fit and calibration use training-only factual values. Fresh development uses development values and reserved marker pairs. Alternate handbook editions swap status labels with the written facts held in place. Include ordinary passages, archive distractors, wholly absent fields, and a missing field within an explicit complete weekday replacement. Supervise all fifteen day and field queries per document.",
+  "selection": "At each saved checkpoint score exact spans for supported requests and null for missing requests on calibration. Select by the mean of these two rates, break ties by higher overall exact count and then earlier step. Use no development audio, templates or values for fitting or selection.",
+  "verification": "Compare the selected checkpoint with candidate 05 on 96 fresh handbook episodes. Then compare the same 36 development recordings, each replayed against both status revisions, and all 90 ordinary weekday recordings. Score source, span, planned answer and the WAV transcript. Keep the existing release and sealed split separate."
+}

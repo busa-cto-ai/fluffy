@@ -1,0 +1,16 @@
+{
+  "provenance": {
+    "parent": "a2b4f220b2ecdc7f5111007bcc3d19378ee784fd7b1ca8fb13a4581187ac30fe",
+    "data": "406b467edeb6929695c7361288df221a0beeeaa8748f2df4206420e1b3695661",
+    "code": "60c0a311c97d5d4df61655b166072e1fd94ba6081088058365b16435f90fcab4",
+    "seed": 37,
+    "arm": "grouped",
+    "updates": 10000
+  },
+  "reader": "8a0a2509a090ce084a47626e0ecbd708034def8fa8dc4aa609b8961f20739f47",
+  "completed": 10000,
+  "trainable": 769,
+  "train_correct": 2304,
+  "train_sentences": 2304,
+  "corrected_rehearsal_labels": 54
+}

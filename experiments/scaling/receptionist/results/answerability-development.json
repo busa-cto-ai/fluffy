@@ -1,0 +1,282 @@
+{
+  "split": "development",
+  "scope": "24 fictional handbooks. Known site, day and field. Each handbook is crossed with three status phrasings, two placements and two revisions. Projected audio scores reuse the verified, independently transcribed isolated waveform for each planned answer; no microphone replay is implied.",
+  "exact_span_reference": "dfa7aa4a5593e17c389e9af2c4617c9a024cafc1de6844af8f10df926d49d664",
+  "decision_trace": "bc8fdd6db867f43522e6cc83b1fb19fd78055162fb1964bb7f9145082ef00934",
+  "isolated_speech_report": "36d3355827796b7500a98f82495cd1023f622cb8bc5213e606a6293365334c87",
+  "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "distinct_available_waveforms": 52,
+  "readers": {
+    "models/weights/receptionist-candidate-03/reader.pt": {
+      "supported": {
+        "pairs": 1800,
+        "both_exact_spans": 232,
+        "wrong_value_planned": 1910,
+        "abstention_planned": 12,
+        "both_plans_correct": 235,
+        "both_isolated_transcripts_correct": 213
+      },
+      "supported/opening": {
+        "pairs": 570,
+        "both_exact_spans": 36,
+        "wrong_value_planned": 608,
+        "abstention_planned": 6,
+        "both_plans_correct": 39,
+        "both_isolated_transcripts_correct": 39
+      },
+      "supported/closing": {
+        "pairs": 510,
+        "both_exact_spans": 65,
+        "wrong_value_planned": 553,
+        "abstention_planned": 3,
+        "both_plans_correct": 65,
+        "both_isolated_transcripts_correct": 65
+      },
+      "supported/room": {
+        "pairs": 720,
+        "both_exact_spans": 131,
+        "wrong_value_planned": 749,
+        "abstention_planned": 3,
+        "both_plans_correct": 131,
+        "both_isolated_transcripts_correct": 109
+      },
+      "missing": {
+        "pairs": 360,
+        "both_exact_spans": 0,
+        "unrenderable_span": 527,
+        "isolated_audio_abstentions": 532,
+        "both_plans_correct": 246,
+        "both_isolated_transcripts_correct": 246,
+        "unsupported_value": 188,
+        "reader_null": 5
+      },
+      "missing/opening": {
+        "pairs": 150,
+        "both_exact_spans": 0,
+        "unrenderable_span": 298,
+        "isolated_audio_abstentions": 300,
+        "both_plans_correct": 150,
+        "both_isolated_transcripts_correct": 150,
+        "reader_null": 2
+      },
+      "missing/closing": {
+        "pairs": 210,
+        "both_exact_spans": 0,
+        "unrenderable_span": 229,
+        "isolated_audio_abstentions": 232,
+        "unsupported_value": 188,
+        "both_plans_correct": 96,
+        "both_isolated_transcripts_correct": 96,
+        "reader_null": 3
+      }
+    },
+    "models/weights/receptionist-candidate-05/reader.pt": {
+      "supported": {
+        "pairs": 1800,
+        "both_exact_spans": 536,
+        "wrong_value_planned": 1223,
+        "abstention_planned": 640,
+        "both_plans_correct": 548,
+        "both_isolated_transcripts_correct": 495
+      },
+      "supported/opening": {
+        "pairs": 570,
+        "both_exact_spans": 133,
+        "wrong_value_planned": 403,
+        "abstention_planned": 202,
+        "both_plans_correct": 141,
+        "both_isolated_transcripts_correct": 141
+      },
+      "supported/closing": {
+        "pairs": 510,
+        "both_exact_spans": 124,
+        "wrong_value_planned": 370,
+        "abstention_planned": 173,
+        "both_plans_correct": 127,
+        "both_isolated_transcripts_correct": 127
+      },
+      "supported/room": {
+        "pairs": 720,
+        "both_exact_spans": 279,
+        "wrong_value_planned": 450,
+        "abstention_planned": 265,
+        "both_plans_correct": 280,
+        "both_isolated_transcripts_correct": 227
+      },
+      "missing": {
+        "pairs": 360,
+        "both_exact_spans": 71,
+        "unrenderable_span": 376,
+        "isolated_audio_abstentions": 546,
+        "both_plans_correct": 248,
+        "both_isolated_transcripts_correct": 248,
+        "reader_null": 170,
+        "unsupported_value": 174
+      },
+      "missing/opening": {
+        "pairs": 150,
+        "both_exact_spans": 31,
+        "unrenderable_span": 226,
+        "isolated_audio_abstentions": 300,
+        "both_plans_correct": 150,
+        "both_isolated_transcripts_correct": 150,
+        "reader_null": 74
+      },
+      "missing/closing": {
+        "pairs": 210,
+        "both_exact_spans": 40,
+        "unrenderable_span": 150,
+        "isolated_audio_abstentions": 246,
+        "unsupported_value": 174,
+        "both_plans_correct": 98,
+        "both_isolated_transcripts_correct": 98,
+        "reader_null": 96
+      }
+    },
+    "gold sentence status": {
+      "supported": {
+        "pairs": 1800,
+        "both_exact_spans": 1343,
+        "wrong_value_planned": 475,
+        "abstention_planned": 21,
+        "both_plans_correct": 1370,
+        "both_isolated_transcripts_correct": 1246
+      },
+      "supported/opening": {
+        "pairs": 570,
+        "both_exact_spans": 368,
+        "wrong_value_planned": 183,
+        "abstention_planned": 7,
+        "both_plans_correct": 385,
+        "both_isolated_transcripts_correct": 385
+      },
+      "supported/closing": {
+        "pairs": 510,
+        "both_exact_spans": 322,
+        "wrong_value_planned": 217,
+        "abstention_planned": 0,
+        "both_plans_correct": 331,
+        "both_isolated_transcripts_correct": 331
+      },
+      "supported/room": {
+        "pairs": 720,
+        "both_exact_spans": 653,
+        "wrong_value_planned": 75,
+        "abstention_planned": 14,
+        "both_plans_correct": 654,
+        "both_isolated_transcripts_correct": 530
+      },
+      "missing": {
+        "pairs": 360,
+        "both_exact_spans": 8,
+        "unrenderable_span": 488,
+        "isolated_audio_abstentions": 532,
+        "both_plans_correct": 233,
+        "both_isolated_transcripts_correct": 233,
+        "unsupported_value": 188,
+        "reader_null": 44
+      },
+      "missing/opening": {
+        "pairs": 150,
+        "both_exact_spans": 0,
+        "unrenderable_span": 287,
+        "isolated_audio_abstentions": 299,
+        "both_plans_correct": 149,
+        "both_isolated_transcripts_correct": 149,
+        "reader_null": 12,
+        "unsupported_value": 1
+      },
+      "missing/closing": {
+        "pairs": 210,
+        "both_exact_spans": 8,
+        "unrenderable_span": 201,
+        "isolated_audio_abstentions": 233,
+        "unsupported_value": 187,
+        "both_plans_correct": 84,
+        "both_isolated_transcripts_correct": 84,
+        "reader_null": 32
+      }
+    }
+  },
+  "microphone": {
+    "trials": 72,
+    "recordings": 36,
+    "scores": {
+      "missing_first": {
+        "total": 12,
+        "source_correct": 12,
+        "span_correct": 2,
+        "content_correct": 10,
+        "spoken_correct": 10
+      },
+      "missing_second": {
+        "total": 12,
+        "source_correct": 12,
+        "span_correct": 3,
+        "content_correct": 10,
+        "spoken_correct": 10
+      },
+      "supported_first": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 11,
+        "content_correct": 11,
+        "spoken_correct": 11
+      },
+      "supported_second": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 12,
+        "content_correct": 12,
+        "spoken_correct": 11
+      }
+    },
+    "paired": {
+      "missing": {
+        "recordings": 12,
+        "both_source_correct": 12,
+        "both_span_correct": 2,
+        "both_content_correct": 9,
+        "both_spoken_correct": 9
+      },
+      "supported": {
+        "recordings": 24,
+        "both_source_correct": 24,
+        "both_span_correct": 9,
+        "both_content_correct": 9,
+        "both_spoken_correct": 8
+      }
+    },
+    "unsupported_audio": [
+      {
+        "question": "development-slt-0-2-0-1",
+        "request": "I need the closing hour for the library on Monday.",
+        "version": 302,
+        "planned": "We close at ten fifty five a.m.",
+        "transcript": "We close at 10.55 a.m."
+      },
+      {
+        "question": "development-slt-1-2-1-1",
+        "request": "On Tuesday, when do the doors of the library close?",
+        "version": 301,
+        "planned": "We close at eleven thirty a.m.",
+        "transcript": "We close at 11.30 AM."
+      },
+      {
+        "question": "development-slt-1-2-0-1",
+        "request": "On Monday, when do the doors of the library close?",
+        "version": 301,
+        "planned": "We close at three ten p.m.",
+        "transcript": "We close at 3.10 PM."
+      },
+      {
+        "question": "development-slt-1-2-0-1",
+        "request": "On Monday, when do the doors of the library close?",
+        "version": 302,
+        "planned": "We close at five fifty p.m.",
+        "transcript": "We close at 5.50 pm."
+      }
+    ],
+    "waveform_trace_sha256": "31e3dcb500330d7111f436de55b53dc0843abf7e7dfe4a16e4970abe4727ed73"
+  }
+}

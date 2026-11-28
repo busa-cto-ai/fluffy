@@ -1,0 +1,10 @@
+{
+  "fit_books": 144,
+  "confirmation_books": 60,
+  "steps": 6000,
+  "seed": 21587,
+  "fit_status": [["Current visitor information", "Outdated visitor information"], ["Now in force", "Since withdrawn"], ["This edition applies", "Former edition only"], ["Active schedule", "Retired schedule"]],
+  "confirmation_status": [["Latest approved arrangement", "Superseded arrangement"], ["Valid for today's visitors", "No longer valid for visitors"], ["Present-day desk entry", "Discontinued desk entry"]],
+  "fit_fields": [["doors open at {}", "doors close at {}", "use room {}"], ["first admission {}", "last admission {}", "report to room {}"]],
+  "confirmation_fields": [["entry begins at {}", "entry ends at {}", "attend room {}"], ["opening time {}", "closing time {}", "assigned room {}"]]
+}

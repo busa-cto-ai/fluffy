@@ -1,0 +1,547 @@
+{
+  "id": "receptionist-candidate-03",
+  "split": "development",
+  "manifest_sha256": "a0a4538dd3624b4e485b740dba335638327c59ad55f95555b7e2cb90eb9228ba",
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "reader_query": "top1",
+  "speech_folder": "speech-meridiem-v2",
+  "training": {
+    "protocol_sha256": "8bc0421f27a0615823240e43a1bc3ec9e642b3c71ac920d8aed51a59da05d174",
+    "parent_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+    "parent_facts": {
+      "exact": 48,
+      "held_out_phrases": 51,
+      "median_aligned_mel_db": 2.968218802240043
+    },
+    "parent_clauses": {
+      "exact": 0,
+      "wer": 0.6644736842105263,
+      "median_aligned_mel_db": 5.9826842765161325
+    },
+    "parent_morning_times": {
+      "utterances": 14,
+      "transcribed_a_m": 14,
+      "exact_utterance": 14
+    },
+    "curve": [
+      {
+        "step": 3000,
+        "voice_sha256": "ac8d19dc8030d5b9fec762cee09549015ea0a1f66ac2c254187f1a786a8aa04f",
+        "exact": 49,
+        "total": 51,
+        "wer": 0.006024096385542169,
+        "median_aligned_mel_db": 3.0163787790078125,
+        "median_f0_contour_correlation": 0.4008613967104145,
+        "abstention_transcript": "I don't know.",
+        "abstention_passed": true,
+        "clauses": {
+          "exact": 11,
+          "wer": 0.18421052631578946,
+          "median_aligned_mel_db": 4.6093309089120496
+        },
+        "morning_times": {
+          "utterances": 14,
+          "transcribed_a_m": 14,
+          "exact_utterance": 14
+        }
+      },
+      {
+        "step": 6000,
+        "voice_sha256": "67a585284b0c93473a9fb33e966ff65749d3addf3fb86340dccbbd42506fbfb5",
+        "exact": 48,
+        "total": 51,
+        "wer": 0.009036144578313253,
+        "median_aligned_mel_db": 2.980136223288631,
+        "median_f0_contour_correlation": 0.39546824924033575,
+        "abstention_transcript": "I don't know.",
+        "abstention_passed": true,
+        "clauses": {
+          "exact": 11,
+          "wer": 0.17269736842105263,
+          "median_aligned_mel_db": 4.467320241241492
+        },
+        "morning_times": {
+          "utterances": 14,
+          "transcribed_a_m": 14,
+          "exact_utterance": 14
+        }
+      },
+      {
+        "step": 9000,
+        "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "exact": 49,
+        "total": 51,
+        "wer": 0.006024096385542169,
+        "median_aligned_mel_db": 2.952559469563262,
+        "median_f0_contour_correlation": 0.3808428318980979,
+        "abstention_transcript": "I don't know.",
+        "abstention_passed": true,
+        "clauses": {
+          "exact": 15,
+          "wer": 0.16447368421052633,
+          "median_aligned_mel_db": 4.460479250852385
+        },
+        "morning_times": {
+          "utterances": 14,
+          "transcribed_a_m": 14,
+          "exact_utterance": 14
+        }
+      },
+      {
+        "step": 12000,
+        "voice_sha256": "08182c69abc57569b6cebe0491fc38a82767a01804ff48eca59e86cdd5c9ecfe",
+        "exact": 46,
+        "total": 51,
+        "wer": 0.015060240963855422,
+        "median_aligned_mel_db": 2.96979391931814,
+        "median_f0_contour_correlation": 0.3393543157063504,
+        "abstention_transcript": "I don't know.",
+        "abstention_passed": true,
+        "clauses": {
+          "exact": 19,
+          "wer": 0.13157894736842105,
+          "median_aligned_mel_db": 4.399585321821508
+        },
+        "morning_times": {
+          "utterances": 14,
+          "transcribed_a_m": 14,
+          "exact_utterance": 14
+        }
+      }
+    ],
+    "eligible_steps": [
+      3000,
+      6000,
+      9000
+    ],
+    "selected_step": 9000,
+    "selected_voice": "runs/receptionist-voice-clauses-01/training/voice-step-009000.pt",
+    "selected_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "changed_tensors": [
+      "phase.weight",
+      "phase.bias",
+      "frame.weight",
+      "frame.bias",
+      "acoustic.layers.0.self_attn.in_proj_weight",
+      "acoustic.layers.0.self_attn.in_proj_bias",
+      "acoustic.layers.0.self_attn.out_proj.weight",
+      "acoustic.layers.0.self_attn.out_proj.bias",
+      "acoustic.layers.0.linear1.weight",
+      "acoustic.layers.0.linear1.bias",
+      "acoustic.layers.0.linear2.weight",
+      "acoustic.layers.0.linear2.bias",
+      "acoustic.layers.0.norm1.weight",
+      "acoustic.layers.0.norm1.bias",
+      "acoustic.layers.0.norm2.weight",
+      "acoustic.layers.0.norm2.bias",
+      "acoustic.layers.1.self_attn.in_proj_weight",
+      "acoustic.layers.1.self_attn.in_proj_bias",
+      "acoustic.layers.1.self_attn.out_proj.weight",
+      "acoustic.layers.1.self_attn.out_proj.bias",
+      "acoustic.layers.1.linear1.weight",
+      "acoustic.layers.1.linear1.bias",
+      "acoustic.layers.1.linear2.weight",
+      "acoustic.layers.1.linear2.bias",
+      "acoustic.layers.1.norm1.weight",
+      "acoustic.layers.1.norm1.bias",
+      "acoustic.layers.1.norm2.weight",
+      "acoustic.layers.1.norm2.bias",
+      "acoustic.layers.2.self_attn.in_proj_weight",
+      "acoustic.layers.2.self_attn.in_proj_bias",
+      "acoustic.layers.2.self_attn.out_proj.weight",
+      "acoustic.layers.2.self_attn.out_proj.bias",
+      "acoustic.layers.2.linear1.weight",
+      "acoustic.layers.2.linear1.bias",
+      "acoustic.layers.2.linear2.weight",
+      "acoustic.layers.2.linear2.bias",
+      "acoustic.layers.2.norm1.weight",
+      "acoustic.layers.2.norm1.bias",
+      "acoustic.layers.2.norm2.weight",
+      "acoustic.layers.2.norm2.bias",
+      "out.0.weight",
+      "out.0.bias",
+      "out.1.weight",
+      "out.1.bias",
+      "semantic.weight",
+      "semantic.bias"
+    ],
+    "unchanged_tensors": 48,
+    "final_evaluation": "sealed"
+  },
+  "factual_utterances": {
+    "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "held_out_phrases": 51,
+    "exact": 49,
+    "wer": 0.006024096385542169,
+    "median_aligned_mel_db": 2.952559469563262,
+    "abstention_transcript": "I don't know."
+  },
+  "clause_utterances": {
+    "count": 24,
+    "scores": {
+      "codec": {
+        "exact": 24,
+        "wer": 0.0,
+        "median_aligned_mel_db": 0.0
+      },
+      "candidate": {
+        "exact": 4,
+        "wer": 0.23214285714285715,
+        "median_aligned_mel_db": 4.869199532189324
+      },
+      "candidate_teacher_timing": {
+        "exact": 7,
+        "wer": 0.20089285714285715,
+        "median_aligned_mel_db": 4.3528770864198645
+      }
+    }
+  },
+  "pause_pairs": {
+    "qualified": 12,
+    "measurable": 12,
+    "gap_increase_at_least_50ms": 12,
+    "median_absolute_difference_to_codec_ms": 50.0
+  },
+  "terminal_intonation": {
+    "pairs": 64,
+    "qualified_controls": 12,
+    "model_measurable": 12,
+    "model_matches_direction": 4,
+    "matched_direction_and_at_least_one_semitone": 2,
+    "codec_positive": 7,
+    "codec_negative": 5,
+    "median_error_if_no_pitch_contrast_semitones": 2.1932604853914666,
+    "median_contrast_error_semitones": 2.380054014741636
+  },
+  "panels": {
+    "interventions": {
+      "scores": {
+        "current": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 82
+        },
+        "revision": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 82
+        },
+        "empty": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "irrelevant": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "archived": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "swap_descriptions": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 84
+        },
+        "missing_field": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 88
+        },
+        "both_versions_source_correct": 90,
+        "both_versions_span_correct": 84,
+        "both_versions_content_correct": 84,
+        "both_versions_spoken_correct": 78
+      },
+      "matched_trials": 630,
+      "changes": {
+        "source_correct": {
+          "unchanged": 630
+        },
+        "span_correct": {
+          "unchanged": 630
+        },
+        "spoken_correct": {
+          "unchanged": 601,
+          "gained": 23,
+          "lost": 6
+        }
+      },
+      "current_and_revision_utterances": {
+        "first_discrepancy": {
+          "spoken_correct": 164,
+          "transcript_differs_from_correct_plan": 6,
+          "evidence_span": 8,
+          "acoustic_request": 2
+        },
+        "correct_plans_with_transcript_errors": {
+          "Please use room two two nine.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 229.",
+              "codec": "Please use room 229.",
+              "generated": "Please use RUM 229."
+            },
+            "replay_transcripts": {
+              "Please use RIM 229.": 1
+            }
+          },
+          "Please use room three nine six.": {
+            "isolated_transcripts": {
+              "reference": "Please use Room 396.",
+              "codec": "Please use room 396.",
+              "generated": "Please use Room 396."
+            },
+            "replay_transcripts": {
+              "Please use ROM 396.": 3
+            }
+          },
+          "Please use room two nine three.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 293.",
+              "codec": "Please use room 293.",
+              "generated": "Please use ROM 293."
+            },
+            "replay_transcripts": {
+              "Please use ROM 293.": 1
+            }
+          },
+          "Please use room three eight six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 386.",
+              "codec": "Please use Room 386.",
+              "generated": "Please use room 386."
+            },
+            "replay_transcripts": {
+              "Please use ROM 386.": 1
+            }
+          }
+        }
+      }
+    },
+    "weekdays": {
+      "scores": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 36,
+          "content_correct": 36,
+          "spoken_correct": 36
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 13
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 87,
+          "total": 89
+        }
+      },
+      "matched_trials": 90,
+      "changes": {
+        "source_correct": {
+          "unchanged": 90
+        },
+        "span_correct": {
+          "unchanged": 90
+        },
+        "spoken_correct": {
+          "unchanged": 88,
+          "gained": 2
+        }
+      }
+    }
+  },
+  "paced": {
+    "interruption": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "f4303b65dd4c4912a798e509b8f83e09",
+        "speech_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "stopped_by_client": true,
+        "frames": 159,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [
+          {
+            "old_epoch": 2,
+            "onset_sample": 107522,
+            "last_audible_sample": 109954,
+            "audible_overlap": true,
+            "stop_ms": 101.33
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "af1c83dba82da75996a893ad1568ee810b128214b5f4563af6eba61cd6f9651d"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "Please use room three eight seven."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 5.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 57
+        },
+        {
+          "planned": "Please use room three eight seven.",
+          "heard": "Please use room 387.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 91,
+          "last_tick": 114
+        }
+      ],
+      "correct_complete_replacement": true
+    },
+    "revisions": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "108af227d2be421699f51fad81725aa7",
+        "speech_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "We open at eleven thirty a.m.",
+        "I don't know."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 3.10 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 69
+        },
+        {
+          "planned": "We open at eleven thirty a.m.",
+          "heard": "We open at 11.30am.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 2,
+          "first_tick": 153,
+          "last_tick": 178
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "first_tick": 258,
+          "last_tick": 271
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "current",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "revised",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "empty",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    }
+  },
+  "matched_upstream_decisions": 720,
+  "blind_audio": "runs/receptionist-candidate-03/blind-review",
+  "blind_key_sha256": "f5d5ca00b027a27aee4add0b8c301b274ce6f0095beaab7339828f3e0f1b2c85",
+  "scope": "Ninety recordings from one synthetic development caller; both panels reuse the inputs. The 24 articulation clips contain 12 word sequences in two punctuation variants.",
+  "human_voice_verdict": "pending",
+  "final_evaluation": "sealed"
+}

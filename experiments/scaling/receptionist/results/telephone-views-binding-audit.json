@@ -1,0 +1,39 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337"
+  },
+  "reader_study": "888e51d4e6012fa198be4c7f299c79e4404674909500c37401d332c0857ec74f",
+  "code": "7d11d1e46a44d051a18c5043af1763b5ec296b4b98d03284371b20ba1a764232",
+  "scores": {
+    "original": {
+      "bodies": 168,
+      "sentences": 504,
+      "incorrect_field": 3,
+      "incorrect_status": 0,
+      "learned_exact": 165,
+      "learned_withdrawn_field_returned": 0,
+      "field_exact": 168,
+      "field_withdrawn_field_returned": 0,
+      "status_exact": 165,
+      "status_withdrawn_field_returned": 0,
+      "both_exact": 168,
+      "both_withdrawn_field_returned": 0
+    },
+    "moved": {
+      "bodies": 168,
+      "sentences": 504,
+      "incorrect_field": 5,
+      "incorrect_status": 2,
+      "learned_exact": 163,
+      "learned_withdrawn_field_returned": 3,
+      "field_exact": 166,
+      "field_withdrawn_field_returned": 2,
+      "status_exact": 165,
+      "status_withdrawn_field_returned": 1,
+      "both_exact": 168,
+      "both_withdrawn_field_returned": 0
+    }
+  }
+}

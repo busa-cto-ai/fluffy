@@ -1,0 +1,23 @@
+{
+  "parent": "runs/receptionist-paired-carrier-01/training/voice-step-009000.pt",
+  "parent_sha256": "364f60ad91996ff18338f9d2249d1297470da9a6f572170806a4f4abe8175d88",
+  "seed": 14537,
+  "steps": 12000,
+  "save_every": 500,
+  "snapshots": [3000, 6000, 9000, 12000],
+  "arms": {
+    "standard": {"mode": "conditioned", "classification": 1.0, "spectral": 1.5},
+    "less-classification": {"mode": "conditioned", "classification": 0.08, "spectral": 1.5},
+    "more-waveform": {"mode": "conditioned", "classification": 1.0, "spectral": 12.0}
+  },
+  "design": "Three identically initialized recurrent acoustic heads see the same recorded batches, voiced transitions, labels, optimizers and update count as the depth experiment. Each challenger changes one coefficient relative to the concurrent standard. Embedding, embedding-difference and paired pitch coefficients stay fixed. Waveform supervision uses the same four examples every eighth update in all arms.",
+  "selection": "Compare all three 12000-step endpoints on the same 48 calibration short replies and 16 qualified calibration pitch contrasts. Select one of the two challengers before rendering development outputs. Require at least 38 complete and 47 numeric transcripts and all 16 pitch contrasts measurable. Rank first by eligibility, then by matching pitch directions, lower calibration spectral error, lower word error and arm name. The control is always reported. A selected ineligible challenger is diagnostic only.",
+  "assessment": "Score the frozen control, selected and other challenger on canonical facts, the abstention, previously reviewed transfer and pitch, and six previously unused forms containing 36 new factual sentences. Also score the starting renderer and released voice on the 36. Replay the selected voice on all 630 handbook calls. On the 72 deletion calls use the same fact-ranking reader for the previous voice and selected voice and verify matched upstream actions.",
+  "listening": "Prepare a blind quality comparison to the active voice only if the selected challenger passes calibration, speaks the abstention, reaches 49/51 canonical phrases and 6/12 informative pitch directions, retains at least the starting voice's exact new numeric score and improves both the new median spectral error and the original rough-line spectral error relative to the starting voice. A release additionally requires an audible preference and no losses vs candidate 05 in paired revision transcripts, paired numeric values or empty abstentions.",
+  "transfer": {
+    "partition": "development", "per_form": 6,
+    "opening": ["For the front desk, we open at {}", "I can repeat the time we open, {}"],
+    "closing": ["For the front desk, we close at {}", "I can confirm the desk is to close at {}"],
+    "room": ["For the appointment, please use room {}", "I can confirm you have room {}"]
+  }
+}

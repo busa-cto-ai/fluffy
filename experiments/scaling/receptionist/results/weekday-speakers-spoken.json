@@ -1,0 +1,250 @@
+{
+  "parent": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "trace": "347d763eabc0903941effd068d7b561b8524aaec846492ffea2c2844bea3a587",
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "site": 90,
+        "day": 90,
+        "field": 90,
+        "cached_matches_streaming_day": 90,
+        "both_spoken_values": 88,
+        "both_sources": 90,
+        "both_spans": 88,
+        "both_plans": 88,
+        "both_spoken": 80,
+        "empty_spoken": 90,
+        "single_turn": 90,
+        "cycles": 18,
+        "five_weekdays_correct": 18,
+        "five_weekdays_both_spoken": 12
+      },
+      "af_aoede": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      },
+      "am_eric": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      }
+    }
+  },
+  "familiar-final": {
+    "weights": {
+      "listener": "bf1a9f10499caa0407b8f53438db6bd7e36f1ab1144792b0abdaed1c2a0670e7",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "trace": "b02076a313f1c04e5de2b98eefe574af5b61f92bd633c66eabd2eefc454bc323",
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "site": 90,
+        "day": 90,
+        "field": 90,
+        "cached_matches_streaming_day": 90,
+        "both_spoken_values": 88,
+        "both_sources": 90,
+        "both_spans": 88,
+        "both_plans": 88,
+        "both_spoken": 80,
+        "empty_spoken": 90,
+        "single_turn": 90,
+        "cycles": 18,
+        "five_weekdays_correct": 18,
+        "five_weekdays_both_spoken": 12
+      },
+      "af_aoede": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      },
+      "am_eric": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      }
+    }
+  },
+  "varied-final": {
+    "weights": {
+      "listener": "cb30b693abb7ced538ca4a0f9ec4b2092f457870ee61ec822b58ee2f60b8c535",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "trace": "938123ef3b2cab50017e610e3f3edfdd9189067c1eb2077bffad270791d9496f",
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "site": 90,
+        "day": 90,
+        "field": 90,
+        "cached_matches_streaming_day": 90,
+        "both_spoken_values": 88,
+        "both_sources": 90,
+        "both_spans": 88,
+        "both_plans": 88,
+        "both_spoken": 80,
+        "empty_spoken": 90,
+        "single_turn": 90,
+        "cycles": 18,
+        "five_weekdays_correct": 18,
+        "five_weekdays_both_spoken": 12
+      },
+      "af_aoede": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      },
+      "am_eric": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      }
+    }
+  },
+  "localization-localized": {
+    "weights": {
+      "listener": "84b1bfa0130c372eb6543edcf5e2b19ee411407188fc5460604f5ee350e53535",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "trace": "86b551646af84170230c1a9f6bd6a7c6ab9908483c25bd3b6d4039e6940f3276",
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "site": 90,
+        "day": 90,
+        "field": 90,
+        "cached_matches_streaming_day": 90,
+        "both_spoken_values": 88,
+        "both_sources": 90,
+        "both_spans": 88,
+        "both_plans": 88,
+        "both_spoken": 80,
+        "empty_spoken": 90,
+        "single_turn": 90,
+        "cycles": 18,
+        "five_weekdays_correct": 18,
+        "five_weekdays_both_spoken": 12
+      },
+      "af_aoede": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      },
+      "am_eric": {
+        "recordings": 45,
+        "site": 45,
+        "day": 45,
+        "field": 45,
+        "cached_matches_streaming_day": 45,
+        "both_spoken_values": 44,
+        "both_sources": 45,
+        "both_spans": 44,
+        "both_plans": 44,
+        "both_spoken": 40,
+        "empty_spoken": 45,
+        "single_turn": 45,
+        "cycles": 9,
+        "five_weekdays_correct": 9,
+        "five_weekdays_both_spoken": 6
+      }
+    }
+  }
+}

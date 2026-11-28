@@ -1,0 +1,12 @@
+{
+  "study": "receptionist-clause-wave-v1",
+  "parent_manifest": "models/receptionist-candidate-02.json",
+  "voice": "kokoro-v1.0/af_heart",
+  "language": "en",
+  "motivation": "The listener rated the generated short time close to the codec control and heard mumbling and distortion in a longer two-clause development utterance.",
+  "data": "Render both punctuation variants of 256 training pairs from the timing inventory as actual 24 kHz waveforms. Use the corrected American-English pronunciation lexicon throughout. The 30 independently worded calibration pairs (60 utterances) provide acoustic evaluation only. Their durations were available to an earlier timing model for checkpoint selection.",
+  "gradient_updates": "Freeze the phone embedding, shared position embedding, phone contextualizer, base duration head, timing residual and Mimi. Train the acoustic frame projection, phase projection, acoustic Transformer and latent and auxiliary semantic outputs for 12000 steps. Each update draws 2 original factual examples, 1 enriched and 3 long utterances. Use the established waveform, latent and decoder-input transition losses with cosine learning-rate decay from 0.000020 to 0.000004.",
+  "evaluations": "Save restorable model, optimizer and RNG every 500 steps. At 3000, 6000, 9000 and 12000 updates, score all 60 calibration utterances against the same codec controls, 51 distinct held-out factual utterances, and the separate trained abstention.",
+  "selection": "Keep the parent unless a candidate preserves at least 48/51 factual transcripts, the spoken abstention, and the parent's exact clause count, with factual median aligned log-mel distance within +0.10 dB of the parent. Of the eligible checkpoints improving the median clause distance over the parent, select the lowest distance and use the earlier step on ties.",
+  "after_selection": "Verify frozen tensors and compare the selected free-running voice with the codec and parent on the previous blind clause panel and held-out opening time. Repeat blind listening before claiming improved voice quality. The 90 final questions remain sealed."
+}

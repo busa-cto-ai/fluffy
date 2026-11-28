@@ -1,0 +1,13 @@
+{
+  "parent": "models/weights/receptionist-candidate-05/listener.pt",
+  "parent_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "prior_run": "runs/receptionist-weekday-speakers-01",
+  "seed": 29891,
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "timing_weight": 0.5,
+  "arms": ["utterance", "word_timed"],
+  "training": "Both arms receive the same training-only projected Mimi frames, training day labels, initialization, rehearsal and batches. The second arm also rewards evidence for the correct weekday inside its aligned training interval. Only the added causal five-frame convolutional spotter trains. It replaces the pooled weekday classifier at inference. Select the fixed step-6000 endpoints.",
+  "development": "Three near-identical arrangements of each request place the weekday first, between clauses or last. Cross all five days with the same two held-out caller voices and three site/field pairs. Compare the parent and both endpoints on 90 new recorded requests, the earlier 48 difficult requests and the 360 first/second-turn controls.",
+  "speech": "Replay all 90 position recordings against original, revised and empty handbooks. Keep the reader, retrieval and single output voice fixed. Require normal microphone decisions to reproduce the feature scoring. Report both correct digits and full sentence transcription. All panels are development."
+}

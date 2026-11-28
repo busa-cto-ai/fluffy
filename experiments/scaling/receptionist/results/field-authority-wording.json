@@ -1,0 +1,413 @@
+{
+  "context": {
+    "reader": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a",
+    "panels": {
+      "fresh": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 29,
+            "correct_supporting_sentence": 30,
+            "correct_value_with_gold_sentence": 179
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 143
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 9,
+            "correct_supporting_sentence": 9,
+            "correct_value_with_gold_sentence": 59,
+            "missing": 120,
+            "correct_abstention": 107
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 54,
+            "supported": 120,
+            "correct_value": 22,
+            "correct_supporting_sentence": 23,
+            "correct_value_with_gold_sentence": 119
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 1,
+        "all_edits_every_field": 0
+      },
+      "fit-status": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 32,
+            "correct_supporting_sentence": 33,
+            "correct_value_with_gold_sentence": 179
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 109
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 27,
+            "correct_supporting_sentence": 28,
+            "correct_value_with_gold_sentence": 59,
+            "missing": 120,
+            "correct_abstention": 71
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 46,
+            "supported": 120,
+            "correct_value": 35,
+            "correct_supporting_sentence": 36,
+            "correct_value_with_gold_sentence": 119
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      },
+      "fit-fields": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 12,
+            "correct_supporting_sentence": 22,
+            "correct_value_with_gold_sentence": 163
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 177
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 3,
+            "correct_supporting_sentence": 4,
+            "correct_value_with_gold_sentence": 55,
+            "missing": 120,
+            "correct_abstention": 117
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 59,
+            "supported": 120,
+            "correct_value": 7,
+            "correct_supporting_sentence": 7,
+            "correct_value_with_gold_sentence": 112
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 2,
+        "all_edits_every_field": 0
+      },
+      "fit-both": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 31,
+            "correct_supporting_sentence": 33,
+            "correct_value_with_gold_sentence": 169
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 150
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 12,
+            "correct_supporting_sentence": 15,
+            "correct_value_with_gold_sentence": 55,
+            "missing": 120,
+            "correct_abstention": 97
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 47,
+            "supported": 120,
+            "correct_value": 23,
+            "correct_supporting_sentence": 25,
+            "correct_value_with_gold_sentence": 116
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      }
+    }
+  },
+  "admission": {
+    "reader": "ae41ac9e4764858873a534a095c0d74a1f9a3afb94e030be91c7cc596d13b413",
+    "panels": {
+      "fresh": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 161,
+            "correct_supporting_sentence": 162,
+            "correct_value_with_gold_sentence": 179
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 25
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 51,
+            "correct_supporting_sentence": 51,
+            "correct_value_with_gold_sentence": 60,
+            "missing": 120,
+            "correct_abstention": 16
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 8,
+            "supported": 120,
+            "correct_value": 104,
+            "correct_supporting_sentence": 105,
+            "correct_value_with_gold_sentence": 119
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      },
+      "fit-status": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 150,
+            "correct_supporting_sentence": 155,
+            "correct_value_with_gold_sentence": 174
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 42
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 53,
+            "correct_supporting_sentence": 54,
+            "correct_value_with_gold_sentence": 59,
+            "missing": 120,
+            "correct_abstention": 31
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 13,
+            "supported": 120,
+            "correct_value": 97,
+            "correct_supporting_sentence": 98,
+            "correct_value_with_gold_sentence": 119
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 2,
+        "all_edits_every_field": 0
+      },
+      "fit-fields": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 110,
+            "correct_supporting_sentence": 122,
+            "correct_value_with_gold_sentence": 156
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 66
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 29,
+            "correct_supporting_sentence": 29,
+            "correct_value_with_gold_sentence": 50,
+            "missing": 120,
+            "correct_abstention": 53
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 35,
+            "supported": 120,
+            "correct_value": 52,
+            "correct_supporting_sentence": 55,
+            "correct_value_with_gold_sentence": 106
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      },
+      "fit-both": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 107,
+            "correct_supporting_sentence": 121,
+            "correct_value_with_gold_sentence": 136
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 91
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 25,
+            "correct_supporting_sentence": 27,
+            "correct_value_with_gold_sentence": 46,
+            "missing": 120,
+            "correct_abstention": 54
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 17,
+            "supported": 120,
+            "correct_value": 65,
+            "correct_supporting_sentence": 77,
+            "correct_value_with_gold_sentence": 96
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 1,
+        "all_edits_every_field": 0
+      }
+    }
+  },
+  "copy": {
+    "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+    "panels": {
+      "fresh": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 151,
+            "correct_supporting_sentence": 152,
+            "correct_value_with_gold_sentence": 179
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 37
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 47,
+            "correct_supporting_sentence": 47,
+            "correct_value_with_gold_sentence": 60,
+            "missing": 120,
+            "correct_abstention": 29
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 25,
+            "supported": 120,
+            "correct_value": 71,
+            "correct_supporting_sentence": 71,
+            "correct_value_with_gold_sentence": 120
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      },
+      "fit-status": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 162,
+            "correct_supporting_sentence": 162,
+            "correct_value_with_gold_sentence": 180
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 57
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 54,
+            "correct_supporting_sentence": 54,
+            "correct_value_with_gold_sentence": 60,
+            "missing": 120,
+            "correct_abstention": 32
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 10,
+            "supported": 120,
+            "correct_value": 100,
+            "correct_supporting_sentence": 100,
+            "correct_value_with_gold_sentence": 120
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 3,
+        "all_edits_every_field": 0
+      },
+      "fit-fields": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 107,
+            "correct_supporting_sentence": 107,
+            "correct_value_with_gold_sentence": 180
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 130
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 16,
+            "correct_supporting_sentence": 16,
+            "correct_value_with_gold_sentence": 60,
+            "missing": 120,
+            "correct_abstention": 107
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 50,
+            "supported": 120,
+            "correct_value": 27,
+            "correct_supporting_sentence": 27,
+            "correct_value_with_gold_sentence": 120
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 0,
+        "all_edits_every_field": 0
+      },
+      "fit-both": {
+        "scores": {
+          "current": {
+            "supported": 180,
+            "correct_value": 179,
+            "correct_supporting_sentence": 179,
+            "correct_value_with_gold_sentence": 180
+          },
+          "retired": {
+            "missing": 180,
+            "correct_abstention": 179
+          },
+          "only-requested": {
+            "supported": 60,
+            "correct_value": 43,
+            "correct_supporting_sentence": 43,
+            "correct_value_with_gold_sentence": 60,
+            "missing": 120,
+            "correct_abstention": 113
+          },
+          "except-requested": {
+            "missing": 60,
+            "correct_abstention": 49,
+            "supported": 120,
+            "correct_value": 101,
+            "correct_supporting_sentence": 101,
+            "correct_value_with_gold_sentence": 120
+          }
+        },
+        "books": 60,
+        "all_edits_requested": 32,
+        "all_edits_every_field": 19
+      }
+    }
+  }
+}

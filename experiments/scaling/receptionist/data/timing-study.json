@@ -1,0 +1,14 @@
+{
+  "study": "single-voice-timing-v1",
+  "language": "en",
+  "voice": "kokoro-v1.0/af_heart",
+  "parent": "receptionist-voice-long-wave-01/training/voice-step-040000.pt",
+  "change": "Add one local residual predictor of log phoneme duration over the frozen phoneme states. Keep every original renderer and codec weight fixed.",
+  "training": "Draw 8 original factual scripts, 8 enriched scripts and 16 new paired-boundary scripts per update. All numerical literals in new training scripts belong to the training partition. Extend to 15000 updates with AdamW and cosine decay and save optimizer state every 500.",
+  "selection": "At each 500-update checkpoint minimize boundary duration MAE on 60 calibration utterances plus twice the mean absolute phone duration change on 51 factual development utterances. Neither set enters gradient updates.",
+  "development_checks": {
+    "audible_comma_pause": "At least 9 of the 12 eligible held-out same-word pairs have a pause increase of at least 50 ms.",
+    "factual_rendering": "At least 44 of 51 strict Whisper transcripts correct, correct trained abstention, and median aligned log-mel distance no more than 0.10 dB above the 40000-step parent against the same codec control.",
+    "comparison": "Report each criterion separately, and check audible truth in the blinded listen."
+  }
+}

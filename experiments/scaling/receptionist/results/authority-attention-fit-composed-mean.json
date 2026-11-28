@@ -1,0 +1,19 @@
+{
+  "provenance": {
+    "parent": "2c3803847abae2f2e94afdc80ffaa68489bf3bdf9f753f8ea20cf6facd12b0ed",
+    "data": "d3411953de46cf575a2bb5270f8c3c946ced9684af1cb31f676640bceb73a595",
+    "plain": "a68d38bc6c73cd63d606c085dd66be51ae6971ee0347b85cdb621d037608dcbb",
+    "older": "2faab3d34126e8e6a72de2dba792fee7718c0cf0a2ad2aaaa0101383479f8cb6",
+    "trainer": "7cef4aa1ed535eeb7cd51f8ff2b2f188ec22d0b5fd95204f7e304249fd8b720e",
+    "head": "9ba2cd9262995979f647ce226cd993fa45330b3c8372870e5f8296c020e22f72",
+    "design": "4abb438e4fa3fa7ca6adfa3aa500fed1b7ea6dbe0fdc79dd01ba53dd032feceb",
+    "arm": "composed-mean"
+  },
+  "trainable": 2307,
+  "reader": "b07dce99c7738f5425ef3ce2fa4c94b6942c091d2980bde265e97949a40c15ea",
+  "step": 10000,
+  "changed": [
+    "binding.status.weight",
+    "binding.status.bias"
+  ]
+}

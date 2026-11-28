@@ -1,0 +1,66 @@
+{
+  "spoken": {
+    "trials_per_reader": 240,
+    "readers": 4,
+    "wav_hashes": 960
+  },
+  "human": {
+    "trials_per_reader": 144,
+    "readers": 2,
+    "wav_hashes": 288
+  },
+  "crossed": {
+    "trials_per_reader": 192,
+    "readers": 2,
+    "wav_hashes": 384
+  },
+  "checkpoint_steps": {
+    "direct": 6000,
+    "factored": 6000,
+    "transfer/factored": 6000,
+    "combined": 6000
+  },
+  "parent_tensors_preserved": 69,
+  "human_deleted_by_recognized_field": {
+    "opening": {
+      "calls": 12,
+      "spoken_abstentions": 8
+    },
+    "hours": {
+      "calls": 8,
+      "spoken_abstentions": 8
+    },
+    "closing": {
+      "calls": 12,
+      "spoken_abstentions": 6
+    },
+    "room": {
+      "calls": 4,
+      "spoken_abstentions": 0
+    }
+  },
+  "earlier_routing": {
+    "books": 288,
+    "selected": {
+      "ordinary": 5,
+      "operator": 273,
+      "parent": 10
+    },
+    "ordinary_disabled": {
+      "exact": 816,
+      "supported": 3455,
+      "null": 431,
+      "missing": 865,
+      "perfect_books": 15,
+      "books": 288
+    },
+    "both_disabled": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 821,
+      "missing": 865,
+      "perfect_books": 39,
+      "books": 288
+    }
+  }
+}

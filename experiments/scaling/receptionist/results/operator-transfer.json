@@ -1,0 +1,779 @@
+{
+  "direct": {
+    "reader": "986bb6f04b6f379210fcf16c1a406d56d323a82ff004ba17fe90e39c8472d821",
+    "results": {
+      "familiar": {
+        "editions": 120,
+        "located": 120,
+        "mode": 120,
+        "exact_span": 94,
+        "quartets": 30,
+        "all_modes": 30,
+        "all_spans": 22,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            14,
+            14
+          ],
+          "Never": [
+            14,
+            14
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            12,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            12,
+            12
+          ],
+          "Staff should": [
+            10,
+            10
+          ],
+          "Staff should not": [
+            10,
+            10
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            12,
+            12
+          ]
+        }
+      },
+      "verbs": {
+        "editions": 120,
+        "located": 120,
+        "mode": 97,
+        "exact_span": 73,
+        "quartets": 30,
+        "all_modes": 9,
+        "all_spans": 4,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            12,
+            12
+          ],
+          "Never": [
+            5,
+            12
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            7,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            8,
+            12
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            9,
+            12
+          ],
+          "Staff should": [
+            12,
+            12
+          ],
+          "Staff should not": [
+            8,
+            12
+          ]
+        }
+      },
+      "modifiers": {
+        "editions": 120,
+        "located": 120,
+        "mode": 91,
+        "exact_span": 66,
+        "quartets": 30,
+        "all_modes": 6,
+        "all_spans": 3,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            30,
+            30
+          ],
+          "Be sure never to": [
+            21,
+            30
+          ],
+          "Staff are required to": [
+            30,
+            30
+          ],
+          "Staff are forbidden to": [
+            10,
+            30
+          ]
+        }
+      },
+      "both": {
+        "editions": 120,
+        "located": 120,
+        "mode": 69,
+        "exact_span": 52,
+        "quartets": 30,
+        "all_modes": 0,
+        "all_spans": 0,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            40,
+            40
+          ],
+          "Be sure never to": [
+            6,
+            40
+          ],
+          "Staff are required to": [
+            18,
+            20
+          ],
+          "Staff are forbidden to": [
+            5,
+            20
+          ]
+        }
+      },
+      "replay": {
+        "editions": 120,
+        "located": 120,
+        "mode": 106,
+        "exact_span": 83,
+        "quartets": 30,
+        "all_modes": 16,
+        "all_spans": 11,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            12,
+            12
+          ],
+          "Never": [
+            8,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            11,
+            12
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            10,
+            12
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            9,
+            12
+          ],
+          "Staff should": [
+            12,
+            12
+          ],
+          "Staff should not": [
+            8,
+            12
+          ]
+        }
+      },
+      "confirmation": {
+        "editions": 120,
+        "located": 120,
+        "mode": 82,
+        "exact_span": 64,
+        "quartets": 30,
+        "all_modes": 3,
+        "all_spans": 3,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Take care to": [
+            10,
+            20
+          ],
+          "Take care never to": [
+            20,
+            20
+          ],
+          "The receptionist shall": [
+            15,
+            20
+          ],
+          "The receptionist shall not": [
+            17,
+            20
+          ],
+          "It is compulsory to": [
+            20,
+            20
+          ],
+          "It is impermissible to": [
+            0,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "factored": {
+    "reader": "8c460e173474ab4b03e1dd20422d1493b6104b6df32d01e4e49ad96b62d566cc",
+    "results": {
+      "familiar": {
+        "editions": 120,
+        "located": 120,
+        "mode": 119,
+        "exact_span": 93,
+        "quartets": 30,
+        "all_modes": 29,
+        "all_spans": 21,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            14,
+            14
+          ],
+          "Never": [
+            14,
+            14
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            12,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            12,
+            12
+          ],
+          "Staff should": [
+            10,
+            10
+          ],
+          "Staff should not": [
+            10,
+            10
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            11,
+            12
+          ]
+        }
+      },
+      "verbs": {
+        "editions": 120,
+        "located": 120,
+        "mode": 102,
+        "exact_span": 76,
+        "quartets": 30,
+        "all_modes": 20,
+        "all_spans": 13,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            11,
+            12
+          ],
+          "Never": [
+            11,
+            12
+          ],
+          "Do": [
+            11,
+            12
+          ],
+          "Do not": [
+            10,
+            12
+          ],
+          "You must": [
+            9,
+            12
+          ],
+          "You must not": [
+            10,
+            12
+          ],
+          "Please": [
+            10,
+            12
+          ],
+          "Please do not": [
+            10,
+            12
+          ],
+          "Staff should": [
+            10,
+            12
+          ],
+          "Staff should not": [
+            10,
+            12
+          ]
+        }
+      },
+      "modifiers": {
+        "editions": 120,
+        "located": 120,
+        "mode": 60,
+        "exact_span": 44,
+        "quartets": 30,
+        "all_modes": 0,
+        "all_spans": 0,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            30,
+            30
+          ],
+          "Be sure never to": [
+            0,
+            30
+          ],
+          "Staff are required to": [
+            30,
+            30
+          ],
+          "Staff are forbidden to": [
+            0,
+            30
+          ]
+        }
+      },
+      "both": {
+        "editions": 120,
+        "located": 120,
+        "mode": 61,
+        "exact_span": 48,
+        "quartets": 30,
+        "all_modes": 0,
+        "all_spans": 0,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            36,
+            40
+          ],
+          "Be sure never to": [
+            4,
+            40
+          ],
+          "Staff are required to": [
+            12,
+            20
+          ],
+          "Staff are forbidden to": [
+            9,
+            20
+          ]
+        }
+      },
+      "replay": {
+        "editions": 120,
+        "located": 120,
+        "mode": 120,
+        "exact_span": 96,
+        "quartets": 30,
+        "all_modes": 30,
+        "all_spans": 24,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            12,
+            12
+          ],
+          "Never": [
+            12,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            12,
+            12
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            12,
+            12
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            12,
+            12
+          ],
+          "Staff should": [
+            12,
+            12
+          ],
+          "Staff should not": [
+            12,
+            12
+          ]
+        }
+      },
+      "confirmation": {
+        "editions": 120,
+        "located": 120,
+        "mode": 73,
+        "exact_span": 56,
+        "quartets": 30,
+        "all_modes": 10,
+        "all_spans": 8,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Take care to": [
+            17,
+            20
+          ],
+          "Take care never to": [
+            3,
+            20
+          ],
+          "The receptionist shall": [
+            20,
+            20
+          ],
+          "The receptionist shall not": [
+            20,
+            20
+          ],
+          "It is compulsory to": [
+            13,
+            20
+          ],
+          "It is impermissible to": [
+            0,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "expanded": {
+    "reader": "5aea206cb1d294c83ab51939ebe9fda9a003adb456d0aa5291d080392d4dc4db",
+    "results": {
+      "familiar": {
+        "editions": 120,
+        "located": 120,
+        "mode": 120,
+        "exact_span": 94,
+        "quartets": 30,
+        "all_modes": 30,
+        "all_spans": 22,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            14,
+            14
+          ],
+          "Never": [
+            14,
+            14
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            12,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            12,
+            12
+          ],
+          "Staff should": [
+            10,
+            10
+          ],
+          "Staff should not": [
+            10,
+            10
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            12,
+            12
+          ]
+        }
+      },
+      "verbs": {
+        "editions": 120,
+        "located": 120,
+        "mode": 103,
+        "exact_span": 77,
+        "quartets": 30,
+        "all_modes": 20,
+        "all_spans": 13,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            12,
+            12
+          ],
+          "Never": [
+            10,
+            12
+          ],
+          "Do": [
+            10,
+            12
+          ],
+          "Do not": [
+            10,
+            12
+          ],
+          "You must": [
+            10,
+            12
+          ],
+          "You must not": [
+            10,
+            12
+          ],
+          "Please": [
+            10,
+            12
+          ],
+          "Please do not": [
+            10,
+            12
+          ],
+          "Staff should": [
+            11,
+            12
+          ],
+          "Staff should not": [
+            10,
+            12
+          ]
+        }
+      },
+      "modifiers": {
+        "editions": 120,
+        "located": 120,
+        "mode": 120,
+        "exact_span": 89,
+        "quartets": 30,
+        "all_modes": 30,
+        "all_spans": 20,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            30,
+            30
+          ],
+          "Be sure never to": [
+            30,
+            30
+          ],
+          "Staff are required to": [
+            30,
+            30
+          ],
+          "Staff are forbidden to": [
+            30,
+            30
+          ]
+        }
+      },
+      "both": {
+        "editions": 120,
+        "located": 120,
+        "mode": 106,
+        "exact_span": 79,
+        "quartets": 30,
+        "all_modes": 20,
+        "all_spans": 13,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Be sure to": [
+            39,
+            40
+          ],
+          "Be sure never to": [
+            39,
+            40
+          ],
+          "Staff are required to": [
+            17,
+            20
+          ],
+          "Staff are forbidden to": [
+            11,
+            20
+          ]
+        }
+      },
+      "replay": {
+        "editions": 120,
+        "located": 120,
+        "mode": 120,
+        "exact_span": 96,
+        "quartets": 30,
+        "all_modes": 30,
+        "all_spans": 24,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Always": [
+            12,
+            12
+          ],
+          "Never": [
+            12,
+            12
+          ],
+          "You must": [
+            12,
+            12
+          ],
+          "You must not": [
+            12,
+            12
+          ],
+          "Please": [
+            12,
+            12
+          ],
+          "Please do not": [
+            12,
+            12
+          ],
+          "Do": [
+            12,
+            12
+          ],
+          "Do not": [
+            12,
+            12
+          ],
+          "Staff should": [
+            12,
+            12
+          ],
+          "Staff should not": [
+            12,
+            12
+          ]
+        }
+      },
+      "confirmation": {
+        "editions": 120,
+        "located": 120,
+        "mode": 81,
+        "exact_span": 60,
+        "quartets": 30,
+        "all_modes": 7,
+        "all_spans": 3,
+        "controls": 30,
+        "adapter_off": 30,
+        "by_modifier": {
+          "Take care to": [
+            16,
+            20
+          ],
+          "Take care never to": [
+            19,
+            20
+          ],
+          "The receptionist shall": [
+            11,
+            20
+          ],
+          "The receptionist shall not": [
+            15,
+            20
+          ],
+          "It is compulsory to": [
+            20,
+            20
+          ],
+          "It is impermissible to": [
+            0,
+            20
+          ]
+        }
+      }
+    }
+  }
+}

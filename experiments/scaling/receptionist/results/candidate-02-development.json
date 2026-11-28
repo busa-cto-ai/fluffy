@@ -1,0 +1,681 @@
+{
+  "id": "receptionist-candidate-02",
+  "split": "development",
+  "manifest": "models/receptionist-candidate-02.json",
+  "manifest_sha256": "16edb91b9e975ced09aad376b7e48b54f8ce036aae0303c7f4b07be8a250060f",
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+    "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+  },
+  "parent_scorecard_sha256": "71cc637985c4fa04683490858513ee2fecb18d925d99208d7258cd5d177ba9af",
+  "raw_reports": {
+    "runs/receptionist-second-turn-listener-01/fit.json": "11229a2827cdef263b46c910a6aa7828cc5e30f3164df399cde5664897108726",
+    "runs/receptionist-second-turn-listener-01/phase.json": "dfd0ed31d2a863899393260d34f2bb81109b8e4a7968d58a6a5cdd3d2378d9c3",
+    "runs/receptionist-candidate-02/weekdays/report.json": "8de92572e978b0a4cbaec51c06c899b74bafeb7e7a05fb7e42e73bd4ffff7da6",
+    "runs/receptionist-candidate-02/interventions/report.json": "d7056ec859e338811a8780e9ce98a695fcb281fc834451268f5aba8e12a94bad",
+    "runs/receptionist-candidate-02/interruption/score.json": "ad6c1d5294599f336da40f11066f85eec25545449cb0561b77c9836b52c1d3b9",
+    "runs/receptionist-candidate-02/revisions/score.json": "e1fa5b904e2032f7b62f0faee926a665f9ef49cf20d1c5b9d30d0a7897ce1675"
+  },
+  "voice_development": {
+    "factual_utterances": {
+      "voice_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+      "held_out_phrases": 51,
+      "exact": 48,
+      "wer": 0.009036144578313253,
+      "median_aligned_mel_db": 2.968218802240043,
+      "abstention_transcript": "I don't know."
+    },
+    "pause_pairs": {
+      "qualified": 12,
+      "measurable": 12,
+      "gap_increase_at_least_50ms": 12,
+      "median_absolute_difference_to_codec_ms": 45.0
+    },
+    "terminal_intonation": {
+      "pairs": 12,
+      "qualified_controls": 2,
+      "model_measurable": 2,
+      "model_matches_direction": 1,
+      "median_contrast_error_semitones": 1.297788227717875
+    },
+    "blind_audio": "runs/receptionist-candidate-01/blind-review",
+    "blind_key_sha256": "fdafec13e49dc19090384c503cae48279a654629626e301767fa86c894100c7d"
+  },
+  "voice_score_source": "candidate-development.json (identical renderer and codec SHA-256)",
+  "listener_training": {
+    "admission": {
+      "train": {
+        "source_recordings": 450,
+        "admitted_variants": 1350,
+        "excluded_variants": 0
+      },
+      "train-extra": {
+        "source_recordings": 675,
+        "admitted_variants": 1850,
+        "excluded_variants": 175
+      },
+      "development": {
+        "source_recordings": 90,
+        "admitted_variants": 270,
+        "excluded_variants": 0
+      }
+    },
+    "curve": [
+      {
+        "step": 0,
+        "canonical": 89,
+        "second_turn": 259,
+        "second_turn_fields": [
+          270,
+          267,
+          262
+        ],
+        "all_three": 81
+      },
+      {
+        "step": 500,
+        "canonical": 86,
+        "second_turn": 259,
+        "second_turn_fields": [
+          270,
+          269,
+          260
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 1000,
+        "canonical": 86,
+        "second_turn": 256,
+        "second_turn_fields": [
+          270,
+          269,
+          257
+        ],
+        "all_three": 80
+      },
+      {
+        "step": 1500,
+        "canonical": 86,
+        "second_turn": 256,
+        "second_turn_fields": [
+          270,
+          269,
+          257
+        ],
+        "all_three": 80
+      },
+      {
+        "step": 2000,
+        "canonical": 86,
+        "second_turn": 258,
+        "second_turn_fields": [
+          270,
+          269,
+          259
+        ],
+        "all_three": 82
+      },
+      {
+        "step": 2500,
+        "canonical": 79,
+        "second_turn": 255,
+        "second_turn_fields": [
+          270,
+          269,
+          256
+        ],
+        "all_three": 80
+      },
+      {
+        "step": 3000,
+        "canonical": 86,
+        "second_turn": 263,
+        "second_turn_fields": [
+          270,
+          269,
+          264
+        ],
+        "all_three": 84
+      },
+      {
+        "step": 3500,
+        "canonical": 87,
+        "second_turn": 264,
+        "second_turn_fields": [
+          270,
+          269,
+          265
+        ],
+        "all_three": 85
+      },
+      {
+        "step": 4000,
+        "canonical": 89,
+        "second_turn": 264,
+        "second_turn_fields": [
+          270,
+          269,
+          265
+        ],
+        "all_three": 85
+      },
+      {
+        "step": 4500,
+        "canonical": 89,
+        "second_turn": 262,
+        "second_turn_fields": [
+          270,
+          269,
+          263
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 5000,
+        "canonical": 89,
+        "second_turn": 262,
+        "second_turn_fields": [
+          270,
+          269,
+          263
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 5500,
+        "canonical": 89,
+        "second_turn": 265,
+        "second_turn_fields": [
+          270,
+          268,
+          267
+        ],
+        "all_three": 86
+      },
+      {
+        "step": 6000,
+        "canonical": 76,
+        "second_turn": 259,
+        "second_turn_fields": [
+          270,
+          269,
+          260
+        ],
+        "all_three": 82
+      },
+      {
+        "step": 6500,
+        "canonical": 76,
+        "second_turn": 261,
+        "second_turn_fields": [
+          270,
+          269,
+          262
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 7000,
+        "canonical": 76,
+        "second_turn": 261,
+        "second_turn_fields": [
+          270,
+          269,
+          262
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 7500,
+        "canonical": 76,
+        "second_turn": 261,
+        "second_turn_fields": [
+          270,
+          269,
+          262
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 8000,
+        "canonical": 76,
+        "second_turn": 261,
+        "second_turn_fields": [
+          270,
+          269,
+          262
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 8500,
+        "canonical": 76,
+        "second_turn": 261,
+        "second_turn_fields": [
+          270,
+          269,
+          262
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 9000,
+        "canonical": 76,
+        "second_turn": 262,
+        "second_turn_fields": [
+          270,
+          269,
+          263
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 9500,
+        "canonical": 76,
+        "second_turn": 262,
+        "second_turn_fields": [
+          270,
+          269,
+          263
+        ],
+        "all_three": 83
+      },
+      {
+        "step": 10000,
+        "canonical": 77,
+        "second_turn": 262,
+        "second_turn_fields": [
+          270,
+          269,
+          263
+        ],
+        "all_three": 83
+      }
+    ],
+    "selection": "Maximize 3 * canonical + second_turn, then all_three. Earliest checkpoint wins ties.",
+    "selected": {
+      "step": 5500,
+      "canonical": 89,
+      "second_turn": 265,
+      "second_turn_fields": [
+        270,
+        268,
+        267
+      ],
+      "all_three": 86
+    },
+    "provenance": {
+      "steps": 10000,
+      "seed": 1973,
+      "parent": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+      "canonical_train": {
+        "train": "fe9977d9cce37d9b6d5c8049fdbb7b18f909e4b54abaa5d2bd6dfb1b8d993e60",
+        "train-extra": "87397e8d528729cfc173f4e9f485e7d3892716384c0bc5c3cdad33815797464b"
+      },
+      "second_train": {
+        "train": "419327a1ce36336fc555a7afc6a4dcca4f1606732ab3dcfd3d57529b5b3ebf34",
+        "train-extra": "831184c62edd963170d37f6267bec730c1ccef8e9f723aa0c909e368b1dd845e"
+      },
+      "canonical_dev": {
+        "development": "674dd2dde242a756e2b7d882df109d1f6baff78c9f8a847782a9c83dec5fccd9"
+      },
+      "second_dev": {
+        "development": "d82712b7b0d84652b89caafdda0dde1c7694c66920b6db379081de84f0fd2df4"
+      },
+      "canonical_batch": 16,
+      "second_batch": 32
+    }
+  },
+  "correction_offsets": {
+    "trials": 12,
+    "distinct_corrections": 1,
+    "fixture_sha256": "63ff91b6bd09efa2a5ee165ac58dcb1a8e51fcbe73af2b8b7257bb7422c7121b",
+    "parent_correct": 7,
+    "adapted_correct": 9,
+    "offset_samples": [
+      0,
+      160,
+      320,
+      480,
+      640,
+      800,
+      960,
+      1120,
+      1280,
+      1440,
+      1600,
+      1760
+    ]
+  },
+  "panels": {
+    "interventions": {
+      "scores": {
+        "current": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 74
+        },
+        "revision": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 76
+        },
+        "empty": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "irrelevant": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "archived": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "swap_descriptions": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 81
+        },
+        "missing_field": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 88
+        },
+        "both_versions_source_correct": 90,
+        "both_versions_span_correct": 84,
+        "both_versions_content_correct": 84,
+        "both_versions_spoken_correct": 64
+      },
+      "matched_trials": 630,
+      "changes": {
+        "source_correct": {
+          "unchanged": 630
+        },
+        "span_correct": {
+          "unchanged": 619,
+          "gained": 7,
+          "lost": 4
+        },
+        "spoken_correct": {
+          "unchanged": 621,
+          "gained": 5,
+          "lost": 4
+        }
+      },
+      "current_and_revision_utterances": {
+        "first_discrepancy": {
+          "spoken_correct": 150,
+          "transcript_differs_from_correct_plan": 20,
+          "evidence_span": 8,
+          "acoustic_request": 2
+        },
+        "correct_plans_with_transcript_errors": {
+          "Please use room two seven six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 276.",
+              "codec": "Please use ROM 276.",
+              "generated": "Please use ROM 276."
+            },
+            "replay_transcripts": {
+              "Please use ROM 276.": 9
+            }
+          },
+          "We close at six oh five p.m.": {
+            "isolated_transcripts": {
+              "reference": "We close at 6.05 p.m.",
+              "codec": "We close at 6.05 p.m.",
+              "generated": "We close at 6 and 5 pm."
+            },
+            "replay_transcripts": {
+              "We close at 6 and 5 pm.": 9
+            }
+          },
+          "Please use room two nine three.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 293.",
+              "codec": "Please use room 293.",
+              "generated": "Please use ROM 293."
+            },
+            "replay_transcripts": {
+              "Please use ROM 293.": 1
+            }
+          },
+          "Please use room three eight six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 386.",
+              "codec": "Please use Room 386.",
+              "generated": "Please use room 386."
+            },
+            "replay_transcripts": {
+              "Please use ROM 386.": 1
+            }
+          }
+        }
+      }
+    },
+    "weekdays": {
+      "scores": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 36,
+          "content_correct": 36,
+          "spoken_correct": 36
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 47
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 11
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 87,
+          "total": 89
+        }
+      },
+      "matched_trials": 90,
+      "changes": {
+        "source_correct": {
+          "unchanged": 90
+        },
+        "span_correct": {
+          "unchanged": 87,
+          "gained": 2,
+          "lost": 1
+        },
+        "spoken_correct": {
+          "unchanged": 87,
+          "gained": 2,
+          "lost": 1
+        }
+      }
+    }
+  },
+  "paced": {
+    "revisions": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "1962a3c5516a4579beba13a281506490",
+        "speech_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "We open at eleven thirty a.m.",
+        "I don't know."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 3.10 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 69
+        },
+        {
+          "planned": "We open at eleven thirty a.m.",
+          "heard": "We open at 11.30am.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 2,
+          "first_tick": 152,
+          "last_tick": 177
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "first_tick": 258,
+          "last_tick": 271
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "current",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "revised",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "empty",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    },
+    "interruption": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "0b52c09c54fe4513a16bd3d50c00b59a",
+        "speech_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+        },
+        "stopped_by_client": true,
+        "frames": 159,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [
+          {
+            "old_epoch": 2,
+            "onset_sample": 107522,
+            "last_audible_sample": 109746,
+            "audible_overlap": true,
+            "stop_ms": 92.67
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "af1c83dba82da75996a893ad1568ee810b128214b5f4563af6eba61cd6f9651d"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "Please use room three eight seven."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 47,
+          "last_tick": 57
+        },
+        {
+          "planned": "Please use room three eight seven.",
+          "heard": "Please use room 387.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 91,
+          "last_tick": 114
+        }
+      ],
+      "correct_complete_replacement": true
+    }
+  },
+  "human_voice_verdict": "Mixed. Generated short time close to the control, generated long clause mumbled and distorted. See voice-review-03.json.",
+  "final_evaluation": "sealed",
+  "scope": "90 recordings of one synthetic development caller. The seven interventions and weekday questions reuse these recordings. Browser input is prerecorded English speech on a real playout clock."
+}

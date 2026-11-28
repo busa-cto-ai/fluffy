@@ -1,0 +1,61 @@
+{
+  "scores": {
+    "raw": {
+      "published": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 3,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "delimit_rows": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 3,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "requested_row": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 3,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      }
+    },
+    "canonical": {
+      "published": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 1,
+        "supported_exact": 1,
+        "supported_plan": 1,
+        "unsupported_numeric": 1
+      },
+      "delimit_rows": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 0,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 1
+      },
+      "requested_row": {
+        "questions": 18,
+        "supported": 14,
+        "exact": 6,
+        "supported_exact": 3,
+        "supported_plan": 3,
+        "unsupported_numeric": 0
+      }
+    }
+  },
+  "reader": "f904a35ccba9691c0bcb7cc55247c92657c847969fde5f67e1caa44c7a0e5ff0",
+  "code": "945627df4e18eaa2b01b818fc6a4db4dbbfa26c47a9106ae5fc598a345d38707",
+  "manifest": "8386329b817236fd6197e255bc7322954a6ce02b2122f3c7e1490a348eb03880",
+  "primary": "014260c23019c27f6c099a13cf71b6a638632dba8b63fe7959aeb4b8671256de",
+  "traces": "f7a04c11296f52b3f1cbcb4df125754988f1c3d209209e666abff2ebcfcceeef"
+}

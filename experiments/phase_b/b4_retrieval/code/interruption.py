@@ -18,9 +18,9 @@ from .evaluate import QUESTIONS, checks
 from .session import Engine, Session
 
 
-def run(out):
+def run(out, *, model_dir=None):
+    engine = Engine(model_dir=model_dir)
     out.mkdir(parents=True, exist_ok=False)
-    engine = Engine()
     session = Session(engine)
     entered, release = threading.Event(), threading.Event()
     events = []
@@ -106,5 +106,6 @@ def run(out):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("out", type=Path)
+    p.add_argument("--model-dir", type=Path, help="Verified B4 inference weights directory")
     a = p.parse_args()
-    raise SystemExit(0 if run(a.out) else 1)
+    raise SystemExit(0 if run(a.out, model_dir=a.model_dir) else 1)

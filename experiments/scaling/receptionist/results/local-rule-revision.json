@@ -1,0 +1,89 @@
+{
+  "design": "39da3af1d7d089d8278c8c1b184d4b72798a724ac68be161ab19a9872603ec52",
+  "runs": {
+    "original": {
+      "scores": {
+        "changed": 12,
+        "changed_all_four_source_correct": 12,
+        "changed_all_four_span_correct": 2,
+        "changed_all_four_content_correct": 2,
+        "changed_all_four_spoken_correct": 2,
+        "empty_spoken": 24,
+        "empty_source_correct": 24,
+        "retained": 6,
+        "retained_all_four_source_correct": 6,
+        "retained_all_four_span_correct": 1,
+        "retained_all_four_content_correct": 1,
+        "retained_all_four_spoken_correct": 1,
+        "missing": 6,
+        "missing_all_four_source_correct": 6,
+        "missing_all_four_span_correct": 3,
+        "missing_all_four_content_correct": 6,
+        "missing_all_four_spoken_correct": 6
+      },
+      "trace_sha256": "1858adabe302264ac2a000395dbd9af9b69b857d5cb27e7f1f964d8329d6e123",
+      "weights": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+      "supported_spoken_outcomes": {
+        "reader_selected_different_span": 14,
+        "reader_returned_null": 25,
+        "correct_transcript": 33
+      }
+    },
+    "supervised-7643": {
+      "scores": {
+        "changed": 12,
+        "changed_all_four_source_correct": 12,
+        "changed_all_four_span_correct": 3,
+        "changed_all_four_content_correct": 3,
+        "changed_all_four_spoken_correct": 3,
+        "empty_spoken": 24,
+        "empty_source_correct": 24,
+        "retained": 6,
+        "retained_all_four_source_correct": 6,
+        "retained_all_four_span_correct": 1,
+        "retained_all_four_content_correct": 1,
+        "retained_all_four_spoken_correct": 1,
+        "missing": 6,
+        "missing_all_four_source_correct": 6,
+        "missing_all_four_span_correct": 3,
+        "missing_all_four_content_correct": 6,
+        "missing_all_four_spoken_correct": 6
+      },
+      "trace_sha256": "5f32d003dde049ea41962f2b7097e2e9ae98ac7ae53521327dd7db8d8a26264a",
+      "weights": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "supported_spoken_outcomes": {
+        "reader_selected_different_span": 12,
+        "correct_transcript": 35,
+        "reader_returned_null": 25
+      }
+    },
+    "edition-margin": {
+      "scores": {
+        "changed": 12,
+        "changed_all_four_source_correct": 12,
+        "changed_all_four_span_correct": 2,
+        "changed_all_four_content_correct": 2,
+        "changed_all_four_spoken_correct": 2,
+        "empty_spoken": 24,
+        "empty_source_correct": 24,
+        "retained": 6,
+        "retained_all_four_source_correct": 6,
+        "retained_all_four_span_correct": 1,
+        "retained_all_four_content_correct": 1,
+        "retained_all_four_spoken_correct": 1,
+        "missing": 6,
+        "missing_all_four_source_correct": 6,
+        "missing_all_four_span_correct": 3,
+        "missing_all_four_content_correct": 6,
+        "missing_all_four_spoken_correct": 6
+      },
+      "trace_sha256": "607b2c83901108fdbe7115774f0873160d71781fc1ff0c434ab3f0420f11278e",
+      "weights": "63d05f65971362c536c39ef11ff1e41524a7771029faa6ecad89168fda60e349",
+      "supported_spoken_outcomes": {
+        "reader_selected_different_span": 12,
+        "reader_returned_null": 25,
+        "correct_transcript": 35
+      }
+    }
+  }
+}

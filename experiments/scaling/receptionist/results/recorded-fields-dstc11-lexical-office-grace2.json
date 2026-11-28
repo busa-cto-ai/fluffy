@@ -1,0 +1,83 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scope": "office",
+    "grace": 2,
+    "script": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "generator": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+    "asr": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066"
+  },
+  "counts": {
+    "unrelated": {
+      "recordings": 6,
+      "current_spoke_value": 6,
+      "current_hours": 1,
+      "current_looked_up": 6,
+      "empty_abstained": 6
+    },
+    "hours": {
+      "recordings": 2,
+      "current_spoke_value": 2,
+      "current_hours": 0,
+      "current_looked_up": 2,
+      "empty_abstained": 2,
+      "all_editions": 0,
+      "all_one_lookup": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "300",
+      "field": "unrelated",
+      "input": "9bb4e14325746fd1606d105eb37a0e0ae1a605d3f16db20a54ad077843ed2849",
+      "record": "9c2a2c4ab190f8add212889c16b39404b81b9db8dd484e8dc9f68674cbe80c03"
+    },
+    {
+      "id": "448",
+      "field": "hours",
+      "input": "b14ebc0dd523b9f00b37599fc6ed17291e3d36bc5047ea6ea46984c159183545",
+      "record": "0e74c9c49ac041f7f3341af9d6f39af0bb2318c7ce7e14f267380eec41dbd09d"
+    },
+    {
+      "id": "1506",
+      "field": "unrelated",
+      "input": "5006886c1ea046c8fbd53eaac56ec4e301d7351c83868c654739d889ce0cd9d4",
+      "record": "10f083e12d65b5f6cc8d7e2f53a049399f62ebd25e951d6d3d66132080552de3"
+    },
+    {
+      "id": "2117",
+      "field": "hours",
+      "input": "6fd27b45e61111a051227a17f8c5743750b78483609ad516f13ab48ed80c29ad",
+      "record": "c6cb5d400515b12d26843f7be8bdefa1fcaedbb1339fff3a841935310e7902e6"
+    },
+    {
+      "id": "2315",
+      "field": "unrelated",
+      "input": "536be4c311799326759bd01d97f30d0ae540dc4fac01277e8b1ee1877be36681",
+      "record": "399e5880dad6f3a9b84ab86fdb4cda5246d1e294c80986ed954bf98086a55da4"
+    },
+    {
+      "id": "3853",
+      "field": "unrelated",
+      "input": "51419d8c27d1739f070b038033913d813dd12b7a81fdb5f09200fabb5972aa1b",
+      "record": "5075f90f3aa8009ad2414018e23882e531be44fb4a61b7e5031ac4ac3a93362b"
+    },
+    {
+      "id": "4030",
+      "field": "unrelated",
+      "input": "8c57f41deef4dfb3bdd478893a90aefe286c0178a5cd6b867d77aa8b24aed3be",
+      "record": "dfbd287b351917c01d3052ebb612871cd06d79b70854230a9a00dce807bd3ef9"
+    },
+    {
+      "id": "4379",
+      "field": "unrelated",
+      "input": "488e2537e36a61632841a9a9ea124fced50cea81d11e003551ecbfd3db132cbe",
+      "record": "bb2542e01ebf86164181a602bba244d63c0c22d672bb71c86dc8f0d202edda0d"
+    }
+  ]
+}

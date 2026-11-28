@@ -1,0 +1,1222 @@
+{
+  "scope": "One renderer fit in the same American-English voice. Fresh development uses nine unseen forms and development-partition values. Whisper and spectral distance score direct model output. Reference-duration renders use the teacher only in the diagnostic arm.",
+  "training": {
+    "provenance": {
+      "design": "ee2af9a8e8eeb5a6c420a23de327747cbabce59f168c308060f1f76e3ee6e33c",
+      "parent": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+      "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+      "manifests": {
+        "train": "58a7f4bbf371f54bf58307aadc094620e4e09ec4894b4b77cafcbae5062230a8",
+        "train-rich": "f8f7883322a54512ca447e403f455c0ca3bec10d3e1a9e25bcc868ff543dfc48",
+        "train-clauses": "8bdbb79d52b65642872e34467214b0f3898aca22bf49b8abe22098eb12e64979",
+        "train-intonation": "b4a0c5ab2e1e41128184f3879951f002f78becdd94defaa6df42fad56ec74dd9",
+        "train-carriers": "68f6bfeaccbfd99dd2f255ec5d0d41b8f63ffc96754f2b42345a92aa316b09b7"
+      },
+      "bank_hashes": {
+        "train": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+        "train-rich": "1d0a6bc1389b5ebf78e22172c3814ee1cb390c227c624cf24e99f51412d81f5f",
+        "train-clauses": "205bac41dcf083739388ce5298a6ff2f602e0fa6cf4efa4e28f01c67a4dd3e3d",
+        "train-intonation": "048f616ca96bb36c1099d2baf22535b950560f460e8d8d97006555666f946261",
+        "train-carriers": "078c01c46caf06c500ddd68a4899aeb72ad3fb812a4d3f32f9c229a433c038aa"
+      },
+      "examples": {
+        "train": 427,
+        "train-rich": 2566,
+        "train-clauses": 512,
+        "train-intonation": 512,
+        "train-carriers": 720
+      },
+      "trainable_parameters": 3865986,
+      "device": "cuda",
+      "trainer": "a1bbb2f3f6e749f8ff4d02f00212af51cf173e8a7d052db1d5c1cd89b72134d2",
+      "code_objective": "a9af33d60f2a0f69e87bd6f0d93c402d0c14ae756e21e0f345441cb1b04cdb58",
+      "renderer": "7fda57c4a781440f5dc0ad1ef84ebf4bdb689cfe5368279841a6ca0e85fef8c5"
+    },
+    "completed_steps": 12000,
+    "history": [
+      {
+        "step": 500,
+        "loss": 2.015230894088745,
+        "prefix_latent_mse": 0.4392414689064026,
+        "log_duration_mse": 0.03115735575556755,
+        "acoustic_code_ce": 6.411447525024414
+      },
+      {
+        "step": 1000,
+        "loss": 1.807578206062317,
+        "prefix_latent_mse": 0.34079742431640625,
+        "log_duration_mse": 0.021440135315060616,
+        "acoustic_code_ce": 6.077617645263672
+      },
+      {
+        "step": 1500,
+        "loss": 1.737783670425415,
+        "prefix_latent_mse": 0.3065709173679352,
+        "log_duration_mse": 0.019045637920498848,
+        "acoustic_code_ce": 5.972602844238281
+      },
+      {
+        "step": 2000,
+        "loss": 1.689212441444397,
+        "prefix_latent_mse": 0.2869204580783844,
+        "log_duration_mse": 0.017596568912267685,
+        "acoustic_code_ce": 5.86668062210083
+      },
+      {
+        "step": 2500,
+        "loss": 1.6592471599578857,
+        "prefix_latent_mse": 0.27249494194984436,
+        "log_duration_mse": 0.01706850342452526,
+        "acoustic_code_ce": 5.82967472076416
+      },
+      {
+        "step": 3000,
+        "loss": 1.6379138231277466,
+        "prefix_latent_mse": 0.2610251009464264,
+        "log_duration_mse": 0.016194896772503853,
+        "acoustic_code_ce": 5.7710490226745605
+      },
+      {
+        "step": 3500,
+        "loss": 1.6121439933776855,
+        "prefix_latent_mse": 0.2525765001773834,
+        "log_duration_mse": 0.01566029153764248,
+        "acoustic_code_ce": 5.732183456420898
+      },
+      {
+        "step": 4000,
+        "loss": 1.5968912839889526,
+        "prefix_latent_mse": 0.24650736153125763,
+        "log_duration_mse": 0.015431043691933155,
+        "acoustic_code_ce": 5.67758846282959
+      },
+      {
+        "step": 4500,
+        "loss": 1.5826890468597412,
+        "prefix_latent_mse": 0.2413904368877411,
+        "log_duration_mse": 0.014951547607779503,
+        "acoustic_code_ce": 5.673477649688721
+      },
+      {
+        "step": 5000,
+        "loss": 1.5711501836776733,
+        "prefix_latent_mse": 0.23688800632953644,
+        "log_duration_mse": 0.014713379554450512,
+        "acoustic_code_ce": 5.617814064025879
+      },
+      {
+        "step": 5500,
+        "loss": 1.5547233819961548,
+        "prefix_latent_mse": 0.23153376579284668,
+        "log_duration_mse": 0.014207245782017708,
+        "acoustic_code_ce": 5.598981857299805
+      },
+      {
+        "step": 6000,
+        "loss": 1.5517669916152954,
+        "prefix_latent_mse": 0.23035328090190887,
+        "log_duration_mse": 0.014057841151952744,
+        "acoustic_code_ce": 5.577530384063721
+      },
+      {
+        "step": 6500,
+        "loss": 1.5362879037857056,
+        "prefix_latent_mse": 0.22568845748901367,
+        "log_duration_mse": 0.013847032561898232,
+        "acoustic_code_ce": 5.550279140472412
+      },
+      {
+        "step": 7000,
+        "loss": 1.537660837173462,
+        "prefix_latent_mse": 0.2241460680961609,
+        "log_duration_mse": 0.013690222054719925,
+        "acoustic_code_ce": 5.545162677764893
+      },
+      {
+        "step": 7500,
+        "loss": 1.5233781337738037,
+        "prefix_latent_mse": 0.22196920216083527,
+        "log_duration_mse": 0.013494857586920261,
+        "acoustic_code_ce": 5.514069557189941
+      },
+      {
+        "step": 8000,
+        "loss": 1.5178464651107788,
+        "prefix_latent_mse": 0.2200397551059723,
+        "log_duration_mse": 0.013280021958053112,
+        "acoustic_code_ce": 5.494856834411621
+      },
+      {
+        "step": 8500,
+        "loss": 1.5138211250305176,
+        "prefix_latent_mse": 0.21871203184127808,
+        "log_duration_mse": 0.013224276714026928,
+        "acoustic_code_ce": 5.494007587432861
+      },
+      {
+        "step": 9000,
+        "loss": 1.5138128995895386,
+        "prefix_latent_mse": 0.21832957863807678,
+        "log_duration_mse": 0.013297848403453827,
+        "acoustic_code_ce": 5.478593826293945
+      },
+      {
+        "step": 9500,
+        "loss": 1.5068325996398926,
+        "prefix_latent_mse": 0.21755941212177277,
+        "log_duration_mse": 0.013077969662845135,
+        "acoustic_code_ce": 5.473977088928223
+      },
+      {
+        "step": 10000,
+        "loss": 1.5061469078063965,
+        "prefix_latent_mse": 0.21531741321086884,
+        "log_duration_mse": 0.012897646054625511,
+        "acoustic_code_ce": 5.457179069519043
+      },
+      {
+        "step": 10500,
+        "loss": 1.5036137104034424,
+        "prefix_latent_mse": 0.21548058092594147,
+        "log_duration_mse": 0.01298404298722744,
+        "acoustic_code_ce": 5.462477207183838
+      },
+      {
+        "step": 11000,
+        "loss": 1.5036534070968628,
+        "prefix_latent_mse": 0.21537019312381744,
+        "log_duration_mse": 0.013058959506452084,
+        "acoustic_code_ce": 5.447573184967041
+      },
+      {
+        "step": 11500,
+        "loss": 1.496997594833374,
+        "prefix_latent_mse": 0.21487897634506226,
+        "log_duration_mse": 0.012854760512709618,
+        "acoustic_code_ce": 5.440517425537109
+      },
+      {
+        "step": 12000,
+        "loss": 1.4982433319091797,
+        "prefix_latent_mse": 0.21453742682933807,
+        "log_duration_mse": 0.012882445938885212,
+        "acoustic_code_ce": 5.438300132751465
+      }
+    ]
+  },
+  "selected_step": 9000,
+  "selected_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+  "calibration": [
+    {
+      "step": 3000,
+      "voice_sha256": "25d70f2b44a952500e548e7fc9a15c602a43cc6bd7679363a765f15a16d63d7f",
+      "report_sha256": "4f4bddc5e0c9227305b989a854dac11c3a7689ab01d2ff68b395ebe605d8d37f",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 36,
+          "wer": 0.0345679012345679,
+          "median_aligned_mel_db": 3.6309785230233387
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 36,
+            "carrier_wer": 0.0625,
+            "numeric_exact": 48,
+            "exact": 36,
+            "median_aligned_mel_db": 3.6309785230233387
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 14,
+            "carrier_wer": 0.025,
+            "numeric_exact": 16,
+            "exact": 14,
+            "median_aligned_mel_db": 3.450478874490818
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 13,
+            "carrier_wer": 0.0625,
+            "numeric_exact": 16,
+            "exact": 13,
+            "median_aligned_mel_db": 3.8005902603320942
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 9,
+            "carrier_wer": 0.109375,
+            "numeric_exact": 16,
+            "exact": 9,
+            "median_aligned_mel_db": 3.658772992515246
+          }
+        }
+      }
+    },
+    {
+      "step": 6000,
+      "voice_sha256": "6e6c9aaeb4f8c72628ae33ab032fdb7e44fba80a65dd008c5fd8c7a9bd7e3a18",
+      "report_sha256": "2b21ac4c48d6084eb58c3624a84b5e73f1d5faa1c9115d7b5f10d5069d052f55",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 39,
+          "wer": 0.022222222222222223,
+          "median_aligned_mel_db": 3.5329798393306606
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 39,
+            "carrier_wer": 0.04017857142857143,
+            "numeric_exact": 48,
+            "exact": 39,
+            "median_aligned_mel_db": 3.5329798393306606
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 3.4365846721554085
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 3.5755795082304873
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 8,
+            "carrier_wer": 0.125,
+            "numeric_exact": 16,
+            "exact": 8,
+            "median_aligned_mel_db": 3.5504899822196436
+          }
+        }
+      }
+    },
+    {
+      "step": 9000,
+      "voice_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+      "report_sha256": "44fae38be15a93e52c6a2f8286bf191100ecf72c338c1166a2fbb062bd500d60",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 42,
+          "wer": 0.014814814814814815,
+          "median_aligned_mel_db": 3.590600100445375
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 42,
+            "carrier_wer": 0.026785714285714284,
+            "numeric_exact": 48,
+            "exact": 42,
+            "median_aligned_mel_db": 3.590600100445375
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 3.4139720756973433
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 3.7134892005523135
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 11,
+            "carrier_wer": 0.078125,
+            "numeric_exact": 16,
+            "exact": 11,
+            "median_aligned_mel_db": 3.618029629302163
+          }
+        }
+      }
+    },
+    {
+      "step": 12000,
+      "voice_sha256": "16227cddf768dc4b5df194b072bd618998a2f178971411826bfb017df88907a2",
+      "report_sha256": "8aaba6cac343b088d74d2a6baf5f1324761e51f86200562e4c5fc3b72e3ce7c8",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 40,
+          "wer": 0.024691358024691357,
+          "median_aligned_mel_db": 3.544013628964069
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 40,
+            "carrier_wer": 0.044642857142857144,
+            "numeric_exact": 48,
+            "exact": 40,
+            "median_aligned_mel_db": 3.544013628964069
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 3.4164162788375796
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 13,
+            "carrier_wer": 0.0625,
+            "numeric_exact": 16,
+            "exact": 13,
+            "median_aligned_mel_db": 3.6400046834683897
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 11,
+            "carrier_wer": 0.078125,
+            "numeric_exact": 16,
+            "exact": 11,
+            "median_aligned_mel_db": 3.596008986303417
+          }
+        }
+      }
+    }
+  ],
+  "initial_calibration": {
+    "voice_sha256": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+    "report_sha256": "48b18cd84feaf8ea583e19254915c67230dfa9b04a7a92c7ae6d2172fdd0595a",
+    "scores": {
+      "codec": {
+        "exact": 46,
+        "wer": 0.0049382716049382715,
+        "median_aligned_mel_db": 0.0
+      },
+      "candidate": {
+        "exact": 17,
+        "wer": 0.16049382716049382,
+        "median_aligned_mel_db": 4.384520545381296
+      }
+    },
+    "fields": {
+      "codec": {
+        "all": {
+          "utterances": 48,
+          "carrier_exact": 46,
+          "carrier_wer": 0.008928571428571428,
+          "numeric_exact": 48,
+          "exact": 46,
+          "median_aligned_mel_db": 0.0
+        },
+        "opening": {
+          "utterances": 16,
+          "carrier_exact": 16,
+          "carrier_wer": 0.0,
+          "numeric_exact": 16,
+          "exact": 16,
+          "median_aligned_mel_db": 0.0
+        },
+        "closing": {
+          "utterances": 16,
+          "carrier_exact": 15,
+          "carrier_wer": 0.0125,
+          "numeric_exact": 16,
+          "exact": 15,
+          "median_aligned_mel_db": 0.0
+        },
+        "room": {
+          "utterances": 16,
+          "carrier_exact": 15,
+          "carrier_wer": 0.015625,
+          "numeric_exact": 16,
+          "exact": 15,
+          "median_aligned_mel_db": 0.0
+        }
+      },
+      "candidate": {
+        "all": {
+          "utterances": 48,
+          "carrier_exact": 17,
+          "carrier_wer": 0.2857142857142857,
+          "numeric_exact": 46,
+          "exact": 17,
+          "median_aligned_mel_db": 4.384520545381296
+        },
+        "opening": {
+          "utterances": 16,
+          "carrier_exact": 2,
+          "carrier_wer": 0.325,
+          "numeric_exact": 16,
+          "exact": 2,
+          "median_aligned_mel_db": 4.575750580876235
+        },
+        "closing": {
+          "utterances": 16,
+          "carrier_exact": 5,
+          "carrier_wer": 0.325,
+          "numeric_exact": 16,
+          "exact": 5,
+          "median_aligned_mel_db": 4.3229362976146115
+        },
+        "room": {
+          "utterances": 16,
+          "carrier_exact": 10,
+          "carrier_wer": 0.1875,
+          "numeric_exact": 14,
+          "exact": 10,
+          "median_aligned_mel_db": 4.370926126562496
+        }
+      }
+    }
+  },
+  "fresh": {
+    "candidate05": {
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "report_sha256": "39ae2941c4f846fba22197d8ebaa30eb96adec2451c11414dd21849eb2f1f08b",
+      "scores": {
+        "codec": {
+          "exact": 53,
+          "wer": 0.0017825311942959,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 5,
+          "wer": 0.26737967914438504,
+          "median_aligned_mel_db": 5.545680243585299
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 53,
+            "carrier_wer": 0.00273224043715847,
+            "numeric_exact": 54,
+            "exact": 53,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 17,
+            "carrier_wer": 0.008771929824561403,
+            "numeric_exact": 18,
+            "exact": 17,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 5,
+            "carrier_wer": 0.3825136612021858,
+            "numeric_exact": 39,
+            "exact": 5,
+            "median_aligned_mel_db": 5.545680243585299
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 0,
+            "carrier_wer": 0.49122807017543857,
+            "numeric_exact": 14,
+            "exact": 0,
+            "median_aligned_mel_db": 5.439625368254795
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 1,
+            "carrier_wer": 0.3888888888888889,
+            "numeric_exact": 14,
+            "exact": 1,
+            "median_aligned_mel_db": 5.583840406943624
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 4,
+            "carrier_wer": 0.2777777777777778,
+            "numeric_exact": 11,
+            "exact": 4,
+            "median_aligned_mel_db": 5.579454264864417
+          }
+        }
+      }
+    },
+    "own-prefix": {
+      "voice_sha256": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+      "report_sha256": "3c2ec7d4c7d4b1d280a3c31b0fa946a33ab8dc7fcfe9d5b368e2a83050bddf3c",
+      "scores": {
+        "codec": {
+          "exact": 53,
+          "wer": 0.0017825311942959,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 11,
+          "wer": 0.2103386809269162,
+          "median_aligned_mel_db": 5.304049197037626
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 53,
+            "carrier_wer": 0.00273224043715847,
+            "numeric_exact": 54,
+            "exact": 53,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 17,
+            "carrier_wer": 0.008771929824561403,
+            "numeric_exact": 18,
+            "exact": 17,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 11,
+            "carrier_wer": 0.3087431693989071,
+            "numeric_exact": 45,
+            "exact": 11,
+            "median_aligned_mel_db": 5.304049197037626
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 0,
+            "carrier_wer": 0.41228070175438597,
+            "numeric_exact": 14,
+            "exact": 0,
+            "median_aligned_mel_db": 5.459764211618612
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 6,
+            "carrier_wer": 0.2777777777777778,
+            "numeric_exact": 15,
+            "exact": 6,
+            "median_aligned_mel_db": 5.281054472961998
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 5,
+            "carrier_wer": 0.24603174603174602,
+            "numeric_exact": 16,
+            "exact": 5,
+            "median_aligned_mel_db": 5.31328411672399
+          }
+        }
+      }
+    },
+    "carrier-fit": {
+      "voice_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+      "report_sha256": "8ba2f42d5f60463c5371df0d7659ea964b6f2e9d2fbe9205cb16c87ad9550f7d",
+      "scores": {
+        "codec": {
+          "exact": 53,
+          "wer": 0.0017825311942959,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 42,
+          "wer": 0.023172905525846704,
+          "median_aligned_mel_db": 3.972048742078898
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 53,
+            "carrier_wer": 0.00273224043715847,
+            "numeric_exact": 54,
+            "exact": 53,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 17,
+            "carrier_wer": 0.008771929824561403,
+            "numeric_exact": 18,
+            "exact": 17,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 18,
+            "carrier_wer": 0.0,
+            "numeric_exact": 18,
+            "exact": 18,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 54,
+            "carrier_exact": 44,
+            "carrier_wer": 0.030054644808743168,
+            "numeric_exact": 51,
+            "exact": 42,
+            "median_aligned_mel_db": 3.972048742078898
+          },
+          "opening": {
+            "utterances": 18,
+            "carrier_exact": 16,
+            "carrier_wer": 0.017543859649122806,
+            "numeric_exact": 15,
+            "exact": 14,
+            "median_aligned_mel_db": 3.930963463765581
+          },
+          "closing": {
+            "utterances": 18,
+            "carrier_exact": 13,
+            "carrier_wer": 0.047619047619047616,
+            "numeric_exact": 18,
+            "exact": 13,
+            "median_aligned_mel_db": 4.031812608835477
+          },
+          "room": {
+            "utterances": 18,
+            "carrier_exact": 15,
+            "carrier_wer": 0.023809523809523808,
+            "numeric_exact": 18,
+            "exact": 15,
+            "median_aligned_mel_db": 3.912200428799111
+          }
+        }
+      }
+    }
+  },
+  "timing": {
+    "parent": {
+      "voice_sha256": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+      "report_sha256": "c2df1899c9f1a3d386a1840ec19339660c1eed52fedefe797806261f763444a0",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 17,
+          "wer": 0.16049382716049382,
+          "median_aligned_mel_db": 4.384520545381296
+        },
+        "candidate_teacher_timing": {
+          "exact": 19,
+          "wer": 0.1259259259259259,
+          "median_aligned_mel_db": 3.9651753244465113
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 17,
+            "carrier_wer": 0.2857142857142857,
+            "numeric_exact": 46,
+            "exact": 17,
+            "median_aligned_mel_db": 4.384520545381296
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 2,
+            "carrier_wer": 0.325,
+            "numeric_exact": 16,
+            "exact": 2,
+            "median_aligned_mel_db": 4.575750580876235
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 5,
+            "carrier_wer": 0.325,
+            "numeric_exact": 16,
+            "exact": 5,
+            "median_aligned_mel_db": 4.3229362976146115
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 10,
+            "carrier_wer": 0.1875,
+            "numeric_exact": 14,
+            "exact": 10,
+            "median_aligned_mel_db": 4.370926126562496
+          }
+        },
+        "candidate_teacher_timing": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 19,
+            "carrier_wer": 0.22767857142857142,
+            "numeric_exact": 48,
+            "exact": 19,
+            "median_aligned_mel_db": 3.9651753244465113
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 5,
+            "carrier_wer": 0.25,
+            "numeric_exact": 16,
+            "exact": 5,
+            "median_aligned_mel_db": 4.001162112232045
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 6,
+            "carrier_wer": 0.2125,
+            "numeric_exact": 16,
+            "exact": 6,
+            "median_aligned_mel_db": 3.9651753244465113
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 8,
+            "carrier_wer": 0.21875,
+            "numeric_exact": 16,
+            "exact": 8,
+            "median_aligned_mel_db": 3.851737957037023
+          }
+        }
+      }
+    },
+    "selected": {
+      "voice_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+      "report_sha256": "cfee5d3c61999988729ed702651c9ee4fe66c819948ab8154a7fc82afa45d0fd",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 42,
+          "wer": 0.014814814814814815,
+          "median_aligned_mel_db": 3.590600100445375
+        },
+        "candidate_teacher_timing": {
+          "exact": 38,
+          "wer": 0.024691358024691357,
+          "median_aligned_mel_db": 3.1506175794804774
+        }
+      },
+      "fields": {
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 46,
+            "carrier_wer": 0.008928571428571428,
+            "numeric_exact": 48,
+            "exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.015625,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        },
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 42,
+            "carrier_wer": 0.026785714285714284,
+            "numeric_exact": 48,
+            "exact": 42,
+            "median_aligned_mel_db": 3.590600100445375
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 3.4139720756973433
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 16,
+            "carrier_wer": 0.0,
+            "numeric_exact": 16,
+            "exact": 16,
+            "median_aligned_mel_db": 3.7134892005523135
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 11,
+            "carrier_wer": 0.078125,
+            "numeric_exact": 16,
+            "exact": 11,
+            "median_aligned_mel_db": 3.618029629302163
+          }
+        },
+        "candidate_teacher_timing": {
+          "all": {
+            "utterances": 48,
+            "carrier_exact": 38,
+            "carrier_wer": 0.044642857142857144,
+            "numeric_exact": 48,
+            "exact": 38,
+            "median_aligned_mel_db": 3.1506175794804774
+          },
+          "opening": {
+            "utterances": 16,
+            "carrier_exact": 14,
+            "carrier_wer": 0.025,
+            "numeric_exact": 16,
+            "exact": 14,
+            "median_aligned_mel_db": 3.096616156146464
+          },
+          "closing": {
+            "utterances": 16,
+            "carrier_exact": 15,
+            "carrier_wer": 0.0125,
+            "numeric_exact": 16,
+            "exact": 15,
+            "median_aligned_mel_db": 3.0935488076288076
+          },
+          "room": {
+            "utterances": 16,
+            "carrier_exact": 9,
+            "carrier_wer": 0.109375,
+            "numeric_exact": 16,
+            "exact": 9,
+            "median_aligned_mel_db": 3.170296940202993
+          }
+        }
+      }
+    }
+  },
+  "canonical": {
+    "step": 9000,
+    "voice_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+    "exact": 48,
+    "total": 51,
+    "wer": 0.012048192771084338,
+    "median_aligned_mel_db": 3.0954208225268767,
+    "median_f0_contour_correlation": 0.37956439535811237,
+    "abstention_transcript": "I don't know."
+  },
+  "confirmations": {
+    "candidate05": {
+      "utterances": 128,
+      "exact": 15,
+      "word_errors": 350,
+      "reference_words": 816,
+      "wer": 0.42892156862745096,
+      "pairs": 64,
+      "qualified": 12,
+      "measurable": 12,
+      "correct_direction": 4,
+      "rising_correct": 1,
+      "rising_total": 7,
+      "falling_correct": 3,
+      "falling_total": 5,
+      "median_absolute_error_semitones": 2.380054014741636
+    },
+    "carrier_fit": {
+      "utterances": 128,
+      "exact": 85,
+      "word_errors": 71,
+      "reference_words": 816,
+      "wer": 0.08700980392156862,
+      "pairs": 64,
+      "qualified": 12,
+      "measurable": 12,
+      "correct_direction": 2,
+      "rising_correct": 1,
+      "rising_total": 7,
+      "falling_correct": 1,
+      "falling_total": 5,
+      "median_absolute_error_semitones": 2.8198595125213757
+    }
+  },
+  "confirmation_spectra": {
+    "utterances": 128,
+    "median_aligned_mel_db": {
+      "parent": 5.230799456715738,
+      "challenger": 3.6926855015857183
+    },
+    "original_rough_line": {
+      "text": "I can check the room number.",
+      "parent": 4.282926638646564,
+      "challenger": 3.4699329312771625
+    },
+    "paired_trace_sha256": "a42c0d6ce84e1bec54bc708b4ef78de24f07ac3a2290fa1be72531076dd27b63"
+  },
+  "automatic_listening_criteria": {
+    "fresh_wer": true,
+    "fresh_numbers": true,
+    "canonical_words": false,
+    "abstains": true,
+    "pitch": false
+  },
+  "blind_key_sha256": null
+}

@@ -16,6 +16,7 @@ class Duplex extends AudioWorkletProcessor {
         this.epoch = data.epoch;
         // Drain at most four milliseconds of obsolete audio at decreasing gain.
       }
+      if (data.invalidate) return;
       const slot = data.seq + this.delay;
       if (slot < this.seq || (slot === this.seq && this.write)) this.late++;
       else this.queue.set(slot, data);

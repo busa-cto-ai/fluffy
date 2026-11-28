@@ -1,0 +1,23 @@
+{
+  "starting_protocol": "data/wording-scale.json",
+  "fit": {"first": 345000, "count": 384},
+  "calibration": {"first": 346000, "count": 64},
+  "development": {"first": 347000, "count": 128},
+  "new_descriptions": [
+    ["The reception team works from this copy", "The reception team has put this copy aside"],
+    ["This is the version on the booking desk", "This version has been taken off the booking desk"],
+    ["Today's visitors are handled under this rule", "This rule governed visits before the changeover"],
+    ["The office has given this entry the go-ahead", "The office has revoked the go-ahead for this entry"],
+    ["This rule governs the next round of visits", "This rule governed the previous round of visits"],
+    ["The registrar has signed off on this listing", "The registrar has struck this listing from use"],
+    ["Staff consult this page when assigning appointments", "Staff stopped consulting this page when assigning appointments"],
+    ["This instruction is binding on the desk", "The desk has been released from this instruction"]
+  ],
+  "seeds": [7643, 18401],
+  "steps": 6000,
+  "interval": 500,
+  "temperature": 2.0,
+  "agreement_weight": 0.35,
+  "selection": "Fixed final endpoint for both fits at both seeds. Both arms see the same two wordings and two assignments of active status for each handbook in every sampled minibatch. Only the agreement arm adds symmetric KL over written sentence scores for the same supported request, physical sentences and edition assignment.",
+  "assessment": "Select the exact span across both held-out wordings and both active-edition assignments. Count missing-field abstention, wrong obsolete rules and same-sentence choices under rewording. Compare both seeds to their same-seed control and the starting reader. Replay 32 unique recordings on the four populated books plus an empty catalog each. A candidate improvement requires strictly more all-four exact spans and all-four spoken supported answers than both comparators for both seeds, without losing missing or empty spoken abstentions."
+}

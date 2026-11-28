@@ -1,0 +1,45 @@
+{
+  "conditions": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "662c979a1b4b91b291a2ee508950682bb2e733da6f54e3af9a7f7d9e62b34a0f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "44978acba13200ea7b1ac574f21ffb85c07b57c80b9bbafd3dce8f25337731c1",
+  "scripts": [
+    [
+      0,
+      "What time does the office open for visitors on Monday?",
+      "What time does the office open for phone calls on Monday?"
+    ],
+    [
+      1,
+      "What time does the office close to visitors on Monday?",
+      "What time does the office stop taking calls on Monday?"
+    ],
+    [
+      0,
+      "On Monday, when can I start visiting the office?",
+      "On Monday, when can I start calling the office?"
+    ],
+    [
+      1,
+      "On Monday, when does the office stop seeing visitors?",
+      "On Monday, when does the office stop answering the phone?"
+    ]
+  ],
+  "input_recordings": 16,
+  "language": "en",
+  "query_mode": "top1",
+  "device": "cpu",
+  "scores": {
+    "pairs": 16,
+    "same_query_and_passage": 10,
+    "matched_intended_route": 8,
+    "identical_plans_on_same_query": 10,
+    "both_times_correct": 0,
+    "correct_visit": 12,
+    "correct_phone": 0
+  },
+  "traces": "9c430f3339c96b587a578b0670d6a77542a59478346ed1f1f68844bb0ca3d6fb"
+}

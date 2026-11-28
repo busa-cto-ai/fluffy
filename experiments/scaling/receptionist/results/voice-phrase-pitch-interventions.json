@@ -1,0 +1,88 @@
+{
+  "scope": "Post-training comparison on 12 previously qualified question/statement pairs, with the frozen codec and the same reference timings and recordings. Code substitutions are diagnostic only.",
+  "scorer": "3ad3639ff22a9af36be47cfd20942c2652df829d38e0790f46c46eaeccac8508",
+  "arms": {
+    "control": {
+      "weight": "107f00b446121b4de1f1a75648dbb64f0b5b8ba36960a6dd61b79123a9b5f080",
+      "trace": "734b2ffa7000f1b1648c679fc7bde929c1b04254e41c13326e6bdf45a8721f8d",
+      "counts": {
+        "free": {
+          "measurable": 12,
+          "correct_direction": 7,
+          "median_absolute_error_semitones": 2.365465173875938
+        },
+        "reference-timing": {
+          "measurable": 12,
+          "correct_direction": 8,
+          "median_absolute_error_semitones": 2.3618410401747507
+        },
+        "reference-first": {
+          "measurable": 12,
+          "correct_direction": 6,
+          "median_absolute_error_semitones": 2.706761560007216
+        },
+        "reference-seven": {
+          "measurable": 12,
+          "correct_direction": 12,
+          "median_absolute_error_semitones": 0.1848939001713359
+        },
+        "reference-1-2": {
+          "measurable": 12,
+          "correct_direction": 7,
+          "median_absolute_error_semitones": 1.8457134294195332
+        },
+        "reference-3-7": {
+          "measurable": 12,
+          "correct_direction": 8,
+          "median_absolute_error_semitones": 2.002661295555753
+        },
+        "all-reference": {
+          "measurable": 12,
+          "correct_direction": 12,
+          "median_absolute_error_semitones": 0.0
+        }
+      }
+    },
+    "expanded": {
+      "weight": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+      "trace": "8fa95bb966b269365bdc7899a4da431fa99dfe4aaa618383ba92f83c0fc45176",
+      "counts": {
+        "free": {
+          "measurable": 12,
+          "correct_direction": 5,
+          "median_absolute_error_semitones": 2.657612276307573
+        },
+        "reference-timing": {
+          "measurable": 12,
+          "correct_direction": 5,
+          "median_absolute_error_semitones": 2.291637412628684
+        },
+        "reference-first": {
+          "measurable": 12,
+          "correct_direction": 5,
+          "median_absolute_error_semitones": 2.698841239969995
+        },
+        "reference-seven": {
+          "measurable": 12,
+          "correct_direction": 12,
+          "median_absolute_error_semitones": 0.1848939001713359
+        },
+        "reference-1-2": {
+          "measurable": 12,
+          "correct_direction": 7,
+          "median_absolute_error_semitones": 2.214922925992418
+        },
+        "reference-3-7": {
+          "measurable": 12,
+          "correct_direction": 7,
+          "median_absolute_error_semitones": 2.5444918012799693
+        },
+        "all-reference": {
+          "measurable": 12,
+          "correct_direction": 12,
+          "median_absolute_error_semitones": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "protocol": "5b60a785f47c127a3f59e8f9daa983732bc409a75a54e908c97491056073d2f7",
+  "weight": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+  "baseline_report": "64d57250909729ee6bbbeb226ea46c9605cb12c23865263bda3e35cf36e61cf2",
+  "training": {
+    "settings": {
+      "protocol": "6c3f1bd87c8223115a5bbcd7fcf43c15c28c1b5456d1bb66f4eb6b90c9cca22c",
+      "parent": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+      "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+      "banks": {
+        "train": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+        "train-rich": "1d0a6bc1389b5ebf78e22172c3814ee1cb390c227c624cf24e99f51412d81f5f",
+        "train-clauses": "205bac41dcf083739388ce5298a6ff2f602e0fa6cf4efa4e28f01c67a4dd3e3d",
+        "train-intonation": "048f616ca96bb36c1099d2baf22535b950560f460e8d8d97006555666f946261",
+        "train-carriers": "078c01c46caf06c500ddd68a4899aeb72ad3fb812a4d3f32f9c229a433c038aa"
+      },
+      "manifests": {
+        "train": "58a7f4bbf371f54bf58307aadc094620e4e09ec4894b4b77cafcbae5062230a8",
+        "train-rich": "f8f7883322a54512ca447e403f455c0ca3bec10d3e1a9e25bcc868ff543dfc48",
+        "train-clauses": "8bdbb79d52b65642872e34467214b0f3898aca22bf49b8abe22098eb12e64979",
+        "train-intonation": "b4a0c5ab2e1e41128184f3879951f002f78becdd94defaa6df42fad56ec74dd9",
+        "train-carriers": "68f6bfeaccbfd99dd2f255ec5d0d41b8f63ffc96754f2b42345a92aa316b09b7"
+      },
+      "contrast_trace": "a1fc1620a18d5e06e201b751fbda1b57da72330255eb646a116f3822c5d76b4e",
+      "qualified_by_sign": [
+        32,
+        23
+      ],
+      "train_rooms": 212,
+      "train_nonzero_minute_times": 198,
+      "trainer": "463420b5e74646d91d4dc1d4ee28a05f2612483eb2c2ea3cf614bd81563531d9",
+      "objectives": "a9af33d60f2a0f69e87bd6f0d93c402d0c14ae756e21e0f345441cb1b04cdb58",
+      "renderer": "e9a7fc73214ec41228c3f66ad3ac98a228fed59cdd4a7c5f906862816293eb00",
+      "device": "cuda",
+      "phrase_coverage": {
+        "corpus": "213f2698dd8f6e89097738c4cf13685c4a546fbd6bb61e829286c91333f6b2a2",
+        "protocol": "5b60a785f47c127a3f59e8f9daa983732bc409a75a54e908c97491056073d2f7",
+        "match_code": "efa58c606c1de3ce627824fcf26c489ebaa6efc82f8e43f5f89785aad915fbdd",
+        "manifest": "5c65c2fb0033811a0af722244160eef64f73f2338c726cf2c4b2797ac174724c",
+        "bank": "7230a0bf3ea868b3f409b208b2ebfb95de116e158c09a9a6b9c332b2a5cea5e8",
+        "reachable_new_lines": 499,
+        "total_new_lines": 576,
+        "original_lines_with_a_match": 569,
+        "original_lines": 720
+      }
+    },
+    "completed_steps": 12000,
+    "history": [
+      {
+        "step": 500,
+        "loss": 1.973140835762024,
+        "literal_mse": 0.21637608110904694,
+        "pitch_loss": 3.113624334335327
+      },
+      {
+        "step": 1000,
+        "loss": 1.9291187524795532,
+        "literal_mse": 0.20064516365528107,
+        "pitch_loss": 2.8780882358551025
+      },
+      {
+        "step": 1500,
+        "loss": 1.899938702583313,
+        "literal_mse": 0.19605107605457306,
+        "pitch_loss": 2.5171024799346924
+      },
+      {
+        "step": 2000,
+        "loss": 1.890332579612732,
+        "literal_mse": 0.19155514240264893,
+        "pitch_loss": 2.5659117698669434
+      },
+      {
+        "step": 2500,
+        "loss": 1.8784431219100952,
+        "literal_mse": 0.19054000079631805,
+        "pitch_loss": 2.6038572788238525
+      },
+      {
+        "step": 3000,
+        "loss": 1.8499763011932373,
+        "literal_mse": 0.18764077126979828,
+        "pitch_loss": 1.8221876621246338
+      },
+      {
+        "step": 3500,
+        "loss": 1.8584136962890625,
+        "literal_mse": 0.18588097393512726,
+        "pitch_loss": 2.3804447650909424
+      },
+      {
+        "step": 4000,
+        "loss": 1.8354716300964355,
+        "literal_mse": 0.18359538912773132,
+        "pitch_loss": 1.8552576303482056
+      },
+      {
+        "step": 4500,
+        "loss": 1.8177752494812012,
+        "literal_mse": 0.18290956318378448,
+        "pitch_loss": 1.6926337480545044
+      },
+      {
+        "step": 5000,
+        "loss": 1.8265783786773682,
+        "literal_mse": 0.18177804350852966,
+        "pitch_loss": 2.0284945964813232
+      },
+      {
+        "step": 5500,
+        "loss": 1.8137996196746826,
+        "literal_mse": 0.18055155873298645,
+        "pitch_loss": 1.7496106624603271
+      },
+      {
+        "step": 6000,
+        "loss": 1.8049466609954834,
+        "literal_mse": 0.17933854460716248,
+        "pitch_loss": 1.5560426712036133
+      },
+      {
+        "step": 6500,
+        "loss": 1.8018701076507568,
+        "literal_mse": 0.1792866736650467,
+        "pitch_loss": 1.6279983520507812
+      },
+      {
+        "step": 7000,
+        "loss": 1.7943329811096191,
+        "literal_mse": 0.17697739601135254,
+        "pitch_loss": 1.6463569402694702
+      },
+      {
+        "step": 7500,
+        "loss": 1.7944189310073853,
+        "literal_mse": 0.176629900932312,
+        "pitch_loss": 1.8177604675292969
+      },
+      {
+        "step": 8000,
+        "loss": 1.7995972633361816,
+        "literal_mse": 0.17582735419273376,
+        "pitch_loss": 2.002706289291382
+      },
+      {
+        "step": 8500,
+        "loss": 1.7795528173446655,
+        "literal_mse": 0.17582282423973083,
+        "pitch_loss": 1.367557406425476
+      },
+      {
+        "step": 9000,
+        "loss": 1.7865794897079468,
+        "literal_mse": 0.17664676904678345,
+        "pitch_loss": 1.6432992219924927
+      },
+      {
+        "step": 9500,
+        "loss": 1.7905224561691284,
+        "literal_mse": 0.17585936188697815,
+        "pitch_loss": 1.7696499824523926
+      },
+      {
+        "step": 10000,
+        "loss": 1.7869623899459839,
+        "literal_mse": 0.17478209733963013,
+        "pitch_loss": 1.7872285842895508
+      },
+      {
+        "step": 10500,
+        "loss": 1.7856321334838867,
+        "literal_mse": 0.1749034821987152,
+        "pitch_loss": 1.987760066986084
+      },
+      {
+        "step": 11000,
+        "loss": 1.784324049949646,
+        "literal_mse": 0.17402349412441254,
+        "pitch_loss": 1.9920375347137451
+      },
+      {
+        "step": 11500,
+        "loss": 1.7791305780410767,
+        "literal_mse": 0.1742163747549057,
+        "pitch_loss": 1.8306797742843628
+      },
+      {
+        "step": 12000,
+        "loss": 1.7772929668426514,
+        "literal_mse": 0.1749504655599594,
+        "pitch_loss": 1.5569465160369873
+      }
+    ],
+    "substitutions": 9541,
+    "distinct_new_lines": 499
+  },
+  "calibration": [
+    {
+      "step": 3000,
+      "weight": "2be87f6235b4eb19bef3cfb78f3e2d92ce5035879b5c9f6855403a667a3fd934",
+      "factual": {
+        "utterances": 48,
+        "carrier_exact": 41,
+        "carrier_wer": 0.03571428571428571,
+        "numeric_exact": 47,
+        "exact": 41,
+        "median_aligned_mel_db": 3.6145493078719566
+      },
+      "word_error_rate": 0.019753086419753086,
+      "pitch": {
+        "utterances": 128,
+        "exact": 113,
+        "word_errors": 24,
+        "reference_words": 872,
+        "wer": 0.027522935779816515,
+        "pairs": 64,
+        "qualified": 16,
+        "measurable": 16,
+        "correct_direction": 4,
+        "rising_correct": 3,
+        "rising_total": 10,
+        "falling_correct": 1,
+        "falling_total": 6,
+        "median_absolute_error_semitones": 3.418171550770141
+      },
+      "factual_report": "f3d7df4a143150d4f23399958862668f35e227a7dabfc07397867179590eed83",
+      "pitch_controls": "bd35c6fc8d914b49f04d2534a0582a75839381bb3ba9483be747c5e92f3cbe68"
+    },
+    {
+      "step": 6000,
+      "weight": "c37fc0ce2dd80cacf8fc4c8996862231401ca21c5bb62fb53af475c91e2d45b9",
+      "factual": {
+        "utterances": 48,
+        "carrier_exact": 45,
+        "carrier_wer": 0.013392857142857142,
+        "numeric_exact": 48,
+        "exact": 45,
+        "median_aligned_mel_db": 3.630029418816777
+      },
+      "word_error_rate": 0.007407407407407408,
+      "pitch": {
+        "utterances": 128,
+        "exact": 109,
+        "word_errors": 32,
+        "reference_words": 872,
+        "wer": 0.03669724770642202,
+        "pairs": 64,
+        "qualified": 16,
+        "measurable": 16,
+        "correct_direction": 6,
+        "rising_correct": 5,
+        "rising_total": 10,
+        "falling_correct": 1,
+        "falling_total": 6,
+        "median_absolute_error_semitones": 3.66341552870652
+      },
+      "factual_report": "f16755f8cf31c4553b7b3ce635632b0d1cbe2b92c6ac06ee8c92e40c799f0e43",
+      "pitch_controls": "bd35c6fc8d914b49f04d2534a0582a75839381bb3ba9483be747c5e92f3cbe68"
+    },
+    {
+      "step": 9000,
+      "weight": "3cad2f475a39b5be94f55abbe2d2af7c5163c6a8267cd2e0ea6bdb3fba4c48cd",
+      "factual": {
+        "utterances": 48,
+        "carrier_exact": 41,
+        "carrier_wer": 0.03125,
+        "numeric_exact": 48,
+        "exact": 41,
+        "median_aligned_mel_db": 3.5922056473261286
+      },
+      "word_error_rate": 0.01728395061728395,
+      "pitch": {
+        "utterances": 128,
+        "exact": 107,
+        "word_errors": 32,
+        "reference_words": 872,
+        "wer": 0.03669724770642202,
+        "pairs": 64,
+        "qualified": 16,
+        "measurable": 16,
+        "correct_direction": 9,
+        "rising_correct": 6,
+        "rising_total": 10,
+        "falling_correct": 3,
+        "falling_total": 6,
+        "median_absolute_error_semitones": 3.8082440946155707
+      },
+      "factual_report": "43b5f20d7b1e43419f4dfb08bf6e9084e72b6ca4e0d1fddc543351b9009c5470",
+      "pitch_controls": "bd35c6fc8d914b49f04d2534a0582a75839381bb3ba9483be747c5e92f3cbe68"
+    },
+    {
+      "step": 12000,
+      "weight": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+      "factual": {
+        "utterances": 48,
+        "carrier_exact": 39,
+        "carrier_wer": 0.04017857142857143,
+        "numeric_exact": 48,
+        "exact": 39,
+        "median_aligned_mel_db": 3.6401685550425293
+      },
+      "word_error_rate": 0.022222222222222223,
+      "pitch": {
+        "utterances": 128,
+        "exact": 111,
+        "word_errors": 23,
+        "reference_words": 872,
+        "wer": 0.026376146788990827,
+        "pairs": 64,
+        "qualified": 16,
+        "measurable": 16,
+        "correct_direction": 6,
+        "rising_correct": 5,
+        "rising_total": 10,
+        "falling_correct": 1,
+        "falling_total": 6,
+        "median_absolute_error_semitones": 3.268942111268788
+      },
+      "factual_report": "b850aafd4b35ee7fc82c6c1c3aced0976e8cf355a1735ad0827d9c31abfe2ec6",
+      "pitch_controls": "bd35c6fc8d914b49f04d2534a0582a75839381bb3ba9483be747c5e92f3cbe68"
+    }
+  ],
+  "transfer": {
+    "codec": {
+      "all": {
+        "utterances": 96,
+        "exact_sentences": 86,
+        "exact_values": 95,
+        "median_mel_db": 0.0
+      },
+      "final": {
+        "utterances": 48,
+        "exact_sentences": 40,
+        "exact_values": 47,
+        "median_mel_db": 0.0
+      },
+      "room": {
+        "utterances": 32,
+        "exact_sentences": 32,
+        "exact_values": 32,
+        "median_mel_db": 0.0
+      },
+      "closing": {
+        "utterances": 32,
+        "exact_sentences": 23,
+        "exact_values": 32,
+        "median_mel_db": 0.0
+      },
+      "opening": {
+        "utterances": 32,
+        "exact_sentences": 31,
+        "exact_values": 31,
+        "median_mel_db": 0.0
+      },
+      "continued": {
+        "utterances": 48,
+        "exact_sentences": 46,
+        "exact_values": 48,
+        "median_mel_db": 0.0
+      }
+    },
+    "candidate": {
+      "all": {
+        "utterances": 96,
+        "exact_sentences": 73,
+        "exact_values": 95,
+        "median_mel_db": 3.7919621746223897
+      },
+      "final": {
+        "utterances": 48,
+        "exact_sentences": 37,
+        "exact_values": 47,
+        "median_mel_db": 3.703100835977833
+      },
+      "room": {
+        "utterances": 32,
+        "exact_sentences": 30,
+        "exact_values": 32,
+        "median_mel_db": 3.783139430970982
+      },
+      "closing": {
+        "utterances": 32,
+        "exact_sentences": 16,
+        "exact_values": 31,
+        "median_mel_db": 3.780492272008245
+      },
+      "opening": {
+        "utterances": 32,
+        "exact_sentences": 27,
+        "exact_values": 32,
+        "median_mel_db": 3.7971248106139788
+      },
+      "continued": {
+        "utterances": 48,
+        "exact_sentences": 36,
+        "exact_values": 48,
+        "median_mel_db": 3.85065130733219
+      }
+    },
+    "candidate_teacher_timing": {
+      "all": {
+        "utterances": 96,
+        "exact_sentences": 76,
+        "exact_values": 94,
+        "median_mel_db": 3.386385325644185
+      },
+      "final": {
+        "utterances": 48,
+        "exact_sentences": 40,
+        "exact_values": 46,
+        "median_mel_db": 3.380086927525217
+      },
+      "room": {
+        "utterances": 32,
+        "exact_sentences": 32,
+        "exact_values": 32,
+        "median_mel_db": 3.4605835364280506
+      },
+      "closing": {
+        "utterances": 32,
+        "exact_sentences": 19,
+        "exact_values": 32,
+        "median_mel_db": 3.3519612858554995
+      },
+      "opening": {
+        "utterances": 32,
+        "exact_sentences": 25,
+        "exact_values": 30,
+        "median_mel_db": 3.4061266855141943
+      },
+      "continued": {
+        "utterances": 48,
+        "exact_sentences": 36,
+        "exact_values": 48,
+        "median_mel_db": 3.410834677699927
+      }
+    }
+  },
+  "canonical": {
+    "step": 12000,
+    "voice_sha256": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+    "exact": 50,
+    "total": 51,
+    "wer": 0.0030120481927710845,
+    "median_aligned_mel_db": 2.964284539386973,
+    "median_f0_contour_correlation": 0.34658583625726885,
+    "abstention_transcript": "I don't know."
+  },
+  "pitch": {
+    "utterances": 128,
+    "exact": 91,
+    "word_errors": 52,
+    "reference_words": 816,
+    "wer": 0.06372549019607843,
+    "pairs": 64,
+    "qualified": 12,
+    "measurable": 12,
+    "correct_direction": 5,
+    "rising_correct": 2,
+    "rising_total": 7,
+    "falling_correct": 3,
+    "falling_total": 5,
+    "median_absolute_error_semitones": 2.657612276307573
+  },
+  "confirmation_spectrum": {
+    "utterances": 128,
+    "median_aligned_mel_db": {
+      "parent": 5.230799456715738,
+      "challenger": 3.54541160498962
+    },
+    "original_rough_line": {
+      "text": "I can check the room number.",
+      "parent": 4.282926638646564,
+      "challenger": 3.157914801809526
+    },
+    "paired_trace_sha256": "30b987e0aaf522927117f7d51042081442fb008314a999c1619a1723829e3816"
+  },
+  "reference_timed_voicing": {
+    "scope": "Teacher phone durations. Reference and candidate windows compared at the same decoded sample. Autocorrelation uses 40 ms windows at a 10 ms hop. Windows overlap. A voiced onset follows at least two unvoiced windows and begins at least three consecutive voiced windows. This is an acoustic diagnostic. Human texture preference requires listening.",
+    "reference_manifest": "1905025d51885f18fc73c80afe6e3d8db0e3910550691ca66fb138446aa3cca8",
+    "utterances": 96,
+    "onset_events": 1008,
+    "scores": {
+      "active": {
+        "onsets": {
+          "reference_windows": 5917,
+          "candidate_missing_voicing": 620,
+          "joint_voiced": 5297,
+          "median_absolute_pitch_error_semitones": 0.9990615844726562
+        },
+        "all_voiced": {
+          "reference_windows": 19541,
+          "candidate_missing_voicing": 1532,
+          "joint_voiced": 18009,
+          "median_absolute_pitch_error_semitones": 1.1263961791992188
+        }
+      },
+      "paired_endpoint": {
+        "onsets": {
+          "reference_windows": 5917,
+          "candidate_missing_voicing": 696,
+          "joint_voiced": 5221,
+          "median_absolute_pitch_error_semitones": 0.831146240234375
+        },
+        "all_voiced": {
+          "reference_windows": 19541,
+          "candidate_missing_voicing": 1882,
+          "joint_voiced": 17659,
+          "median_absolute_pitch_error_semitones": 0.9079666137695312
+        }
+      },
+      "expanded": {
+        "onsets": {
+          "reference_windows": 5917,
+          "candidate_missing_voicing": 656,
+          "joint_voiced": 5261,
+          "median_absolute_pitch_error_semitones": 0.7368011474609375
+        },
+        "all_voiced": {
+          "reference_windows": 19541,
+          "candidate_missing_voicing": 1793,
+          "joint_voiced": 17748,
+          "median_absolute_pitch_error_semitones": 0.7695693969726562
+        }
+      }
+    }
+  },
+  "ordinary": {
+    "split": "development",
+    "parent": "receptionist-candidate-05",
+    "selected_step": 12000,
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "voice": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e"
+    },
+    "parent_scores": {
+      "current": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 82
+      },
+      "revision": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 82
+      },
+      "empty": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "irrelevant": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "archived": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "swap_descriptions": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 84
+      },
+      "missing_field": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 88
+      },
+      "both_versions_source_correct": 90,
+      "both_versions_span_correct": 84,
+      "both_versions_content_correct": 84,
+      "both_versions_spoken_correct": 78
+    },
+    "challenger": {
+      "scores": {
+        "current": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 85
+        },
+        "revision": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 84
+        },
+        "empty": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "irrelevant": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "archived": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "swap_descriptions": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 87
+        },
+        "missing_field": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 88
+        },
+        "both_versions_source_correct": 90,
+        "both_versions_span_correct": 84,
+        "both_versions_content_correct": 84,
+        "both_versions_spoken_correct": 83
+      },
+      "matched_trials": 630,
+      "changes": {
+        "source_correct": {
+          "unchanged": 630
+        },
+        "span_correct": {
+          "unchanged": 630
+        },
+        "spoken_correct": {
+          "unchanged": 622,
+          "gained": 8
+        }
+      },
+      "current_and_revision_utterances": {
+        "first_discrepancy": {
+          "spoken_correct": 169,
+          "evidence_span": 8,
+          "acoustic_request": 2,
+          "transcript_differs_from_correct_plan": 1
+        },
+        "correct_plans_with_transcript_errors": {
+          "Please use room three eight six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 386.",
+              "codec": "Please use Room 386.",
+              "generated": "Please use ROM 386."
+            },
+            "replay_transcripts": {
+              "Please use ROM 386.": 1
+            }
+          }
+        }
+      }
+    },
+    "trace_sha256": "d0cb9c45ec40fccfcd6ed88a14a362a1b106f1af93bab4cfd7b0000f467265d2",
+    "scope": "90 synthetic English caller recordings, replayed across seven handbook conditions. Matched exact request audio, expected facts, source choices, spans and speech plans. This is an offline microphone replay."
+  },
+  "numeric": {
+    "candidate_05": {
+      "matched_pairs": 90,
+      "both_values_correct": 84,
+      "current_value_correct": 85,
+      "revision_value_correct": 85,
+      "traces_sha256": "5550ae88817a22c1827edef283e06dd09c3532fa6a91d7763dfaf0902e0971f8"
+    },
+    "expanded": {
+      "matched_pairs": 90,
+      "both_values_correct": 84,
+      "current_value_correct": 85,
+      "revision_value_correct": 85,
+      "traces_sha256": "d0cb9c45ec40fccfcd6ed88a14a362a1b106f1af93bab4cfd7b0000f467265d2"
+    }
+  },
+  "listening_criteria": {
+    "familiar": true,
+    "abstains": true,
+    "pitch": false,
+    "sentences": true,
+    "values": true,
+    "paired_call_values": true,
+    "empty": true
+  },
+  "blind_key_sha256": null
+}

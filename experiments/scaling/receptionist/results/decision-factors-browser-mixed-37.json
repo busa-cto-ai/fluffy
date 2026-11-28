@@ -1,0 +1,133 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "f904a35ccba9691c0bcb7cc55247c92657c847969fde5f67e1caa44c7a0e5ff0",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "scope": "office supplied",
+  "cases": {
+    "0ade4b6adcf941f0": {
+      "speaker": 60,
+      "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+      "same_capture": true,
+      "editions": {
+        "withdraw-refused": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 9.20 a.m. We close at 4.30 p.m.",
+          "planned": [
+            "We open at nine twenty a.m. We close at four thirty p.m."
+          ],
+          "turns": 1
+        },
+        "withdraw-approved": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "I don't know.",
+          "planned": [
+            "I don't know."
+          ],
+          "turns": 1
+        },
+        "restore-refused": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "I don't know.",
+          "planned": [
+            "I don't know."
+          ],
+          "turns": 1
+        },
+        "restore-approved": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 9.20 a.m. We close at 4.30 p.m.",
+          "planned": [
+            "We open at nine twenty a.m. We close at four thirty p.m."
+          ],
+          "turns": 1
+        },
+        "new-value": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 9.10 a.m. We close at 10 a.m.",
+          "planned": [
+            "We open at nine ten a.m. We close at ten a.m."
+          ],
+          "turns": 1
+        },
+        "empty": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "I don't know.",
+          "planned": [
+            "I don't know."
+          ],
+          "turns": 1
+        }
+      },
+      "trace": "57c7880efcffeea514361b92cf39e5399a26c5fdc485a61a03c6de107f157717",
+      "playout": "65c0bfa8ebf2d1b8c0b7d7821b12eaf35e2d83a4a5372757a3c14926b3e7b537",
+      "frames": 780,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "train_start": 800000,
+  "train_books": 384,
+  "development_start": 900000,
+  "development_books": 96,
+  "speech_start": 950000,
+  "speech_books": 8,
+  "steps": 10000,
+  "seed": 79241,
+  "train_authority": [
+    ["The entry is operative", "The entry is no longer operative"],
+    ["The desk renewed this notice", "The desk declined to renew this notice"],
+    ["This detail has official clearance", "This detail lost its official clearance"],
+    ["The instruction remains on the books", "The instruction has been taken off the books"],
+    ["Staff should act on this notice", "Staff should set this notice aside"],
+    ["This listing is in force", "This listing has ceased to be in force"],
+    ["Confirmed in the latest bulletin", "Invalidated in the latest bulletin"],
+    ["Treat this detail as authorized", "Treat this detail as unauthorized"],
+    ["The office kept this instruction", "The office abandoned this instruction"],
+    ["Staff have verified the entry", "Staff have voided the entry"],
+    ["This detail has not been cancelled", "This detail has been cancelled"],
+    ["The decision to revoke this notice was reversed", "The decision to revoke this notice was upheld"],
+    ["This notice carries the office's approval", "This notice no longer carries the office's approval"],
+    ["The bulletin lists this as active", "The bulletin lists this as inactive"],
+    ["Visitors may rely on this information", "Visitors should disregard this information"],
+    ["This entry is still being used", "This entry is no longer being used"],
+    ["Signed off by the office", "Called off by the office"],
+    ["Current guidance", "Retracted guidance"],
+    ["The supervisor ratified the entry", "The supervisor invalidated the entry"],
+    ["This notice was reissued today", "This notice was rescinded today"],
+    ["Do not disregard this listing", "Disregard this listing from now on"],
+    ["The office certifies this information", "The office disavows this information"],
+    ["This provision remains in effect", "This provision has expired"],
+    ["Continue following this entry", "Stop following this entry"]
+  ],
+  "development_authority": [
+    ["The branch reaffirms this notice", "The branch annuls this notice"],
+    ["The entry has ongoing approval", "The entry's approval has ended"],
+    ["This notice still governs visits", "This notice no longer governs visits"],
+    ["Staff continue to honor this instruction", "Staff have ceased honoring this instruction"],
+    ["This entry survived the review", "This entry was struck after review"],
+    ["The office gave the go-ahead", "The office took back the go-ahead"],
+    ["Cancellation of this listing was denied", "Cancellation of this listing was granted"],
+    ["Visitors can still count on this detail", "Visitors can no longer count on this detail"]
+  ],
+  "development_fields": [
+    ["the first visitors can enter at {}", "the last visitors must exit by {}", "the information desk occupies room {}"],
+    ["visitor entry begins at {}", "visitor entry ends at {}", "the waiting area is in room {}"],
+    ["public access is first permitted at {}", "public access is cut off at {}", "visitors report to room {}"],
+    ["the doors first admit guests at {}", "the doors finally shut at {}", "the reception point is room {}"]
+  ]
+}

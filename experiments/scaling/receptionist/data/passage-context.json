@@ -1,0 +1,13 @@
+{
+  "study": "Current and superseded rules in one authorized visitor handbook",
+  "split": "development",
+  "parent": "receptionist-candidate-03",
+  "cohort": "Nine weekday-panel handbooks, one per service and requested field. All five weekdays, choosing wording family (day + field + site) modulo two before inference. 45 distinct English recordings from one synthetic caller.",
+  "arms": ["current_only", "four_after", "four_before", "fourteen_after", "fourteen_split", "fourteen_before", "neutral_split", "history_only"],
+  "intervention": "Insert four or fourteen superseded daily schedules in the same document, with three stale fields per schedule. Reorder the identical blocks within each length. A neutral control inserts fourteen procedural sentences. A history-only control removes all current rules. Each changed body has its own revision; titles, descriptions and source IDs stay fixed.",
+  "control_limits": "The neutral arm matches sentence count, not token count. Repeated weekdays occur in the fourteen archived records. Context stays within 512 encoder positions including metadata.",
+  "primary": "Per-arm exact Whisper transcript of generated audio, accepting abstention paraphrases for history_only. Compare each recording against its current_only replay.",
+  "localization": "Track source and revision, exact character span, planned utterance and spoken answer. Query the same published bank with the gold field and day to isolate the reader. Count evidence located outside the current block.",
+  "training_followup": "If the reader selects superseded values, hold the text encoder, retrieval, listener and voice fixed. Train the span reader on fictional train-only schedule values and disjoint inapplicable-rule wording. Select on separate calibration episodes and check both ordinary and context development replays before promotion.",
+  "sealed_test": "Excluded from model development and this experiment."
+}

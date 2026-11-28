@@ -1,0 +1,315 @@
+{
+  "input_calls": 47,
+  "manifests": [
+    "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+    "ceafdc274b56201355990bb2b0b322315aa20cfb49996fe88a719bee02e09506"
+  ],
+  "minimum_quiet_ms": 320,
+  "endpoint_match_tolerance_ms": 240,
+  "counts": {
+    "within-hours-request": {
+      "gaps": 8,
+      "calls": 7,
+      "median_gap_ms": 400.0,
+      "commit_by_480": 2,
+      "commit_by_960": 0
+    },
+    "between-caller-turns-with-agent-reply": {
+      "gaps": 40,
+      "calls": 26,
+      "median_gap_ms": 8920.0,
+      "commit_by_480": 40,
+      "commit_by_960": 40
+    }
+  },
+  "matched": [
+    {
+      "call": "07c661a60f194d1b",
+      "last_active_center_ms": 17640,
+      "quiet_ms": 10160,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "07c661a60f194d1b",
+      "last_active_center_ms": 32760,
+      "quiet_ms": 4720,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "09934a6b5cf34e49",
+      "last_active_center_ms": 12040,
+      "quiet_ms": 12400,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "0ade4b6adcf941f0",
+      "last_active_center_ms": 12840,
+      "quiet_ms": 5280,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "0d48b37580c94ea6",
+      "last_active_center_ms": 17000,
+      "quiet_ms": 16560,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "0d7efd9a397e4e02",
+      "last_active_center_ms": 11800,
+      "quiet_ms": 12240,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "0d7efd9a397e4e02",
+      "last_active_center_ms": 30920,
+      "quiet_ms": 4080,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "0f590c57de074605",
+      "last_active_center_ms": 29320,
+      "quiet_ms": 3760,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "10161def7657450f",
+      "last_active_center_ms": 15640,
+      "quiet_ms": 8800,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "10161def7657450f",
+      "last_active_center_ms": 30360,
+      "quiet_ms": 4560,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "111796e467334c1e",
+      "last_active_center_ms": 13800,
+      "quiet_ms": 10400,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "111796e467334c1e",
+      "last_active_center_ms": 27320,
+      "quiet_ms": 5040,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "111796e467334c1e",
+      "last_active_center_ms": 34600,
+      "quiet_ms": 3760,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "1258ddf80f084499",
+      "last_active_center_ms": 14440,
+      "quiet_ms": 12400,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "16d255d6586f4220",
+      "last_active_center_ms": 16360,
+      "quiet_ms": 11840,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "16d255d6586f4220",
+      "last_active_center_ms": 28520,
+      "quiet_ms": 6000,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "16d255d6586f4220",
+      "last_active_center_ms": 35000,
+      "quiet_ms": 5440,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "1d786543925e4c6a",
+      "last_active_center_ms": 15800,
+      "quiet_ms": 10240,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "27f54b2ac7c24052",
+      "last_active_center_ms": 13880,
+      "quiet_ms": 9760,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "3a4b664c13bb4645",
+      "last_active_center_ms": 29480,
+      "quiet_ms": 8000,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "499fe973983b49a1",
+      "last_active_center_ms": 17960,
+      "quiet_ms": 13040,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "4dbb9033cf4146bd",
+      "last_active_center_ms": 16760,
+      "quiet_ms": 14800,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "506cb86ff7794555",
+      "last_active_center_ms": 14200,
+      "quiet_ms": 11120,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "59a8fcb538f847b9",
+      "last_active_center_ms": 22440,
+      "quiet_ms": 8000,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "633c961986ac4fec",
+      "last_active_center_ms": 18920,
+      "quiet_ms": 17760,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "633c961986ac4fec",
+      "last_active_center_ms": 37560,
+      "quiet_ms": 7520,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "781b722c46b84ad2",
+      "last_active_center_ms": 15240,
+      "quiet_ms": 9040,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "781b722c46b84ad2",
+      "last_active_center_ms": 33160,
+      "quiet_ms": 3600,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "9e05bd9ca9564089",
+      "last_active_center_ms": 15160,
+      "quiet_ms": 320,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "dff3c647104c4d10",
+      "last_active_center_ms": 9960,
+      "quiet_ms": 400,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "f39aaffdd5d046b1",
+      "last_active_center_ms": 35000,
+      "quiet_ms": 4080,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "01f7ec3700424bc0",
+      "last_active_center_ms": 27400,
+      "quiet_ms": 18000,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "01f7ec3700424bc0",
+      "last_active_center_ms": 46920,
+      "quiet_ms": 7600,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "01f7ec3700424bc0",
+      "last_active_center_ms": 57080,
+      "quiet_ms": 3600,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "10de650dd51e4799",
+      "last_active_center_ms": 12120,
+      "quiet_ms": 480,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "10de650dd51e4799",
+      "last_active_center_ms": 16040,
+      "quiet_ms": 10000,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "10de650dd51e4799",
+      "last_active_center_ms": 31480,
+      "quiet_ms": 5200,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "33e00f807c604457",
+      "last_active_center_ms": 18040,
+      "quiet_ms": 400,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "50273d1bd0fc4983",
+      "last_active_center_ms": 11960,
+      "quiet_ms": 400,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "881602ec7ac94b3a",
+      "last_active_center_ms": 10600,
+      "quiet_ms": 12400,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "a9ee422cc94d445f",
+      "last_active_center_ms": 14440,
+      "quiet_ms": 26720,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "a9ee422cc94d445f",
+      "last_active_center_ms": 42360,
+      "quiet_ms": 5680,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "b0ced65122b441a8",
+      "last_active_center_ms": 13160,
+      "quiet_ms": 320,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "b0ced65122b441a8",
+      "last_active_center_ms": 13560,
+      "quiet_ms": 400,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "c8bb710ae62d4566",
+      "last_active_center_ms": 15800,
+      "quiet_ms": 24480,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "db570fe7fb5343d3",
+      "last_active_center_ms": 13720,
+      "quiet_ms": 560,
+      "kind": "within-hours-request"
+    },
+    {
+      "call": "db570fe7fb5343d3",
+      "last_active_center_ms": 17400,
+      "quiet_ms": 10480,
+      "kind": "between-caller-turns-with-agent-reply"
+    },
+    {
+      "call": "db570fe7fb5343d3",
+      "last_active_center_ms": 33560,
+      "quiet_ms": 4480,
+      "kind": "between-caller-turns-with-agent-reply"
+    }
+  ]
+}

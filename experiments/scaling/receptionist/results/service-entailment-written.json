@@ -1,0 +1,554 @@
+{
+  "confirmation": "7713632db90a35e6449389e5641c615ac3ddf928f315c9672515ad1326704e18",
+  "readers": {
+    "pointer": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "zero": "fd76d1915109eda0aefd2632c0058dd8f87513137ff5c5b0318eacf34f5dc3e1",
+    "context-37": "23b36a2760741d9e3ecf8e4efbe1c2f6a86c7f0c56a253eed509c77f59105443",
+    "nli-37": "64914426ca8789b214fd44a03ac7ed366ed91b415456e0eb6e17278aa44136be",
+    "context-83": "53941b9774654a74256c818939eab68365f3bb04d3602326d68b5fd9800598ac",
+    "nli-83": "6913d2b79b6a7cbadf3ac73ba5888e88de854132400db49019d3fe48b99f0d26"
+  },
+  "occurrences": "939bd1559b79c9dfc54382bd485d5f5c80178fa0a6f9232cd0081fea553f0c49",
+  "scores": {
+    "pointer": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 20,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 22,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 28,
+        "unsupported": 4,
+        "abstained": 2,
+        "wrong_numeric": 2,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 12,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 4,
+        "unsupported": 6,
+        "abstained": 0,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 5,
+        "unsupported": 9,
+        "abstained": 3,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 8,
+        "unsupported": 10,
+        "abstained": 0,
+        "wrong_numeric": 10,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 0,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    },
+    "zero": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 12,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 5,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 6,
+        "unsupported": 4,
+        "abstained": 3,
+        "wrong_numeric": 1,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 1,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 3,
+        "unsupported": 6,
+        "abstained": 2,
+        "wrong_numeric": 4,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 5,
+        "unsupported": 9,
+        "abstained": 6,
+        "wrong_numeric": 3,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 1,
+        "unsupported": 10,
+        "abstained": 2,
+        "wrong_numeric": 8,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 0,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 1,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    },
+    "context-37": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 11,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 19,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 28,
+        "unsupported": 4,
+        "abstained": 2,
+        "wrong_numeric": 2,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 12,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 4,
+        "unsupported": 6,
+        "abstained": 0,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 5,
+        "unsupported": 9,
+        "abstained": 3,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 8,
+        "unsupported": 10,
+        "abstained": 3,
+        "wrong_numeric": 7,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    },
+    "nli-37": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 18,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 21,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 26,
+        "unsupported": 4,
+        "abstained": 2,
+        "wrong_numeric": 2,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 10,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 2,
+        "unsupported": 6,
+        "abstained": 4,
+        "wrong_numeric": 2,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 4,
+        "unsupported": 9,
+        "abstained": 3,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 8,
+        "unsupported": 10,
+        "abstained": 3,
+        "wrong_numeric": 7,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    },
+    "context-83": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 8,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 16,
+        "unsupported": 7,
+        "abstained": 6,
+        "wrong_numeric": 1,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 28,
+        "unsupported": 4,
+        "abstained": 2,
+        "wrong_numeric": 2,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 12,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 4,
+        "unsupported": 6,
+        "abstained": 1,
+        "wrong_numeric": 5,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 4,
+        "unsupported": 9,
+        "abstained": 3,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 8,
+        "unsupported": 10,
+        "abstained": 3,
+        "wrong_numeric": 7,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    },
+    "nli-83": {
+      "development-raw": {
+        "supported": 25,
+        "correct_span": 15,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 20
+      },
+      "development-canonical": {
+        "supported": 25,
+        "correct_span": 21,
+        "unsupported": 7,
+        "abstained": 7,
+        "wrong_numeric": 0,
+        "reachable": 22
+      },
+      "confirmation": {
+        "supported": 28,
+        "correct_span": 26,
+        "unsupported": 4,
+        "abstained": 2,
+        "wrong_numeric": 2,
+        "reachable": 28
+      },
+      "revised": {
+        "supported": 12,
+        "correct_span": 10,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 12
+      },
+      "stress": {
+        "supported": 6,
+        "correct_span": 2,
+        "unsupported": 6,
+        "abstained": 5,
+        "wrong_numeric": 1,
+        "reachable": 5
+      },
+      "availability-confirmation": {
+        "supported": 5,
+        "correct_span": 4,
+        "unsupported": 9,
+        "abstained": 3,
+        "wrong_numeric": 6,
+        "reachable": 5
+      },
+      "public-access": {
+        "supported": 14,
+        "correct_span": 7,
+        "unsupported": 10,
+        "abstained": 3,
+        "wrong_numeric": 7,
+        "reachable": 12
+      },
+      "visits-first": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "visits-second": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      },
+      "phone-only": {
+        "supported": 0,
+        "correct_span": 0,
+        "unsupported": 2,
+        "abstained": 2,
+        "wrong_numeric": 0,
+        "reachable": 0
+      },
+      "visits-restored": {
+        "supported": 2,
+        "correct_span": 2,
+        "unsupported": 0,
+        "abstained": 0,
+        "wrong_numeric": 0,
+        "reachable": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "variants": 2,
+  "fresh_episodes": 32,
+  "fresh_start": 88000,
+  "training": "Retain the supervised head, exact source episodes, initialization, draw of source documents per step, optimizer, 6000 updates and checkpoint interval. At each draw select either the original or one of two English rewrites generated from the training-only vocabulary. Rewrites preserve values, support labels and ordering. Reserve a separate third vocabulary and new physical schedules for transfer.",
+  "fit_headings": [
+    ["Standard visitor hours", "Usual weekday operating schedule", "Regular hours of operation", "Normal arrangements during the week", "The schedule that normally applies", "Routine weekday service", "Typical business hours for visitors", "General weekday arrangements"],
+    ["Visitors arriving on {day}", "Special hours for {day}", "Revised arrangements for {day}", "Service schedule for {day}", "{day} has the following hours", "The rule applying on {day}", "{day} visitor information", "Changes in effect on {day}"],
+    ["Retired arrangements", "Outdated copy for reference", "Superseded visitor timetable", "Obsolete service hours"]
+  ],
+  "fit_fields": [
+    ["service opens at {}", "the opening time is listed as {}", "visitors may enter at {}", "doors first open at {}", "the office begins service at {}", "the business day starts at {}"],
+    ["service closes at {}", "the closing time is listed as {}", "visitors must leave by {}", "doors finally close at {}", "the office ends service at {}", "the business day ends at {}"],
+    ["report at room {}", "your assigned room is {}", "visits take place in room {}", "head to room {}", "the room assignment is {}", "check in at room {}"]
+  ],
+  "fresh_headings": [
+    ["The usual timetable for this location", "Everyday weekday service times"],
+    ["Different hours apply on {day}", "The timetable observed on {day}"],
+    ["Withdrawn edition of the timetable", "Earlier hours retained for reference"]
+  ],
+  "fresh_fields": [
+    ["business begins at {}", "the doors unlock at {}"],
+    ["business finishes at {}", "the doors lock at {}"],
+    ["the designated room is {}", "appointments are in room {}"]
+  ]
+}

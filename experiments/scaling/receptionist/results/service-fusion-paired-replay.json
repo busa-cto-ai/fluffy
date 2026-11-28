@@ -1,0 +1,156 @@
+{
+  "traces": {
+    "slots-37": "a7c44d3c92a12f1ef6d5571184d7fb372e594b5468e496271ff377329f2903dd",
+    "speech-37": "500a2c1025a053a09a2f7ee5623d5d7d7546c7b17132d8903b26db8879f0e9c3",
+    "slots-83": "959c573213773380a4a8ae3224b3f0c62a09d892bc8756649792f0be69852274",
+    "speech-83": "2dadf5c0112841c6d60a3adad3117494872ec527e8d727e5b042138deaa921b8",
+    "speech-37-zero-values": "57139785178e6bf2e57f3b193377effde015264c0309028a663f5899503fed7f"
+  },
+  "scores": {
+    "slots-37": {
+      "both_services_available_pairs": 32,
+      "both_services_fully_correct": 0,
+      "joint_turns": 31,
+      "audible_empty_abstentions": 16
+    },
+    "speech-37": {
+      "both_services_available_pairs": 32,
+      "both_services_fully_correct": 4,
+      "joint_turns": 37,
+      "audible_empty_abstentions": 16
+    },
+    "slots-83": {
+      "both_services_available_pairs": 32,
+      "both_services_fully_correct": 0,
+      "joint_turns": 24,
+      "audible_empty_abstentions": 16
+    },
+    "speech-83": {
+      "both_services_available_pairs": 32,
+      "both_services_fully_correct": 4,
+      "joint_turns": 36,
+      "audible_empty_abstentions": 16
+    },
+    "speech-37-zero-values": {
+      "both_services_available_pairs": 4,
+      "both_services_fully_correct": 0,
+      "joint_turns": 3,
+      "audible_empty_abstentions": 2
+    }
+  },
+  "masked_value_control": {
+    "turns": 12,
+    "audible_abstentions_normal": 2,
+    "audible_abstentions_zero_values": 12
+  },
+  "first_phone_question": [
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "visits-first",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "We open at ten a.m.",
+      "heard": "We open at 10 a.m.",
+      "query": "office schedule",
+      "address": 0,
+      "source": "6191a992244d5a92",
+      "version": 801,
+      "evidence": {
+        "span": [
+          61,
+          65
+        ],
+        "value": "10am"
+      },
+      "ablated_heard": "I don't know."
+    },
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "visits-second",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "We open at nine a.m.",
+      "heard": "We open at 9 a.m.",
+      "query": "office schedule",
+      "address": 0,
+      "source": "6191a992244d5a92",
+      "version": 802,
+      "evidence": {
+        "span": [
+          21,
+          24
+        ],
+        "value": "9am"
+      },
+      "ablated_heard": "I don't know."
+    },
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "phone-only",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "We open at nine a.m.",
+      "heard": "We open at 9 a.m.",
+      "query": "office schedule",
+      "address": 0,
+      "source": "6191a992244d5a92",
+      "version": 803,
+      "evidence": {
+        "span": [
+          21,
+          24
+        ],
+        "value": "9am"
+      },
+      "ablated_heard": "I don't know."
+    },
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "visits-restored",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "We open at ten a.m.",
+      "heard": "We open at 10 a.m.",
+      "query": "office schedule",
+      "address": 0,
+      "source": "6191a992244d5a92",
+      "version": 804,
+      "evidence": {
+        "span": [
+          62,
+          66
+        ],
+        "value": "10am"
+      },
+      "ablated_heard": "I don't know."
+    },
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "empty",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "I don't know.",
+      "heard": "I don't know.",
+      "query": "office schedule",
+      "address": null,
+      "source": null,
+      "version": null,
+      "evidence": null,
+      "ablated_heard": "I don't know."
+    },
+    {
+      "input": "d5ea7a85480353b477b6ceb93637b28f46011c9a572abca706a864ffbedf90ce",
+      "edition": "new-minutes",
+      "question": "What time does the office open for phone calls on Monday?",
+      "expected": "We open at ten fifty a.m.",
+      "heard": "We open at 10.50 a.m.",
+      "query": "office schedule",
+      "address": 0,
+      "source": "6191a992244d5a92",
+      "version": 905,
+      "evidence": {
+        "span": [
+          65,
+          70
+        ],
+        "value": "10:50"
+      },
+      "ablated_heard": "I don't know."
+    }
+  ]
+}

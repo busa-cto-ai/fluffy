@@ -1,0 +1,465 @@
+{
+  "code": "62902a0d521884ae0ae89d5713fdcb1c21e42aa854ec30ef89dab446069c8bee",
+  "design": "464dfafe3fd6f2d2dbe7504d5190d0720ed1c2d6e7757b771b058703bffb2b38",
+  "decisions": "3584dcc913ceda7f9d2a0bf227eaf8be1a7cfb6fb9b5f82c7b34995d63913c47",
+  "models": {
+    "parent": "0d80aebf9946a0f283efd89540e0f998dc00532b443e957a2f1ee9002f22aba6",
+    "status-37": "8b5ce810c4dcfa02d78dfc3809f9e8ea4a5182f95e1460f1bd8d9fa6d79ac052",
+    "factors-37": "a2b4f220b2ecdc7f5111007bcc3d19378ee784fd7b1ca8fb13a4581187ac30fe",
+    "status-83": "5aba0947ef8e464b09c2cb6befce4bc2e0b0bbcef0577c74ea5716574f0c30b2",
+    "factors-83": "09d4f1ec71ae9ec068de524693b1dbf47190e1fbb35b22db121099b7907eb56c"
+  },
+  "training_fit": {
+    "status-37": {
+      "editions": 1536,
+      "correct_status": 1536,
+      "complete_quartets": 384,
+      "component_correct": [
+        196,
+        196
+      ]
+    },
+    "factors-37": {
+      "editions": 1536,
+      "correct_status": 1536,
+      "complete_quartets": 384,
+      "component_correct": [
+        1536,
+        1536
+      ]
+    },
+    "status-83": {
+      "editions": 1536,
+      "correct_status": 1536,
+      "complete_quartets": 384,
+      "component_correct": [
+        1340,
+        1340
+      ]
+    },
+    "factors-83": {
+      "editions": 1536,
+      "correct_status": 1536,
+      "complete_quartets": 384,
+      "component_correct": [
+        1536,
+        1536
+      ]
+    }
+  },
+  "scores": {
+    "parent": {
+      "decisions": {
+        "editions": 384,
+        "exact": 46,
+        "current": 564,
+        "current_exact": 219,
+        "withdrawn": 588,
+        "withdrawn_returned": 215,
+        "target_exact": 193,
+        "target_status": 198,
+        "books": 96,
+        "complete_books": 0,
+        "complete_target_books": 0
+      },
+      "paragraphs": {
+        "editions": 192,
+        "exact": 59,
+        "current": 480,
+        "current_exact": 276,
+        "withdrawn": 96,
+        "withdrawn_returned": 30,
+        "books": 96,
+        "complete_books": 14,
+        "complete_target_books": 40
+      },
+      "recombined": {
+        "editions": 384,
+        "exact": 199,
+        "current": 960,
+        "current_exact": 855,
+        "withdrawn": 192,
+        "withdrawn_returned": 97,
+        "target_exact": 212,
+        "target_status": 213,
+        "books": 96,
+        "complete_books": 4,
+        "complete_target_books": 4
+      },
+      "new-role-pairs": {
+        "editions": 768,
+        "exact": 319,
+        "current": 1158,
+        "current_exact": 806,
+        "withdrawn": 1146,
+        "withdrawn_returned": 237,
+        "books": 96,
+        "complete_books": 11
+      }
+    },
+    "status-37": {
+      "decisions": {
+        "editions": 384,
+        "exact": 111,
+        "current": 564,
+        "current_exact": 351,
+        "withdrawn": 588,
+        "withdrawn_returned": 200,
+        "target_exact": 266,
+        "target_status": 275,
+        "gate": 380,
+        "action": 55,
+        "outcome": 95,
+        "both_components": 21,
+        "status_if_routed": 276,
+        "books": 96,
+        "complete_books": 10,
+        "complete_target_books": 29
+      },
+      "paragraphs": {
+        "editions": 192,
+        "exact": 56,
+        "current": 480,
+        "current_exact": 267,
+        "withdrawn": 96,
+        "withdrawn_returned": 32,
+        "books": 96,
+        "complete_books": 13,
+        "complete_target_books": 40
+      },
+      "recombined": {
+        "editions": 384,
+        "exact": 51,
+        "current": 960,
+        "current_exact": 459,
+        "withdrawn": 192,
+        "withdrawn_returned": 85,
+        "target_exact": 198,
+        "target_status": 199,
+        "gate": 384,
+        "action": 66,
+        "outcome": 177,
+        "both_components": 29,
+        "status_if_routed": 199,
+        "books": 96,
+        "complete_books": 0,
+        "complete_target_books": 7
+      },
+      "new-role-pairs": {
+        "editions": 768,
+        "exact": 316,
+        "current": 1158,
+        "current_exact": 801,
+        "withdrawn": 1146,
+        "withdrawn_returned": 247,
+        "books": 96,
+        "complete_books": 12
+      }
+    },
+    "factors-37": {
+      "decisions": {
+        "editions": 384,
+        "exact": 169,
+        "current": 564,
+        "current_exact": 396,
+        "withdrawn": 588,
+        "withdrawn_returned": 165,
+        "target_exact": 292,
+        "target_status": 310,
+        "gate": 380,
+        "action": 351,
+        "outcome": 344,
+        "both_components": 311,
+        "status_if_routed": 311,
+        "books": 96,
+        "complete_books": 22,
+        "complete_target_books": 40
+      },
+      "paragraphs": {
+        "editions": 192,
+        "exact": 61,
+        "current": 480,
+        "current_exact": 277,
+        "withdrawn": 96,
+        "withdrawn_returned": 33,
+        "books": 96,
+        "complete_books": 14,
+        "complete_target_books": 38
+      },
+      "recombined": {
+        "editions": 384,
+        "exact": 133,
+        "current": 960,
+        "current_exact": 587,
+        "withdrawn": 192,
+        "withdrawn_returned": 3,
+        "target_exact": 352,
+        "target_status": 384,
+        "gate": 384,
+        "action": 384,
+        "outcome": 384,
+        "both_components": 384,
+        "status_if_routed": 384,
+        "books": 96,
+        "complete_books": 19,
+        "complete_target_books": 73
+      },
+      "new-role-pairs": {
+        "editions": 768,
+        "exact": 329,
+        "current": 1158,
+        "current_exact": 834,
+        "withdrawn": 1146,
+        "withdrawn_returned": 240,
+        "books": 96,
+        "complete_books": 12
+      }
+    },
+    "status-83": {
+      "decisions": {
+        "editions": 384,
+        "exact": 103,
+        "current": 564,
+        "current_exact": 330,
+        "withdrawn": 588,
+        "withdrawn_returned": 164,
+        "target_exact": 263,
+        "target_status": 278,
+        "gate": 380,
+        "action": 353,
+        "outcome": 284,
+        "both_components": 266,
+        "status_if_routed": 279,
+        "books": 96,
+        "complete_books": 8,
+        "complete_target_books": 32
+      },
+      "paragraphs": {
+        "editions": 192,
+        "exact": 55,
+        "current": 480,
+        "current_exact": 263,
+        "withdrawn": 96,
+        "withdrawn_returned": 28,
+        "books": 96,
+        "complete_books": 12,
+        "complete_target_books": 44
+      },
+      "recombined": {
+        "editions": 384,
+        "exact": 96,
+        "current": 960,
+        "current_exact": 524,
+        "withdrawn": 192,
+        "withdrawn_returned": 29,
+        "target_exact": 299,
+        "target_status": 312,
+        "gate": 384,
+        "action": 353,
+        "outcome": 321,
+        "both_components": 301,
+        "status_if_routed": 312,
+        "books": 96,
+        "complete_books": 12,
+        "complete_target_books": 49
+      },
+      "new-role-pairs": {
+        "editions": 768,
+        "exact": 347,
+        "current": 1158,
+        "current_exact": 830,
+        "withdrawn": 1146,
+        "withdrawn_returned": 205,
+        "books": 96,
+        "complete_books": 13
+      }
+    },
+    "factors-83": {
+      "decisions": {
+        "editions": 384,
+        "exact": 105,
+        "current": 564,
+        "current_exact": 315,
+        "withdrawn": 588,
+        "withdrawn_returned": 173,
+        "target_exact": 252,
+        "target_status": 261,
+        "gate": 380,
+        "action": 383,
+        "outcome": 262,
+        "both_components": 261,
+        "status_if_routed": 261,
+        "books": 96,
+        "complete_books": 8,
+        "complete_target_books": 25
+      },
+      "paragraphs": {
+        "editions": 192,
+        "exact": 57,
+        "current": 480,
+        "current_exact": 275,
+        "withdrawn": 96,
+        "withdrawn_returned": 34,
+        "books": 96,
+        "complete_books": 13,
+        "complete_target_books": 39
+      },
+      "recombined": {
+        "editions": 384,
+        "exact": 266,
+        "current": 960,
+        "current_exact": 811,
+        "withdrawn": 192,
+        "withdrawn_returned": 1,
+        "target_exact": 355,
+        "target_status": 383,
+        "gate": 384,
+        "action": 384,
+        "outcome": 383,
+        "both_components": 383,
+        "status_if_routed": 383,
+        "books": 96,
+        "complete_books": 50,
+        "complete_target_books": 73
+      },
+      "new-role-pairs": {
+        "editions": 768,
+        "exact": 355,
+        "current": 1158,
+        "current_exact": 857,
+        "withdrawn": 1146,
+        "withdrawn_returned": 222,
+        "books": 96,
+        "complete_books": 14
+      }
+    }
+  },
+  "paired": {
+    "decisions": {
+      "37": {
+        "difference_pp": 15.104166666666666,
+        "book_resample_95_pp": [
+          5.989583333333334,
+          24.479166666666664
+        ]
+      },
+      "83": {
+        "difference_pp": 0.5208333333333333,
+        "book_resample_95_pp": [
+          -5.729166666666666,
+          6.770833333333333
+        ]
+      }
+    },
+    "paragraphs": {
+      "37": {
+        "difference_pp": 2.604166666666667,
+        "book_resample_95_pp": [
+          -2.083333333333333,
+          7.8125
+        ]
+      },
+      "83": {
+        "difference_pp": 1.0416666666666665,
+        "book_resample_95_pp": [
+          -3.6458333333333335,
+          6.25
+        ]
+      }
+    },
+    "recombined": {
+      "37": {
+        "difference_pp": 21.354166666666664,
+        "book_resample_95_pp": [
+          15.625,
+          27.083333333333332
+        ]
+      },
+      "83": {
+        "difference_pp": 44.27083333333333,
+        "book_resample_95_pp": [
+          36.19791666666667,
+          52.08984374999991
+        ]
+      }
+    },
+    "new-role-pairs": {
+      "37": {
+        "difference_pp": 1.6927083333333333,
+        "book_resample_95_pp": [
+          -1.3020833333333335,
+          5.208333333333334
+        ]
+      },
+      "83": {
+        "difference_pp": 1.0416666666666665,
+        "book_resample_95_pp": [
+          -0.390625,
+          2.473958333333333
+        ]
+      }
+    }
+  },
+  "old_wording": {
+    "parent": {
+      "Cancellation of this listing was denied": {
+        "n": 156,
+        "current": 0,
+        "withdrawn": 156
+      },
+      "Cancellation of this listing was granted": {
+        "n": 148,
+        "current": 0,
+        "withdrawn": 147
+      }
+    },
+    "status-37": {
+      "Cancellation of this listing was denied": {
+        "n": 156,
+        "current": 4,
+        "withdrawn": 152
+      },
+      "Cancellation of this listing was granted": {
+        "n": 148,
+        "current": 40,
+        "withdrawn": 107
+      }
+    },
+    "factors-37": {
+      "Cancellation of this listing was denied": {
+        "n": 156,
+        "current": 42,
+        "withdrawn": 114
+      },
+      "Cancellation of this listing was granted": {
+        "n": 148,
+        "current": 6,
+        "withdrawn": 141
+      }
+    },
+    "status-83": {
+      "Cancellation of this listing was denied": {
+        "n": 156,
+        "current": 46,
+        "withdrawn": 110
+      },
+      "Cancellation of this listing was granted": {
+        "n": 148,
+        "current": 1,
+        "withdrawn": 146
+      }
+    },
+    "factors-83": {
+      "Cancellation of this listing was denied": {
+        "n": 156,
+        "current": 51,
+        "withdrawn": 105
+      },
+      "Cancellation of this listing was granted": {
+        "n": 148,
+        "current": 0,
+        "withdrawn": 147
+      }
+    }
+  }
+}

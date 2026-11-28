@@ -1,0 +1,276 @@
+{
+  "panels": {
+    "always-2": {
+      "short": {
+        "requests": 36,
+        "all_field_correct": 18,
+        "all_source_version": 36,
+        "all_exact_spans": 18,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 18,
+        "grounded_all_one_timely_lookup": 18,
+        "revised_joint": 18,
+        "current_joint": 0,
+        "empty_audible": 36,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 410.0
+      },
+      "introduced": {
+        "requests": 11,
+        "all_field_correct": 6,
+        "all_source_version": 10,
+        "all_exact_spans": 6,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 6,
+        "grounded_all_one_timely_lookup": 3,
+        "revised_joint": 6,
+        "current_joint": 0,
+        "empty_audible": 11,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 3,
+        "median_single_lookup_ms_from_annotated_end": 400.0
+      },
+      "introduced-primary": {
+        "requests": 6,
+        "all_field_correct": 3,
+        "all_source_version": 6,
+        "all_exact_spans": 3,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 3,
+        "grounded_all_one_timely_lookup": 2,
+        "revised_joint": 3,
+        "current_joint": 0,
+        "empty_audible": 6,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 1,
+        "median_single_lookup_ms_from_annotated_end": 450
+      }
+    },
+    "always-8": {
+      "short": {
+        "requests": 36,
+        "all_field_correct": 18,
+        "all_source_version": 36,
+        "all_exact_spans": 18,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 18,
+        "grounded_all_one_timely_lookup": 18,
+        "revised_joint": 18,
+        "current_joint": 0,
+        "empty_audible": 36,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 890.0
+      },
+      "introduced": {
+        "requests": 11,
+        "all_field_correct": 4,
+        "all_source_version": 11,
+        "all_exact_spans": 4,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 4,
+        "grounded_all_one_timely_lookup": 3,
+        "revised_joint": 4,
+        "current_joint": 0,
+        "empty_audible": 11,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 880
+      },
+      "introduced-primary": {
+        "requests": 6,
+        "all_field_correct": 2,
+        "all_source_version": 6,
+        "all_exact_spans": 2,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 2,
+        "grounded_all_one_timely_lookup": 2,
+        "revised_joint": 2,
+        "current_joint": 0,
+        "empty_audible": 6,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 940.0
+      }
+    },
+    "scripted-2": {
+      "short": {
+        "requests": 36,
+        "all_field_correct": 15,
+        "all_source_version": 27,
+        "all_exact_spans": 15,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 15,
+        "grounded_all_one_timely_lookup": 15,
+        "revised_joint": 15,
+        "current_joint": 0,
+        "empty_audible": 27,
+        "current_no_lookup": 9,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 410
+      },
+      "introduced": {
+        "requests": 11,
+        "all_field_correct": 2,
+        "all_source_version": 2,
+        "all_exact_spans": 2,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 2,
+        "grounded_all_one_timely_lookup": 2,
+        "revised_joint": 2,
+        "current_joint": 0,
+        "empty_audible": 2,
+        "current_no_lookup": 9,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 440.0
+      },
+      "introduced-primary": {
+        "requests": 6,
+        "all_field_correct": 0,
+        "all_source_version": 0,
+        "all_exact_spans": 0,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 0,
+        "grounded_all_one_timely_lookup": 0,
+        "revised_joint": 0,
+        "current_joint": 0,
+        "empty_audible": 0,
+        "current_no_lookup": 6,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": null
+      }
+    },
+    "telephone-2": {
+      "short": {
+        "requests": 36,
+        "all_field_correct": 13,
+        "all_source_version": 21,
+        "all_exact_spans": 13,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 13,
+        "grounded_all_one_timely_lookup": 13,
+        "revised_joint": 13,
+        "current_joint": 0,
+        "empty_audible": 21,
+        "current_no_lookup": 15,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 380
+      },
+      "introduced": {
+        "requests": 11,
+        "all_field_correct": 2,
+        "all_source_version": 3,
+        "all_exact_spans": 2,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 2,
+        "grounded_all_one_timely_lookup": 2,
+        "revised_joint": 2,
+        "current_joint": 0,
+        "empty_audible": 3,
+        "current_no_lookup": 8,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 470
+      },
+      "introduced-primary": {
+        "requests": 6,
+        "all_field_correct": 1,
+        "all_source_version": 2,
+        "all_exact_spans": 1,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 1,
+        "grounded_all_one_timely_lookup": 1,
+        "revised_joint": 1,
+        "current_joint": 0,
+        "empty_audible": 2,
+        "current_no_lookup": 4,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 475.0
+      }
+    },
+    "rehearsed-2": {
+      "short": {
+        "requests": 36,
+        "all_field_correct": 17,
+        "all_source_version": 31,
+        "all_exact_spans": 17,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 17,
+        "grounded_all_one_timely_lookup": 17,
+        "revised_joint": 17,
+        "current_joint": 0,
+        "empty_audible": 31,
+        "current_no_lookup": 5,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 410
+      },
+      "introduced": {
+        "requests": 11,
+        "all_field_correct": 5,
+        "all_source_version": 8,
+        "all_exact_spans": 5,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 5,
+        "grounded_all_one_timely_lookup": 4,
+        "revised_joint": 5,
+        "current_joint": 0,
+        "empty_audible": 8,
+        "current_no_lookup": 3,
+        "current_multiple_lookups": 1,
+        "median_single_lookup_ms_from_annotated_end": 450
+      },
+      "introduced-primary": {
+        "requests": 6,
+        "all_field_correct": 3,
+        "all_source_version": 6,
+        "all_exact_spans": 3,
+        "all_audible": 0,
+        "all_joint": 0,
+        "grounded_all": 3,
+        "grounded_all_one_timely_lookup": 3,
+        "revised_joint": 3,
+        "current_joint": 0,
+        "empty_audible": 6,
+        "current_no_lookup": 0,
+        "current_multiple_lookups": 0,
+        "median_single_lookup_ms_from_annotated_end": 460.0
+      }
+    }
+  },
+  "waveforms": {
+    "always-2": {
+      "identical_plan": 230,
+      "same_active_pcm": 230
+    },
+    "always-8": {
+      "identical_plan": 222,
+      "same_active_pcm": 222
+    },
+    "scripted-2": {
+      "identical_plan": 145,
+      "same_active_pcm": 145
+    },
+    "telephone-2": {
+      "identical_plan": 120,
+      "same_active_pcm": 120
+    },
+    "rehearsed-2": {
+      "identical_plan": 195,
+      "same_active_pcm": 195
+    }
+  }
+}

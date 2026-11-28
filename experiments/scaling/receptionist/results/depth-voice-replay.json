@@ -1,0 +1,169 @@
+{
+  "split": "development",
+  "parent": "receptionist-candidate-05",
+  "selected_step": 12000,
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "voice": "ac9f208e28a22667dde16bfec48ec11ed7b25a952d2fdc47a8c7995330f05b3c"
+  },
+  "parent_scores": {
+    "current": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "revision": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "empty": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "irrelevant": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "archived": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "swap_descriptions": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 84
+    },
+    "missing_field": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 88
+    },
+    "both_versions_source_correct": 90,
+    "both_versions_span_correct": 84,
+    "both_versions_content_correct": 84,
+    "both_versions_spoken_correct": 78
+  },
+  "challenger": {
+    "scores": {
+      "current": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 85
+      },
+      "revision": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 82
+      },
+      "empty": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "irrelevant": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "archived": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "swap_descriptions": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 82
+      },
+      "missing_field": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 88
+      },
+      "both_versions_source_correct": 90,
+      "both_versions_span_correct": 84,
+      "both_versions_content_correct": 84,
+      "both_versions_spoken_correct": 81
+    },
+    "matched_trials": 630,
+    "changes": {
+      "source_correct": {
+        "unchanged": 630
+      },
+      "span_correct": {
+        "unchanged": 630
+      },
+      "spoken_correct": {
+        "unchanged": 615,
+        "lost": 7,
+        "gained": 8
+      }
+    },
+    "current_and_revision_utterances": {
+      "first_discrepancy": {
+        "spoken_correct": 167,
+        "transcript_differs_from_correct_plan": 3,
+        "evidence_span": 8,
+        "acoustic_request": 2
+      },
+      "correct_plans_with_transcript_errors": {
+        "Please use room two three four.": {
+          "isolated_transcripts": {
+            "reference": "Please use room 234.",
+            "codec": "Please use room 234.",
+            "generated": "Please use ROM 234."
+          },
+          "replay_transcripts": {
+            "Please use ROM 234.": 2
+          }
+        },
+        "Please use room three eight six.": {
+          "isolated_transcripts": {
+            "reference": "Please use room 386.",
+            "codec": "Please use Room 386.",
+            "generated": "Please use room 3 at sex."
+          },
+          "replay_transcripts": {
+            "Please use room 3 at sex.": 1
+          }
+        }
+      }
+    }
+  },
+  "trace_sha256": "661ea2b47d35aabbf08739f34140c348ffe5f0a2aac51f973db5c8041008f733",
+  "scope": "90 synthetic English caller recordings, replayed across seven handbook conditions. Matched exact request audio, expected facts, source choices, spans and speech plans. This is an offline microphone replay."
+}

@@ -1,0 +1,50 @@
+{
+  "seed": 39647,
+  "steps": 6000,
+  "interval": 500,
+  "reader": "runs/receptionist-fact-rank-01/listwise/reader-005500.pt",
+  "reader_sha256": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+  "fit": {"first": 342000, "count": 384},
+  "calibration": {"first": 343000, "count": 64, "markers": [
+    ["The desk will honor this arrangement", "The desk has stopped honoring this arrangement"],
+    ["Visitors book against this version", "Visitors once booked against this version"],
+    ["This entry has the manager's backing", "The manager has withdrawn support for this entry"],
+    ["The details below carry forward", "The details below were left behind"]
+  ]},
+  "development": {"first": 344000, "count": 144, "markers": [
+    ["The front office stands by these details", "The front office has walked back these details"],
+    ["This copy reflects the signed decision", "This copy predates the signed decision"],
+    ["Visitors may still count on this listing", "Visitors can no longer count on this listing"],
+    ["The desk has cleared these arrangements for use", "The desk has shelved these arrangements"],
+    ["Appointments run according to this notice", "Appointments used to run according to this notice"],
+    ["This entry replaced the earlier guidance", "Updated guidance replaced this entry"]
+  ]},
+  "training_markers": [
+    ["The team implements this instruction", "The team has stopped implementing this instruction"],
+    ["This revision carries approval", "Approval for this revision has been withdrawn"],
+    ["Use these details when arranging a visit", "Keep these details solely as a historical record"],
+    ["This entry replaced the older posting", "The new posting replaced this entry"],
+    ["Staff are expected to follow this notice", "Staff are excused from following this notice"],
+    ["This notice still holds", "This notice no longer holds"],
+    ["The duty manager confirmed this schedule", "The duty manager cancelled this schedule"],
+    ["Use this copy for incoming bookings", "This copy covers past bookings only"],
+    ["These details have come into use", "These details have gone out of use"],
+    ["This version passed the latest review", "This version failed the latest review"],
+    ["The desk plans visits with this entry", "The desk formerly planned visits with this entry"],
+    ["This is the instruction kept after the change", "This is the instruction dropped after the change"],
+    ["Bookings are subject to these details", "Bookings used to be subject to these details"],
+    ["This instruction takes priority over its predecessor", "A later instruction takes priority over this one"],
+    ["The front office renewed this rule", "The front office rescinded this rule"],
+    ["The team has put this notice into effect", "The team has taken this notice out of effect"],
+    ["Guests should rely on the following", "Guests should disregard the following"],
+    ["This remains the official version", "This was once the official version"],
+    ["Reception uses the rule printed here", "Reception used the rule printed here in the past"],
+    ["The update reinstated this entry", "The update retired this entry"],
+    ["This notice applies until further notice", "This notice applied until the last update"],
+    ["This arrangement was retained for ongoing visits", "This arrangement was filed after its final use"],
+    ["A supervisor approved continued use", "A supervisor directed staff to discontinue use"],
+    ["This posting supersedes the earlier schedule", "The later schedule supersedes this posting"]
+  ],
+  "comparison": "Resume the same listwise fact ranker in both arms. Train on precisely the same schedules, revisions, layouts, requests, minibatches, and ordinary/archive rehearsal. Cycle four status wording pairs in the narrow arm and all twenty-four in the varied arm. Both see every schedule swap. Status indicators and receipt of the correct request are never provided to deployed readers.",
+  "selection": "Use the fixed endpoint at 6000 updates for each arm. Track calibration every 500. Compare exact spans under both revisions on 144 development books with six reserved descriptions. Score baseline and both endpoints on the same 72 recorded calls from those handbooks, and the 72 existing deletion calls. Favor the varied curriculum only if it beats both comparison readers on paired exact spans and paired spoken answers on the fresh panel and preserves baseline missing-field spoken abstention on both panels. These are development comparisons, with no release decision."
+}

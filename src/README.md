@@ -2,7 +2,7 @@
 
 The PyTorch policy adds a pretrained bidirectional passage Transformer before audio cross-attention. Its pilot policy has 88.24M parameters. The speech core still runs on an 80 ms clock. [Architecture and learnable components](../docs/architecture.md) · [Structural audit](../evals/evidence-01/report.json)
 
-For the live B4 retrieval trial, run `python -m experiments.phase_b.b4_retrieval.code.serve` and open `http://localhost:9023`. Ask for Friday office hours, then interrupt with a badge question. The page shows the generated query, ranked candidates and selected source. [Setup, training and verified trials](../experiments/phase_b/b4_retrieval/README.md)
+For the live B4 retrieval trial, prepare the B4 release and run `python -m experiments.phase_b.b4_retrieval.code.serve --model-dir models/weights/b4-handbook-v1`. Open `http://localhost:9023`. Ask for Friday office hours, then interrupt with a badge question. The page shows the generated query, ranked candidates and selected source. [Weights and restore commands](../models/README.md) · [Setup, training and verified trials](../experiments/phase_b/b4_retrieval/README.md)
 
 For live B3 conversation on the laptop, run `python -m experiments.phase_b.b3_evidence.code.serve` and open `http://localhost:9021`. Supply, swap or withhold an English excerpt while the microphone is active. [Trained checkpoints, reproduction and spoken-answer results](../experiments/phase_b/b3_evidence/README.md)
 

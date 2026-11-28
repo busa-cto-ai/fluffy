@@ -1,0 +1,17 @@
+{
+  "parent": "runs/receptionist-carrier-voice-01/training/voice-step-009000.pt",
+  "parent_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+  "seed": 9357,
+  "steps": 12000,
+  "checkpoints": [3000, 6000, 9000, 12000],
+  "save_every": 500,
+  "training": "One matched question/statement pair, one canonical room, one canonical nonzero-minute time, two short carrier sentences, one rich or two-clause line and one canonical line per update. Use the registered training partitions only. Sample equally from the informative positive and negative pitch-contrast pools on decoded-pitch steps. Emphasize the literal's acoustic frames in the two canonical and two short replies. Freeze Mimi. Continue all owned voice weights with cosine learning rate 0.000035 to 0.000005.",
+  "selection": "Keep checkpoints with at least 38/48 exact sentences and 47/48 exact numeric sequences on short factual calibration, all 16 qualified pitch pairs measurable, and at least the starting checkpoint's calibration direction count. Rank eligible checkpoints by pitch direction, pitch contrast error, word error on short replies, then earlier step. If none qualify report the highest number of satisfied criteria then the same ranking, for diagnosis only.",
+  "listening": "Require calibration eligibility. On the 54 previously reviewed replies preserve at least 40 exact sentences and 51 exact numeric sequences. On 51 canonical replies require at least 49 exact transcripts and the spoken abstention. Require at least 5/12 correct measurable pitch directions on the existing development confirmation panel. On 36 newly reserved development replies require numeric and exact sentence scores at least as high as the starting voice and candidate 05. Compare the selected voice to candidate 05 in a fresh blind listen only after those criteria pass.",
+  "transfer": {
+    "per_form": 6, "partition": "development",
+    "opening": ["I can confirm the desk is open at {}", "The front desk is open at {}"],
+    "closing": ["We close for the day at {}", "I can confirm the time we close is {}"],
+    "room": ["The room number you can use is {}", "Please come down to room {}"]
+  }
+}

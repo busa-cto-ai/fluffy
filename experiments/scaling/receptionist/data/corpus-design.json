@@ -1,0 +1,27 @@
+{
+  "train": {
+    "question_scripts": 450,
+    "caller_voices": [
+      "kal",
+      "rms"
+    ],
+    "schedule_seeds": 192,
+    "factual_values": 319
+  },
+  "development": {
+    "question_scripts": 90,
+    "caller_voices": [
+      "slt"
+    ],
+    "schedule_seeds": 40,
+    "factual_values": 38
+  },
+  "test": {
+    "question_scripts": 90,
+    "caller_voices": [
+      "awb"
+    ],
+    "schedule_seeds": 48,
+    "factual_values": 86
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "description": "Development candidate with a listener adapted to continuous second turns. The voice, reader and retrieval weights match candidate 01.",
+  "language": "en",
+  "assistant_voice": "kokoro-v1.0/af_heart",
+  "reader_query": "top1",
+  "acoustic_corpus": "speech-meridiem-v2",
+  "scorecard": "experiments/scaling/receptionist/results/candidate-02-development.json",
+  "files": {
+    "voice.pt": {
+      "source": "runs/receptionist-candidate-01/voice.pt",
+      "sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+    },
+    "listener.pt": {
+      "source": "runs/receptionist-second-turn-listener-01/listener.pt",
+      "sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f"
+    },
+    "reader.pt": {
+      "source": "runs/receptionist-reader-long-01/reader.pt",
+      "sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd"
+    },
+    "retrieval.pt": {
+      "source": "runs/receptionist-retrieval-01/retrieval.pt",
+      "sha256": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337"
+    },
+    "bert/config.json": {
+      "source": "work/bert-tiny/config.json",
+      "sha256": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39"
+    },
+    "bert/vocab.txt": {
+      "source": "work/bert-tiny/vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "bert/model.safetensors": {
+      "source": "work/bert-tiny/model.safetensors",
+      "sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414"
+    },
+    "mimi.safetensors": {
+      "repo_id": "kyutai/moshiko-pytorch-bf16",
+      "revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+      "filename": "tokenizer-e351c8d8-checkpoint125.safetensors",
+      "sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50"
+    },
+    "modernbert/config.json": {
+      "source": "work/receptionist/modernbert-base/config.json",
+      "sha256": "1609d59e627c33eaed524b4f01e546d42e84190a079a5a5ded84b212c41c324f"
+    },
+    "modernbert/model.safetensors": {
+      "source": "work/receptionist/modernbert-base/model.safetensors",
+      "sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9"
+    },
+    "modernbert/special_tokens_map.json": {
+      "source": "work/receptionist/modernbert-base/special_tokens_map.json",
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049"
+    },
+    "modernbert/tokenizer.json": {
+      "source": "work/receptionist/modernbert-base/tokenizer.json",
+      "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1"
+    },
+    "modernbert/tokenizer_config.json": {
+      "source": "work/receptionist/modernbert-base/tokenizer_config.json",
+      "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2"
+    }
+  }
+}

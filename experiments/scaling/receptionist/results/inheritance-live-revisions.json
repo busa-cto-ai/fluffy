@@ -1,0 +1,65 @@
+{
+  "reader": "5e31ca6d5d8bcc29715ca0afb4cd5073441e000e1450277692e3af35bd1c707e",
+  "cases": {
+    "af_aoede": {
+      "correct": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        "I don't know.",
+        "We open at seven a.m.",
+        "We open at seven forty a.m."
+      ],
+      "heard": [
+        "I don't know.",
+        "We open at 7 a.m.",
+        "We open at 7.40 a.m."
+      ],
+      "source_versions": [
+        1,
+        2,
+        3
+      ],
+      "frames": 418,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0,
+      "playout": "a5c95670fdc1e7259198926950b8bf5e8255c78cbe1fac82e4d07912d1552390",
+      "session": "ea19304fd0384c8cb4223a2d3d03946a",
+      "trace": "7df4076a542350175c82c12668db161b593313951262921e7f863c6df4b6eab5"
+    },
+    "am_eric": {
+      "correct": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        "I don't know.",
+        "We open at seven a.m.",
+        "We open at seven forty a.m."
+      ],
+      "heard": [
+        "I don't know.",
+        "We open at 7 a.m.",
+        "We open at 7.40 a.m."
+      ],
+      "source_versions": [
+        1,
+        2,
+        3
+      ],
+      "frames": 400,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0,
+      "playout": "5251841c3ed5ed92f55a534c00cf7f2785ae107572a049defbade5e1989a731a",
+      "session": "2858c8723ba747c0a1d1fc696ecb4382",
+      "trace": "a2659d816fc945da36994abed68a680890b7ee05203028723155ce14d0440b90"
+    }
+  }
+}

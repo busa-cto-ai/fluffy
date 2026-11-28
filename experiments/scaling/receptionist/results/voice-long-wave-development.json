@@ -1,0 +1,230 @@
+{
+  "split": "development",
+  "human_verdict": "pending for long-run candidate",
+  "recipe": {
+    "parent_sha256": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e",
+    "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "distill": true,
+    "seed": 431,
+    "steps": 40000,
+    "device": "cuda",
+    "training_manifests": {
+      "train": "ec5cd295aea1dc37bc2e8abcf01ff8a1d1bdac5b0aec128cff7aa01009f00110",
+      "train-rich": "e15ade5b1d4add38add3b5e325b8271fd703517201f3ffa14e1a19aaa177afd0"
+    }
+  },
+  "status": "budget_reached",
+  "updates": 40000,
+  "examples_per_update": 6,
+  "training_scripts": 2993,
+  "training_loss_first_500": {
+    "step": 500,
+    "window_steps": 500,
+    "learning_rate": 4e-05,
+    "mean_training_loss": 1.0591700077056885,
+    "mean_spectrum": 0.6794983744621277,
+    "mean_latent": 0.16179224848747253
+  },
+  "training_loss_final_500": {
+    "step": 40000,
+    "window_steps": 500,
+    "learning_rate": 1e-05,
+    "mean_training_loss": 0.960666835308075,
+    "mean_spectrum": 0.5712472200393677,
+    "mean_latent": 0.2052977830171585
+  },
+  "parent": {
+    "exact": 49,
+    "wer": 0.012048192771084338,
+    "median_aligned_mel_db": 3.361626687971403
+  },
+  "development_curve": [
+    {
+      "step": 2000,
+      "voice_sha256": "ae334bc094f30b0ff2ddf28134bba4a07bbc19155cb61376f0e69630e18c9f31",
+      "exact": 47,
+      "total": 51,
+      "wer": 0.012048192771084338,
+      "median_aligned_mel_db": 2.954299160129361,
+      "median_f0_contour_correlation": 0.37946715868943565,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 5000,
+      "voice_sha256": "d6ee022aba849be334ef39831f299ea6623432158e0371978563d5f17703ecab",
+      "exact": 49,
+      "total": 51,
+      "wer": 0.006024096385542169,
+      "median_aligned_mel_db": 2.8893461810919456,
+      "median_f0_contour_correlation": 0.39308850215756685,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 10000,
+      "voice_sha256": "7e268535d38befd463be23785a7edb0cff5a5133640ff51a4c599b536a9bda0d",
+      "exact": 44,
+      "total": 51,
+      "wer": 0.024096385542168676,
+      "median_aligned_mel_db": 2.9122832774593426,
+      "median_f0_contour_correlation": 0.33624620048487724,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 15000,
+      "voice_sha256": "438a2fb7592ad17b44ff0128e5a6f6b0f8f49097243793fb1fe7fe5dc81dd8f9",
+      "exact": 49,
+      "total": 51,
+      "wer": 0.006024096385542169,
+      "median_aligned_mel_db": 2.958421950023624,
+      "median_f0_contour_correlation": 0.3978492085836775,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 20000,
+      "voice_sha256": "de5d0aebfd2135b43682e7c86fd51dbec76033f72bbcf55bae7ddf7b1cd50b17",
+      "exact": 44,
+      "total": 51,
+      "wer": 0.03614457831325301,
+      "median_aligned_mel_db": 2.9590204456953786,
+      "median_f0_contour_correlation": 0.3912039684502876,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 25000,
+      "voice_sha256": "364f3e3ef260b23fc0856a0cbe75898c80b80d3b97aba383e7ab99303c3e8dd5",
+      "exact": 46,
+      "total": 51,
+      "wer": 0.02710843373493976,
+      "median_aligned_mel_db": 2.9027838911507353,
+      "median_f0_contour_correlation": 0.36233014275007647,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 30000,
+      "voice_sha256": "a146d1899963565031a9a1869d521fc75ddf1cec309a7685d12c8c8c6137ef14",
+      "exact": 46,
+      "total": 51,
+      "wer": 0.02710843373493976,
+      "median_aligned_mel_db": 3.0092673299944908,
+      "median_f0_contour_correlation": 0.3815710364057174,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 35000,
+      "voice_sha256": "fb4bc4b054dbd5eb875b9efe71643db8b20de79575218919501c0b868e5b6bbb",
+      "exact": 48,
+      "total": 51,
+      "wer": 0.009036144578313253,
+      "median_aligned_mel_db": 3.0338091279824635,
+      "median_f0_contour_correlation": 0.3857878259403065,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    },
+    {
+      "step": 40000,
+      "voice_sha256": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+      "exact": 46,
+      "total": 51,
+      "wer": 0.03313253012048193,
+      "median_aligned_mel_db": 2.94760582615952,
+      "median_f0_contour_correlation": 0.36027955656244126,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true
+    }
+  ],
+  "selection_rule": "Final three milestones with at least 44 of 51 exact factual scripts and correct abstention, minimum median aligned mel error, earlier checkpoint breaks ties.",
+  "selected": {
+    "step": 40000,
+    "voice_sha256": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+    "exact": 46,
+    "total": 51,
+    "wer": 0.03313253012048193,
+    "median_aligned_mel_db": 2.94760582615952,
+    "median_f0_contour_correlation": 0.36027955656244126,
+    "abstention_transcript": "I don't know.",
+    "abstention_passed": true
+  },
+  "paired_checks": {
+    "40000": {
+      "closer_to_same_codec_control": 48,
+      "total": 51,
+      "median_paired_difference_db": -0.39652281180264026,
+      "previously_rejected_line": {
+        "text": "We open at nine ten a.m.",
+        "transcript": "We open at 9.10 am.",
+        "errors": 0,
+        "words": 7,
+        "aligned_mel_db": 2.890363718970597
+      },
+      "missed_scripts": [
+        {
+          "text": "We open at eleven thirty a.m.",
+          "asr": "We open at 1130 I.M."
+        },
+        {
+          "text": "We close at six oh five p.m.",
+          "asr": "We close at 6am-5pm."
+        },
+        {
+          "text": "Please use room two seven six.",
+          "asr": "Please use ROM 2 7 6."
+        },
+        {
+          "text": "Please use room two two nine.",
+          "asr": "Please use ROM 229."
+        },
+        {
+          "text": "Please use room two nine three.",
+          "asr": "Please use ROM 293."
+        }
+      ]
+    },
+    "5000": {
+      "closer_to_same_codec_control": 50,
+      "total": 51,
+      "median_paired_difference_db": -0.4450109423439761,
+      "previously_rejected_line": {
+        "text": "We open at nine ten a.m.",
+        "transcript": "We open at 9.10 am.",
+        "errors": 0,
+        "words": 7,
+        "aligned_mel_db": 2.992951147810667
+      },
+      "missed_scripts": [
+        {
+          "text": "Please use room one zero two.",
+          "asr": "Please use ROM 1 0 2"
+        },
+        {
+          "text": "Please use room two seven six.",
+          "asr": "Please use ROM 276."
+        }
+      ]
+    }
+  },
+  "intonation": {
+    "rejected_parent": {
+      "pairs": 12,
+      "qualified_controls": 2,
+      "model_measurable": 2,
+      "model_matches_direction": 1,
+      "median_contrast_error_semitones": 4.22517911921484
+    },
+    "selected_candidate": {
+      "pairs": 12,
+      "qualified_controls": 2,
+      "model_measurable": 2,
+      "model_matches_direction": 1,
+      "median_contrast_error_semitones": 1.066238385326436
+    }
+  },
+  "blind_panel": "runs/receptionist-voice-long-wave-01/blind-review",
+  "blind_key_sha256": "d50db5e0e1c69aa60c613fccfc2df7f4048c146f193597301651a0cfe45ab31e"
+}

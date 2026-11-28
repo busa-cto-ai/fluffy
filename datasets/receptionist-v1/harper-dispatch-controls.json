@@ -1,0 +1,677 @@
+{
+  "source": "Gridspace-Stanford HarperValleyBank",
+  "attribution": "Mike Wu, Jonathan Nafziger, Anthony Scodary and Andrew Maas",
+  "revision": "0bd721e877c4a85d8c13ff837e68661ea6200a98",
+  "license": "CC BY 4.0",
+  "license_url": "https://github.com/cricketclub/gridspace-stanford-harper-valley/blob/0bd721e877c4a85d8c13ff837e68661ea6200a98/LICENSE",
+  "transform": "Crop the caller channel using source offsets and up to 200 ms of nonoverlapping context, resample 8 to 24 kHz mono PCM16, prepend 160 ms and append 500 ms of digital silence.",
+  "use": "English caller social turns for learning to withhold schedule retrieval. All speakers are outside the two telephone development cohorts.",
+  "rows": [
+    {
+      "id": "02fd023b18d246d0",
+      "speaker": 21,
+      "text": "thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 10,
+      "crop_ms": [
+        37319,
+        38469
+      ],
+      "blob": "61dfd6734ab9555e698369dd2ffa9bc753f882aa",
+      "transcript_sha256": "2a32b46f8d65563bc4efabd9c482bfc9758bd74b04cee44f2d08b47edcc4821d",
+      "metadata_sha256": "6d47d20df4ccd1284081adf02e2527d84b46b153f56aec6d5b8f19766acbaf35",
+      "source_sha256": "93a0b6cdd758c8aceb7015262eaa63837662e7dc3ae29e6766d2abac6b936fb7",
+      "wav_sha256": "bec15ff6b0ed47bb170a0cdf5277a333eef61e5c8852ecc4efc5520f317ed6eb"
+    },
+    {
+      "id": "0317f95f3d7441c5",
+      "speaker": 3,
+      "text": "alright thank you",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 9,
+      "crop_ms": [
+        43420,
+        44690
+      ],
+      "blob": "5eed45a656ba6330fa5d693544b61fcc027d7845",
+      "transcript_sha256": "8b2e8069a753ece6d175e7eb51e89e042744ce8605a401d08c508f9e0bd26295",
+      "metadata_sha256": "5f56ccf8a8d8a19a526f4bfbebcaa625f8fa4d3a3605034b74d15152938796f6",
+      "source_sha256": "7255a974e284e5f6c9df739c417fa3f8d66afe348c2ba372b57971c238320f62",
+      "wav_sha256": "aadb0089a64df857b95d9035a6140cd52014a044ef4ad0250dfe52d991a4d6e4"
+    },
+    {
+      "id": "03df1bec638a46e6",
+      "speaker": 43,
+      "text": "no that's it",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 17,
+      "crop_ms": [
+        66120,
+        67270
+      ],
+      "blob": "addd6acfc1fa94522c5cf5a7623084ddb6202aa1",
+      "transcript_sha256": "1d80576cb00cbb1f66cae6663995a87c442352be6fd2d8b4f1c09fc0068ecf09",
+      "metadata_sha256": "9583c9159c721cbf18466eb13b75d44f5785d0b50299c7b8ad398cd963f28f16",
+      "source_sha256": "2eca82a05df34ca9f571417d08635903bc063a5e36f55a37dcfa081298db088b",
+      "wav_sha256": "9e9ac325e2d4629d82d73fa7bc711edb62caa36a480a53843613864e8c189a8f"
+    },
+    {
+      "id": "07f1aea52b304074",
+      "speaker": 54,
+      "text": "thanks you too bye bye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 22,
+      "crop_ms": [
+        86320,
+        87890
+      ],
+      "blob": "695188db070bae9f6d19d23d93742726593b1ff2",
+      "transcript_sha256": "8604ded69db46f69e263aa41dfd81879489421211d6c4e7af8048bc61f86ca4e",
+      "metadata_sha256": "ae88dae51439f26b5a4ce1b62ffec1b410a00d51b30e985b5982c6f1eb4da783",
+      "source_sha256": "5b045a5525eff4a68c83e986105885c90432fb4e64af681faf8080aa1672ab4c",
+      "wav_sha256": "968b25696f3346da9d6b2f31e295b92ee427255bb91e9b054b303c076e9069f3"
+    },
+    {
+      "id": "08f12faa2b594aa6",
+      "speaker": 21,
+      "text": "that's all thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 17,
+      "crop_ms": [
+        47220,
+        48970
+      ],
+      "blob": "f8e4c6ec243159bcf7cf8f46ecafa72a4fe71ab5",
+      "transcript_sha256": "643cb30f37093db702307b3722b8358c64cd7a7ad36386940ee186caf95fc7cd",
+      "metadata_sha256": "76fb5930019544fb11ebfb74755ff9493f1a1c1e18b0acd1e41db2e068c7a3c8",
+      "source_sha256": "3b8a7b0b79a71bc6747e886165fb7eb2d7e06bd94b4635903abcc82dc7f11273",
+      "wav_sha256": "13a871de4f539a5569847c1f07b32326de8d960986187589dab215ca25bb4985"
+    },
+    {
+      "id": "0b153339c9184252",
+      "speaker": 54,
+      "text": "okay thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 18,
+      "crop_ms": [
+        67820,
+        69480
+      ],
+      "blob": "801b9045682272e3c25883f8077df36723927703",
+      "transcript_sha256": "557f9f73c1706cabcc65da90db37d8bdf8ce1992ef9da5ae7df61de860940396",
+      "metadata_sha256": "974e542fe171237073e3e677a88b1b4dfe22cdce0fa4b8d1ff3600a23cb6b6e9",
+      "source_sha256": "3a00973668b780f3e2c0ccb5c0bc6d506c8fcf8051f623efef889b9008628711",
+      "wav_sha256": "88ee66112efca280bc7fa92fcb226770bd5efd67c66bcd734a64a6c91044f7e3"
+    },
+    {
+      "id": "0f87dc392db84250",
+      "speaker": 54,
+      "text": "nope that's it thank you",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 13,
+      "crop_ms": [
+        55519,
+        57179
+      ],
+      "blob": "c05e431853fba021c5e29146c2e3f200cf45f3fa",
+      "transcript_sha256": "e53e7f60af57d9ee6a879f83fd087a221eabaec6034ed0c7b302816fd9c18c1c",
+      "metadata_sha256": "7effba0788a4392f72dea5cb4d6335eba9ce7a01fcd2c8760aa1c93d938f7327",
+      "source_sha256": "61921b5a882f4de49c21b444814dee1e87195e708359be35cab8c5210ca26f4e",
+      "wav_sha256": "f1a1dbe0783b120e2624915846d97842ce8dcf2d08f4993f0b7f52181697076a"
+    },
+    {
+      "id": "132b852595844d26",
+      "speaker": 3,
+      "text": "alright thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 8,
+      "crop_ms": [
+        31620,
+        33460
+      ],
+      "blob": "1f0ef30640040531ccdcad611368b137f0c94fed",
+      "transcript_sha256": "451e167f73c9eabaa180689cfe15ad66fb2774b83d6147dd450b110de2727710",
+      "metadata_sha256": "b55cf583fbd53dfa59e9d78fabeafb7847aec5d0df7d0f6c21295b7e7dfb13f5",
+      "source_sha256": "b4c12187ef3bd4abf8730ab37943aabbfd05461f035f260b568d7c019c79eb13",
+      "wav_sha256": "7151d5966543c3ae53cba7338b7600a729b5d989bc185bb237ddb5d8c6139d60"
+    },
+    {
+      "id": "138abf543c7248d1",
+      "speaker": 41,
+      "text": "um no that's all thank you",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 9,
+      "crop_ms": [
+        43520,
+        45540
+      ],
+      "blob": "ea17f7f1c5adcedbce795ea3cbcb5321a728cc81",
+      "transcript_sha256": "487ed9990e9909c48032507f68ffd1b6786999f91229d9696d27e1b0a52bddd6",
+      "metadata_sha256": "f04b9b0fcde86d2f9f446700ee534f70f068c85b7a37915ed96758becbc6e79e",
+      "source_sha256": "4425830c2a92c13bb52514debe86fff397e0d5ec795a4ec212b3b9e248480586",
+      "wav_sha256": "9d33d222c3093fd27e4eb7181e94349bb48561b4108c4de2f5f601ed041f6459"
+    },
+    {
+      "id": "1d31f40348ab4e5a",
+      "speaker": 41,
+      "text": "nope that's all thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 7,
+      "crop_ms": [
+        31720,
+        33950
+      ],
+      "blob": "a919493b3a8195a88bc96f98968b29c718049252",
+      "transcript_sha256": "e185e2caf071bfd9fca6ef8bd5e28bd1193d58d534c91c58bb5c25ee0b7e24c1",
+      "metadata_sha256": "f7f541c40d4e350d7599e4ffe5862e48a06d237885e39289407a13835e3f3b69",
+      "source_sha256": "517556b9e8b13fdda8c3dedf226ca80e6dee84e25c216af19eba0bd9073d1318",
+      "wav_sha256": "da825ccdfc9ec936f7e2fef4ea709032811d92cf940e00439312036b2310a6be"
+    },
+    {
+      "id": "285eb7b72e7945d9",
+      "speaker": 54,
+      "text": "nope that's everything",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 42,
+      "crop_ms": [
+        97690,
+        99020
+      ],
+      "blob": "3059258bbac7a288964eda650686da12d622b618",
+      "transcript_sha256": "38602a60ad355b699eda111eca113a2701cda42645f91fe944c1d45f8ebfcc5e",
+      "metadata_sha256": "7e2033ef99ffdb8c27363b8a45db859b944698ce59fb91c3b0f5b5867d7b1d6f",
+      "source_sha256": "edc9edb642de04767d9b16ad5d1937047be13a815c6ed5c069440eef87a39ab2",
+      "wav_sha256": "2e518eafeb2e357207cb0f018ed99d199c5db4c8a04734ef7c91945d3955b06e"
+    },
+    {
+      "id": "2f2baedad02f4ec5",
+      "speaker": 41,
+      "text": "no that's all thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 5,
+      "crop_ms": [
+        31320,
+        33550
+      ],
+      "blob": "3c1f28c87649129580909c98b6c1ebfc760d561e",
+      "transcript_sha256": "3b9747ed55ce9774aed9f8bb6353120631945e947157c6e76db69b43fd8ff7bd",
+      "metadata_sha256": "36e8ea85fb74fb1c2d7d69766a1b31f67ffa347160de2517102d9a87e54b01a8",
+      "source_sha256": "21b5df7d02f0eafd63e39c34e96456619685b7639b43597bb04c56170610398e",
+      "wav_sha256": "51f90773c29398d8d5365acf1fe3e22cd7ef3b5994b559b110b14cd2a6d7ed35"
+    },
+    {
+      "id": "3545843114114bae",
+      "speaker": 23,
+      "text": "that's everything for today thank you very much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 12,
+      "crop_ms": [
+        46018,
+        48818
+      ],
+      "blob": "1255dff4a95352a7fe292a793e43375d7886f02d",
+      "transcript_sha256": "75a64b9dfdf6bac23986e2cd9a2f53a3f436a6450aa878e390abf81c0a1ea32e",
+      "metadata_sha256": "da8009687249b9e4644b01c09d82d6e024b3a2b0e61a9d7b53a135a88d2fe5cf",
+      "source_sha256": "d16b840f8d4b70924b8117e41bad2720a78eb101f49a81d73ab4bddc3c4b639f",
+      "wav_sha256": "26e9720eb58f11af0f9344e749075467ab32d794c8280d362563abff6126996e"
+    },
+    {
+      "id": "36b842038f934f43",
+      "speaker": 21,
+      "text": "have a good day",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 22,
+      "crop_ms": [
+        43520,
+        44610
+      ],
+      "blob": "46af5171f1528265fd30fb29895f7af7b499d121",
+      "transcript_sha256": "c7d6bffc253b9d957721a5014d29651bbcf3ef0baf9ae1201842b7619260ab0b",
+      "metadata_sha256": "c0c7534b7eca3d9b740d84f617924a258b389c33960e3c00fc7f6aa03ef40f6f",
+      "source_sha256": "c16c355530829ac93b8d70baf3da7c597edd2acb4db5b99643d9438f8be96509",
+      "wav_sha256": "789afc82bc5566defe821193aaa7e672403cd8af9eaab7d11b152fc8ad943d55"
+    },
+    {
+      "id": "47fa3b9c29124764",
+      "speaker": 23,
+      "text": "that's everything thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 11,
+      "crop_ms": [
+        37318,
+        39458
+      ],
+      "blob": "8c865fa67fad820b0a1aa085a06e03a9752cf083",
+      "transcript_sha256": "2847b53cd7b9474a11a05895454f51767e9d57702515e1409cc9445d57f51866",
+      "metadata_sha256": "398a9837ca962eca73ca55049e4e671b5954e37598b5c8ca0cd1462bb4dae39b",
+      "source_sha256": "15242ca2c27220e7d1da5ccf5f9c3764febc69a967ff400318e054613f4bd474",
+      "wav_sha256": "c415e909ec651a6c5e5c694f7b63af0dc0cd6b6f4cb0854cc8f0ce107b6b4d4d"
+    },
+    {
+      "id": "4e60ad71940b4caa",
+      "speaker": 34,
+      "text": "nope that's everything",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 13,
+      "crop_ms": [
+        37700,
+        39000
+      ],
+      "blob": "5a0459e6fe5deb4eeef44b1d6c8500322cfff486",
+      "transcript_sha256": "df5aca58ae8000ef78ba61a6edf3becc8e6bf21dd045a7a96058e0d85c5b43f7",
+      "metadata_sha256": "b298267b36fab00044868ee7196bedc19cf5b45451d3ba9e693c69c8407fa730",
+      "source_sha256": "a5e04902f2e99b0bcade8606c2f3cd9e41a646640d30bf45799c56c229eac10e",
+      "wav_sha256": "f4905214aaec0a0bd8c3e03a11f6d61f357f0f52da0b28696784f6877126445a"
+    },
+    {
+      "id": "5a3f406be6cb4f7c",
+      "speaker": 21,
+      "text": "have a great day",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 14,
+      "crop_ms": [
+        45920,
+        46980
+      ],
+      "blob": "f26010894bc502dadfa45820313b75c74fc06972",
+      "transcript_sha256": "7921f96a6200fe93acc9e29a6e2f09155f558fe1475ee3195b6834d46aec515a",
+      "metadata_sha256": "4cf0078e5e475d7c301b7946ca055b62abc6f9677e369e1f60bbc23374f337ae",
+      "source_sha256": "b4a5ba5d0b470166c17d386b6f6359207e86402110b3d7603cab3e61ccbd30c0",
+      "wav_sha256": "06b0f3a8e437d53010fb00db2064ed5035432b88490ab4438239884ab0df3c97"
+    },
+    {
+      "id": "60fad69f4cd840ca",
+      "speaker": 13,
+      "text": "you too bye now",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 9,
+      "crop_ms": [
+        28520,
+        30060
+      ],
+      "blob": "ac36836689695eea3881eee3358c243525fb6e34",
+      "transcript_sha256": "6c03c47d9b9b3131c8841e37418515e667ed62c6b1d8b4052fab9258031e20d3",
+      "metadata_sha256": "6b91c5b3d8d7b70780089c1ddc27266f8eff8af0c2c0a791924052a8d9c9e704",
+      "source_sha256": "7edc30706e4ef4bd35b0218320cba625e940f1b0b85e890a29b926d95d03ce90",
+      "wav_sha256": "5dfe7168e9c26e5d76fbbcc45a5eaa001de1bf35b7242cffe0adf5e594081cf1"
+    },
+    {
+      "id": "657708cb8b9b4244",
+      "speaker": 54,
+      "text": "no that's everything thank you",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 6,
+      "crop_ms": [
+        33320,
+        35160
+      ],
+      "blob": "fc7787b32f09df7473adc55c1c70e83cf2cb046b",
+      "transcript_sha256": "1a3a4add9d63491542d2c5e7d8805c7f537cfff45727d6b00d12d51674e1d97a",
+      "metadata_sha256": "b90942766d124393f18a9e89f75fef522c94dcdf8ce4f7c9db9202e09130a399",
+      "source_sha256": "7fd574a50be59be540846c24216b5ca8069f736c67d1ebd174d39294848f2287",
+      "wav_sha256": "24379c31fb719d6c57398eaace7a942bf54640d2788d9889e224297d9641d6a8"
+    },
+    {
+      "id": "6ad02b60a8e448e1",
+      "speaker": 1,
+      "text": "thanks you too",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 14,
+      "crop_ms": [
+        44320,
+        45410
+      ],
+      "blob": "e24cb31c9ab28ed7e925de369a21f20c44710af2",
+      "transcript_sha256": "87938c4ce466922c53ebaf0c9143dac69b0e43add817dc598d57b18b1ca9d622",
+      "metadata_sha256": "66656c1862339fa47df4b783915b3dcc75b4e08a6d8b09f5bcf3ea04113aac2c",
+      "source_sha256": "5a23b0b4c1eb0ac2ed22ef306c9c483f944716a512d091f5eaa5bd28702583ea",
+      "wav_sha256": "b25eb73265a699f83ac77fe4ae1ba8a458b92ce1b76a9067e2d8ccc9e0bbdaef"
+    },
+    {
+      "id": "6b165841df134b5d",
+      "speaker": 41,
+      "text": "okay thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 14,
+      "crop_ms": [
+        69890,
+        71670
+      ],
+      "blob": "e90582af7a5e867d344af780e733ccd85c22ad4a",
+      "transcript_sha256": "c24539c6677e65e7212e360b08b294c7129dd70a75568b46edd60560143ec62b",
+      "metadata_sha256": "a3f5c4d5fa251f6290d5b2b712c478a09a77fda08c9a539a63cc418a44e3cfca",
+      "source_sha256": "0891f6573d0d4778affac5e90d48c5fa60f7c13a4e2be2a83bda9a7506c99f22",
+      "wav_sha256": "ecfaf9985b9e73f2f0a126ad98d40bf0bdd22ff0a0666d4f09044b33db8d7a8f"
+    },
+    {
+      "id": "6de71eda43474a97",
+      "speaker": 23,
+      "text": "no thank you very much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 15,
+      "crop_ms": [
+        51500,
+        53370
+      ],
+      "blob": "96506649668648d50d0687380e5ec69ce84ad9df",
+      "transcript_sha256": "cb1b27aacd330341634eae39f0168396b56675ff5aaedfe108042091535ff8b4",
+      "metadata_sha256": "5fb77528435be096807f22e57a5958a6cde2eadf7d8b5798c359c5887efb8430",
+      "source_sha256": "e6bd99bd07352bf92243e39302816f3757cd6eaa8968c1e79217e1aade4746fb",
+      "wav_sha256": "f1c045408d34399a8979f146736fd564290d17771e7d6f6152b1f38b3f3668f0"
+    },
+    {
+      "id": "77127eb4fa7c4d49",
+      "speaker": 5,
+      "text": "nope that's it",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 11,
+      "crop_ms": [
+        50790,
+        51970
+      ],
+      "blob": "e0d65a337fb3adb8e7e57a37a3179f2a1da07787",
+      "transcript_sha256": "e032f483d6dcae5e53d2ac1047d1f90b15c4807dda31150fb28b5b00763dd564",
+      "metadata_sha256": "1a718759b68c8f28959f3d1e7826b3158c338b6678d528014ea2efe956e9e888",
+      "source_sha256": "8839cf7cc238ec938bd1181aaf18de70bd13bab03aed69ea7125647ec74d0b28",
+      "wav_sha256": "ef41f9523f409bf5f53352630da7ad912b9e1a57f203c1da748e7b6b4c191ca3"
+    },
+    {
+      "id": "7846f7b9d786467d",
+      "speaker": 23,
+      "text": "nope thanks bye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 16,
+      "crop_ms": [
+        64220,
+        65610
+      ],
+      "blob": "e57bea1bd415ac164772e06adfc749d9458469c7",
+      "transcript_sha256": "af0ec79105bcce665fff93866678eb2c3905f1fd428cbdcc2a36c7dc24d76b83",
+      "metadata_sha256": "cce1f0e8b51e6926734aee67e79c87c1dc3ea10f025c0ec2ff6137741eeec370",
+      "source_sha256": "2cda74c6713fd43fb475397fe096b3f883a89bdcd6e5deca8e5660bee3a93f9b",
+      "wav_sha256": "3ad37128596c1adcea556523378a374803d52945c4edb50da2f67ea97405996d"
+    },
+    {
+      "id": "7c36363c76a747fc",
+      "speaker": 43,
+      "text": "okay great",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 21,
+      "crop_ms": [
+        80920,
+        82130
+      ],
+      "blob": "c0b8af5105fa2e028fb2a49c4933349104f5e9b8",
+      "transcript_sha256": "b43a60ed1a5d59e40ed192be811f4ef31263ee83b4f68eb5d60da146017762b5",
+      "metadata_sha256": "bcd988fb4ab911abe44ea6b32b9dd3c9f4f85aad2b94dcb1a6e4c0b1ce42a820",
+      "source_sha256": "401837aae12e580bb3096b6af5559c64fb496de86cafbbcf3765086cbe2d7b17",
+      "wav_sha256": "00f8671c0e88fe19755fe23c01efc09778aadd9f852e9b8bc77617ee8a3672d9"
+    },
+    {
+      "id": "7d65a4dd18d14222",
+      "speaker": 43,
+      "text": "okay great no that's it thank you",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 19,
+      "crop_ms": [
+        48716,
+        51516
+      ],
+      "blob": "9e363889a7104e21089546a02e8744bfd5f668ab",
+      "transcript_sha256": "7c0b464011ee4945aca8f55da926302f24b76ee83ef7b22f2218d34cf6c0ffe9",
+      "metadata_sha256": "c1cc17a20801a2c21d7a3f78208dcad43b83506ea28049ffd136ca076568a5e0",
+      "source_sha256": "892ba8fb8132912881a09aad99f2d6b3583679b5892095c8105e675ed4724985",
+      "wav_sha256": "10e59ebf093f2992bf17759d557c9ebc738ccb3ec77fac2924d4ca342cbd5bae"
+    },
+    {
+      "id": "820d89effa024b5f",
+      "speaker": 1,
+      "text": "you too thanks bye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 13,
+      "crop_ms": [
+        51020,
+        52800
+      ],
+      "blob": "dd121a3ae238c775a88dbfdef3e22ee82a203735",
+      "transcript_sha256": "e3239867b66c6b10efb996ccd216c43911e1ec9c59fa185f3ad90c2f8c27fd67",
+      "metadata_sha256": "f7e9db11d1884b3a0bea4f205266dc823336994582390415252ec869d09459d4",
+      "source_sha256": "f25e6ef5d19072171329b36423ec57afc9a4070ec5e9164f913c6af760552c54",
+      "wav_sha256": "4d3754e1d4ae4eb0c8948433a3a3762c6b532acd9581583b68f677dc7e579904"
+    },
+    {
+      "id": "888bd7b42ab642f7",
+      "speaker": 3,
+      "text": "nope that's all",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 21,
+      "crop_ms": [
+        66590,
+        68250
+      ],
+      "blob": "eb36d1b502a90d132d7df58cc66b5362e6fa0741",
+      "transcript_sha256": "4c26bc7b93eeb42aea4d6f2960e13261e21e6c51e2dbc43ff3e9370b24fd8ff3",
+      "metadata_sha256": "07cd129a9b2b3686f3d3a1c8b1cf351b6224231e962d9db3d649b565b5c3c17b",
+      "source_sha256": "cce3054a586b8771ad76c63f3d54795caf12f511bd526103ac06cbb67dfca9f0",
+      "wav_sha256": "89beaa5b82da30a6e03c7bdbdc9f84a306b61f924fe6556df63e2837e4836b25"
+    },
+    {
+      "id": "93d34d72300b43f3",
+      "speaker": 4,
+      "text": "no that's it thank you so much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 26,
+      "crop_ms": [
+        62720,
+        65160
+      ],
+      "blob": "aa1a9edbc9641fcb4cd27154d216a82594353b35",
+      "transcript_sha256": "4cfba54f60847eeacec9147a4f1dedfc1e2d5d71278eff9d2374bdb7bf6b32f3",
+      "metadata_sha256": "b6bbcfe349ddb22c31249722362067e8a522296c198aed8e99f7e9c1af0036e9",
+      "source_sha256": "14b9e1c13a4f753bcfbd64ab936070e946b0a5fee355cab5dba2f9fbd7282c8b",
+      "wav_sha256": "2a62344f959b3691ceac0746a240be217f1b9e6e153c2c186f2b2b109dc780b5"
+    },
+    {
+      "id": "9d091117c14743a1",
+      "speaker": 5,
+      "text": "uh no that's everything",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 9,
+      "crop_ms": [
+        30289,
+        32039
+      ],
+      "blob": "b2b919f70f270e40d5194f9cbf942ac90a8b2245",
+      "transcript_sha256": "f3dffbf994823dcf582bf7eb15130167141bcbcea7c55a960bdecc3af4063ec3",
+      "metadata_sha256": "38d203057a3e39d44ce4e1543b6d4ed53a21af9ecfdea0b928a62ceea736a516",
+      "source_sha256": "21332014112ed45eb577d90ea940ff13d4349f84f5e0ed6e56d87dfc36e218e6",
+      "wav_sha256": "896d02da7b3e2a1409ef1c2c7783a535ef1a67942d91f761c1de88f66d8e4601"
+    },
+    {
+      "id": "a76dab667e474999",
+      "speaker": 23,
+      "text": "thanks you too bye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 17,
+      "crop_ms": [
+        46890,
+        48250
+      ],
+      "blob": "d37ddfd1929d7754ed8e0a43dd93e8f47b8a7d89",
+      "transcript_sha256": "677567344b0bd1a92f90bf1977d39ab0f25bfd8b09c039d1394f8eac9d82c3d9",
+      "metadata_sha256": "defdfc839475425a8e7163fd346a73e029943914dd0a6e39cbefcef47e59ff15",
+      "source_sha256": "7a881b522c3a340793c982b9604a87450493d9462da0aeb374632d56c37fc5e8",
+      "wav_sha256": "eccb3bede291fd7cec6158d42ff82237a7e520c7355996884ab72175f7740357"
+    },
+    {
+      "id": "a772d31ad3e64f6c",
+      "speaker": 43,
+      "text": "you too goodbye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 13,
+      "crop_ms": [
+        36020,
+        37200
+      ],
+      "blob": "b2806a9c5a6084a2442bc434c30e4776fa64e221",
+      "transcript_sha256": "40c23099fc0058b72d6da863ad29bcffae3681ee573b8ea16ae00e05df8d717e",
+      "metadata_sha256": "6431e6211c3eadc17f37f36b777acde998133a289fb92652ad6a4a9ed86ab8dc",
+      "source_sha256": "3b1cda72d4680c098db9603392b07239f7a80130effcd301bbf83af41c1ebb74",
+      "wav_sha256": "f0e3aa043e91ac1b1a94b788eeab5093cdc69a72ccc258775e89362004a978d8"
+    },
+    {
+      "id": "baf690f545cb44ee",
+      "speaker": 21,
+      "text": "uh no you have a great day",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 29,
+      "crop_ms": [
+        58320,
+        59950
+      ],
+      "blob": "6bfa918c3a7c9133d916a9fcf2ad15e3781a07c7",
+      "transcript_sha256": "72676019ac53a93331f68be4419998fd416b96be67aa57977461f3a0f9eab1be",
+      "metadata_sha256": "04994f4a2921c13a98a36a6d41941eb451e2043831855aec766b533da8c0fd83",
+      "source_sha256": "fe6805adaf741b1e59d5100c9670b58b93b3c973a439217e47f29aa1adbb46db",
+      "wav_sha256": "9b849301837f2615b642b5cf033db83613be72b6e0ef667724691ea4cc2c9877"
+    },
+    {
+      "id": "bc622458f93540e5",
+      "speaker": 4,
+      "text": "thank you very much",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 17,
+      "crop_ms": [
+        59590,
+        60860
+      ],
+      "blob": "4ac8507fd125daeb3fc63831615a3087c90433e4",
+      "transcript_sha256": "461a5adf453c28355d299541da55221051cef652356a565c2c764de5a864902a",
+      "metadata_sha256": "b503a4647b94f5ea69b8253b42bc7a57eb1880f25e5fca360b6b675b3926ec03",
+      "source_sha256": "f20e0e4cd01f74af2cb15ad4e3fa08051f4c3439f5923218e9704f3bbce16c68",
+      "wav_sha256": "815f11218f014469ec0bfa6e9c1459885dc150561b651e731f6eda0b70c9ca65"
+    },
+    {
+      "id": "d483cbff8f994366",
+      "speaker": 43,
+      "text": "you too bye bye",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 21,
+      "crop_ms": [
+        81590,
+        82950
+      ],
+      "blob": "6d9cafec4ab10a64c4375a2667cac7bb3368655e",
+      "transcript_sha256": "92ea53b352e9ee16ad7abd3371432790aa8cf1f0c45f62a982bed7a73327d829",
+      "metadata_sha256": "f506e7fcbf390611e6d0507b3ddbbdfdedf027c8c1a2097c4d94993ce4ce81bc",
+      "source_sha256": "c5fd9014196b70dc96fd37a30293acad4942534fe12e0600e590dff7d091e68e",
+      "wav_sha256": "bdf99462998b6abf0d01ed9463e8b9759815be7fb6b0563070fe7b0630c55077"
+    },
+    {
+      "id": "f188899db7cd458a",
+      "speaker": 41,
+      "text": "nope that's all",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 12,
+      "crop_ms": [
+        33520,
+        34760
+      ],
+      "blob": "4cda4dacd138fc46d0f5ebdf20fd58114af174cd",
+      "transcript_sha256": "99c82da31073fc9d31b0e64d99f9e586c5ad8ef82e8afcc6c5b67d4a6efe88e8",
+      "metadata_sha256": "733a14d223ab2807320a1b5a9fa542ea89b7a30d8035dfae929ff9af7fac1515",
+      "source_sha256": "82b63c41d597741451df8b8ee9bd866a116cc47bb971a3de26fd152bfbc5161c",
+      "wav_sha256": "6f3d66a3d060962fc9c99318cc2082bd81a42861b84df5482b4b2e8d7cdfb3b1"
+    },
+    {
+      "id": "f8b8055e255e40b7",
+      "speaker": 34,
+      "text": "no that's it",
+      "language": "en",
+      "split": "train-dispatch",
+      "field": 0,
+      "segment_index": 7,
+      "crop_ms": [
+        34890,
+        35980
+      ],
+      "blob": "09832547a1b76ac03de0b5af48775c46b8f2c9c6",
+      "transcript_sha256": "2ed6cacda84cc9b17af70ebbd70db2047ff5d7818ae4fa46f1ad1276118282cd",
+      "metadata_sha256": "336a23ff73655fcbbfd15ab0c2a029fe7bb5af0cf15853e7e853ef34309f9622",
+      "source_sha256": "0566b522e1b7d2f9f75251e4efdfe8fec7e874535f7f9a14dc3398f467f696cb",
+      "wav_sha256": "8cdb023125dc348fd01f0882f52e3556b9bca664db1147ea965821e5d5d22b29"
+    }
+  ]
+}

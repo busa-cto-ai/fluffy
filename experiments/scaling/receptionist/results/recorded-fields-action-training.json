@@ -1,0 +1,90 @@
+{
+  "scripted": {
+    "provenance": {
+      "new": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+      "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+      "narration": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+      "controls": "bdd7d949dfea1b351e631b3a789e5745b75ef67e5a3dd4cde03cb75da65bcfd3",
+      "trainer": "deed880da90c5697ce708fdbf68110b58cd4291942318e90e5b4d721f97c17cf",
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "seed": 2917,
+      "steps": 6000,
+      "arm": "scripted"
+    },
+    "weights": "08e00de8683f3e06176e4401fc9843d848de4e5d6cf0ca22009f478a555f386c",
+    "checkpoint": "e86fe5afc5d3191d5c02264625dc0faaf0ff8be438c066e3d323a1ea1fd5f456",
+    "threshold": -0.30366986989974976,
+    "parameters": 12609,
+    "calibration": {
+      "natural-wording": {
+        "dispatched": 61,
+        "available": 67,
+        "training": 300
+      },
+      "earlier-requests": {
+        "dispatched": 44,
+        "available": 44,
+        "training": 276
+      },
+      "narration": {
+        "dispatched": 4,
+        "available": 20,
+        "training": 35
+      },
+      "synthetic-controls": {
+        "dispatched": 17,
+        "available": 52,
+        "training": 140
+      },
+      "telephone-controls": {
+        "dispatched": 0,
+        "available": 3,
+        "training": 32
+      }
+    }
+  },
+  "telephone": {
+    "provenance": {
+      "new": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+      "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+      "narration": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+      "controls": "bdd7d949dfea1b351e631b3a789e5745b75ef67e5a3dd4cde03cb75da65bcfd3",
+      "trainer": "deed880da90c5697ce708fdbf68110b58cd4291942318e90e5b4d721f97c17cf",
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "seed": 2917,
+      "steps": 6000,
+      "arm": "telephone"
+    },
+    "weights": "d48fd7315aee50b8bd2155be94962882b5bdc6fb09dd4fa6e1fe6df32751a904",
+    "checkpoint": "32a6530b4a14f9a472b3e9d31aab7703cf0d9688237d088434b6fcf333ff197a",
+    "threshold": 0.0,
+    "parameters": 12609,
+    "calibration": {
+      "natural-wording": {
+        "dispatched": 63,
+        "available": 67,
+        "training": 300
+      },
+      "earlier-requests": {
+        "dispatched": 43,
+        "available": 44,
+        "training": 276
+      },
+      "narration": {
+        "dispatched": 1,
+        "available": 20,
+        "training": 35
+      },
+      "synthetic-controls": {
+        "dispatched": 15,
+        "available": 52,
+        "training": 140
+      },
+      "telephone-controls": {
+        "dispatched": 0,
+        "available": 3,
+        "training": 32
+      }
+    }
+  }
+}

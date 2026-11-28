@@ -1,0 +1,28 @@
+{
+  "settings": ["When a daily override leaves something out", "If a special timetable omits a detail", "For a field absent from a revised listing", "Where a particular day gives an incomplete entry", "When only some special arrangements are stated", "Whenever a day-specific notice is silent about an item", "For any item that an exception leaves unspecified"],
+  "sources": ["the standard weekday listing", "the ordinary timetable", "the regular schedule", "the normal opening and closing entry", "the general visitor schedule"],
+  "policies": [
+    ["consult no other entry", "look up that item in {source}"],
+    ["never use {source} to fill the gap", "use {source} to fill the gap"],
+    ["do not copy the missing item from {source}", "copy the missing item from {source}"],
+    ["treat the omitted information as unavailable", "treat the omitted information as unchanged from {source}"],
+    ["discard any matching value in {source}", "do not discard a matching value in {source}"],
+    ["ignore what {source} says about that item", "keep what {source} says about that item"],
+    ["the ordinary value no longer applies", "the ordinary value continues to apply"],
+    ["there is no authority to supply the usual value", "there is authority to supply the usual value"],
+    ["take the exception as a complete replacement", "take the exception as a partial change to {source}"],
+    ["nothing should be brought forward from {source}", "everything else should be brought forward from {source}"],
+    ["leave it unanswered even if {source} gives a value", "give the value provided in {source}"],
+    ["the gap must remain open", "complete the gap by referring to {source}"],
+    ["do not fall back on {source}", "fall back on {source}"],
+    ["treat {source} as fully withdrawn for that day", "retain all other details from {source}"]
+  ],
+  "confirmation": [
+    ["A special notice voids the routine hours for that day", "A special notice changes the routine hours only where a change is written"],
+    ["Blank items on an override stay blank", "Blank items on an override take their usual weekday values"],
+    ["An exception takes the place of the regular entry in every respect", "An exception alters the regular entry only in the respects mentioned"],
+    ["Leave a gap unresolved if an amended day is incomplete", "Retrieve the regular value if an amended day is incomplete"]
+  ],
+  "confirmation_start": 5120,
+  "confirmation_schedules": 72
+}

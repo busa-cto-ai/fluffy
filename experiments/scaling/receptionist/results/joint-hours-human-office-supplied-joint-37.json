@@ -1,0 +1,92 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "662c979a1b4b91b291a2ee508950682bb2e733da6f54e3af9a7f7d9e62b34a0f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "conditions": "office-supplied",
+  "distinct_callers": 42,
+  "editions": {
+    "visits-first": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 3,
+      "spoke_value": 39,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 21,
+      "exact_words": 21,
+      "joint": 21
+    },
+    "visits-second": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 3,
+      "spoke_value": 39,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 21,
+      "exact_words": 21,
+      "joint": 21
+    },
+    "phone-only": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 42,
+      "spoke_value": 0,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 42,
+      "exact_words": 42,
+      "joint": 21
+    },
+    "visits-restored": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 3,
+      "spoke_value": 39,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 21,
+      "exact_words": 21,
+      "joint": 21
+    },
+    "empty": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 42,
+      "spoke_value": 0,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 42,
+      "exact_words": 42,
+      "joint": 21
+    }
+  },
+  "cohorts": {
+    "short": {
+      "callers": 36,
+      "all_five": 18,
+      "both_role_edits": 18,
+      "all_five_timely": 18
+    },
+    "introduced": {
+      "callers": 6,
+      "all_five": 3,
+      "both_role_edits": 3,
+      "all_five_timely": 2
+    }
+  },
+  "traces": "ec116c8a5845810cdaca0e3ebb8e2053b20a545cf544973c631986478fcf289b"
+}

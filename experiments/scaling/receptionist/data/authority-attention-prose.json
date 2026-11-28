@@ -1,0 +1,22 @@
+[
+  [
+    ["The first visitors can come in at {} on weekdays, as the desk confirmed this morning","The desk has dropped its old weekday opening time of {} and has yet to publish a replacement"],
+    ["The staff lock up at {} each weekday under the current arrangements","The staff no longer lock up at {} on weekdays and have not confirmed another closing time"],
+    ["Guests should still report to room {} for their visit","Room {} was the old meeting spot and visitors are waiting for a new assignment"]
+  ],
+  [
+    ["Despite a proposal for a later opening, the doors still open at {} every weekday","The weekday doors used to open at {}, but that arrangement has ended"],
+    ["Visitors were asked to leave by {} on weekdays and that deadline remains in force","The weekday deadline for leaving was {} until the manager withdrew it"],
+    ["Although a move was discussed, the reception desk remains in room {}","Reception previously used room {} and the office has now given up that space"]
+  ],
+  [
+    ["The weekday opening shown as {} on the old card was reconfirmed by the supervisor","The old card shows {} for weekday opening, a time the supervisor has since ruled out"],
+    ["The weekday closing time of {} survived the latest timetable review","The latest timetable review removed the weekday closing time of {}"],
+    ["The coordinator has kept room {} available as the meeting location","The coordinator has taken room {} off the list of meeting locations"]
+  ],
+  [
+    ["Guests may enter from {} each weekday because the delayed opening proposal fell through","Guests used to enter from {} on weekdays before the office ended that schedule"],
+    ["A change was considered, but the building continues to close at {} on weekdays","The building once closed at {} on weekdays, an instruction the new bulletin rescinds"],
+    ["The floor plan still directs guests to room {}","The floor plan formerly directed guests to room {} and that direction has been removed"]
+  ]
+]

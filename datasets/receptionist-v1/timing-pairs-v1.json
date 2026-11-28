@@ -1,0 +1,18 @@
+{
+  "language": "en",
+  "voice": "af_heart",
+  "source": "Synthetic English single-voice phoneme duration labels only",
+  "teacher_onnx_sha256": "13ea8cc2a2742b2ee5b6d1407b6aba099b4904478dd9ce9f45b2bebab0bed74f",
+  "styles_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "lexicon_sha256": "55891bbeae23353c50c6dd750572f2515465014773c456a63766d59c7ba23b63",
+  "splits": {
+    "train": {
+      "rows": 2312,
+      "sha256": "d9b1a8cd4925ab713238c53da84f261890ec69829dd4252c4fe6b5a11feed449"
+    },
+    "calibration": {
+      "rows": 60,
+      "sha256": "868e073cceaed3a4e85ab430f895008533004ff643e66d4fc1a6a78f682a0925"
+    }
+  }
+}

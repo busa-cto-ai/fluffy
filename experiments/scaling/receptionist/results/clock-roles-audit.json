@@ -1,0 +1,280 @@
+{
+  "source": "73ec4dd3b69f9ed7357f8de3e7fc598455d856a5bfad5ebf91e61aecb50747b0",
+  "code": "0315ad316c6b93ba8ed7ea78c9d4924121fc35dcdcb4f487821d7f684cd0be35",
+  "scores": {
+    "narrow-repeat": {
+      "learned": {
+        "bodies": 768,
+        "exact": 238,
+        "withdrawn_returned": 87
+      },
+      "field": {
+        "bodies": 768,
+        "exact": 243,
+        "withdrawn_returned": 83
+      },
+      "status": {
+        "bodies": 768,
+        "exact": 734,
+        "withdrawn_returned": 15
+      },
+      "both": {
+        "bodies": 768,
+        "exact": 766,
+        "withdrawn_returned": 0
+      }
+    },
+    "broad-cross": {
+      "learned": {
+        "bodies": 768,
+        "exact": 238,
+        "withdrawn_returned": 134
+      },
+      "field": {
+        "bodies": 768,
+        "exact": 242,
+        "withdrawn_returned": 131
+      },
+      "status": {
+        "bodies": 768,
+        "exact": 751,
+        "withdrawn_returned": 7
+      },
+      "both": {
+        "bodies": 768,
+        "exact": 766,
+        "withdrawn_returned": 0
+      }
+    }
+  },
+  "sentence_status_by_phrase": {
+    "narrow-repeat": {
+      "The branch reaffirms this notice": {
+        "sentences": 126,
+        "correct": 0,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 126
+      },
+      "This notice still governs visits": {
+        "sentences": 114,
+        "correct": 110,
+        "other": 0,
+        "current": 110,
+        "withdrawn": 4
+      },
+      "Visitors can no longer count on this detail": {
+        "sentences": 180,
+        "correct": 180,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 180
+      },
+      "This notice no longer governs visits": {
+        "sentences": 102,
+        "correct": 102,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 102
+      },
+      "The branch annuls this notice": {
+        "sentences": 130,
+        "correct": 114,
+        "other": 0,
+        "current": 16,
+        "withdrawn": 114
+      },
+      "Visitors can still count on this detail": {
+        "sentences": 180,
+        "correct": 150,
+        "other": 1,
+        "current": 150,
+        "withdrawn": 29
+      },
+      "The office gave the go-ahead": {
+        "sentences": 178,
+        "correct": 24,
+        "other": 0,
+        "current": 24,
+        "withdrawn": 154
+      },
+      "This entry survived the review": {
+        "sentences": 146,
+        "correct": 109,
+        "other": 0,
+        "current": 109,
+        "withdrawn": 37
+      },
+      "This entry was struck after review": {
+        "sentences": 150,
+        "correct": 86,
+        "other": 4,
+        "current": 60,
+        "withdrawn": 86
+      },
+      "The office took back the go-ahead": {
+        "sentences": 166,
+        "correct": 166,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 166
+      },
+      "Cancellation of this listing was denied": {
+        "sentences": 156,
+        "correct": 0,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 156
+      },
+      "The entry has ongoing approval": {
+        "sentences": 134,
+        "correct": 7,
+        "other": 0,
+        "current": 7,
+        "withdrawn": 127
+      },
+      "The entry's approval has ended": {
+        "sentences": 146,
+        "correct": 145,
+        "other": 0,
+        "current": 1,
+        "withdrawn": 145
+      },
+      "Cancellation of this listing was granted": {
+        "sentences": 148,
+        "correct": 148,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 148
+      },
+      "Staff have ceased honoring this instruction": {
+        "sentences": 124,
+        "correct": 124,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 124
+      },
+      "Staff continue to honor this instruction": {
+        "sentences": 124,
+        "correct": 108,
+        "other": 0,
+        "current": 108,
+        "withdrawn": 16
+      }
+    },
+    "broad-cross": {
+      "The branch reaffirms this notice": {
+        "sentences": 126,
+        "correct": 5,
+        "other": 0,
+        "current": 5,
+        "withdrawn": 121
+      },
+      "This notice still governs visits": {
+        "sentences": 114,
+        "correct": 110,
+        "other": 0,
+        "current": 110,
+        "withdrawn": 4
+      },
+      "Visitors can no longer count on this detail": {
+        "sentences": 180,
+        "correct": 180,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 180
+      },
+      "This notice no longer governs visits": {
+        "sentences": 102,
+        "correct": 101,
+        "other": 0,
+        "current": 1,
+        "withdrawn": 101
+      },
+      "The branch annuls this notice": {
+        "sentences": 130,
+        "correct": 118,
+        "other": 0,
+        "current": 12,
+        "withdrawn": 118
+      },
+      "Visitors can still count on this detail": {
+        "sentences": 180,
+        "correct": 144,
+        "other": 0,
+        "current": 144,
+        "withdrawn": 36
+      },
+      "The office gave the go-ahead": {
+        "sentences": 178,
+        "correct": 26,
+        "other": 0,
+        "current": 26,
+        "withdrawn": 152
+      },
+      "This entry survived the review": {
+        "sentences": 146,
+        "correct": 116,
+        "other": 0,
+        "current": 116,
+        "withdrawn": 30
+      },
+      "This entry was struck after review": {
+        "sentences": 150,
+        "correct": 67,
+        "other": 0,
+        "current": 83,
+        "withdrawn": 67
+      },
+      "The office took back the go-ahead": {
+        "sentences": 166,
+        "correct": 166,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 166
+      },
+      "Cancellation of this listing was denied": {
+        "sentences": 156,
+        "correct": 0,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 156
+      },
+      "The entry has ongoing approval": {
+        "sentences": 134,
+        "correct": 55,
+        "other": 0,
+        "current": 55,
+        "withdrawn": 79
+      },
+      "The entry's approval has ended": {
+        "sentences": 146,
+        "correct": 111,
+        "other": 0,
+        "current": 35,
+        "withdrawn": 111
+      },
+      "Cancellation of this listing was granted": {
+        "sentences": 148,
+        "correct": 148,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 148
+      },
+      "Staff have ceased honoring this instruction": {
+        "sentences": 124,
+        "correct": 124,
+        "other": 0,
+        "current": 0,
+        "withdrawn": 124
+      },
+      "Staff continue to honor this instruction": {
+        "sentences": 124,
+        "correct": 105,
+        "other": 0,
+        "current": 105,
+        "withdrawn": 19
+      }
+    }
+  }
+}

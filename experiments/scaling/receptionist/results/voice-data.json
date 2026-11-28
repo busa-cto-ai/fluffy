@@ -1,0 +1,37 @@
+{
+  "voice": "af_heart",
+  "sample_rate_hz": 24000,
+  "digital_silence_ms": 500,
+  "counts": {
+    "train": {
+      "utterances": 427,
+      "wav_seconds": 1256.875,
+      "seconds_before_appended_silence": 1043.375,
+      "minimum_wav_seconds": 2.0,
+      "maximum_wav_seconds": 3.4,
+      "local_alignment_manifest_sha256": "ec5cd295aea1dc37bc2e8abcf01ff8a1d1bdac5b0aec128cff7aa01009f00110"
+    },
+    "train-rich": {
+      "utterances": 2566,
+      "wav_seconds": 8724.875,
+      "seconds_before_appended_silence": 7441.875,
+      "minimum_wav_seconds": 2.475,
+      "maximum_wav_seconds": 5.025,
+      "local_alignment_manifest_sha256": "e15ade5b1d4add38add3b5e325b8271fd703517201f3ffa14e1a19aaa177afd0"
+    },
+    "development": {
+      "utterances": 51,
+      "wav_seconds": 148.675,
+      "seconds_before_appended_silence": 123.175,
+      "minimum_wav_seconds": 2.525,
+      "maximum_wav_seconds": 3.15,
+      "local_alignment_manifest_sha256": "d8fcea7f5d094c0611909066f52873b61c2923c11ef46b62e141f181bb311dfc"
+    }
+  },
+  "enriched_jsonl_sha256": "9c46fb958cf489e3cf8aa76499619098c4e2bc7f786c01880d2952beae104259",
+  "fresh_process_reproduction": {
+    "script": "At eight ay em, please come to the front desk.",
+    "phoneme_durations_match": true,
+    "wav_sha256_matches": true
+  }
+}

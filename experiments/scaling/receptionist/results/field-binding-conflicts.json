@@ -1,0 +1,119 @@
+{
+  "crossed": {
+    "baseline": {
+      "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+      "books": 60,
+      "counts": {
+        "first": 30,
+        "untouched_fields": 255,
+        "second": 28,
+        "withdrawn": 1,
+        "conflict": 0,
+        "both_opposites": 6,
+        "all_edits": 0
+      },
+      "status_confusion": {},
+      "field_confusion": {}
+    },
+    "copy": {
+      "reader": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+      "books": 60,
+      "counts": {
+        "first": 30,
+        "untouched_fields": 226,
+        "second": 33,
+        "withdrawn": 7,
+        "conflict": 0,
+        "both_opposites": 7,
+        "all_edits": 0
+      },
+      "status_confusion": {},
+      "field_confusion": {}
+    },
+    "factored": {
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "books": 60,
+      "counts": {
+        "first": 47,
+        "untouched_fields": 438,
+        "second": 47,
+        "withdrawn": 51,
+        "conflict": 59,
+        "both_opposites": 43,
+        "all_edits": 43
+      },
+      "status_confusion": {
+        "2->2": 221,
+        "1->1": 720,
+        "2->1": 19
+      },
+      "field_confusion": {
+        "0->0": 300,
+        "1->1": 300,
+        "2->2": 320,
+        "0->1": 20,
+        "1->0": 20
+      }
+    }
+  },
+  "novel": {
+    "baseline": {
+      "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+      "books": 60,
+      "counts": {
+        "first": 26,
+        "untouched_fields": 174,
+        "second": 28,
+        "withdrawn": 8,
+        "conflict": 7,
+        "both_opposites": 7,
+        "all_edits": 0
+      },
+      "status_confusion": {},
+      "field_confusion": {}
+    },
+    "copy": {
+      "reader": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+      "books": 60,
+      "counts": {
+        "first": 26,
+        "untouched_fields": 237,
+        "second": 30,
+        "withdrawn": 3,
+        "conflict": 1,
+        "both_opposites": 2,
+        "all_edits": 0
+      },
+      "status_confusion": {},
+      "field_confusion": {}
+    },
+    "factored": {
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "books": 60,
+      "counts": {
+        "first": 15,
+        "untouched_fields": 317,
+        "second": 17,
+        "withdrawn": 45,
+        "conflict": 49,
+        "both_opposites": 7,
+        "all_edits": 6
+      },
+      "status_confusion": {
+        "2->2": 92,
+        "1->1": 603,
+        "1->0": 35,
+        "2->0": 8,
+        "1->2": 82,
+        "2->1": 140
+      },
+      "field_confusion": {
+        "0->1": 13,
+        "0->0": 307,
+        "1->1": 228,
+        "2->2": 320,
+        "1->0": 92
+      }
+    }
+  }
+}

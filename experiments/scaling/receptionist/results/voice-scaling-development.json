@@ -1,0 +1,1507 @@
+{
+  "split": "development",
+  "asr": "local Whisper small.en",
+  "spectral_measure": "Mean absolute log-mel distance to the same streaming Mimi reconstruction, 40 bands, 20 ms hop, bounded DTW with 1 dB warp penalty. Lower is closer. This is a paired acoustic diagnostic.",
+  "runs": {
+    "original": {
+      "voice_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+      "source": "receptionist-voice-dev-parent-full",
+      "held_out_phrases": 51,
+      "exact": 44,
+      "wer": 0.02710843373493976,
+      "median_aligned_mel_db": 3.328550621389301,
+      "abstention_transcript": "I don't know.",
+      "phrases": [
+        {
+          "text": "We open at nine ten a.m.",
+          "transcript": "We open at 9 and I am.",
+          "errors": 2,
+          "words": 7,
+          "aligned_mel_db": 3.9270624841837365
+        },
+        {
+          "text": "We open at twelve fifty p.m.",
+          "transcript": "We open at 12.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4101940702227282
+        },
+        {
+          "text": "We open at five fifty p.m.",
+          "transcript": "We open at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.310375563253291
+        },
+        {
+          "text": "We open at seven a.m.",
+          "transcript": "We open at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.6199188982668336
+        },
+        {
+          "text": "We open at seven forty a.m.",
+          "transcript": "We open at 7.40 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.0596950021388123
+        },
+        {
+          "text": "We open at five ten p.m.",
+          "transcript": "We open at 5.10pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.6886383616810883
+        },
+        {
+          "text": "We open at six oh five p.m.",
+          "transcript": "We open at 6.05 p.m.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.8496071413774455
+        },
+        {
+          "text": "We open at three ten p.m.",
+          "transcript": "We open at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.432251360731579
+        },
+        {
+          "text": "We open at eleven thirty a.m.",
+          "transcript": "We open at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.524362398127207
+        },
+        {
+          "text": "We open at four thirty p.m.",
+          "transcript": "We open at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.459219738327938
+        },
+        {
+          "text": "We open at nine twenty a.m.",
+          "transcript": "We open at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.467338999593772
+        },
+        {
+          "text": "We open at ten fifty five a.m.",
+          "transcript": "We open at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.57261811696543
+        },
+        {
+          "text": "We open at ten a.m.",
+          "transcript": "We open at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5332047129122293
+        },
+        {
+          "text": "We close at five fifty p.m.",
+          "transcript": "We close at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.757906830450763
+        },
+        {
+          "text": "We close at three ten p.m.",
+          "transcript": "We close at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.6464652350804463
+        },
+        {
+          "text": "We close at five ten p.m.",
+          "transcript": "We close at 5.20 am.",
+          "errors": 2,
+          "words": 7,
+          "aligned_mel_db": 4.627344960843479
+        },
+        {
+          "text": "We close at ten a.m.",
+          "transcript": "We close at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.597082580561588
+        },
+        {
+          "text": "We close at nine ten a.m.",
+          "transcript": "We close at 9.10 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.681782561773126
+        },
+        {
+          "text": "We close at six oh five p.m.",
+          "transcript": "We close at 6 at 5 p.m.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.895260855423768
+        },
+        {
+          "text": "We close at seven a.m.",
+          "transcript": "We close at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.6874575014048094
+        },
+        {
+          "text": "We close at eleven thirty a.m.",
+          "transcript": "We close at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.5328944106527898
+        },
+        {
+          "text": "We close at seven forty a.m.",
+          "transcript": "We close at 7.40 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.06981405660455
+        },
+        {
+          "text": "We close at twelve fifty p.m.",
+          "transcript": "We close at 12.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.2913965947948594
+        },
+        {
+          "text": "We close at ten fifty five a.m.",
+          "transcript": "We close at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.81618672747993
+        },
+        {
+          "text": "We close at four thirty p.m.",
+          "transcript": "We close at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.3834487892961547
+        },
+        {
+          "text": "We close at nine twenty a.m.",
+          "transcript": "We close at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.328550621389301
+        },
+        {
+          "text": "Please use room three eight seven.",
+          "transcript": "Please use room 387.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1672494978933616
+        },
+        {
+          "text": "Please use room three nine six.",
+          "transcript": "Please use Room 396.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.160569467033807
+        },
+        {
+          "text": "Please use room two three four.",
+          "transcript": "Please use room 234.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.282950370364849
+        },
+        {
+          "text": "Please use room one four zero.",
+          "transcript": "Please use room 140.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.481910084586777
+        },
+        {
+          "text": "Please use room one zero two.",
+          "transcript": "Please use room 102.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3086039849317026
+        },
+        {
+          "text": "Please use room one seven nine.",
+          "transcript": "Please use room 179.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.210939816608028
+        },
+        {
+          "text": "Please use room one five three.",
+          "transcript": "Please use room 153.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.200222100153919
+        },
+        {
+          "text": "Please use room three six nine.",
+          "transcript": "Please use Room 369.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.93850321194603
+        },
+        {
+          "text": "Please use room two five four.",
+          "transcript": "Please use room 254.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.259238566544109
+        },
+        {
+          "text": "Please use room two seven six.",
+          "transcript": "Please use Room 276.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.079422267498092
+        },
+        {
+          "text": "Please use room three seven six.",
+          "transcript": "Please use room 376.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8770100376595176
+        },
+        {
+          "text": "Please use room one one eight.",
+          "transcript": "Please use ROM 118.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 3.226486196318857
+        },
+        {
+          "text": "Please use room three four seven.",
+          "transcript": "Please use room 347.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.118657191606707
+        },
+        {
+          "text": "Please use room three zero five.",
+          "transcript": "Please use room 305.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1691499969629358
+        },
+        {
+          "text": "Please use room one zero six.",
+          "transcript": "Please use room 106.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.088936443653661
+        },
+        {
+          "text": "Please use room one six three.",
+          "transcript": "Please use room 163.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4071854091817704
+        },
+        {
+          "text": "Please use room three four nine.",
+          "transcript": "Please use ROM 349.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 3.069448588298111
+        },
+        {
+          "text": "Please use room three one seven.",
+          "transcript": "Please use room 317.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.073848081475085
+        },
+        {
+          "text": "Please use room two five nine.",
+          "transcript": "Please use room 259.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.21608896652767
+        },
+        {
+          "text": "Please use room one two eight.",
+          "transcript": "Please use room 128.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.28534184435023
+        },
+        {
+          "text": "Please use room two two nine.",
+          "transcript": "Please use ROM 229.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 3.3006088681756403
+        },
+        {
+          "text": "Please use room two nine three.",
+          "transcript": "Please use Room 293.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.121495244991372
+        },
+        {
+          "text": "Please use room three nine seven.",
+          "transcript": "Please use room 397.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2156694670433237
+        },
+        {
+          "text": "Please use room three eight six.",
+          "transcript": "Please use room 3 at 6.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 3.470899724865496
+        },
+        {
+          "text": "Please use room one three five.",
+          "transcript": "Please use room 135.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3592001763881525
+        },
+        {
+          "text": "I don't know.",
+          "transcript": "I don't know.",
+          "errors": 0,
+          "words": 3,
+          "aligned_mel_db": 2.346727403162197
+        }
+      ]
+    },
+    "same_data": {
+      "voice_sha256": "65af273273031258a8be7cf620249ec009793d798f05d664c3ff1243eb946645",
+      "source": "receptionist-voice-dev-long-full",
+      "held_out_phrases": 51,
+      "exact": 41,
+      "wer": 0.060240963855421686,
+      "median_aligned_mel_db": 3.2880483398626557,
+      "abstention_transcript": "I don't know.",
+      "phrases": [
+        {
+          "text": "We open at nine ten a.m.",
+          "transcript": "We open at 9.10am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.517946920889718
+        },
+        {
+          "text": "We open at twelve fifty p.m.",
+          "transcript": "We open at 12.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.836795533905788
+        },
+        {
+          "text": "We open at five fifty p.m.",
+          "transcript": "We open at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.739429417568005
+        },
+        {
+          "text": "We open at seven a.m.",
+          "transcript": "We open at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.6880645973826276
+        },
+        {
+          "text": "We open at seven forty a.m.",
+          "transcript": "We open at 740IM.",
+          "errors": 3,
+          "words": 7,
+          "aligned_mel_db": 3.040171344521426
+        },
+        {
+          "text": "We open at five ten p.m.",
+          "transcript": "We open at 5.20 PM.",
+          "errors": 1,
+          "words": 7,
+          "aligned_mel_db": 3.969172339389141
+        },
+        {
+          "text": "We open at six oh five p.m.",
+          "transcript": "We open at 6 or 5 p.m.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.9057765290001547
+        },
+        {
+          "text": "We open at three ten p.m.",
+          "transcript": "We open at 3.10 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.233335120915545
+        },
+        {
+          "text": "We open at eleven thirty a.m.",
+          "transcript": "We open at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.745551958595513
+        },
+        {
+          "text": "We open at four thirty p.m.",
+          "transcript": "We open at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.478747015838221
+        },
+        {
+          "text": "We open at nine twenty a.m.",
+          "transcript": "We open at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.397196660418761
+        },
+        {
+          "text": "We open at ten fifty five a.m.",
+          "transcript": "We open at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.3133604574016577
+        },
+        {
+          "text": "We open at ten a.m.",
+          "transcript": "We open at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4586043399233346
+        },
+        {
+          "text": "We close at five fifty p.m.",
+          "transcript": "We close at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.62162512695115
+        },
+        {
+          "text": "We close at three ten p.m.",
+          "transcript": "We close at 3.10 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.601537121722785
+        },
+        {
+          "text": "We close at five ten p.m.",
+          "transcript": "We close at 5.20am.",
+          "errors": 2,
+          "words": 7,
+          "aligned_mel_db": 4.345026071231801
+        },
+        {
+          "text": "We close at ten a.m.",
+          "transcript": "We close at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1088004220034913
+        },
+        {
+          "text": "We close at nine ten a.m.",
+          "transcript": "We close at 9.10 I am.",
+          "errors": 1,
+          "words": 7,
+          "aligned_mel_db": 3.5827348256227096
+        },
+        {
+          "text": "We close at six oh five p.m.",
+          "transcript": "We close at 6 at 5 p.m.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.9475699121815486
+        },
+        {
+          "text": "We close at seven a.m.",
+          "transcript": "We close at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1670816036434655
+        },
+        {
+          "text": "We close at eleven thirty a.m.",
+          "transcript": "We close at 1130 I.M.",
+          "errors": 6,
+          "words": 7,
+          "aligned_mel_db": 3.273636621943752
+        },
+        {
+          "text": "We close at seven forty a.m.",
+          "transcript": "We close at 7.40 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.1664835462395606
+        },
+        {
+          "text": "We close at twelve fifty p.m.",
+          "transcript": "We close at 12.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.5577724512136597
+        },
+        {
+          "text": "We close at ten fifty five a.m.",
+          "transcript": "We close at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.3021523378333106
+        },
+        {
+          "text": "We close at four thirty p.m.",
+          "transcript": "We close at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 2.962228793134918
+        },
+        {
+          "text": "We close at nine twenty a.m.",
+          "transcript": "We close at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4238853684652044
+        },
+        {
+          "text": "Please use room three eight seven.",
+          "transcript": "Please use room 387.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.197437760029763
+        },
+        {
+          "text": "Please use room three nine six.",
+          "transcript": "Please use room 396.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0723092391103717
+        },
+        {
+          "text": "Please use room two three four.",
+          "transcript": "Please use room 234.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2880483398626557
+        },
+        {
+          "text": "Please use room one four zero.",
+          "transcript": "Please use room 140.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.306171797516795
+        },
+        {
+          "text": "Please use room one zero two.",
+          "transcript": "Please use room 102.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2308950131450813
+        },
+        {
+          "text": "Please use room one seven nine.",
+          "transcript": "Please use room 179.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0803841537185352
+        },
+        {
+          "text": "Please use room one five three.",
+          "transcript": "Please use room 153.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.093383750151425
+        },
+        {
+          "text": "Please use room three six nine.",
+          "transcript": "Please use Room 369.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9155279049231555
+        },
+        {
+          "text": "Please use room two five four.",
+          "transcript": "Please use room 254.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9800402001128297
+        },
+        {
+          "text": "Please use room two seven six.",
+          "transcript": "Please use Room 276.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1390084941772494
+        },
+        {
+          "text": "Please use room three seven six.",
+          "transcript": "Please use ROM 376.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 2.9303390601865167
+        },
+        {
+          "text": "Please use room one one eight.",
+          "transcript": "Please use room 118.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.336126811463008
+        },
+        {
+          "text": "Please use room three four seven.",
+          "transcript": "Please use room 347.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2102046930976345
+        },
+        {
+          "text": "Please use room three zero five.",
+          "transcript": "Please use room 305.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0166335543292195
+        },
+        {
+          "text": "Please use room one zero six.",
+          "transcript": "Please use room 106.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4417449385493684
+        },
+        {
+          "text": "Please use room one six three.",
+          "transcript": "Please use room 163.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3085057470785753
+        },
+        {
+          "text": "Please use room three four nine.",
+          "transcript": "Please use Room 349.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.863028882980407
+        },
+        {
+          "text": "Please use room three one seven.",
+          "transcript": "Please use room 317.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2861671160921664
+        },
+        {
+          "text": "Please use room two five nine.",
+          "transcript": "Please use Room 259.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9294887222740216
+        },
+        {
+          "text": "Please use room one two eight.",
+          "transcript": "Please use room 128.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.276881748094933
+        },
+        {
+          "text": "Please use room two two nine.",
+          "transcript": "Please use ROM 229.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 4.560529824942001
+        },
+        {
+          "text": "Please use room two nine three.",
+          "transcript": "Please use Room 293.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0654050789932734
+        },
+        {
+          "text": "Please use room three nine seven.",
+          "transcript": "Please use room 397.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2501700313996196
+        },
+        {
+          "text": "Please use room three eight six.",
+          "transcript": "Please use room 3xx.",
+          "errors": 3,
+          "words": 6,
+          "aligned_mel_db": 3.447215593865347
+        },
+        {
+          "text": "Please use room one three five.",
+          "transcript": "Please use room 135.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9924278501868424
+        },
+        {
+          "text": "I don't know.",
+          "transcript": "I don't know.",
+          "errors": 0,
+          "words": 3,
+          "aligned_mel_db": 4.603292572321961
+        }
+      ]
+    },
+    "spectral": {
+      "voice_sha256": "514fa81eb01c116b2690af684517da0085766b8ddd82ae29c19322f27d2abb1f",
+      "source": "receptionist-voice-dev-spectral-full",
+      "held_out_phrases": 51,
+      "exact": 45,
+      "wer": 0.024096385542168676,
+      "median_aligned_mel_db": 3.221075041489579,
+      "abstention_transcript": "I get no.",
+      "phrases": [
+        {
+          "text": "We open at nine ten a.m.",
+          "transcript": "Open at 9.10am.",
+          "errors": 1,
+          "words": 7,
+          "aligned_mel_db": 4.131503713177286
+        },
+        {
+          "text": "We open at twelve fifty p.m.",
+          "transcript": "We open at 12.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.3405111481777046
+        },
+        {
+          "text": "We open at five fifty p.m.",
+          "transcript": "We open at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.323273713967067
+        },
+        {
+          "text": "We open at seven a.m.",
+          "transcript": "We open at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.471572461845406
+        },
+        {
+          "text": "We open at seven forty a.m.",
+          "transcript": "We open at 7.40 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 2.9204091521562585
+        },
+        {
+          "text": "We open at five ten p.m.",
+          "transcript": "We open at 5.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.7515572958796146
+        },
+        {
+          "text": "We open at six oh five p.m.",
+          "transcript": "We open at 6.65pm.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.6470977836468785
+        },
+        {
+          "text": "We open at three ten p.m.",
+          "transcript": "We open at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.221075041489579
+        },
+        {
+          "text": "We open at eleven thirty a.m.",
+          "transcript": "We open at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.277182267093619
+        },
+        {
+          "text": "We open at four thirty p.m.",
+          "transcript": "We open at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.7819618197734375
+        },
+        {
+          "text": "We open at nine twenty a.m.",
+          "transcript": "We open at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.115209657023608
+        },
+        {
+          "text": "We open at ten fifty five a.m.",
+          "transcript": "Look open at 10.55 am.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.9899130175725883
+        },
+        {
+          "text": "We open at ten a.m.",
+          "transcript": "We open at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5901855170117525
+        },
+        {
+          "text": "We close at five fifty p.m.",
+          "transcript": "We close at 5.50 pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.3102349070701482
+        },
+        {
+          "text": "We close at three ten p.m.",
+          "transcript": "We close at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.163075084630142
+        },
+        {
+          "text": "We close at five ten p.m.",
+          "transcript": "We close at 5 pm.",
+          "errors": 1,
+          "words": 7,
+          "aligned_mel_db": 3.6859830843158377
+        },
+        {
+          "text": "We close at ten a.m.",
+          "transcript": "We close at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4206109082213327
+        },
+        {
+          "text": "We close at nine ten a.m.",
+          "transcript": "We close at 9.10 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.5961050204293836
+        },
+        {
+          "text": "We close at six oh five p.m.",
+          "transcript": "We close at 6.05 p.m.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.135479730816226
+        },
+        {
+          "text": "We close at seven a.m.",
+          "transcript": "We close at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1536774805881533
+        },
+        {
+          "text": "We close at eleven thirty a.m.",
+          "transcript": "We close at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4296281694872928
+        },
+        {
+          "text": "We close at seven forty a.m.",
+          "transcript": "We close at 7.40 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4066822240742125
+        },
+        {
+          "text": "We close at twelve fifty p.m.",
+          "transcript": "We close at 12.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4392035731522737
+        },
+        {
+          "text": "We close at ten fifty five a.m.",
+          "transcript": "We close at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.3084568718954688
+        },
+        {
+          "text": "We close at four thirty p.m.",
+          "transcript": "We close at 4.30pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.2931293796407304
+        },
+        {
+          "text": "We close at nine twenty a.m.",
+          "transcript": "We close at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.232364531256136
+        },
+        {
+          "text": "Please use room three eight seven.",
+          "transcript": "Please use room 387.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.91692706341102
+        },
+        {
+          "text": "Please use room three nine six.",
+          "transcript": "Please use Room 396.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.902132336062773
+        },
+        {
+          "text": "Please use room two three four.",
+          "transcript": "Please use ROM 234.",
+          "errors": 1,
+          "words": 6,
+          "aligned_mel_db": 3.4866122588897515
+        },
+        {
+          "text": "Please use room one four zero.",
+          "transcript": "Please use room 140.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.6819996197677822
+        },
+        {
+          "text": "Please use room one zero two.",
+          "transcript": "Please use room 102.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.68128332315929
+        },
+        {
+          "text": "Please use room one seven nine.",
+          "transcript": "Please use room 179.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2183099467214507
+        },
+        {
+          "text": "Please use room one five three.",
+          "transcript": "Please use room 153.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.09396675317867
+        },
+        {
+          "text": "Please use room three six nine.",
+          "transcript": "Please use room 369.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.127663685739062
+        },
+        {
+          "text": "Please use room two five four.",
+          "transcript": "Please use room 254.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9029336292251724
+        },
+        {
+          "text": "Please use room two seven six.",
+          "transcript": "Please use Room 276.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8157596100003235
+        },
+        {
+          "text": "Please use room three seven six.",
+          "transcript": "Please use room 376.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2810533262141752
+        },
+        {
+          "text": "Please use room one one eight.",
+          "transcript": "Please use room 118.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.6346249880849886
+        },
+        {
+          "text": "Please use room three four seven.",
+          "transcript": "Please use room 347.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8133602554853567
+        },
+        {
+          "text": "Please use room three zero five.",
+          "transcript": "Please use room 305.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9399986199550163
+        },
+        {
+          "text": "Please use room one zero six.",
+          "transcript": "Please use Room 106.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.9429358750522483
+        },
+        {
+          "text": "Please use room one six three.",
+          "transcript": "Please use room 163.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1442547122109348
+        },
+        {
+          "text": "Please use room three four nine.",
+          "transcript": "Please use room 349.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.6410320382843557
+        },
+        {
+          "text": "Please use room three one seven.",
+          "transcript": "Please use room 317.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8642206313104626
+        },
+        {
+          "text": "Please use room two five nine.",
+          "transcript": "Please use room 259.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.7572842159065005
+        },
+        {
+          "text": "Please use room one two eight.",
+          "transcript": "Please use room 128.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8527842565797443
+        },
+        {
+          "text": "Please use room two two nine.",
+          "transcript": "Please use room 229.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.699917518563738
+        },
+        {
+          "text": "Please use room two nine three.",
+          "transcript": "Please use room 293.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0656339565564292
+        },
+        {
+          "text": "Please use room three nine seven.",
+          "transcript": "Please use room 397.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.979733898909061
+        },
+        {
+          "text": "Please use room three eight six.",
+          "transcript": "Please use room 3XX.",
+          "errors": 3,
+          "words": 6,
+          "aligned_mel_db": 3.088796739136821
+        },
+        {
+          "text": "Please use room one three five.",
+          "transcript": "Please use room 135.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.4275850156539804
+        },
+        {
+          "text": "I don't know.",
+          "transcript": "I get no.",
+          "errors": 2,
+          "words": 3,
+          "aligned_mel_db": 4.0629843970566775
+        }
+      ]
+    },
+    "expanded_data": {
+      "voice_sha256": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e",
+      "source": "receptionist-voice-dev-rich-full",
+      "held_out_phrases": 51,
+      "exact": 49,
+      "wer": 0.012048192771084338,
+      "median_aligned_mel_db": 3.361626687971403,
+      "abstention_transcript": "I don't know.",
+      "phrases": [
+        {
+          "text": "We open at nine ten a.m.",
+          "transcript": "We open at 9.10 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4357290803980076
+        },
+        {
+          "text": "We open at twelve fifty p.m.",
+          "transcript": "We open at 12.50 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.542263595528477
+        },
+        {
+          "text": "We open at five fifty p.m.",
+          "transcript": "We open at 5.50pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.2434904161984646
+        },
+        {
+          "text": "We open at seven a.m.",
+          "transcript": "We open at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5395211094769756
+        },
+        {
+          "text": "We open at seven forty a.m.",
+          "transcript": "We open at 740 IM.",
+          "errors": 3,
+          "words": 7,
+          "aligned_mel_db": 3.0679094023766016
+        },
+        {
+          "text": "We open at five ten p.m.",
+          "transcript": "We open at 5.10 pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.7322805214459276
+        },
+        {
+          "text": "We open at six oh five p.m.",
+          "transcript": "We open at 6.05pm.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.6537698435597665
+        },
+        {
+          "text": "We open at three ten p.m.",
+          "transcript": "We open at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.612116277264886
+        },
+        {
+          "text": "We open at eleven thirty a.m.",
+          "transcript": "We open at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.7096827455029056
+        },
+        {
+          "text": "We open at four thirty p.m.",
+          "transcript": "We open at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4788290437114724
+        },
+        {
+          "text": "We open at nine twenty a.m.",
+          "transcript": "We open at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.698040964114301
+        },
+        {
+          "text": "We open at ten fifty five a.m.",
+          "transcript": "We open at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.4420625658780573
+        },
+        {
+          "text": "We open at ten a.m.",
+          "transcript": "We open at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5867909764128347
+        },
+        {
+          "text": "We close at five fifty p.m.",
+          "transcript": "We close at 5.50 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.005611371884371
+        },
+        {
+          "text": "We close at three ten p.m.",
+          "transcript": "We close at 3.10 PM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.6143772310057223
+        },
+        {
+          "text": "We close at five ten p.m.",
+          "transcript": "We close at 5.10 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.610981056847977
+        },
+        {
+          "text": "We close at ten a.m.",
+          "transcript": "We close at 10 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.624979951052127
+        },
+        {
+          "text": "We close at nine ten a.m.",
+          "transcript": "We close at 9.10 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.317314653355187
+        },
+        {
+          "text": "We close at six oh five p.m.",
+          "transcript": "We close at 6 and 5 p.m.",
+          "errors": 1,
+          "words": 8,
+          "aligned_mel_db": 3.9857174090326652
+        },
+        {
+          "text": "We close at seven a.m.",
+          "transcript": "We close at 7 am.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.36492519603879
+        },
+        {
+          "text": "We close at eleven thirty a.m.",
+          "transcript": "We close at 11.30 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.3246667521498203
+        },
+        {
+          "text": "We close at seven forty a.m.",
+          "transcript": "We close at 7.40 AM.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.270402814602396
+        },
+        {
+          "text": "We close at twelve fifty p.m.",
+          "transcript": "We close at 12.50 pm.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.5461284049993016
+        },
+        {
+          "text": "We close at ten fifty five a.m.",
+          "transcript": "We close at 10.55 am.",
+          "errors": 0,
+          "words": 8,
+          "aligned_mel_db": 3.6889118117021487
+        },
+        {
+          "text": "We close at four thirty p.m.",
+          "transcript": "We close at 4.30 p.m.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.0289271361796053
+        },
+        {
+          "text": "We close at nine twenty a.m.",
+          "transcript": "We close at 9.20 am.",
+          "errors": 0,
+          "words": 7,
+          "aligned_mel_db": 3.4327095045324203
+        },
+        {
+          "text": "Please use room three eight seven.",
+          "transcript": "Please use room 387.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.257959389211983
+        },
+        {
+          "text": "Please use room three nine six.",
+          "transcript": "Please use Room 396.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.1468858623685847
+        },
+        {
+          "text": "Please use room two three four.",
+          "transcript": "Please use room 234.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3621363839311837
+        },
+        {
+          "text": "Please use room one four zero.",
+          "transcript": "Please use room 140.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5655669217374935
+        },
+        {
+          "text": "Please use room one zero two.",
+          "transcript": "Please use room 102.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.5326541877939737
+        },
+        {
+          "text": "Please use room one seven nine.",
+          "transcript": "Please use room 179.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.358801267460627
+        },
+        {
+          "text": "Please use room one five three.",
+          "transcript": "Please use room 153.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0380345397244235
+        },
+        {
+          "text": "Please use room three six nine.",
+          "transcript": "Please use room 369.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.0017641695001487
+        },
+        {
+          "text": "Please use room two five four.",
+          "transcript": "Please use room 254.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.996001553746524
+        },
+        {
+          "text": "Please use room two seven six.",
+          "transcript": "Please use Room 276.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.105766370839028
+        },
+        {
+          "text": "Please use room three seven six.",
+          "transcript": "Please use room 376.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.982947973091354
+        },
+        {
+          "text": "Please use room one one eight.",
+          "transcript": "Please use room 118.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.579317863675886
+        },
+        {
+          "text": "Please use room three four seven.",
+          "transcript": "Please use room 347.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.972551542480281
+        },
+        {
+          "text": "Please use room three zero five.",
+          "transcript": "Please use room 305.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4462152316106374
+        },
+        {
+          "text": "Please use room one zero six.",
+          "transcript": "Please use room 106.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.16309700147653
+        },
+        {
+          "text": "Please use room one six three.",
+          "transcript": "Please use room 163.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.2557018403025317
+        },
+        {
+          "text": "Please use room three four nine.",
+          "transcript": "Please use room 349.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.182090072004949
+        },
+        {
+          "text": "Please use room three one seven.",
+          "transcript": "Please use room 317.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.361626687971403
+        },
+        {
+          "text": "Please use room two five nine.",
+          "transcript": "Please use room 259.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3463906129844445
+        },
+        {
+          "text": "Please use room one two eight.",
+          "transcript": "Please use room 128",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.3474813562221573
+        },
+        {
+          "text": "Please use room two two nine.",
+          "transcript": "Please use Room 229.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.4969823408780876
+        },
+        {
+          "text": "Please use room two nine three.",
+          "transcript": "Please use room 293.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.206727844730579
+        },
+        {
+          "text": "Please use room three nine seven.",
+          "transcript": "Please use Room 397.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.282172056165868
+        },
+        {
+          "text": "Please use room three eight six.",
+          "transcript": "Please use room 386.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 3.159430137867201
+        },
+        {
+          "text": "Please use room one three five.",
+          "transcript": "Please use room 135.",
+          "errors": 0,
+          "words": 6,
+          "aligned_mel_db": 2.8948972968194546
+        },
+        {
+          "text": "I don't know.",
+          "transcript": "I don't know.",
+          "errors": 0,
+          "words": 3,
+          "aligned_mel_db": 2.029872254119673
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "split": "development",
+  "parent": "receptionist-candidate-05",
+  "reader_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "selection": {
+    "path": "runs/receptionist-reader-rehearsal-01/training/reader-000500.pt",
+    "sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+    "selected": {
+      "step": 500,
+      "supported_exact": 1539,
+      "supported": 1904,
+      "missing_null": 559,
+      "missing": 616,
+      "retention": {
+        "archive": {
+          "supported_exact": 428,
+          "supported": 448,
+          "missing_null": 238,
+          "missing": 272
+        },
+        "ordinary": {
+          "supported_exact": 600,
+          "supported": 600,
+          "missing_null": 120,
+          "missing": 120
+        }
+      }
+    },
+    "passes_retention": true
+  },
+  "training": {
+    "provenance": {
+      "design": "b08bbde562857c9411701a2337eb1bb41841cfc95353f577c2311263f8b3c7dc",
+      "parent": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "banks": {
+        "fit": "dbfc18a03fba45c7e8b6b20dde14d4f986479f86f7c830122f68cfb9996b4216",
+        "calibration": "f33619ec9e6dae440d5e0a6b0bc04a4111fe38b2cdfbc13c4b622d56a31ca425",
+        "rehearsal_fit": "e67372e5c42bdeeb6ee20fc7b749ca90538401fbd737261533ade20148ee927c",
+        "rehearsal_calibration": "fd2ce77ff002f2e7768437440bf36e59706718630436aec1a61576695ecea00b"
+      },
+      "seed": 1249,
+      "trainable_parameters": 333061,
+      "reader_parameters": 567942,
+      "rehearsal_design": "96d17373e9526a48f65503388a0d81fe610d19155e2f93ed1e5ea91b35df0947"
+    },
+    "history": [
+      {
+        "step": 0,
+        "supported_exact": 1101,
+        "supported": 1904,
+        "missing_null": 260,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 421,
+            "supported": 448,
+            "missing_null": 179,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 500,
+        "supported_exact": 1539,
+        "supported": 1904,
+        "missing_null": 559,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 428,
+            "supported": 448,
+            "missing_null": 238,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 1000,
+        "supported_exact": 1306,
+        "supported": 1904,
+        "missing_null": 547,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 422,
+            "supported": 448,
+            "missing_null": 246,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 1500,
+        "supported_exact": 1235,
+        "supported": 1904,
+        "missing_null": 560,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 429,
+            "supported": 448,
+            "missing_null": 245,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 2000,
+        "supported_exact": 1254,
+        "supported": 1904,
+        "missing_null": 518,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 428,
+            "supported": 448,
+            "missing_null": 247,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 2500,
+        "supported_exact": 1327,
+        "supported": 1904,
+        "missing_null": 589,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 418,
+            "supported": 448,
+            "missing_null": 257,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 3000,
+        "supported_exact": 1295,
+        "supported": 1904,
+        "missing_null": 581,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 416,
+            "supported": 448,
+            "missing_null": 255,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 3500,
+        "supported_exact": 1269,
+        "supported": 1904,
+        "missing_null": 571,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 424,
+            "supported": 448,
+            "missing_null": 255,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 4000,
+        "supported_exact": 1320,
+        "supported": 1904,
+        "missing_null": 580,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 420,
+            "supported": 448,
+            "missing_null": 251,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 4500,
+        "supported_exact": 1337,
+        "supported": 1904,
+        "missing_null": 584,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 423,
+            "supported": 448,
+            "missing_null": 254,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 5000,
+        "supported_exact": 1356,
+        "supported": 1904,
+        "missing_null": 579,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 425,
+            "supported": 448,
+            "missing_null": 250,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 5500,
+        "supported_exact": 1321,
+        "supported": 1904,
+        "missing_null": 578,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 426,
+            "supported": 448,
+            "missing_null": 251,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      },
+      {
+        "step": 6000,
+        "supported_exact": 1366,
+        "supported": 1904,
+        "missing_null": 573,
+        "missing": 616,
+        "retention": {
+          "archive": {
+            "supported_exact": 425,
+            "supported": 448,
+            "missing_null": 250,
+            "missing": 272
+          },
+          "ordinary": {
+            "supported_exact": 600,
+            "supported": 600,
+            "missing_null": 120,
+            "missing": 120
+          }
+        }
+      }
+    ]
+  },
+  "confirmation": {
+    "episodes": 192,
+    "passages": 288,
+    "bank_sha256": "609abf943bb89f194bd026a2295f957327c661d8bb3b0c0cf2c63817f5ec1a0b",
+    "trace_sha256": "7624e4bd110a887f5781041423091bfc5a83744b61e47b6405a41d0ba4787b98",
+    "scores": {
+      "parent": {
+        "all": {
+          "supported": 3455,
+          "supported_correct": 1774,
+          "missing": 865,
+          "missing_correct": 494
+        },
+        "revision": {
+          "supported": 2394,
+          "supported_correct": 771,
+          "missing": 486,
+          "missing_correct": 181
+        },
+        "ordinary": {
+          "missing": 80,
+          "missing_correct": 75,
+          "supported": 640,
+          "supported_correct": 629
+        },
+        "archive": {
+          "supported": 421,
+          "supported_correct": 374,
+          "missing": 299,
+          "missing_correct": 238
+        }
+      },
+      "challenger": {
+        "all": {
+          "supported": 3455,
+          "supported_correct": 2170,
+          "missing": 865,
+          "missing_correct": 789
+        },
+        "revision": {
+          "supported": 2394,
+          "supported_correct": 1221,
+          "missing": 486,
+          "missing_correct": 423
+        },
+        "ordinary": {
+          "missing": 80,
+          "missing_correct": 78,
+          "supported": 640,
+          "supported_correct": 618
+        },
+        "archive": {
+          "supported": 421,
+          "supported_correct": 331,
+          "missing": 299,
+          "missing_correct": 288
+        }
+      },
+      "first_fit": {
+        "all": {
+          "supported": 3455,
+          "supported_correct": 1985,
+          "missing": 865,
+          "missing_correct": 791
+        },
+        "revision": {
+          "supported": 2394,
+          "supported_correct": 1178,
+          "missing": 486,
+          "missing_correct": 428
+        },
+        "ordinary": {
+          "missing": 80,
+          "missing_correct": 79,
+          "supported": 640,
+          "supported_correct": 549
+        },
+        "archive": {
+          "supported": 421,
+          "supported_correct": 258,
+          "missing": 299,
+          "missing_correct": 284
+        }
+      }
+    },
+    "revision_pairs": {
+      "parent": {
+        "supported": {
+          "pairs": 1197,
+          "one": 571,
+          "neither": 526,
+          "both": 100
+        },
+        "missing": {
+          "pairs": 243,
+          "both": 86,
+          "neither": 148,
+          "one": 9
+        }
+      },
+      "challenger": {
+        "supported": {
+          "pairs": 1197,
+          "neither": 313,
+          "one": 547,
+          "both": 337
+        },
+        "missing": {
+          "pairs": 243,
+          "both": 206,
+          "neither": 26,
+          "one": 11
+        }
+      },
+      "first_fit": {
+        "supported": {
+          "pairs": 1197,
+          "neither": 382,
+          "one": 452,
+          "both": 363
+        },
+        "missing": {
+          "pairs": 243,
+          "both": 208,
+          "neither": 23,
+          "one": 12
+        }
+      }
+    }
+  },
+  "fresh": {
+    "episodes": 96,
+    "passages": 168,
+    "bank_sha256": "9fbaff290979d4af800308a445c925a00e6845d8ecb98b4967202270a03ef70b",
+    "trace_sha256": "fda0e1a638e0005344fbfe8538b8262c54e60ed685388b3bcbf5f4af42a59a2d",
+    "scores": {
+      "parent": {
+        "all": {
+          "missing": 521,
+          "missing_correct": 166,
+          "supported": 1999,
+          "supported_correct": 1169
+        },
+        "revision": {
+          "missing": 432,
+          "missing_correct": 101,
+          "supported": 1728,
+          "supported_correct": 911
+        },
+        "archive": {
+          "supported": 111,
+          "supported_correct": 101,
+          "missing": 69,
+          "missing_correct": 46
+        },
+        "ordinary": {
+          "supported": 160,
+          "supported_correct": 157,
+          "missing": 20,
+          "missing_correct": 19
+        }
+      },
+      "challenger": {
+        "all": {
+          "missing": 521,
+          "missing_correct": 460,
+          "supported": 1999,
+          "supported_correct": 1525
+        },
+        "revision": {
+          "missing": 432,
+          "missing_correct": 379,
+          "supported": 1728,
+          "supported_correct": 1290
+        },
+        "archive": {
+          "supported": 111,
+          "supported_correct": 81,
+          "missing": 69,
+          "missing_correct": 62
+        },
+        "ordinary": {
+          "supported": 160,
+          "supported_correct": 154,
+          "missing": 20,
+          "missing_correct": 19
+        }
+      }
+    },
+    "revision_pairs": {
+      "parent": {
+        "missing": {
+          "pairs": 216,
+          "one": 17,
+          "neither": 157,
+          "both": 42
+        },
+        "supported": {
+          "pairs": 864,
+          "both": 237,
+          "one": 437,
+          "neither": 190
+        }
+      },
+      "challenger": {
+        "missing": {
+          "pairs": 216,
+          "both": 185,
+          "neither": 22,
+          "one": 9
+        },
+        "supported": {
+          "pairs": 864,
+          "both": 545,
+          "neither": 119,
+          "one": 200
+        }
+      }
+    }
+  },
+  "microphone": {
+    "answerability": {
+      "recordings": 36,
+      "trials": 72,
+      "parent": {
+        "missing_first": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 2,
+          "content_correct": 10,
+          "spoken_correct": 10
+        },
+        "missing_second": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 3,
+          "content_correct": 10,
+          "spoken_correct": 10
+        },
+        "supported_first": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 11,
+          "content_correct": 11,
+          "spoken_correct": 11
+        },
+        "supported_second": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 12,
+          "content_correct": 12,
+          "spoken_correct": 11
+        }
+      },
+      "challenger": {
+        "missing_first": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "missing_second": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "supported_first": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 17,
+          "content_correct": 17,
+          "spoken_correct": 17
+        },
+        "supported_second": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 16,
+          "content_correct": 16,
+          "spoken_correct": 15
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 35,
+          "gained": 31,
+          "lost": 6
+        },
+        "content_correct": {
+          "unchanged": 46,
+          "gained": 20,
+          "lost": 6
+        },
+        "spoken_correct": {
+          "unchanged": 46,
+          "gained": 20,
+          "lost": 6
+        }
+      },
+      "correctly_spoken_both_revisions": {
+        "missing": {
+          "parent": 9,
+          "challenger": 12
+        },
+        "supported": {
+          "parent": 8,
+          "challenger": 11
+        }
+      },
+      "plan_outcomes": {
+        "parent": {
+          "missing": {
+            "correct plan": 20,
+            "different field for the requested day": 3,
+            "other incorrect span": 1
+          },
+          "supported": {
+            "correct plan": 23,
+            "reader returned null": 8,
+            "obsolete sentence": 10,
+            "requested field for a different day": 6,
+            "selected text could not be spoken as the requested field": 1
+          }
+        },
+        "challenger": {
+          "missing": {
+            "correct plan": 24
+          },
+          "supported": {
+            "correct plan": 33,
+            "obsolete sentence": 6,
+            "reader returned null": 6,
+            "requested field for a different day": 3
+          }
+        }
+      },
+      "trace_sha256": "7d93b38345a4505bcafa70e7b85e54c834e363e18aa5a327f2c42db1dfc14fad"
+    },
+    "weekdays": {
+      "recordings": 90,
+      "trials": 90,
+      "parent": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 36,
+          "content_correct": 36,
+          "spoken_correct": 36
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 13
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 87,
+          "total": 89
+        }
+      },
+      "challenger": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 34,
+          "content_correct": 34,
+          "spoken_correct": 34
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 13,
+          "content_correct": 13,
+          "spoken_correct": 11
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 85,
+          "total": 89
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 88,
+          "lost": 2
+        },
+        "content_correct": {
+          "unchanged": 88,
+          "lost": 2
+        },
+        "spoken_correct": {
+          "unchanged": 88,
+          "lost": 2
+        }
+      },
+      "correctly_spoken_both_revisions": {},
+      "trace_sha256": "c0a313aa321763100ac34ebd238e5726a6524af8c62e5949838bb73cbf95228c"
+    }
+  },
+  "scope": "Fresh passage scores use the intended day and field. The two offline microphone panels use recorded English requests and the actual audio from candidate 05's fixed voice, transcribed with Whisper. No final-split evaluation or live listener rating."
+}

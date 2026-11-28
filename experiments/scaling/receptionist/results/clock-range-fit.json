@@ -1,0 +1,24 @@
+{
+  "conditions": {
+    "seed": 37,
+    "steps": 10000,
+    "parent": "f904a35ccba9691c0bcb7cc55247c92657c847969fde5f67e1caa44c7a0e5ff0",
+    "bank": "5cc23b43b55dcad96dc4b25cc83bbd3081970418ee5eb7ebba81db4de9ad7289",
+    "confirmation": "5dea76b4b91a27910873e0e563a59680d38929d16222583f51ff16afab9182d6",
+    "sources": {
+      "range_fit.py": "72493cb07678a869529c70c9da6a891097851aba327f84b149f9efdef03e2b9e",
+      "range_data.py": "0db5de7aa83fe789eb37a918ae2bee72b2ccaf62eff6f88399d06786f842e6a9",
+      "range_reader.py": "7994b3118d00de9e17d063f28e27fe6fe3b22dea2e31e69f30025fbf4e4b6f8f",
+      "model.safetensors": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+      "tokenizer.json": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1"
+    }
+  },
+  "readers": {
+    "normalized": "88cee1da8dd4ac455f389306c037ea9bf4990fe967e58983b1d8b72daa4b7463",
+    "ranges": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2"
+  },
+  "trainable": 307403,
+  "completed": 10000,
+  "schedules": 1536,
+  "handbook_negatives": 384
+}

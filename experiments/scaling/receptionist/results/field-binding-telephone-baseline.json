@@ -1,0 +1,53 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "human": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+    "design": "c9f730afb1cd9cb1657795abd66e07386eae95ec948f668e9c9c812fa8750216",
+    "evaluation": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+    "generator": "e053ab971ea4b59321add568dc4755e2a08991149490c9808ca8d2b75abb191f"
+  },
+  "scores": {
+    "current": {
+      "calls": 36,
+      "recognized": 8,
+      "correct_source": 36,
+      "exact_spans": 7,
+      "audible": 7,
+      "joint": 7
+    },
+    "opening-withdrawn": {
+      "calls": 36,
+      "recognized": 8,
+      "correct_source": 36,
+      "exact_spans": 1,
+      "audible": 7,
+      "joint": 1
+    },
+    "closing-withdrawn": {
+      "calls": 36,
+      "recognized": 8,
+      "correct_source": 36,
+      "exact_spans": 1,
+      "audible": 6,
+      "joint": 1
+    },
+    "empty": {
+      "calls": 36,
+      "recognized": 8,
+      "correct_source": 36,
+      "exact_spans": 8,
+      "audible": 36,
+      "joint": 8
+    }
+  },
+  "total": {
+    "callers": 36,
+    "complete": 0,
+    "all_three_nonempty": 0
+  }
+}

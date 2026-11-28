@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Fluffy · $title voice lab</title>
+<style>
+:root {color-scheme:light; --ink:#1c332c; --forest:#224f40; --muted:#53665b; --line:#cbd4c6; --paper:#f4f5ed; --card:#fcfcf6; --mono:"IBM Plex Mono",ui-monospace,monospace}
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:var(--paper); font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+main,nav {width:min(1050px,100% - 40px);margin:auto}
+nav {display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:20px 0;font-size:.9rem;color:var(--muted)}
+nav strong {font-weight:750;letter-spacing:-.045em;color:var(--ink);font-size:1.3rem}
+.brandmark {display:inline-flex;align-items:center;gap:3px;height:26px}
+.brandmark i {display:block;height:11px;width:3px;border-radius:4px;background:var(--forest)}
+.brandmark i:nth-child(2),.brandmark i:nth-child(4) {height:20px}.brandmark i:nth-child(3){height:26px}
+header {display:flex;align-items:end;justify-content:space-between;gap:24px;padding:34px 0 24px}
+h1,h2,p{margin:0} h1 {font-family:"Instrument Serif",Georgia,serif;font-size:clamp(2.6rem,6vw,4.25rem);font-weight:500;line-height:1;letter-spacing:-.055em}
+h2 {font-size:1.12rem;letter-spacing:-.025em}
+header p {color:var(--muted);margin-top:10px}
+.hardware,.tag {font: .77rem var(--mono);color:var(--forest)}
+.hardware {white-space:nowrap;margin-bottom:4px}
+.layout {display:grid;grid-template-columns:1.04fr 1fr;gap:16px}
+.panel {min-width:0;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:22px}
+.console {background:var(--forest);color:#f6f7e9;border-color:var(--forest)}
+.row,.buttons {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row {justify-content:space-between}
+.status {font: .8rem var(--mono);color:#d7e6c9}
+.question {font:500 clamp(1.45rem,3vw,2rem)/1.18 "Instrument Serif",Georgia,serif;letter-spacing:-.025em;margin:17px 0}
+.prompt,.console small {color:#d6e4d3;font-size:.84rem}
+.buttons {margin:18px 0}
+button,select {font:inherit}
+button {border:1px solid transparent;line-height:1.15;padding:11px 14px;border-radius:7px;cursor:pointer;font-weight:650}
+button:disabled {opacity:.6;cursor:wait}
+#toggle {background:#e4f1ac;color:#1d3d31}
+.secondary {background:transparent;color:#f0f5e8;border-color:#9cb6a6}
+button:focus-visible,select:focus-visible {outline:3px solid #ce8f35;outline-offset:3px}
+meter {width:7rem;height:12px;accent-color:#c6e292;vertical-align:middle}
+meter::-webkit-meter-bar {background:#426757;border:0}meter::-webkit-meter-optimum-value {background:#c6e292}
+.metrics {display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:14px;padding-top:12px;border-top:1px solid #547463}
+.metrics strong {display:block;font:1.08rem var(--mono)} .metrics small {font-size:.72rem}
+select {color:var(--ink);background:var(--card);padding:8px 28px 8px 10px;border:1px solid var(--line);border-radius:6px;width:100%;margin:12px 0}
+.passage {padding:14px 16px;background:#eef1e4;border-left:3px solid #819c6e;border-radius:2px 7px 7px 2px;white-space:pre-wrap;overflow-wrap:anywhere;font: .93rem/1.55 var(--mono)}
+mark {background:#dfec9a;color:#152a18;border-radius:2px}
+.hint {color:var(--muted);font-size:.85rem;margin-top:10px}
+.response {margin-top:16px}
+.plan {font:500 1.5rem/1.3 "Instrument Serif",Georgia,serif;margin:10px 0 16px;overflow-wrap:anywhere}
+dl {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:12px;margin:0}
+dt {color:var(--muted);font-size:.8rem} dd {margin:4px 0 0;font: .83rem/1.45 var(--mono);overflow-wrap:anywhere}
+details {margin:16px 0 24px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.85rem}
+summary {cursor:pointer} ul {margin:8px 0;padding-left:22px}
+.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px){main,nav{width:min(100% - 24px,540px)}header{display:block;padding:22px 0 18px}.hardware{display:block;margin-top:12px}.layout,dl{grid-template-columns:1fr}.panel{padding:16px}.metrics{gap:4px}}
+.topic-list {display:flex;gap:6px;flex-wrap:wrap;border:0;margin:15px 0 0;padding:0}
+.topic-list legend {font-size:.83rem;color:#d6e4d3;margin-bottom:6px;padding:0}
+.topic-list label {cursor:pointer;position:relative}
+.topic-list span {display:inline-block;padding:5px 9px;border:1px solid #94af9c;border-radius:6px;font-size:.82rem}
+.topic-list input:checked + span {background:#f0f6df;color:var(--forest);border-color:#f0f6df}
+.topic-list input:focus-visible + span {outline:3px solid #ce8f35;outline-offset:2px}
+.topic-list input:disabled + span {cursor:default}
+.source-list {margin:10px 0 0;padding-left:1.4rem;font-size:.84rem}
+.source-list li {padding:2px 0}.source-list .selected {font-weight:700;color:var(--forest)}
+#hits-panel {margin:12px 0 0}
+</style>
+</head>
+<body>
+<nav aria-label="Application"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong>Fluffy</strong><span aria-hidden="true">/</span> Voice lab</nav>
+<main>
+<header><div><h1>$title</h1><p>$description</p></div>
+<span class="hardware">$device · $model · 24 kHz</span></header>
+<div class="layout">
+<section class="panel console" aria-labelledby="session-title">
+<div class="row"><h2 id="session-title">Voice session</h2><span class="status" role="status" id="state">Ready</span></div>
+$question_controls
+<p class="question" id="question">“$question”</p>
+<p class="prompt">$input_help</p>
+<div class="buttons"><button id="toggle">Start microphone</button>$sample</div>
+<label><small>Input level</small> <meter id="meter" min="0" max="0.12" value="0"></meter></label>
+<div class="metrics"><div><strong id="sent">0</strong><small>Input frames</small></div><div><strong id="returned">0</strong><small>Returned</small></div><div><strong id="voiced">0</strong><small>Audible</small></div><div><strong id="misses">0</strong><small>Missed slots</small></div></div><span id="counts" class="sr"></span>
+</section>
+<section class="panel" aria-labelledby="handbook-title">
+<div class="row"><h2 id="handbook-title"><label for="handbook">$handbook</label></h2><span id="edition" class="tag"></span></div>
+<select id="handbook">$editions</select>
+<p class="passage" id="passage"></p>
+$handbook_facts
+<p class="hint" id="handbook-state" role="status"></p>
+$source_details
+</section>
+</div>
+<section class="panel response" aria-labelledby="reply-title">
+<div class="row"><h2 id="reply-title">Assistant response</h2><span id="turn-status" class="tag" role="status">Awaiting input</span></div>
+<p class="plan" id="plan">The next speech plan will appear here.</p>
+<dl><div><dt>Interpreted request</dt><dd id="request">—</dd></div><div><dt>SEARCH query</dt><dd id="query">—</dd></div><div><dt>READ source and evidence</dt><dd id="read">—</dd></div></dl>
+</section>
+<details><summary>Session log and checkpoint</summary><p>Reader <code>$reader</code>. Stopping saves assistant playout and timing locally. Microphone audio is excluded from the report.</p><ul id="events" aria-label="Trial events"></ul></details>
+</main>
+<script type="module">
+document.addEventListener("duplex-opening", () => {
+  for (const key of ["sent","returned","voiced","misses"]) document.getElementById(key).textContent = "0";
+});
+document.addEventListener("duplex-levels", ({detail}) => {
+  for (const key of ["sent","returned","voiced","misses"]) document.getElementById(key).textContent = detail[key];
+});
+$behavior
+</script>
+<script type="module" src="/duplex-client.js"></script>
+</body></html>

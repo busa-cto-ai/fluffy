@@ -1,0 +1,10 @@
+{
+  "seed": 71024, "split": "calibration-short-facts",
+  "forms": [
+    ["The time we open is {}", "We open the desk at {}"],
+    ["The time we close is {}", "We close the desk at {}"],
+    ["The room number is {}", "Please come to room {}"]
+  ],
+  "sampling": "Eight distinct train-partition values per form. For each time form select four morning and four afternoon values. Keep texts separate from all four fitted voice inventories. The voice receives the literal utterance without any site, weekday or schedule. Use the single admitted American-English reference voice, 24 kHz PCM and at least half a second of trailing digital silence.",
+  "comparison": "Compare candidate 05 with the previously selected step-9000 own-prefix acoustic adapter. Hold the voice text, codec and phone dictionary fixed. Score exact Whisper transcripts, word error, exact normalized numeric suffix including meridiem, and median aligned spectral error against the frozen Mimi reconstruction for each utterance. Report room and time separately. This is an acoustic calibration panel for subsequent fits."
+}

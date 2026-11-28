@@ -1,0 +1,34 @@
+{
+  "split": "development",
+  "normalization": "identical current English time, room and abstention normalization applied to both sets of saved transcripts",
+  "runs": {
+    "receptionist-development-speech-01": {
+      "spoken_correct": {
+        "empty": 15,
+        "irrelevant": 15,
+        "archived": 15,
+        "missing_field": 15,
+        "current": 12,
+        "revision": 9,
+        "swap_descriptions": 9
+      },
+      "both_versions_correct": 8,
+      "n_recordings": 15,
+      "trials": 105
+    },
+    "receptionist-development-speech-rich-01": {
+      "spoken_correct": {
+        "empty": 15,
+        "irrelevant": 15,
+        "archived": 15,
+        "missing_field": 15,
+        "revision": 12,
+        "swap_descriptions": 14,
+        "current": 13
+      },
+      "both_versions_correct": 11,
+      "n_recordings": 15,
+      "trials": 105
+    }
+  }
+}

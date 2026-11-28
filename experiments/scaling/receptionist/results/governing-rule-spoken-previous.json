@@ -1,0 +1,193 @@
+{
+  "inheritance": {
+    "conditions": {
+      "inherit": {
+        "calls": 20,
+        "bound": 20,
+        "span": 14,
+        "audible": 14,
+        "exact_sentence": 14
+      }
+    },
+    "perfect": 14,
+    "callers": 20,
+    "example": [
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "inheritance",
+        "edit": "inherit",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 204,
+          "span": {
+            "span": [
+              278,
+              283
+            ],
+            "value": "10:55"
+          },
+          "answer": "We open at ten fifty five a.m."
+        },
+        "body_sha256": "5afd9b54bd4b79e430a374b6007246b514b005c4c8e24225fcbe667e5d4cdca8",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at ten fifty five a.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 204,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              278,
+              283
+            ],
+            "value": "10:55"
+          },
+          "read_to_decision_ms": 47.58616001345217,
+          "tick": 69
+        },
+        "heard": "We open at 10.55 a.m.",
+        "wav": "field-paired-0-0-0-af_aoede-0-inheritance-inherit.wav",
+        "sha256": "f2e312937a27e5f72a997d3306be6f1575b634f529df4e756da8144a41a94641",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      }
+    ]
+  },
+  "inline": {
+    "conditions": {
+      "default": {
+        "calls": 20,
+        "bound": 20,
+        "span": 10,
+        "audible": 10,
+        "exact_sentence": 10
+      },
+      "deleted": {
+        "calls": 20,
+        "bound": 20,
+        "span": 8,
+        "audible": 8,
+        "exact_sentence": 8
+      },
+      "empty": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "exception": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "other-day": {
+        "calls": 20,
+        "bound": 20,
+        "span": 12,
+        "audible": 12,
+        "exact_sentence": 12
+      }
+    },
+    "perfect": 0,
+    "callers": 20
+  },
+  "paragraph": {
+    "conditions": {
+      "default": {
+        "calls": 20,
+        "bound": 20,
+        "span": 12,
+        "audible": 12,
+        "exact_sentence": 12
+      },
+      "deleted": {
+        "calls": 20,
+        "bound": 20,
+        "span": 6,
+        "audible": 8,
+        "exact_sentence": 8
+      },
+      "empty": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "exception": {
+        "calls": 20,
+        "bound": 20,
+        "span": 10,
+        "audible": 10,
+        "exact_sentence": 10
+      },
+      "other-day": {
+        "calls": 20,
+        "bound": 20,
+        "span": 4,
+        "audible": 4,
+        "exact_sentence": 4
+      }
+    },
+    "perfect": 0,
+    "callers": 20
+  },
+  "human": {
+    "conditions": {
+      "deleted": {
+        "calls": 36,
+        "bound": 36,
+        "span": 32,
+        "audible": 32,
+        "exact_sentence": 32
+      },
+      "empty": {
+        "calls": 36,
+        "bound": 36,
+        "span": 36,
+        "audible": 36,
+        "exact_sentence": 36
+      },
+      "original": {
+        "calls": 36,
+        "bound": 36,
+        "span": 0,
+        "audible": 0,
+        "exact_sentence": 0
+      },
+      "revised": {
+        "calls": 36,
+        "bound": 36,
+        "span": 0,
+        "audible": 0,
+        "exact_sentence": 0
+      }
+    },
+    "perfect": 0,
+    "callers": 36,
+    "both_editions": 0,
+    "heard_both_fields": 8
+  }
+}

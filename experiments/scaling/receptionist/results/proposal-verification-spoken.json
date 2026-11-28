@@ -1,0 +1,281 @@
+{
+  "design": "2910f6ab61c8ab488361394c7ebf7ed59b70810895b300839fbc2188d042bbe0",
+  "admission": "fbd39eb2d239c23287d9fb040a4d7823c7ae073cb190633975502c4b2460f539",
+  "recordings": 48,
+  "scripts": 24,
+  "arms": {
+    "parent": {
+      "difference_from_parent_paired_script_bootstrap_95": {
+        "supported_spoken": [
+          0,
+          0
+        ],
+        "deleted_spoken_abstention": [
+          0,
+          0
+        ],
+        "all_four_spoken": [
+          0,
+          0
+        ]
+      },
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "trace": "ba872c4de6f94c9ce8d47ae82077be91687db87d077fe7b1d890698cf821e20f",
+      "scores": {
+        "calls": 240,
+        "one_completed_turn": 240,
+        "request_correct": 185,
+        "source_correct": 240,
+        "intact_spoken_correct": 19,
+        "populated_source_correct": 192,
+        "supported": 144,
+        "supported_span_correct": 61,
+        "supported_correct_planned": 61,
+        "supported_correct_spoken": 53,
+        "supported_correct_spoken_with_correct_request_and_source": 52,
+        "supported_with_correct_request_and_source": 111,
+        "supported_wrong_fact_planned": 35,
+        "revised_spoken_correct": 15,
+        "requested_deleted_spoken_correct": 34,
+        "requested_deleted_wrong_fact_planned": 14,
+        "other_deleted_spoken_correct": 19,
+        "empty_spoken_correct": 48,
+        "empty_wrong_fact_planned": 0,
+        "all_four_spoken": 9
+      },
+      "by_caller": {
+        "af_sarah": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 65,
+          "source_correct": 120,
+          "intact_spoken_correct": 7,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 23,
+          "supported_correct_planned": 23,
+          "supported_correct_spoken": 19,
+          "supported_correct_spoken_with_correct_request_and_source": 18,
+          "supported_with_correct_request_and_source": 39,
+          "supported_wrong_fact_planned": 24,
+          "revised_spoken_correct": 5,
+          "requested_deleted_spoken_correct": 16,
+          "requested_deleted_wrong_fact_planned": 8,
+          "other_deleted_spoken_correct": 7,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 3
+        },
+        "am_adam": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 120,
+          "source_correct": 120,
+          "intact_spoken_correct": 12,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 38,
+          "supported_correct_planned": 38,
+          "supported_correct_spoken": 34,
+          "supported_correct_spoken_with_correct_request_and_source": 34,
+          "supported_with_correct_request_and_source": 72,
+          "supported_wrong_fact_planned": 11,
+          "revised_spoken_correct": 10,
+          "requested_deleted_spoken_correct": 18,
+          "requested_deleted_wrong_fact_planned": 6,
+          "other_deleted_spoken_correct": 12,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 6
+        }
+      }
+    },
+    "confidence": {
+      "difference_from_parent_paired_script_bootstrap_95": {
+        "supported_spoken": [
+          -18,
+          3
+        ],
+        "deleted_spoken_abstention": [
+          -2,
+          7
+        ],
+        "all_four_spoken": [
+          -6,
+          3
+        ]
+      },
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "947dd58c18e10dee80e44740c04735074a6e3d32463e14c00f2eaa76a83c8f1f",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "trace": "58ae41fe55154f3f1fe9f014fa95b9c50115733233f6a8eb65f7553c395a6407",
+      "scores": {
+        "calls": 240,
+        "one_completed_turn": 240,
+        "request_correct": 185,
+        "source_correct": 240,
+        "intact_spoken_correct": 17,
+        "populated_source_correct": 192,
+        "supported": 144,
+        "supported_span_correct": 50,
+        "supported_correct_planned": 50,
+        "supported_correct_spoken": 46,
+        "supported_correct_spoken_with_correct_request_and_source": 44,
+        "supported_with_correct_request_and_source": 111,
+        "supported_wrong_fact_planned": 27,
+        "revised_spoken_correct": 14,
+        "requested_deleted_spoken_correct": 36,
+        "requested_deleted_wrong_fact_planned": 12,
+        "other_deleted_spoken_correct": 15,
+        "empty_spoken_correct": 48,
+        "empty_wrong_fact_planned": 0,
+        "all_four_spoken": 8
+      },
+      "by_caller": {
+        "af_sarah": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 65,
+          "source_correct": 120,
+          "intact_spoken_correct": 7,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 19,
+          "supported_correct_planned": 19,
+          "supported_correct_spoken": 17,
+          "supported_correct_spoken_with_correct_request_and_source": 15,
+          "supported_with_correct_request_and_source": 39,
+          "supported_wrong_fact_planned": 21,
+          "revised_spoken_correct": 5,
+          "requested_deleted_spoken_correct": 16,
+          "requested_deleted_wrong_fact_planned": 8,
+          "other_deleted_spoken_correct": 5,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 2
+        },
+        "am_adam": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 120,
+          "source_correct": 120,
+          "intact_spoken_correct": 10,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 31,
+          "supported_correct_planned": 31,
+          "supported_correct_spoken": 29,
+          "supported_correct_spoken_with_correct_request_and_source": 29,
+          "supported_with_correct_request_and_source": 72,
+          "supported_wrong_fact_planned": 6,
+          "revised_spoken_correct": 9,
+          "requested_deleted_spoken_correct": 20,
+          "requested_deleted_wrong_fact_planned": 4,
+          "other_deleted_spoken_correct": 10,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 6
+        }
+      }
+    },
+    "span": {
+      "difference_from_parent_paired_script_bootstrap_95": {
+        "supported_spoken": [
+          -12,
+          19
+        ],
+        "deleted_spoken_abstention": [
+          -9,
+          7
+        ],
+        "all_four_spoken": [
+          -4,
+          5
+        ]
+      },
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "29c18f58a558dd41099c37ad297fc5f89e7a735978a571d6fdc2a98c69f28887",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "trace": "717c0812b28ad5c9907a7066db83ac81bb9a98926d5d00f2918b24e7b8baf951",
+      "scores": {
+        "calls": 240,
+        "one_completed_turn": 240,
+        "request_correct": 185,
+        "source_correct": 240,
+        "intact_spoken_correct": 21,
+        "populated_source_correct": 192,
+        "supported": 144,
+        "supported_span_correct": 63,
+        "supported_correct_planned": 64,
+        "supported_correct_spoken": 56,
+        "supported_correct_spoken_with_correct_request_and_source": 55,
+        "supported_with_correct_request_and_source": 111,
+        "supported_wrong_fact_planned": 34,
+        "revised_spoken_correct": 21,
+        "requested_deleted_spoken_correct": 33,
+        "requested_deleted_wrong_fact_planned": 15,
+        "other_deleted_spoken_correct": 14,
+        "empty_spoken_correct": 48,
+        "empty_wrong_fact_planned": 0,
+        "all_four_spoken": 9
+      },
+      "by_caller": {
+        "af_sarah": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 65,
+          "source_correct": 120,
+          "intact_spoken_correct": 8,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 25,
+          "supported_correct_planned": 26,
+          "supported_correct_spoken": 22,
+          "supported_correct_spoken_with_correct_request_and_source": 21,
+          "supported_with_correct_request_and_source": 39,
+          "supported_wrong_fact_planned": 24,
+          "revised_spoken_correct": 9,
+          "requested_deleted_spoken_correct": 15,
+          "requested_deleted_wrong_fact_planned": 9,
+          "other_deleted_spoken_correct": 5,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 4
+        },
+        "am_adam": {
+          "calls": 120,
+          "one_completed_turn": 120,
+          "request_correct": 120,
+          "source_correct": 120,
+          "intact_spoken_correct": 13,
+          "populated_source_correct": 96,
+          "supported": 72,
+          "supported_span_correct": 38,
+          "supported_correct_planned": 38,
+          "supported_correct_spoken": 34,
+          "supported_correct_spoken_with_correct_request_and_source": 34,
+          "supported_with_correct_request_and_source": 72,
+          "supported_wrong_fact_planned": 10,
+          "revised_spoken_correct": 12,
+          "requested_deleted_spoken_correct": 18,
+          "requested_deleted_wrong_fact_planned": 6,
+          "other_deleted_spoken_correct": 9,
+          "empty_spoken_correct": 24,
+          "empty_wrong_fact_planned": 0,
+          "all_four_spoken": 5
+        }
+      }
+    }
+  }
+}

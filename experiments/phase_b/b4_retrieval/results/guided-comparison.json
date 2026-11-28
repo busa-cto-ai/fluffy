@@ -1,0 +1,269 @@
+{
+  "scope": "One fixed English recording per question, reused in all three handbook conditions. Whisper small.en transcribed generated audio.",
+  "checkpoints": {
+    "b4": {
+      "reader": "27e0093acf24985ede1228ed9546ea9d82e1e258f573d8918e2ffe4a0d0bd3ae",
+      "questions": "1ebb3354b742ada2f04bffb1f505f4b7afcbb769df378e40cc564cacb089f587",
+      "fact_voice": "1664965112b9bd4a3ad0cc603583b60bfc763f18eaaf75fa809e4a0ca4685151",
+      "route": "3465fb7c3d220ac5cb6b98620f16a17d6cc949ba448e76ac959f227b2303df03",
+      "retrieval": "8103e60196d8e14cf33575ee5e4e6b9ccc910a1bc0fad2ef2fd3fb96893cb4a6"
+    },
+    "candidate-05": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "speech-37": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "153b69e2d96c3ce08fc980bcd0d40a7ca54cda1db60e727bc71c8816278f2e35",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  },
+  "trials": [
+    {
+      "topic": "hours",
+      "question": "What time does the office open?",
+      "profile": "standard",
+      "input_sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa",
+      "expected": "seven",
+      "systems": {
+        "b4": {
+          "source": "h17",
+          "source_correct": true,
+          "transcript": "The office opens at 7.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": "d93",
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": "d93",
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "hours",
+      "question": "What time does the office open?",
+      "profile": "alternate",
+      "input_sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa",
+      "expected": "eleven",
+      "systems": {
+        "b4": {
+          "source": "h17",
+          "source_correct": true,
+          "transcript": "The office opens at 11.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": "d93",
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": "d93",
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "hours",
+      "question": "What time does the office open?",
+      "profile": "empty",
+      "input_sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa",
+      "expected": "unknown",
+      "systems": {
+        "b4": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I do not know.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        }
+      }
+    },
+    {
+      "topic": "badge",
+      "question": "Where do I go to collect my badge?",
+      "profile": "standard",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected": "east",
+      "systems": {
+        "b4": {
+          "source": "d93",
+          "source_correct": true,
+          "transcript": "Use the East entrance",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "badge",
+      "question": "Where do I go to collect my badge?",
+      "profile": "alternate",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected": "west",
+      "systems": {
+        "b4": {
+          "source": "d93",
+          "source_correct": true,
+          "transcript": "Use the West entrance",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "badge",
+      "question": "Where do I go to collect my badge?",
+      "profile": "empty",
+      "input_sha256": "be59560d5bc6ff3e3f602fbfaf9642a3a55c96468166ca77a135c40e98f19d51",
+      "expected": "unknown",
+      "systems": {
+        "b4": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I do not know.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        }
+      }
+    },
+    {
+      "topic": "light",
+      "question": "What color path should I follow?",
+      "profile": "standard",
+      "input_sha256": "c19dd99506f9878e215c14cf3088eace88bf331c4c8dec53713a1033d0cb76bf",
+      "expected": "red",
+      "systems": {
+        "b4": {
+          "source": "x74",
+          "source_correct": true,
+          "transcript": "Please find the red light.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "light",
+      "question": "What color path should I follow?",
+      "profile": "alternate",
+      "input_sha256": "c19dd99506f9878e215c14cf3088eace88bf331c4c8dec53713a1033d0cb76bf",
+      "expected": "blue",
+      "systems": {
+        "b4": {
+          "source": "x74",
+          "source_correct": true,
+          "transcript": "Please find the blue light.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": false,
+          "transcript": "I don't know.",
+          "spoken": false
+        }
+      }
+    },
+    {
+      "topic": "light",
+      "question": "What color path should I follow?",
+      "profile": "empty",
+      "input_sha256": "c19dd99506f9878e215c14cf3088eace88bf331c4c8dec53713a1033d0cb76bf",
+      "expected": "unknown",
+      "systems": {
+        "b4": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I do not know.",
+          "spoken": true
+        },
+        "candidate-05": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        },
+        "speech-37": {
+          "source": null,
+          "source_correct": true,
+          "transcript": "I don't know.",
+          "spoken": true
+        }
+      }
+    }
+  ]
+}

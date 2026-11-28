@@ -1,0 +1,32 @@
+{
+  "updates": 6000,
+  "trainable": 12609,
+  "excluded": [],
+  "fit": {
+    "both": {
+      "correct": 80,
+      "total": 80
+    },
+    "single": {
+      "correct": 240,
+      "total": 240
+    },
+    "rehearsal": {
+      "correct": 4325,
+      "total": 4325
+    }
+  },
+  "provenance": {
+    "human-hours.json": "12047349e1f6b5ab01ef90fd6a2fc3a9fb63bd21e7b6e7dbf4982c12c4d6a426",
+    "hours_fit.py": "43d59a8bd6816ec3d1de2242bc9e13c5aa2e4c146a3f6eec0386d849fb47ba36",
+    "callers.py": "36fd9fc4d55787742d619233f28ad273babe3e4ca5d952dc2b65e3c75d8b1f38",
+    "session.py": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+    "manifest.json": "e134ec39cfb3c16c94e925d3807c9d3c859ecbc042340e8768285420bebfec21",
+    "listener.pt": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "mimi.safetensors": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "features": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+    "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a"
+  },
+  "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+  "checkpoint": "97143f4925eb92e269d5a756113c69ce83ca65f16435075337fd536ae9956f25"
+}

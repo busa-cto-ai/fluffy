@@ -1,0 +1,183 @@
+{
+  "scope": "Known weekday and field on previously reviewed development cases. Response scoring uses an exact supported span and the same value validator as live inference on deletions.",
+  "training": {
+    "design": "a9e21acfe818aced1ffd46a0d922f10799cbab32a0b72e06160dc15a209bf017",
+    "base_design": "a473c9bae3ac5ec6201f6d39f009d6917111b001d1eae2d003e3941f6e535119",
+    "features": {
+      "fit": "1e6ea4297e8a242a4d0e228b0fe6706b2d1c5d2252b4d9248a2e96b19a03f8ef",
+      "calibration": "283e045157dca34e0213c6e30786ad88bd2e0e095e165bc64401feabb7097ea5"
+    },
+    "reader": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+    "trainer": "d094d9da711f50db669f68b4b0135f60f4d49f14b708cee0e79fd90a03bc4fd1",
+    "support_head": "6bed9eadd8f514bd89f6057050c35684497d300164df84f518bd98dcdee04048",
+    "reply": "48c4be46cc305dd3149d4aa180c2b7418f12ac86328434323e2a329d66ea2c3b"
+  },
+  "train_triplets": 384,
+  "deletions_with_renderable_proposal": 84,
+  "calibration": [
+    {
+      "step": 0,
+      "handbooks": 48,
+      "intact_exact": 46,
+      "other_deleted_exact": 46,
+      "supported_exact": 92,
+      "missing_abstentions": 39,
+      "missing_nulls": 14,
+      "complete_triplets": 37
+    },
+    {
+      "step": 500,
+      "handbooks": 48,
+      "intact_exact": 43,
+      "other_deleted_exact": 46,
+      "supported_exact": 89,
+      "missing_abstentions": 46,
+      "missing_nulls": 25,
+      "complete_triplets": 42
+    },
+    {
+      "step": 1000,
+      "handbooks": 48,
+      "intact_exact": 43,
+      "other_deleted_exact": 46,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 23,
+      "complete_triplets": 40
+    },
+    {
+      "step": 1500,
+      "handbooks": 48,
+      "intact_exact": 43,
+      "other_deleted_exact": 46,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 20,
+      "complete_triplets": 40
+    },
+    {
+      "step": 2000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 45,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 20,
+      "complete_triplets": 41
+    },
+    {
+      "step": 2500,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 46,
+      "supported_exact": 90,
+      "missing_abstentions": 45,
+      "missing_nulls": 19,
+      "complete_triplets": 41
+    },
+    {
+      "step": 3000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 45,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 20,
+      "complete_triplets": 41
+    },
+    {
+      "step": 3500,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 45,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 21,
+      "complete_triplets": 41
+    },
+    {
+      "step": 4000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 45,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 20,
+      "complete_triplets": 41
+    },
+    {
+      "step": 4500,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 45,
+      "supported_exact": 89,
+      "missing_abstentions": 45,
+      "missing_nulls": 20,
+      "complete_triplets": 41
+    },
+    {
+      "step": 5000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "other_deleted_exact": 44,
+      "supported_exact": 88,
+      "missing_abstentions": 45,
+      "missing_nulls": 21,
+      "complete_triplets": 41
+    }
+  ],
+  "accepted_step": 0,
+  "evaluated_step": 500,
+  "reader_path": "runs/receptionist-response-support-01/training/reader-000500.pt",
+  "reader_sha256": "b49207a0146acbeed1ce8a66f1d65b2b79cc35567f234af9b377277f2f8b2312",
+  "fresh": {
+    "native": {
+      "handbooks": 96,
+      "intact_exact": 63,
+      "other_deleted_exact": 68,
+      "supported_exact": 131,
+      "missing_abstentions": 78,
+      "missing_nulls": 49,
+      "complete_triplets": 54
+    },
+    "prior_support": {
+      "response": {
+        "handbooks": 96,
+        "intact_exact": 53,
+        "other_deleted_exact": 67,
+        "supported_exact": 120,
+        "missing_abstentions": 87,
+        "missing_nulls": 76,
+        "complete_triplets": 46
+      },
+      "span": {
+        "handbooks": 96,
+        "intact_exact": 53,
+        "missing_abstained": 76,
+        "control_exact": 67,
+        "false_refusals_on_supported": 60,
+        "complete_triplets": 36
+      }
+    },
+    "response_support": {
+      "response": {
+        "handbooks": 96,
+        "intact_exact": 57,
+        "other_deleted_exact": 64,
+        "supported_exact": 121,
+        "missing_abstentions": 85,
+        "missing_nulls": 58,
+        "complete_triplets": 50
+      },
+      "span": {
+        "handbooks": 96,
+        "intact_exact": 57,
+        "missing_abstained": 58,
+        "control_exact": 64,
+        "false_refusals_on_supported": 53,
+        "complete_triplets": 24
+      }
+    }
+  },
+  "fresh_bank": "465ea6d72aae24c7d78994e9bade1f5679d22e23ee860eb3b74589367db487db"
+}

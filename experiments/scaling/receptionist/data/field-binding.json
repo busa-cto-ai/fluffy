@@ -1,0 +1,36 @@
+{
+  "train_books": 384,
+  "development_books": 60,
+  "status": [
+    ["Approved for use", "Approval withdrawn"],
+    ["The desk confirms this detail", "The desk has cancelled this detail"],
+    ["Still in effect", "No longer in effect"],
+    ["Use this listing", "Disregard this listing"],
+    ["Valid entry", "Obsolete entry"],
+    ["The following information is current", "The following information is outdated"],
+    ["Kept in the current handbook", "Removed from the current handbook"],
+    ["Still authorized", "Authorization revoked"]
+  ],
+  "fields": [
+    ["visitors may enter at {}", "visitors must leave at {}", "visitors meet in room {}"],
+    ["the opening hour is {}", "the closing hour is {}", "the room number is {}"],
+    ["admissions start at {}", "admissions stop at {}", "check in at room {}"],
+    ["doors unlock at {}", "doors lock at {}", "use meeting room {}"],
+    ["service begins at {}", "service ends at {}", "the desk is in room {}"],
+    ["the first entry is at {}", "the final departure is at {}", "the destination is room {}"],
+    ["the building opens at {}", "the building closes at {}", "the assigned space is room {}"],
+    ["arrival is possible from {}", "everyone must leave by {}", "the meeting place is room {}"]
+  ],
+  "novel_status": [
+    ["Honour this entry", "Strike this entry"],
+    ["Effective immediately", "Rescinded immediately"],
+    ["The desk stands by this listing", "The desk retracts this listing"],
+    ["Still binding", "Lapsed"]
+  ],
+  "novel_fields": [
+    ["the first guests are welcome at {}", "the last guests leave at {}", "the visit takes place in room {}"],
+    ["access starts at {}", "access stops at {}", "the venue is room {}"],
+    ["unlocking is scheduled for {}", "locking is scheduled for {}", "the appointment is in room {}"],
+    ["the earliest admission is at {}", "the building shuts at {}", "the reserved room is {}"]
+  ]
+}

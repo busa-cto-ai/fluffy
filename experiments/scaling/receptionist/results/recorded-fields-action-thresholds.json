@@ -1,0 +1,131 @@
+{
+  "telephone": {
+    "gate": "d48fd7315aee50b8bd2155be94962882b5bdc6fb09dd4fa6e1fe6df32751a904",
+    "threshold": 0.0,
+    "rank": {
+      "single_vs_social": {
+        "pairs": 1900,
+        "positive_above": 1678,
+        "tied": 0
+      },
+      "human_vs_social": {
+        "pairs": 684,
+        "positive_above": 640,
+        "tied": 0
+      },
+      "hours_vs_unrelated": {
+        "pairs": 12,
+        "positive_above": 6,
+        "tied": 0
+      }
+    },
+    "accepted": {
+      "single": {
+        "available": 100,
+        "at_zero": 1,
+        "at_calibrated_threshold": 1
+      },
+      "social": {
+        "available": 19,
+        "at_zero": 1,
+        "at_calibrated_threshold": 1
+      },
+      "human": {
+        "available": 36,
+        "at_zero": 21,
+        "at_calibrated_threshold": 21
+      },
+      "hours": {
+        "available": 2,
+        "at_zero": 0,
+        "at_calibrated_threshold": 0
+      },
+      "unrelated": {
+        "available": 6,
+        "at_zero": 0,
+        "at_calibrated_threshold": 0
+      }
+    }
+  },
+  "continued": {
+    "gate": "c51af8e7c96ea806ea3a2db6d6d3cd042a4d1182e37c7dcba2bb163e57ff9932",
+    "threshold": 0.0,
+    "rank": {
+      "single_vs_social": {
+        "pairs": 1900,
+        "positive_above": 1675,
+        "tied": 0
+      },
+      "human_vs_social": {
+        "pairs": 684,
+        "positive_above": 642,
+        "tied": 0
+      }
+    },
+    "accepted": {
+      "single": {
+        "available": 100,
+        "at_zero": 1,
+        "at_calibrated_threshold": 1
+      },
+      "social": {
+        "available": 19,
+        "at_zero": 1,
+        "at_calibrated_threshold": 1
+      },
+      "human": {
+        "available": 36,
+        "at_zero": 24,
+        "at_calibrated_threshold": 24
+      }
+    }
+  },
+  "rehearsed": {
+    "gate": "2d892d95ddf3c2f25387e012a555a4cdb32716410ac1941125e645753ca8fcb5",
+    "threshold": -2.967519998550415,
+    "rank": {
+      "single_vs_social": {
+        "pairs": 1900,
+        "positive_above": 1464,
+        "tied": 0
+      },
+      "human_vs_social": {
+        "pairs": 684,
+        "positive_above": 642,
+        "tied": 0
+      },
+      "hours_vs_unrelated": {
+        "pairs": 12,
+        "positive_above": 7,
+        "tied": 0
+      }
+    },
+    "accepted": {
+      "single": {
+        "available": 100,
+        "at_zero": 15,
+        "at_calibrated_threshold": 24
+      },
+      "social": {
+        "available": 19,
+        "at_zero": 1,
+        "at_calibrated_threshold": 1
+      },
+      "human": {
+        "available": 36,
+        "at_zero": 30,
+        "at_calibrated_threshold": 31
+      },
+      "hours": {
+        "available": 2,
+        "at_zero": 2,
+        "at_calibrated_threshold": 2
+      },
+      "unrelated": {
+        "available": 6,
+        "at_zero": 5,
+        "at_calibrated_threshold": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "source": "e78cc7aae0cbb6280021a06d8b232b9a6e1cb0be350be7a8421284379d6504c3",
+  "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+  "audit": "79fb68935897cd8a856a27e2c390cf23128d02bcc3d4566dbe596a12678e318a",
+  "familiar_status": [
+    "Approved for use",
+    "Approval withdrawn"
+  ],
+  "familiar_fields": [
+    "the opening hour is {}",
+    "the closing hour is {}",
+    "the room number is {}"
+  ],
+  "scores": {
+    "novel": {
+      "unchanged": {
+        "bodies": 512,
+        "exact": 210,
+        "current": 768,
+        "current_exact": 523,
+        "withdrawn": 768,
+        "withdrawn_returned": 213
+      },
+      "familiar-status": {
+        "bodies": 512,
+        "exact": 412,
+        "current": 768,
+        "current_exact": 606,
+        "withdrawn": 768,
+        "withdrawn_returned": 18
+      },
+      "familiar-field": {
+        "bodies": 512,
+        "exact": 230,
+        "current": 768,
+        "current_exact": 559,
+        "withdrawn": 768,
+        "withdrawn_returned": 154
+      },
+      "both": {
+        "bodies": 512,
+        "exact": 476,
+        "current": 768,
+        "current_exact": 731,
+        "withdrawn": 768,
+        "withdrawn_returned": 0
+      }
+    },
+    "reserved": {
+      "unchanged": {
+        "bodies": 512,
+        "exact": 286,
+        "current": 768,
+        "current_exact": 531,
+        "withdrawn": 768,
+        "withdrawn_returned": 58
+      },
+      "familiar-status": {
+        "bodies": 512,
+        "exact": 446,
+        "current": 768,
+        "current_exact": 685,
+        "withdrawn": 768,
+        "withdrawn_returned": 14
+      },
+      "familiar-field": {
+        "bodies": 512,
+        "exact": 326,
+        "current": 768,
+        "current_exact": 568,
+        "withdrawn": 768,
+        "withdrawn_returned": 15
+      },
+      "both": {
+        "bodies": 512,
+        "exact": 487,
+        "current": 768,
+        "current_exact": 743,
+        "withdrawn": 768,
+        "withdrawn_returned": 0
+      }
+    }
+  }
+}

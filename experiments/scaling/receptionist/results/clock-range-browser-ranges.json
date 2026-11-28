@@ -1,0 +1,115 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "scope": "office supplied",
+  "cases": {
+    "0ade4b6adcf941f0": {
+      "speaker": 60,
+      "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+      "same_capture": true,
+      "editions": {
+        "published": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 8.30 a.m. We close at 5 p.m.",
+          "planned": [
+            "We open at eight thirty a.m. We close at five p.m."
+          ],
+          "turns": 1
+        },
+        "closing-revised": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 8.30 a.m. We close at 6.15 p.m.",
+          "planned": [
+            "We open at eight thirty a.m. We close at six fifteen p.m."
+          ],
+          "turns": 1
+        },
+        "withdrawn": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "I don't know.",
+          "planned": [
+            "I don't know."
+          ],
+          "turns": 1
+        },
+        "restored": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "We open at 9.15 a.m. We close at 5 p.m.",
+          "planned": [
+            "We open at nine fifteen a.m. We close at five p.m."
+          ],
+          "turns": 1
+        },
+        "empty": {
+          "one_turn": true,
+          "both_requested": true,
+          "source_version": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_sentence": true,
+          "joint": true,
+          "lookup_seconds_from_input": [
+            2.96
+          ],
+          "joint_after_annotated_end": true,
+          "heard": "I don't know.",
+          "planned": [
+            "I don't know."
+          ],
+          "turns": 1
+        }
+      },
+      "trace": "6239020c0928ae1ebbeafc468de36e4347df92eeee066a7406dae4ec76d5b276",
+      "playout": "19d0fdbacdbfab9f48118f2ab27e2f9f0791f9d32baeaa7bf9edd98cb12cfc8b",
+      "frames": 651,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    }
+  }
+}

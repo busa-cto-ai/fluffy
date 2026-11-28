@@ -1,0 +1,77 @@
+{
+  "scores": {
+    "first": {
+      "calls": 20,
+      "bound": 20,
+      "span": 5,
+      "audible": 6,
+      "joint": 5
+    },
+    "second": {
+      "calls": 20,
+      "bound": 20,
+      "span": 9,
+      "audible": 9,
+      "joint": 9
+    },
+    "neither": {
+      "calls": 20,
+      "bound": 20,
+      "span": 10,
+      "audible": 11,
+      "joint": 10
+    },
+    "explicit": {
+      "calls": 20,
+      "bound": 20,
+      "span": 14,
+      "audible": 14,
+      "joint": 14
+    },
+    "revised": {
+      "calls": 20,
+      "bound": 20,
+      "span": 6,
+      "audible": 6,
+      "joint": 6
+    },
+    "earlier": {
+      "calls": 20,
+      "bound": 20,
+      "span": 4,
+      "audible": 16,
+      "joint": 4
+    },
+    "empty": {
+      "calls": 20,
+      "bound": 20,
+      "span": 20,
+      "audible": 20,
+      "joint": 20
+    }
+  },
+  "complete": {
+    "calls": 20,
+    "opposites": 0,
+    "all_scope": 0,
+    "all_seven": 0
+  },
+  "provenance": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "b274eb5a199d557be92ece76945953ce31aedc6b8b412940057131b6b1249679",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "files": {
+      "instruction-scope.json": "b6a56ce9298aee2b5c8db57e7c7ac4b5de3f3de56d289a6627282646fa98aa42",
+      "operator.json": "1b3389e733fa21fe1799d14a6fd4a36df6fc14d822ef664cd8572d1a865d7533",
+      "operator-transfer.json": "ac93322a09e5e36a758c8b69a13e0f55d7de84d2e7a0ab8fcdf3e83c6f564ec8",
+      "scope_audio.py": "17df94f322b7f156b13aa900969a10c29d391a822b2387f2f4fdcf69d8aaa41a",
+      "instruction_scope.py": "3c32e70ca270825a5c167999773168ac8c66b93166813d930954b362e4258cd5",
+      "operator_data.py": "40de6c02c6c7a6833aa1a6f8bc147a8db34060af75f3d9d1cb634f1749f9b8b3",
+      "scope_reader.py": "65241d1a15f31a79f75db525bc6e03a32b438e07c27a5e01c636ebdaa6a93add",
+      "manifest.json": "114c53ff85718d9bdaf771573c3814af9efc448050872c333ab31268ed643fc9"
+    }
+  }
+}

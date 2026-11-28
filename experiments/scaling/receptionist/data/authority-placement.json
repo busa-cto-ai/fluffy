@@ -1,0 +1,33 @@
+{
+  "training_start": 400000,
+  "training_books": 384,
+  "development_start": 500000,
+  "books_per_development_family": 64,
+  "browser_episode": 600000,
+  "updates": 8000,
+  "seed": 28413,
+  "additional_train_status": [
+    ["Confirmed by the front desk", "Cancelled by the front desk"],
+    ["This detail remains valid", "This detail is no longer valid"],
+    ["Use the time or location shown", "Ignore the time or location shown"],
+    ["Active notice", "Withdrawn notice"]
+  ],
+  "additional_train_fields": [
+    ["the doors open for visitors at {}", "the doors close to visitors at {}", "the visit is in room {}"],
+    ["the desk opens at {}", "the desk closes at {}", "meet the staff in room {}"],
+    ["guest access begins at {}", "guest access ends at {}", "the assigned room is {}"],
+    ["entry starts at {}", "entry finishes at {}", "the room for entry is {}"]
+  ],
+  "reserved_status": [
+    ["This notice applies today", "This notice has expired"],
+    ["The office has endorsed this detail", "The office has retracted this detail"],
+    ["Follow the posted instruction", "Skip the posted instruction"],
+    ["The entry remains accurate", "The entry has been invalidated"]
+  ],
+  "reserved_fields": [
+    ["the public can come in from {}", "the public must be out by {}", "the public should go to room {}"],
+    ["the first available visit begins at {}", "the final visit must end by {}", "the visit is assigned to room {}"],
+    ["the office starts receiving guests at {}", "the office stops receiving guests at {}", "guests should head to room {}"],
+    ["visiting hours begin at {}", "visiting hours finish at {}", "the visitor counter occupies room {}"]
+  ]
+}

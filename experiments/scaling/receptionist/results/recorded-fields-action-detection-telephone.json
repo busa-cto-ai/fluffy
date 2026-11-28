@@ -1,0 +1,54 @@
+{
+  "gate": "d48fd7315aee50b8bd2155be94962882b5bdc6fb09dd4fa6e1fe6df32751a904",
+  "threshold": 0.0,
+  "counts": {
+    "human": {
+      "recordings": 36,
+      "one_endpoint": 36,
+      "any_dispatch": 21,
+      "exactly_one_dispatch": 21
+    },
+    "respoken": {
+      "recordings": 36,
+      "one_endpoint": 36,
+      "any_dispatch": 34,
+      "exactly_one_dispatch": 34
+    },
+    "single": {
+      "recordings": 100,
+      "one_endpoint": 100,
+      "any_dispatch": 1,
+      "exactly_one_dispatch": 1
+    },
+    "introduced": {
+      "recordings": 11,
+      "one_endpoint": 8,
+      "any_dispatch": 3,
+      "exactly_one_dispatch": 3
+    },
+    "social": {
+      "recordings": 19,
+      "one_endpoint": 18,
+      "any_dispatch": 1,
+      "exactly_one_dispatch": 1
+    },
+    "narration": {
+      "recordings": 7,
+      "one_endpoint": 3,
+      "any_dispatch": 0,
+      "exactly_one_dispatch": 0
+    },
+    "new-wording-wideband": {
+      "recordings": 72,
+      "one_endpoint": 72,
+      "any_dispatch": 61,
+      "exactly_one_dispatch": 61
+    },
+    "new-wording-telephone": {
+      "recordings": 72,
+      "one_endpoint": 72,
+      "any_dispatch": 62,
+      "exactly_one_dispatch": 62
+    }
+  }
+}

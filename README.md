@@ -1,16 +1,17 @@
 # Fluffy
 
-Fluffy is an owned PyTorch policy for duplex speech with asynchronous document retrieval. The **pre-training pilot** encodes each complete READ with a pretrained bidirectional Transformer and supplies token-level keys and values to the causal speech policy. [Model and run instructions](src/README.md) · [Tensor architecture](docs/architecture.md) · [Project plan](plan.md)
+Fluffy studies interruptible speech with asynchronous document retrieval. The modular B4 baseline can hear a question, select a handbook entry and speak a supported fact. A separate shared Transformer trained on no-tool speech is available for scaling experiments. [Feasibility study](Fluffy_Feasibility_Study.md) · [Receptionist scaling appendix](Fluffy_Scaling_Study.md) · [Guided B4 demo](models/README.md#guided-b4-handbook-demo) · [Live receptionist test](models/README.md#live-test-of-the-speech-conditioned-receptionist) · [Model and run instructions](src/README.md) · [Project plan](plan.md)
 
 | Directory | Contents |
 | --- | --- |
 | [src/](src) | Policy, codec, training, streaming runtime and [model presets](src/presets) |
+| [models/](models/README.md) | Versioned inference manifests and how to prepare, verify and restore the weights |
 | [docs/](docs/README.md) | Engineering handbook and version history |
 | [experiments/](experiments/README.md) | Phase A and B research runs, fixtures and measured results |
-| [datasets/](datasets) | Catalog and synthetic trajectory for the wiring checks |
-| [evals/](evals) | Numerical references, async replay checks and measured results |
+| [datasets/](datasets/README.md) | Source inventory, reviewed English examples, dataset splits and admission records |
+| [evals/](evals) | Shared admission, numerical and replay checks. Each experiment keeps its behavioral scorecards alongside its recipe. |
 
-For local data and run directories, see [working directories](docs/processes.md#working-directories). For tracked fixtures, see [Which artifacts belong in Git?](docs/processes.md#which-artifacts-belong-in-git).
+Training checkpoints live under `runs/<run-id>/`. Verified inference bundles live under `models/weights/`, including `b4-handbook-v1/` and the current receptionist development candidate, `receptionist-candidate-05/`. [Storage conventions](docs/processes.md#working-directories) · [Receptionist study](experiments/scaling/receptionist/README.md)
 
 Run the architecture audit from the repository root in a Python 3.12 environment.
 

@@ -1,0 +1,28 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "17744e2150229d46193a6acda22af53855a46b788b00bddb4abb7bc433dda9f6",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "133156357b1ebd3a94ea8c4d7f0b8563074c503311889626161188ffec5acc76",
+  "confirmation": "ebdf03269b75f774db544787c2e059d51475957d871151c6c3f0fa04c0164569",
+  "callers": "1a22c57f6e4906eb7c59cd9988a0d60d9f7d1aa2532bdf546ea84e6543429bf0",
+  "traces": "84464cbae86b073b54fa4aef6ce8b4ee2f300a9081da93ac694702c5e20ed7d7",
+  "scores": {
+    "availability-confirmation": {
+      "turns": 14,
+      "request": 14,
+      "bound": 14,
+      "exact_spans": 6,
+      "correct_plan": 6,
+      "spoken": 6,
+      "supported": 5,
+      "supported_spoken": 1,
+      "whole_sentence": 6,
+      "matches_plan": 14,
+      "joint": 6,
+      "unsupported_numeric": 4
+    }
+  }
+}

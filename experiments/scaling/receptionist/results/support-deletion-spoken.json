@@ -1,0 +1,115 @@
+{
+  "scope": "24 existing English development caller recordings and 24 fresh books. Each recording is replayed in three independent sessions. Listener, catalogue metadata, voice and codec are fixed.",
+  "reader_sha256": "2677f27a4afdc692f09096d06ec959c968faf6415eb1b06a523e4633b56c1cd0",
+  "parent_sha256": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+  "baseline": {
+    "intact": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 19,
+      "content_correct": 19,
+      "spoken_correct": 19
+    },
+    "requested_deleted": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 11,
+      "content_correct": 18,
+      "spoken_correct": 18
+    },
+    "other_deleted": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 20,
+      "content_correct": 20,
+      "spoken_correct": 20
+    }
+  },
+  "comparison": {
+    "recordings": 24,
+    "trials": 72,
+    "parent": {
+      "intact": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 19,
+        "content_correct": 19,
+        "spoken_correct": 19
+      },
+      "requested_deleted": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 11,
+        "content_correct": 18,
+        "spoken_correct": 18
+      },
+      "other_deleted": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 20,
+        "content_correct": 20,
+        "spoken_correct": 20
+      }
+    },
+    "challenger": {
+      "intact": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 16,
+        "content_correct": 16,
+        "spoken_correct": 16
+      },
+      "requested_deleted": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 15,
+        "content_correct": 19,
+        "spoken_correct": 19
+      },
+      "other_deleted": {
+        "total": 24,
+        "source_correct": 24,
+        "span_correct": 19,
+        "content_correct": 19,
+        "spoken_correct": 19
+      }
+    },
+    "matched_changes": {
+      "span_correct": {
+        "unchanged": 62,
+        "gained": 5,
+        "lost": 5
+      },
+      "content_correct": {
+        "unchanged": 67,
+        "gained": 1,
+        "lost": 4
+      },
+      "spoken_correct": {
+        "unchanged": 67,
+        "gained": 1,
+        "lost": 4
+      }
+    },
+    "correctly_spoken_both_revisions": {},
+    "trace_sha256": "e30e96c7f1f9c2bb2ff2e8122012ca56861caa0457365e28942ba089453db614"
+  },
+  "complete_triplets": {
+    "baseline": {
+      "source_correct": 24,
+      "span_correct": 8,
+      "content_correct": 15,
+      "spoken_correct": 15
+    },
+    "challenger": {
+      "source_correct": 24,
+      "span_correct": 8,
+      "content_correct": 12,
+      "spoken_correct": 12
+    }
+  },
+  "traces": {
+    "runs/receptionist-support-deletion-01/baseline/support-deletion": "1f56abadad11593b4b4aa64d7846c2c0fd722353c89f1f98c665624ca0b91b46",
+    "runs/receptionist-support-deletion-01/support-deletion": "e30e96c7f1f9c2bb2ff2e8122012ca56861caa0457365e28942ba089453db614"
+  }
+}

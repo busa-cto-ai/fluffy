@@ -1,0 +1,109 @@
+{
+  "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "cases": {
+    "af_aoede": {
+      "source_and_edition": true,
+      "days": [
+        "Monday",
+        "Friday"
+      ],
+      "expected": [
+        "Please use room three seven six.",
+        "Please use room two nine three."
+      ],
+      "played": [
+        {
+          "planned": "Please use room three seven six.",
+          "heard": "Please use",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 49,
+          "last_tick": 59
+        },
+        {
+          "planned": "Please use room two nine three.",
+          "heard": "Please use ROM 293.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 102,
+          "last_tick": 125
+        }
+      ],
+      "correct_plans": true,
+      "correct_replacement_value": true,
+      "correct_replacement_transcript": false,
+      "corrections": [
+        {
+          "old_epoch": 2,
+          "onset_sample": 112240,
+          "last_audible_sample": 113619,
+          "audible_overlap": true,
+          "stop_ms": 57.46
+        }
+      ],
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 1,
+      "frames": 169,
+      "input": [
+        "5ae1456b288eecb4b8dfb3f2817b6664dd7ecc04ac73256b083be6d71140bfc0",
+        "bfd4df6239d0b53e12e8813f9b823c00cd34db9c79fe964fafae3f675956f98d"
+      ],
+      "trace": "5e0042f9a5948421c284d507591ff10953aed2bd86a8e0d4499fdf4cc2444ce0",
+      "playout": "4a83f3dc6a7b55b40c48cd259a8d990371134d6a75574db57c49b02336d9ff85"
+    },
+    "am_eric": {
+      "source_and_edition": true,
+      "days": [
+        "Monday",
+        "Friday"
+      ],
+      "expected": [
+        "Please use room three seven six.",
+        "Please use room two nine three."
+      ],
+      "played": [
+        {
+          "planned": "Please use room three seven six.",
+          "heard": "Please use",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 47,
+          "last_tick": 58
+        },
+        {
+          "planned": "Please use room two nine three.",
+          "heard": "Please use ROM 293.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 99,
+          "last_tick": 122
+        }
+      ],
+      "correct_plans": true,
+      "correct_replacement_value": true,
+      "correct_replacement_transcript": false,
+      "corrections": [
+        {
+          "old_epoch": 2,
+          "onset_sample": 110940,
+          "last_audible_sample": 111446,
+          "audible_overlap": true,
+          "stop_ms": 21.08
+        }
+      ],
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0,
+      "frames": 168,
+      "input": [
+        "76ca2a7cb6e786f3e63301aeb5ee35c965d85cd934717107a032c8469eae3adf",
+        "2409df488e32752848af6c313e4cbeb6a0ad5f062737283f96c5513a233bd7f5"
+      ],
+      "trace": "1e9173b44a6dce03606547ee1bec566093fb90a16e771bc6daf564d8a663b051",
+      "playout": "76d4d245d4964671cc2ccfd2c807b1872715c7229dbd0c695b63e7cdf81de498"
+    }
+  }
+}

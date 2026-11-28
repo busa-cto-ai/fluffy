@@ -1,0 +1,48 @@
+{
+  "split": "development",
+  "review": "review-03",
+  "listener_count": 1,
+  "voice_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "blind_key_sha256": "fdafec13e49dc19090384c503cae48279a654629626e301767fa86c894100c7d",
+  "clips": [
+    {
+      "clip": "1A.wav",
+      "condition": "codec",
+      "text": "We open at nine ten a.m.",
+      "gain": 1.1628294153286813,
+      "source_sha256": "5ba3d1d263ed4eeba83d872df68e9bbfd99ad853b6fe9e6ddbab4ecf4659b81a",
+      "sha256": "5dac7d34008d7e98a9ab48ca8c2385dfd96e74961d89c337881c16dc9e3d6b01"
+    },
+    {
+      "clip": "1B.wav",
+      "condition": "generated",
+      "text": "We open at nine ten a.m.",
+      "gain": 1.2817104150665208,
+      "source_sha256": "384a69ca34195341770f562898afce9e3066069852576da87808c05fc9cc813d",
+      "sha256": "bb2280e2af128f0f47df7c2d895e735dddc434d54c208744e72f053a3dd8d3b2"
+    },
+    {
+      "clip": "2A.wav",
+      "condition": "codec",
+      "text": "If that time works, please repeat the room number.",
+      "gain": 1.0397651034054465,
+      "source_sha256": "44a5177d157383f6d60b61a65171b8978f05fb6f3c4847efc629319c569e4d11",
+      "sha256": "26f6c8e36e0a88c5b1d411166f17e93e25d8a40aa1a55c6629bf14990501274c"
+    },
+    {
+      "clip": "2B.wav",
+      "condition": "generated",
+      "text": "If that time works, please repeat the room number.",
+      "gain": 1.0998443838528937,
+      "source_sha256": "70e1254979d1a861188884f8e147073a4f2cf5f0445a90a18cf8004b32f217f6",
+      "sha256": "59d03b26706761cb577cf49b3c76998af1d298dc139083e737ff956cbbb6fe24"
+    }
+  ],
+  "listener_verbatim": [
+    "1A is better, but 1B is aclose second. not bad could be better n the \"am\" pronounciation\n2B is still somewhat mumbled with some distortion",
+    "2A is clearly better"
+  ],
+  "human_transcript": null,
+  "decision": "The listener preferred the codec control on both pairs. Fluffy was a close second on the opening time. The listener identified the generated longer clause as mumbled with some distortion. The listener mentioned the a.m. pronunciation without assigning it exclusively to one clip. Continue voice development."
+}

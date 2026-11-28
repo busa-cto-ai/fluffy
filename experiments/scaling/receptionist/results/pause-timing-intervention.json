@@ -1,0 +1,395 @@
+{
+  "split": "development",
+  "phrases": 12,
+  "qualified_controls": 12,
+  "candidates": {
+    "parent": {
+      "measurable": 12,
+      "gap_increase_at_least_50ms": 6,
+      "median_absolute_difference_to_codec_ms": 160.0
+    },
+    "parent_teacher_timing": {
+      "measurable": 12,
+      "gap_increase_at_least_50ms": 12,
+      "median_absolute_difference_to_codec_ms": 20.0
+    },
+    "long": {
+      "measurable": 12,
+      "gap_increase_at_least_50ms": 5,
+      "median_absolute_difference_to_codec_ms": 175.0
+    },
+    "long_teacher_timing": {
+      "measurable": 12,
+      "gap_increase_at_least_50ms": 12,
+      "median_absolute_difference_to_codec_ms": 15.0
+    }
+  },
+  "pairs": [
+    {
+      "pair": "0-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "parent": 70,
+          "parent_teacher_timing": 60,
+          "long": 70,
+          "long_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 220,
+          "codec": 220,
+          "parent": 130,
+          "parent_teacher_timing": 220,
+          "long": 150,
+          "long_teacher_timing": 220
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 160,
+        "codec": 160,
+        "parent": 60,
+        "parent_teacher_timing": 160,
+        "long": 80,
+        "long_teacher_timing": 170
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "0-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "parent": 50,
+          "parent_teacher_timing": 60,
+          "long": 50,
+          "long_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 230,
+          "codec": 240,
+          "parent": 40,
+          "parent_teacher_timing": 220,
+          "long": 40,
+          "long_teacher_timing": 250
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 170,
+        "codec": 180,
+        "parent": -10,
+        "parent_teacher_timing": 160,
+        "long": -10,
+        "long_teacher_timing": 210
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "0-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "parent": 40,
+          "parent_teacher_timing": 70,
+          "long": 30,
+          "long_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 160,
+          "codec": 170,
+          "parent": 50,
+          "parent_teacher_timing": 170,
+          "long": 40,
+          "long_teacher_timing": 180
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 100,
+        "codec": 110,
+        "parent": 10,
+        "parent_teacher_timing": 100,
+        "long": 10,
+        "long_teacher_timing": 130
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 70,
+          "parent": 40,
+          "parent_teacher_timing": 20,
+          "long": 30,
+          "long_teacher_timing": 30
+        },
+        "comma": {
+          "reference": 300,
+          "codec": 300,
+          "parent": 270,
+          "parent_teacher_timing": 280,
+          "long": 290,
+          "long_teacher_timing": 290
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 230,
+        "parent": 230,
+        "parent_teacher_timing": 260,
+        "long": 260,
+        "long_teacher_timing": 260
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "parent": 50,
+          "parent_teacher_timing": 60,
+          "long": 40,
+          "long_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 290,
+          "codec": 290,
+          "parent": 30,
+          "parent_teacher_timing": 270,
+          "long": 30,
+          "long_teacher_timing": 270
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 230,
+        "codec": 230,
+        "parent": -20,
+        "parent_teacher_timing": 210,
+        "long": -10,
+        "long_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 40,
+          "codec": 50,
+          "parent": 50,
+          "parent_teacher_timing": 60,
+          "long": 20,
+          "long_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 280,
+          "parent": 60,
+          "parent_teacher_timing": 270,
+          "long": 40,
+          "long_teacher_timing": 270
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 230,
+        "codec": 230,
+        "parent": 10,
+        "parent_teacher_timing": 210,
+        "long": 20,
+        "long_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "parent": 60,
+          "parent_teacher_timing": 40,
+          "long": 80,
+          "long_teacher_timing": 60
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 270,
+          "parent": 200,
+          "parent_teacher_timing": 270,
+          "long": 270,
+          "long_teacher_timing": 280
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 210,
+        "codec": 210,
+        "parent": 140,
+        "parent_teacher_timing": 230,
+        "long": 190,
+        "long_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 50,
+          "parent": 60,
+          "parent_teacher_timing": 40,
+          "long": 40,
+          "long_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 310,
+          "codec": 300,
+          "parent": 50,
+          "parent_teacher_timing": 310,
+          "long": 20,
+          "long_teacher_timing": 300
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 280,
+        "codec": 250,
+        "parent": -10,
+        "parent_teacher_timing": 270,
+        "long": -20,
+        "long_teacher_timing": 260
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 50,
+          "codec": 60,
+          "parent": 60,
+          "parent_teacher_timing": 30,
+          "long": 90,
+          "long_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 270,
+          "parent": 170,
+          "parent_teacher_timing": 270,
+          "long": 30,
+          "long_teacher_timing": 320
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 220,
+        "codec": 210,
+        "parent": 110,
+        "parent_teacher_timing": 240,
+        "long": -60,
+        "long_teacher_timing": 280
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 40,
+          "parent": 80,
+          "parent_teacher_timing": 30,
+          "long": 90,
+          "long_teacher_timing": 20
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 280,
+          "parent": 180,
+          "parent_teacher_timing": 230,
+          "long": 180,
+          "long_teacher_timing": 110
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 240,
+        "parent": 100,
+        "parent_teacher_timing": 200,
+        "long": 90,
+        "long_teacher_timing": 90
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 60,
+          "parent": 60,
+          "parent_teacher_timing": 30,
+          "long": 60,
+          "long_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 250,
+          "codec": 250,
+          "parent": 60,
+          "parent_teacher_timing": 260,
+          "long": 30,
+          "long_teacher_timing": 250
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 220,
+        "codec": 190,
+        "parent": 0,
+        "parent_teacher_timing": 230,
+        "long": -30,
+        "long_teacher_timing": 210
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 40,
+          "codec": 40,
+          "parent": 60,
+          "parent_teacher_timing": 20,
+          "long": 90,
+          "long_teacher_timing": 20
+        },
+        "comma": {
+          "reference": 280,
+          "codec": 290,
+          "parent": 130,
+          "parent_teacher_timing": 240,
+          "long": 180,
+          "long_teacher_timing": 280
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 250,
+        "parent": 70,
+        "parent_teacher_timing": 220,
+        "long": 90,
+        "long_teacher_timing": 260
+      },
+      "qualified_controls": true
+    }
+  ],
+  "voice_sha256": {
+    "parent": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e",
+    "long": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c"
+  },
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "reference_manifest": "a6beebb757be9a93b496d398fe2ace2ff8381e32e9b68288f5e57693c9298fa2"
+}

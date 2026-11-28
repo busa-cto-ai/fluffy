@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "schedule_gate": "08e00de8683f3e06176e4401fc9843d848de4e5d6cf0ca22009f478a555f386c"
+    },
+    "scoring": "3e5801110c0ea74e68516deea18ea939b3e1d121fcc5d87f7adb170fb508dd0d",
+    "gate_runtime": "436f556502871455431c2b2ea064b84c81603cd464e03db025bfbfe912ccd9a8",
+    "edition_generator": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "scope": "office",
+    "grace": 2
+  },
+  "counts": {
+    "social": {
+      "recordings": 19,
+      "current_dispatched": 1,
+      "current_spoke_value": 1,
+      "all_five_silent": 18,
+      "empty_abstained": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "0126ffdce48049a9",
+      "record": "cfce2d5091b47662bc350aedfe72e6a684d78aead0d9d1a65f66b6544bb9c2c1",
+      "input": "81adf5ea43baf2ac92b8701964a8c214cc1b0073dd0e6928d829b88bcb349d50"
+    },
+    {
+      "id": "04a1020bb9bc4a45",
+      "record": "3368a7fd3975f66d3d6cea4bb2f332813ef273a7c816febcbbd6f77416fc7fc3",
+      "input": "00e7717142d26f2db36f9d0d60043f565688d29907bd39c926ca00fbb265baa9"
+    },
+    {
+      "id": "07c661a60f194d1b",
+      "record": "e02b5e16dc0068556e6cf1c1f591fba396e6b35d82a61a7316d9934d5e58f2c9",
+      "input": "44850cd836db06a178ec63e2e22abf55a958e15095a9a5c07a080852c1fa277e"
+    },
+    {
+      "id": "0ade4b6adcf941f0",
+      "record": "a24c84c423b76b5724647fb6fd85331e1ee201f97ce4e6e67f6d6e33c47c4727",
+      "input": "2d220881ecfa3b2c6976189ffd84fd1f6f529b6cc1ce1ddfb131199845806582"
+    },
+    {
+      "id": "0d48b37580c94ea6",
+      "record": "4359664cb9bf1147209dcdb1456133f606844625311b39e92761851246083699",
+      "input": "2568f2f83f64e63e97a36c730c95b5d1b30e82bc72251ad21692c218563461cb"
+    },
+    {
+      "id": "0d7efd9a397e4e02",
+      "record": "cb3375661a16be8e47745f0ac9acb9179f19395d6065ad6c1caccf67ba945ba2",
+      "input": "08da64aed0a0db3781def30483a9dcee1c891bc781825fc98fc014b651c69cd0"
+    },
+    {
+      "id": "10161def7657450f",
+      "record": "4f4d0e23bba67321d12d9e99330f786cfdc9aeac069a61349a1448dc1143bea6",
+      "input": "95adcc52cf9ae9eff3ee74450e639ff7198ead87461c97c71807435219549c25"
+    },
+    {
+      "id": "160200fdf7aa42c2",
+      "record": "408c08589cb9cfe4c4d7e8d29f49ae0ba80e388ffbaf2d770354d76266af7e39",
+      "input": "839d0c3f0a44392fd71553c10146097e00b2fe74e37e3b3630ffa321229f1842"
+    },
+    {
+      "id": "466b7f9ee32b438d",
+      "record": "a58b707eadc07011752594202f6086679671abb740d5e2b944f4defee330c0d5",
+      "input": "d7a50ba9be574c62098aeb7b6eaef66457efcca8590e0aae5036a4757ce77f9e"
+    },
+    {
+      "id": "4dbb9033cf4146bd",
+      "record": "8663cf874e8b81471c356951ff78a65a3b1fdbd4983e9b1c3ff9322095874b04",
+      "input": "adc9c02410b7d934ad42b908671428d9a23216c91fe2cbc538bca7488b3fd5e1"
+    },
+    {
+      "id": "53087739bb1b4dbb",
+      "record": "a1694cb3c3d3213fdaf28f27ddf9e65f878d90dc26731a345b343c070abfd086",
+      "input": "2a6d2016e1da7f0cfb83558fc8c50c5f28b1d89ec6a4c5c187a317f0dd3950b7"
+    },
+    {
+      "id": "59a8fcb538f847b9",
+      "record": "c97576a562ca9e7b0866035af5be888b19f4d46456eef42bdeacbc46496b331e",
+      "input": "d86a44ec4035588bd83f94fb2470eed469f3ca9ccd7de17fd39de0129033a909"
+    },
+    {
+      "id": "781b722c46b84ad2",
+      "record": "5e829d33c6776b502fa61fcecab29d1cd36a4ea7f8edc68575e1b3036c100d59",
+      "input": "3f869221d7e91803c34fa7e783d68d539b204ab12f2828f91b1240be4164706c"
+    },
+    {
+      "id": "7eb84995a3614310",
+      "record": "f7175f7c2bc44072644ada285b80c056a32ab701df3238b589ca401fe0890001",
+      "input": "8b8bdefffc87d7639017ad7ed0253b4146104b0118f4dcc8d2e5925dbd75ee32"
+    },
+    {
+      "id": "8b45f167c0b44b41",
+      "record": "606816b39c847b5eaf438b95dda8e4cf2289512d986d2ab3fa47664041844aae",
+      "input": "934a3cf5be08e0d51ee8aa08846167e8e2fd8e36a74279d7ea13c7b224d93cdc"
+    },
+    {
+      "id": "907e2a39de0440c4",
+      "record": "59c7ab49487109b4ccd248828c1dc7fc7f7055b76d4fa23b53eca98809778f9f",
+      "input": "15db7e8a3d95aebbc46fddc54cc50eed5d73e947cceee5582d28d3a7de785033"
+    },
+    {
+      "id": "a65d6d27c9dd442d",
+      "record": "a7be11a192e6138911693a98909d95b3891947963006fb4fecda12894ac2d7cf",
+      "input": "f81ac3d06513c6a501aed36794ba18a0d108ac8458a9324540eb135e4e4c80f7"
+    },
+    {
+      "id": "dff3c647104c4d10",
+      "record": "801682ed61aefd9e37fb956716424db08212dc2505f917517f68d429b756ffbb",
+      "input": "b84c22bdd103a20992e0f8aa23ffafe090a729873814aa985ef6fafa0f15a444"
+    },
+    {
+      "id": "f39aaffdd5d046b1",
+      "record": "5b2dbd8df363bcd74ae681f3b47bf15f35410ea64f50f19b4e789863d4a69abc",
+      "input": "078c833096d1de57303b764ba1a36967b723a79933c28d125e97d24a10984557"
+    }
+  ]
+}

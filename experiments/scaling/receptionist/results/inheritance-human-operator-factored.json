@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "callers": 36,
+    "both_editions": 0,
+    "both_editions_clock_normalized": 0,
+    "empty_abstention": 36,
+    "deleted_abstention": 36,
+    "recognized_both": 8
+  },
+  "provenance": {
+    "weights": {
+      "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "reader": "8c460e173474ab4b03e1dd20422d1493b6104b6df32d01e4e49ad96b62d566cc",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "human": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+    "script": "789105d7352c9308421640f26acaf42d3129fbe95398b7bcc9354e7b0d7d35e0",
+    "handbooks": "8ce3397f6ed1798045495b4f790556410a4dfc4f1d546c68c236a0db49a8619b",
+    "reader_code": "52724e42d06e22a1f4ff5af7eea27d8dc74b7a43b8b78e44a40e6a1379ee32f6"
+  }
+}

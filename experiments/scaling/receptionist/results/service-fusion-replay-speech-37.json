@@ -1,0 +1,113 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "153b69e2d96c3ce08fc980bcd0d40a7ca54cda1db60e727bc71c8816278f2e35",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "arm": "speech-37",
+  "real_time_paced": false,
+  "caller_recordings": 16,
+  "scores": {
+    "all": {
+      "turns": 96,
+      "supported": 72,
+      "bound": 96,
+      "route": 54,
+      "exact": 51,
+      "audible": 51,
+      "joint": 37,
+      "supported_joint": 28,
+      "unsupported_numeric": 7
+    },
+    "visits-first": {
+      "turns": 16,
+      "supported": 16,
+      "bound": 16,
+      "route": 9,
+      "exact": 7,
+      "audible": 7,
+      "joint": 5,
+      "supported_joint": 5,
+      "unsupported_numeric": 0
+    },
+    "visits": {
+      "turns": 48,
+      "supported": 32,
+      "bound": 48,
+      "route": 30,
+      "exact": 23,
+      "audible": 23,
+      "joint": 13,
+      "supported_joint": 8,
+      "unsupported_numeric": 7
+    },
+    "visits-second": {
+      "turns": 16,
+      "supported": 16,
+      "bound": 16,
+      "route": 9,
+      "exact": 7,
+      "audible": 7,
+      "joint": 5,
+      "supported_joint": 5,
+      "unsupported_numeric": 0
+    },
+    "phone-only": {
+      "turns": 16,
+      "supported": 8,
+      "bound": 16,
+      "route": 9,
+      "exact": 5,
+      "audible": 5,
+      "joint": 4,
+      "supported_joint": 4,
+      "unsupported_numeric": 7
+    },
+    "visits-restored": {
+      "turns": 16,
+      "supported": 16,
+      "bound": 16,
+      "route": 9,
+      "exact": 7,
+      "audible": 7,
+      "joint": 5,
+      "supported_joint": 5,
+      "unsupported_numeric": 0
+    },
+    "empty": {
+      "turns": 16,
+      "supported": 0,
+      "bound": 16,
+      "route": 9,
+      "exact": 16,
+      "audible": 16,
+      "joint": 9,
+      "supported_joint": 0,
+      "unsupported_numeric": 0
+    },
+    "new-minutes": {
+      "turns": 16,
+      "supported": 16,
+      "bound": 16,
+      "route": 9,
+      "exact": 9,
+      "audible": 9,
+      "joint": 9,
+      "supported_joint": 9,
+      "unsupported_numeric": 0
+    },
+    "phone": {
+      "turns": 48,
+      "supported": 40,
+      "bound": 48,
+      "route": 24,
+      "exact": 28,
+      "audible": 28,
+      "joint": 24,
+      "supported_joint": 20,
+      "unsupported_numeric": 0
+    }
+  },
+  "traces": "500a2c1025a053a09a2f7ee5623d5d7d7546c7b17132d8903b26db8879f0e9c3"
+}

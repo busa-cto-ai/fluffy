@@ -1,0 +1,418 @@
+{
+  "split": "development",
+  "summary": {
+    "matching_code_fraction": 1.0,
+    "missing_tail_above_threshold_ms": 0.0,
+    "relative_waveform_error": 0.0
+  },
+  "rows": [
+    {
+      "text": "Please use room one five three.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one four zero.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one one eight.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one seven nine.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one six three.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one three five.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room one two eight.",
+      "matching_code_fraction": 0.97265625,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.018031887710094452
+    },
+    {
+      "text": "Please use room one zero six.",
+      "matching_code_fraction": 0.9714285731315613,
+      "target_frames": 35,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.14092212915420532
+    },
+    {
+      "text": "Please use room one zero two.",
+      "matching_code_fraction": 0.9963235259056091,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.07872545719146729
+    },
+    {
+      "text": "Please use room three eight seven.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room three eight six.",
+      "matching_code_fraction": 0.98828125,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.028122685849666595
+    },
+    {
+      "text": "Please use room three four nine.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room three four seven.",
+      "matching_code_fraction": 0.9810606241226196,
+      "target_frames": 33,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0002821896050591022
+    },
+    {
+      "text": "Please use room three nine seven.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room three nine six.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room three one seven.",
+      "matching_code_fraction": 0.9852941036224365,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0017199768917635083
+    },
+    {
+      "text": "Please use room three seven six.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 35,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room three six nine.",
+      "matching_code_fraction": 0.98046875,
+      "target_frames": 32,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.052382972091436386
+    },
+    {
+      "text": "Please use room three zero five.",
+      "matching_code_fraction": 0.9926470518112183,
+      "target_frames": 34,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.10454631596803665
+    },
+    {
+      "text": "Please use room two five four.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room two five nine.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room two nine three.",
+      "matching_code_fraction": 0.97265625,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.13689608871936798
+    },
+    {
+      "text": "Please use room two seven six.",
+      "matching_code_fraction": 0.9810606241226196,
+      "target_frames": 33,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.005848466418683529
+    },
+    {
+      "text": "Please use room two three four.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "Please use room two two nine.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 30,
+      "stream_frames": 35,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at eleven thirty a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 35,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at five fifty p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at five ten p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at four thirty p.m.",
+      "matching_code_fraction": 0.9924242496490479,
+      "target_frames": 33,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 2.378866520302836e-05
+    },
+    {
+      "text": "We close at nine ten a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 31,
+      "stream_frames": 35,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at nine twenty a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at seven a.m.",
+      "matching_code_fraction": 0.9958333969116211,
+      "target_frames": 30,
+      "stream_frames": 35,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.08924245834350586
+    },
+    {
+      "text": "We close at seven forty a.m.",
+      "matching_code_fraction": 0.9963235259056091,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 1.1737540262402035e-05
+    },
+    {
+      "text": "We close at six oh five p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at ten a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 28,
+      "stream_frames": 32,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We close at ten fifty five a.m.",
+      "matching_code_fraction": 0.9965277910232544,
+      "target_frames": 36,
+      "stream_frames": 40,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 2.8365791877149604e-05
+    },
+    {
+      "text": "We close at three ten p.m.",
+      "matching_code_fraction": 0.96484375,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0878155305981636
+    },
+    {
+      "text": "We close at twelve fifty p.m.",
+      "matching_code_fraction": 0.9963235259056091,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.032098639756441116
+    },
+    {
+      "text": "We open at eleven thirty a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 35,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at five fifty p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at five ten p.m.",
+      "matching_code_fraction": 0.99609375,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 3.144225775031373e-05
+    },
+    {
+      "text": "We open at four thirty p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at nine ten a.m.",
+      "matching_code_fraction": 0.9959676861763,
+      "target_frames": 31,
+      "stream_frames": 35,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.010394740849733353
+    },
+    {
+      "text": "We open at nine twenty a.m.",
+      "matching_code_fraction": 0.9962121248245239,
+      "target_frames": 33,
+      "stream_frames": 37,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.03683348745107651
+    },
+    {
+      "text": "We open at seven a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 30,
+      "stream_frames": 34,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at seven forty a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 33,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at six oh five p.m.",
+      "matching_code_fraction": 0.9892857074737549,
+      "target_frames": 35,
+      "stream_frames": 39,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.04397730901837349
+    },
+    {
+      "text": "We open at ten a.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 28,
+      "stream_frames": 32,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at ten fifty five a.m.",
+      "matching_code_fraction": 0.9964285492897034,
+      "target_frames": 35,
+      "stream_frames": 40,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 2.6724399504018947e-05
+    },
+    {
+      "text": "We open at three ten p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 32,
+      "stream_frames": 36,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    },
+    {
+      "text": "We open at twelve fifty p.m.",
+      "matching_code_fraction": 1.0,
+      "target_frames": 34,
+      "stream_frames": 38,
+      "missing_tail_above_threshold_ms": 0.0,
+      "relative_waveform_error": 0.0
+    }
+  ]
+}

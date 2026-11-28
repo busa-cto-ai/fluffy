@@ -1,0 +1,91 @@
+{
+  "split": "development",
+  "voice_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+  "total": 10,
+  "exact": {
+    "predicted_timing_errors": 8,
+    "oracle_timing_errors": 9
+  },
+  "rows": [
+    {
+      "text": "We open at nine ten a.m.",
+      "predicted_timing_transcript": "We open at 9 and I am.",
+      "oracle_timing_transcript": "We open at 9 am.",
+      "predicted_timing_errors": 2,
+      "oracle_timing_errors": 1,
+      "mean_phone_boundary_error_ms": 28.571430206298828
+    },
+    {
+      "text": "We open at twelve fifty p.m.",
+      "predicted_timing_transcript": "We open at 12.50pm.",
+      "oracle_timing_transcript": "We open at 12.50pm.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 24.35897445678711
+    },
+    {
+      "text": "We open at five fifty p.m.",
+      "predicted_timing_transcript": "We open at 5.50 p.m.",
+      "oracle_timing_transcript": "We open at 5.50pm.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 32.23684310913086
+    },
+    {
+      "text": "We close at seven a.m.",
+      "predicted_timing_transcript": "We close at 7 am.",
+      "oracle_timing_transcript": "We close at 7 am.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 41.935482025146484
+    },
+    {
+      "text": "We close at seven forty a.m.",
+      "predicted_timing_transcript": "We close at 7.40 AM.",
+      "oracle_timing_transcript": "We close at 7.40 am.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 25.0
+    },
+    {
+      "text": "We close at five ten p.m.",
+      "predicted_timing_transcript": "We close at 5.20 am.",
+      "oracle_timing_transcript": "We close at 5.10 p.m.",
+      "predicted_timing_errors": 2,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 31.94444465637207
+    },
+    {
+      "text": "Please use room one zero two.",
+      "predicted_timing_transcript": "Please use room 102.",
+      "oracle_timing_transcript": "Please use room 102.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 19.871795654296875
+    },
+    {
+      "text": "Please use room three six nine.",
+      "predicted_timing_transcript": "Please use Room 369.",
+      "oracle_timing_transcript": "Please use Room 369.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 3.846153974533081
+    },
+    {
+      "text": "Please use room one four zero.",
+      "predicted_timing_transcript": "Please use room 140.",
+      "oracle_timing_transcript": "Please use room 140.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 27.5
+    },
+    {
+      "text": "I don't know.",
+      "predicted_timing_transcript": "I don't know.",
+      "oracle_timing_transcript": "I don't know.",
+      "predicted_timing_errors": 0,
+      "oracle_timing_errors": 0,
+      "mean_phone_boundary_error_ms": 4.1666669845581055
+    }
+  ]
+}

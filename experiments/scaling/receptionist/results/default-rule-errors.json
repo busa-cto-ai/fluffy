@@ -1,0 +1,164 @@
+{
+  "parent": {
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "by_layout_and_field": {
+      "default": {
+        "correct_span": 488,
+        "supported": 1424,
+        "exact_if_gold_sentence": 1424,
+        "reachable_and_exact_if_gold_sentence": 1424,
+        "returned_null": 825,
+        "correct_null": 488,
+        "different_sentence": 111,
+        "unsupported_selection": 8
+      },
+      "default/opening": {
+        "correct_span": 261,
+        "supported": 474,
+        "exact_if_gold_sentence": 474,
+        "reachable_and_exact_if_gold_sentence": 474,
+        "returned_null": 163,
+        "correct_null": 162,
+        "different_sentence": 50,
+        "unsupported_selection": 4
+      },
+      "default/closing": {
+        "returned_null": 434,
+        "supported": 474,
+        "exact_if_gold_sentence": 474,
+        "reachable_and_exact_if_gold_sentence": 474,
+        "correct_null": 166,
+        "correct_span": 30,
+        "different_sentence": 10
+      },
+      "default/room": {
+        "returned_null": 228,
+        "supported": 476,
+        "exact_if_gold_sentence": 476,
+        "reachable_and_exact_if_gold_sentence": 476,
+        "correct_span": 197,
+        "correct_null": 160,
+        "different_sentence": 51,
+        "unsupported_selection": 4
+      },
+      "daily": {
+        "correct_span": 1409,
+        "supported": 1424,
+        "exact_if_gold_sentence": 1409,
+        "reachable_and_exact_if_gold_sentence": 1409,
+        "unsupported_selection": 182,
+        "correct_null": 314,
+        "token_boundary": 15
+      },
+      "daily/opening": {
+        "correct_span": 466,
+        "supported": 474,
+        "exact_if_gold_sentence": 466,
+        "reachable_and_exact_if_gold_sentence": 466,
+        "unsupported_selection": 76,
+        "correct_null": 90,
+        "token_boundary": 8
+      },
+      "daily/closing": {
+        "correct_span": 467,
+        "supported": 474,
+        "exact_if_gold_sentence": 467,
+        "reachable_and_exact_if_gold_sentence": 467,
+        "unsupported_selection": 78,
+        "correct_null": 88,
+        "token_boundary": 7
+      },
+      "daily/room": {
+        "correct_span": 476,
+        "supported": 476,
+        "exact_if_gold_sentence": 476,
+        "reachable_and_exact_if_gold_sentence": 476,
+        "correct_null": 136,
+        "unsupported_selection": 28
+      }
+    }
+  },
+  "mixed": {
+    "reader": "7333a69f9198492e660ecb77cb61decca8b66142a08543899733efb6a9dc6d8d",
+    "by_layout_and_field": {
+      "default": {
+        "correct_span": 894,
+        "supported": 1424,
+        "exact_if_gold_sentence": 1424,
+        "reachable_and_exact_if_gold_sentence": 1424,
+        "returned_null": 519,
+        "correct_null": 484,
+        "unsupported_selection": 12,
+        "different_sentence": 11
+      },
+      "default/opening": {
+        "correct_span": 379,
+        "supported": 474,
+        "exact_if_gold_sentence": 474,
+        "reachable_and_exact_if_gold_sentence": 474,
+        "returned_null": 94,
+        "correct_null": 162,
+        "different_sentence": 1,
+        "unsupported_selection": 4
+      },
+      "default/closing": {
+        "returned_null": 315,
+        "supported": 474,
+        "exact_if_gold_sentence": 474,
+        "reachable_and_exact_if_gold_sentence": 474,
+        "correct_null": 164,
+        "correct_span": 152,
+        "different_sentence": 7,
+        "unsupported_selection": 2
+      },
+      "default/room": {
+        "correct_span": 363,
+        "supported": 476,
+        "exact_if_gold_sentence": 476,
+        "reachable_and_exact_if_gold_sentence": 476,
+        "returned_null": 110,
+        "correct_null": 158,
+        "unsupported_selection": 6,
+        "different_sentence": 3
+      },
+      "daily": {
+        "correct_span": 1370,
+        "supported": 1424,
+        "exact_if_gold_sentence": 1409,
+        "reachable_and_exact_if_gold_sentence": 1409,
+        "correct_null": 464,
+        "returned_null": 39,
+        "unsupported_selection": 32,
+        "token_boundary": 15
+      },
+      "daily/opening": {
+        "correct_span": 464,
+        "supported": 474,
+        "exact_if_gold_sentence": 466,
+        "reachable_and_exact_if_gold_sentence": 466,
+        "correct_null": 143,
+        "unsupported_selection": 23,
+        "token_boundary": 8,
+        "returned_null": 2
+      },
+      "daily/closing": {
+        "correct_span": 453,
+        "supported": 474,
+        "exact_if_gold_sentence": 467,
+        "reachable_and_exact_if_gold_sentence": 467,
+        "correct_null": 157,
+        "returned_null": 14,
+        "unsupported_selection": 9,
+        "token_boundary": 7
+      },
+      "daily/room": {
+        "correct_span": 453,
+        "supported": 476,
+        "exact_if_gold_sentence": 476,
+        "reachable_and_exact_if_gold_sentence": 476,
+        "returned_null": 23,
+        "correct_null": 164
+      }
+    }
+  }
+}

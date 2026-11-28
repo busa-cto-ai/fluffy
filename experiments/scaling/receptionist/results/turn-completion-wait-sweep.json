@@ -1,0 +1,1077 @@
+{
+  "dialogue": "q1ec1",
+  "audio": "189fe0041c36bd880b0af507bde5ed649206ceed7c8132d1e926adb7b27d1e98",
+  "annotations": "d6126b417d111233806c6319b0c3fbddf58fa0ccb9c80405ba87f760b9504416",
+  "trace": "b4b54293d3a8d06d077a25b4f313d3ea843a320551cb8f53659a362fa843a6db",
+  "weights": {
+    "acoustic": "e7498cd1603f891d6c096a32321daa5b1a62817bd6fd852da53a4f75443961a9",
+    "duration": "2273a0b10280855a265ed9fc676a26e2cddb1cddca11265158c7e7a1ea5bddf0"
+  },
+  "roles": {
+    "g-80ms": {
+      "rms_pauses": 141,
+      "matched": 34,
+      "scores": {
+        "320ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 8,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 2560
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 0,
+            "correct_effective": 0
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 8,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 2560
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 0,
+            "correct_effective": 0
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 8,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 2560
+          }
+        },
+        "480ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 26,
+            "correct_effective": 11,
+            "sum_true_boundary_latency_ms": 3840
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 26,
+            "correct_effective": 3
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 0,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 3840
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 3,
+            "correct_effective": 3
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 23,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 3840
+          }
+        },
+        "duration": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 21,
+            "correct_effective": 10,
+            "sum_true_boundary_latency_ms": 2880
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 15,
+            "correct_effective": 2
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 6,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 2880
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 2,
+            "correct_effective": 2
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 19,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 2880
+          }
+        },
+        "acoustic": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 20,
+            "correct_effective": 10,
+            "sum_true_boundary_latency_ms": 3360
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 17,
+            "correct_effective": 2
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 3,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 3360
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 2,
+            "correct_effective": 2
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 18,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 3360
+          }
+        },
+        "fixed-640ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 26,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 5120
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 26,
+            "correct_effective": 10
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 0,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 5120
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 3,
+            "correct_effective": 3
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 23,
+            "correct_effective": 15,
+            "sum_true_boundary_latency_ms": 5120
+          }
+        },
+        "acoustic-640ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 21,
+            "correct_effective": 16,
+            "sum_true_boundary_latency_ms": 4160
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 18,
+            "correct_effective": 8
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 3,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 4160
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 2,
+            "correct_effective": 2
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 19,
+            "correct_effective": 14,
+            "sum_true_boundary_latency_ms": 4160
+          }
+        },
+        "fixed-960ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 26,
+            "correct_effective": 26,
+            "sum_true_boundary_latency_ms": 6720
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 26,
+            "correct_effective": 19
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 0,
+            "correct_effective": 7,
+            "sum_true_boundary_latency_ms": 6720
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 3,
+            "correct_effective": 3
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 23,
+            "correct_effective": 23,
+            "sum_true_boundary_latency_ms": 6720
+          }
+        },
+        "acoustic-960ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 22,
+            "correct_effective": 23,
+            "sum_true_boundary_latency_ms": 5760
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 19,
+            "correct_effective": 15
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 3,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 5760
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 2,
+            "correct_effective": 2
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 20,
+            "correct_effective": 21,
+            "sum_true_boundary_latency_ms": 5760
+          }
+        },
+        "fixed-1280ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 26,
+            "correct_effective": 26,
+            "sum_true_boundary_latency_ms": 2560
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 26,
+            "correct_effective": 24
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 0,
+            "correct_effective": 2,
+            "sum_true_boundary_latency_ms": 2560
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 3,
+            "correct_effective": 3
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 23,
+            "correct_effective": 23,
+            "sum_true_boundary_latency_ms": 2560
+          }
+        },
+        "acoustic-1280ms": {
+          "all": {
+            "total": 34,
+            "correct_at_320ms": 25,
+            "correct_effective": 24,
+            "sum_true_boundary_latency_ms": 2240
+          },
+          "within": {
+            "total": 26,
+            "correct_at_320ms": 22,
+            "correct_effective": 20
+          },
+          "between": {
+            "total": 8,
+            "correct_at_320ms": 3,
+            "correct_effective": 4,
+            "sum_true_boundary_latency_ms": 2240
+          },
+          "short": {
+            "total": 3,
+            "correct_at_320ms": 2,
+            "correct_effective": 2
+          },
+          "long": {
+            "total": 31,
+            "correct_at_320ms": 23,
+            "correct_effective": 22,
+            "sum_true_boundary_latency_ms": 2240
+          }
+        }
+      }
+    },
+    "g-160ms": {
+      "rms_pauses": 141,
+      "matched": 61,
+      "scores": {
+        "320ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 14,
+            "correct_effective": 14,
+            "sum_true_boundary_latency_ms": 4480
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 0,
+            "correct_effective": 0
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 14,
+            "correct_effective": 14,
+            "sum_true_boundary_latency_ms": 4480
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 1,
+            "correct_effective": 1,
+            "sum_true_boundary_latency_ms": 320
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 13,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4160
+          }
+        },
+        "480ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 47,
+            "correct_effective": 20,
+            "sum_true_boundary_latency_ms": 6240
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 47,
+            "correct_effective": 7
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6240
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 7,
+            "correct_effective": 7
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 40,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6240
+          }
+        },
+        "duration": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 31,
+            "correct_effective": 16,
+            "sum_true_boundary_latency_ms": 4960
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 23,
+            "correct_effective": 3
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 8,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4960
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 3,
+            "correct_effective": 3
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 28,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4960
+          }
+        },
+        "acoustic": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 35,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 5440
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 30,
+            "correct_effective": 5
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 5,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 5440
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 5,
+            "correct_effective": 5
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 30,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 5440
+          }
+        },
+        "fixed-640ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 47,
+            "correct_effective": 33,
+            "sum_true_boundary_latency_ms": 8320
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 47,
+            "correct_effective": 20
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8320
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 7,
+            "correct_effective": 7
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 40,
+            "correct_effective": 26,
+            "sum_true_boundary_latency_ms": 8320
+          }
+        },
+        "acoustic-640ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 34,
+            "correct_effective": 27,
+            "sum_true_boundary_latency_ms": 6720
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 29,
+            "correct_effective": 14
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 5,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6720
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 5,
+            "correct_effective": 5
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 29,
+            "correct_effective": 22,
+            "sum_true_boundary_latency_ms": 6720
+          }
+        },
+        "fixed-960ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 47,
+            "correct_effective": 44,
+            "sum_true_boundary_latency_ms": 11520
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 47,
+            "correct_effective": 32
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 0,
+            "correct_effective": 12,
+            "sum_true_boundary_latency_ms": 11520
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 7,
+            "correct_effective": 7
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 40,
+            "correct_effective": 37,
+            "sum_true_boundary_latency_ms": 11520
+          }
+        },
+        "acoustic-960ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 35,
+            "correct_effective": 35,
+            "sum_true_boundary_latency_ms": 9280
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 30,
+            "correct_effective": 22
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 5,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 9280
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 5,
+            "correct_effective": 5
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 30,
+            "correct_effective": 30,
+            "sum_true_boundary_latency_ms": 9280
+          }
+        },
+        "fixed-1280ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 47,
+            "correct_effective": 46,
+            "sum_true_boundary_latency_ms": 7680
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 47,
+            "correct_effective": 40
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 0,
+            "correct_effective": 6,
+            "sum_true_boundary_latency_ms": 7680
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 7,
+            "correct_effective": 7
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 40,
+            "correct_effective": 39,
+            "sum_true_boundary_latency_ms": 7680
+          }
+        },
+        "acoustic-1280ms": {
+          "all": {
+            "total": 61,
+            "correct_at_320ms": 37,
+            "correct_effective": 37,
+            "sum_true_boundary_latency_ms": 6400
+          },
+          "within": {
+            "total": 47,
+            "correct_at_320ms": 33,
+            "correct_effective": 29
+          },
+          "between": {
+            "total": 14,
+            "correct_at_320ms": 4,
+            "correct_effective": 8,
+            "sum_true_boundary_latency_ms": 6400
+          },
+          "short": {
+            "total": 8,
+            "correct_at_320ms": 5,
+            "correct_effective": 5
+          },
+          "long": {
+            "total": 53,
+            "correct_at_320ms": 32,
+            "correct_effective": 32,
+            "sum_true_boundary_latency_ms": 6400
+          }
+        }
+      }
+    },
+    "f-80ms": {
+      "rms_pauses": 35,
+      "matched": 13,
+      "scores": {
+        "320ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 13,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4160
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 13,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4160
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 13,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 4160
+          }
+        },
+        "480ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6240
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6240
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6240
+          }
+        },
+        "duration": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          }
+        },
+        "acoustic": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 6080
+          }
+        },
+        "fixed-640ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8320
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8320
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8320
+          }
+        },
+        "acoustic-640ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8000
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8000
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 8000
+          }
+        },
+        "fixed-960ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 12480
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 12480
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 12480
+          }
+        },
+        "acoustic-960ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 11840
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 11840
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 1,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 11840
+          }
+        },
+        "fixed-1280ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          }
+        },
+        "acoustic-1280ms": {
+          "all": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          },
+          "within": {},
+          "between": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          },
+          "short": {},
+          "long": {
+            "total": 13,
+            "correct_at_320ms": 0,
+            "correct_effective": 13,
+            "sum_true_boundary_latency_ms": 16640
+          }
+        }
+      }
+    },
+    "f-160ms": {
+      "rms_pauses": 35,
+      "matched": 19,
+      "scores": {
+        "320ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 19,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 19,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 6080
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 19,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 6080
+          }
+        },
+        "480ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 9120
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 9120
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 9120
+          }
+        },
+        "duration": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 2,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8800
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 2,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8800
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 2,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8800
+          }
+        },
+        "acoustic": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8960
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8960
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 8960
+          }
+        },
+        "fixed-640ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 12160
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 12160
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 12160
+          }
+        },
+        "acoustic-640ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 11840
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 11840
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 11840
+          }
+        },
+        "fixed-960ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 18240
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 18240
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 18240
+          }
+        },
+        "acoustic-960ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 17600
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 17600
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 1,
+            "correct_effective": 19,
+            "sum_true_boundary_latency_ms": 17600
+          }
+        },
+        "fixed-1280ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          }
+        },
+        "acoustic-1280ms": {
+          "all": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          },
+          "within": {},
+          "between": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          },
+          "short": {},
+          "long": {
+            "total": 19,
+            "correct_at_320ms": 0,
+            "correct_effective": 18,
+            "sum_true_boundary_latency_ms": 23040
+          }
+        }
+      }
+    }
+  }
+}

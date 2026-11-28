@@ -1,0 +1,61 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "turns": [
+    {
+      "id": "1506",
+      "input": "5006886c1ea046c8fbd53eaac56ec4e301d7351c83868c654739d889ce0cd9d4",
+      "heard": "We open at 4.30 pm.",
+      "skips": 0,
+      "lookups": 1,
+      "field_correct": null,
+      "spoke_value": true,
+      "joint": null,
+      "digital_silence": false
+    },
+    {
+      "id": "human",
+      "input": "7a36f581676ecb1ac6d8461d16eb58009ef0363ef30f4b1b77cd146353f3e2f2",
+      "heard": "We open at 4.30pm. We close at 5.50pm.",
+      "skips": 0,
+      "lookups": 1,
+      "field_correct": true,
+      "spoke_value": true,
+      "joint": true,
+      "digital_silence": false
+    },
+    {
+      "id": "448",
+      "input": "b14ebc0dd523b9f00b37599fc6ed17291e3d36bc5047ea6ea46984c159183545",
+      "heard": "We open at 4.30 pm.",
+      "skips": 0,
+      "lookups": 1,
+      "field_correct": false,
+      "spoke_value": true,
+      "joint": false,
+      "digital_silence": false
+    },
+    {
+      "id": "2315",
+      "input": "536be4c311799326759bd01d97f30d0ae540dc4fac01277e8b1ee1877be36681",
+      "heard": "We close at 5.50 p.m.",
+      "skips": 0,
+      "lookups": 3,
+      "field_correct": null,
+      "spoke_value": true,
+      "joint": null,
+      "digital_silence": false
+    }
+  ],
+  "playout": "c7a4ab6453a38030a16e551d3e6543177daa959deed4dc6b364e59e8f13702dc",
+  "trace": "70da2e80787418d5ac6216e4aaf17d771c4d2808020d45a73b7d557ed93e43e7",
+  "frames": 718,
+  "missing_mic_samples": 0,
+  "capture_contiguous": true,
+  "playout_misses": 0,
+  "compute_over_80ms": 1
+}

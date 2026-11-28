@@ -1,0 +1,30 @@
+{
+  "design": "213f2698dd8f6e89097738c4cf13685c4a546fbd6bb61e829286c91333f6b2a2",
+  "speaker": "af_heart",
+  "splits": {
+    "train-phrase-coverage": {
+      "utterances": 576,
+      "fields": {
+        "room": 192,
+        "closing": 192,
+        "opening": 192
+      },
+      "continued_after_value": 288,
+      "seconds_including_silence": 2461.52,
+      "admitted_index": "615731e7d54138d09d9f20d0a6e027c5f87bd3573b3eb814c5549cf41edb4e1c",
+      "local_manifest": "5c65c2fb0033811a0af722244160eef64f73f2338c726cf2c4b2797ac174724c"
+    },
+    "development-phrase-coverage": {
+      "utterances": 96,
+      "fields": {
+        "room": 32,
+        "closing": 32,
+        "opening": 32
+      },
+      "continued_after_value": 48,
+      "seconds_including_silence": 427.5,
+      "admitted_index": "1904a193275b00a6aae5668d25a5c200d3919205c939cc5706030fd06b5433f5",
+      "local_manifest": "1905025d51885f18fc73c80afe6e3d8db0e3910550691ca66fb138446aa3cca8"
+    }
+  }
+}

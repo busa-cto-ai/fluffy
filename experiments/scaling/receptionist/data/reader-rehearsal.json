@@ -1,0 +1,12 @@
+{
+  "parent": "receptionist-candidate-05",
+  "first_study": "reasoning-reader.json",
+  "fit": {"start": 150000, "episodes": 768},
+  "calibration": {"start": 160000, "episodes": 192},
+  "confirmation": {"start": 170000, "episodes": 192},
+  "training": "Keep the first fit's architecture, initialization, optimizer, 6000 steps and frozen base. Each batch draws four revised documents, four with archive distractors and four ordinary. Pair simple status wordings with short English instructions that contrast present and former rules. On ordinary and archive queries where candidate 05 selects the correct sentence or null, also distill its sentence distribution at temperature 2.",
+  "calibration_markers": [["Authorized by the manager", "Rescinded by the manager"], ["The staff currently consult this rule", "The staff no longer consult this rule"]],
+  "confirmation_markers": [["Published for forthcoming visits", "Published for past visits"], ["This entry is to be observed", "This entry has lapsed"], ["This is the rule to consult", "This rule was once consulted"]],
+  "selection": "Require at least the parent's supported exact-span rate on ordinary calibration and on archive calibration separately. Among eligible checkpoints maximize balanced supported and missing accuracy on the first calibration cohort. Break ties by count correct and earlier step. If none qualify, report the checkpoint with the smallest worst slice deficit as a diagnostic.",
+  "evaluation": "Recheck the first study's development and audio cohorts. Evaluate both trained readers and the parent on a second roster of 192 untouched development handbooks with reserved status wording. Include archive and ordinary controls. No confirmation data enters fitting or selection."
+}

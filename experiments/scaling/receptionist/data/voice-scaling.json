@@ -1,0 +1,46 @@
+{
+  "parent_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+  "parent_selection": {
+    "best_development_step": 3000,
+    "steps_executed": 3500
+  },
+  "arms": {
+    "long": {
+      "original_phrases": 427,
+      "new_phrases": 0,
+      "original_items_per_batch": 32
+    },
+    "rich": {
+      "original_phrases": 427,
+      "new_phrases": 2566,
+      "original_items_per_batch": 12,
+      "additional_items_per_batch": 20
+    }
+  },
+  "training": {
+    "additional_updates": 8000,
+    "batch": 32,
+    "seed": 243,
+    "optimizer": "AdamW",
+    "peak_learning_rate": 0.00025,
+    "final_learning_rate": 2.5e-05,
+    "checkpoint": "best validation loss sampled every 250 updates in each continuation, compared with original checkpoint separately",
+    "codec": "frozen Mimi, eight codebooks"
+  },
+  "measures": [
+    "exact independently transcribed utterances on all 51 development facts",
+    "normalized word error rate",
+    "separate trained abstention",
+    "paired log-mel distance to identical frozen-codec reconstruction",
+    "blind listener judgment using previously rejected line plus additional field and room probes"
+  ],
+  "sealed_test": "no test-based checkpoint or method selection",
+  "literal_values": "each rich item draws only from the train partition or contains no number",
+  "model": {
+    "acoustic_trainable_parameters": 3410753,
+    "frozen_mimi_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "voice": "Kokoro v1.0 af_heart",
+    "teacher_model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "teacher_voice_bank_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  }
+}

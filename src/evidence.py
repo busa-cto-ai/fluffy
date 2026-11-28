@@ -42,11 +42,11 @@ def verify(directory):
 class PassageEncoder(nn.Module):
     """Body WordPieces attend to the complete body and typed metadata in one forward pass."""
 
-    def __init__(self, output_dim):
+    def __init__(self, output_dim, *, directory=None):
         super().__init__()
         from transformers import BertConfig, BertModel, BertTokenizerFast
 
-        root = asset_dir()
+        root = directory or asset_dir()
         verify(root)
         self.tokenizer = BertTokenizerFast(
             vocab_file=str(root / "vocab.txt"),

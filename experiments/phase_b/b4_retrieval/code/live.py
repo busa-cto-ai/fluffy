@@ -11,14 +11,13 @@ import numpy as np
 from experiments.phase_b.b1_speech.code.build import write_wav
 from experiments.phase_b.b1_speech.code.score_crossed import load_transcriber
 from experiments.phase_b.b3_evidence.code.evaluate import (
-    GENERATED,
     sound,
     transcript_fact,
 )
 from src.admission import file_hash
 from src.codec import FRAME, RATE
 
-from .evaluate import DIRECT, QUESTIONS, checks
+from .evaluate import DIRECT, QUESTIONS, REPLAY_INPUTS, checks
 
 
 def build(out):
@@ -40,7 +39,7 @@ def build(out):
             path = (
                 DIRECT
                 if topic == "direct"
-                else GENERATED / "b3-awb-repeat-0.wav"
+                else REPLAY_INPUTS / "b3-awb-repeat-0.wav"
                 if topic == "repeat"
                 else QUESTIONS[topic][0]
             )

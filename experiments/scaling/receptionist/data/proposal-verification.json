@@ -1,0 +1,22 @@
+{
+  "parent": "runs/receptionist-paraphrase-01/supervised-7643/reader.pt",
+  "sha256": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+  "fit": [400000, 384],
+  "development": [430000, 96],
+  "development_markers": [
+    ["The reception team works from this copy", "The reception team has set this copy aside"],
+    ["The following arrangement governs bookings", "The following arrangement formerly governed bookings"],
+    ["Front desk staff now consult this entry", "Front desk staff have ceased consulting this entry"],
+    ["The visitor desk has adopted this version", "The visitor desk has discarded this version"],
+    ["This is the schedule used for arriving visitors", "This is the schedule once used for arriving visitors"],
+    ["The desk recognizes this edition today", "The desk recognized this edition in the past"]
+  ],
+  "arms": ["confidence", "span"],
+  "seed": 8631,
+  "steps": 6000,
+  "snapshot_interval": 500,
+  "batch": 128,
+  "calibration": [420000, 64],
+  "selection": "Use the fixed training endpoint. On calibration choose the threshold maximizing supported correct replies subject to wrong facts on missing requests and all wrong facts each at or below the native reader. Ties favor fewer wrong facts then the smaller absolute threshold. Report all arms on development.",
+  "audio": "24 distinct English questions from 24 development books, eight per field. Record each with two held-out US input voices. Replay the same WAV on an intact book, one changed rule, deletion of the requested field, deletion of another field, and an empty catalogue. Candidate 05 provides every output."
+}

@@ -1,0 +1,73 @@
+{
+  "reader": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+  "cases": {
+    "af_aoede": {
+      "correct": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "expected": [
+        "We open at ten a.m.",
+        "I don't know.",
+        "We open at ten a.m.",
+        "I don't know."
+      ],
+      "heard": [
+        "We open at 10 a.m.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ],
+      "source_versions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "frames": 555,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0,
+      "playout": "6c555c912b6d2becec833fcc994c1c52eba2e4f876e2983972aec54c99b27be5",
+      "session": "e5b7a63218f64c898f0e5a76442631b5",
+      "trace": "ff8c7d8a179de9edf428c04dfd2fd3f01f1bc6305385f302eba564e6f0e03bbb"
+    },
+    "am_eric": {
+      "correct": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "expected": [
+        "We open at ten a.m.",
+        "I don't know.",
+        "We open at ten a.m.",
+        "I don't know."
+      ],
+      "heard": [
+        "We open at 10 a.m.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ],
+      "source_versions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "frames": 530,
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0,
+      "playout": "2133580bfc3deb19d6bd029d33413244c8e8e3898e81f313df6236826c1fb000",
+      "session": "35f09c25b53940f2b77faee23c81d86c",
+      "trace": "ed3a8e26051a809eb7260991689f6e47e4c46dac7c1ae66976c68f5578177901"
+    }
+  }
+}

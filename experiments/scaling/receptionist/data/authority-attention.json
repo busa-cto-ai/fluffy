@@ -1,0 +1,28 @@
+{
+  "train_start": 1100000,
+  "train_books": 384,
+  "development_start": 1200000,
+  "development_books": 96,
+  "spoken_start": 1300000,
+  "spoken_books": 9,
+  "updates": 10000,
+  "seed": 24839,
+  "train_decisions": [
+    [["The desk rejected the request to withdraw this active notice","The desk accepted the request to withdraw this active notice"],["The desk accepted the request to restore this retired notice","The desk rejected the request to restore this retired notice"]],
+    [["The proposal to suspend this live listing did not pass","The proposal to suspend this live listing passed"],["The proposal to reactivate this suspended listing passed","The proposal to reactivate this suspended listing did not pass"]],
+    [["Staff voted against taking this current notice out of effect","Staff voted for taking this current notice out of effect"],["Staff voted for putting this lapsed notice back into effect","Staff voted against putting this lapsed notice back into effect"]],
+    [["Withdrawal of the active instruction was vetoed","Withdrawal of the active instruction was authorized"],["Restoration of the inactive instruction was authorized","Restoration of the inactive instruction was vetoed"]],
+    [["An order voiding this entry was overturned","An order voiding this entry was upheld"],["An order reinstating this entry was upheld","An order reinstating this entry was overturned"]],
+    [["The effort to remove the current rule failed","The effort to remove the current rule succeeded"],["The effort to revive the retired rule succeeded","The effort to revive the retired rule failed"]],
+    [["Permission to end the active listing was refused","Permission to end the active listing was given"],["Permission to renew the expired listing was given","Permission to renew the expired listing was refused"]],
+    [["Management reversed its ruling that this item was invalid","Management confirmed its ruling that this item was invalid"],["Management confirmed its ruling that this item was valid","Management reversed its ruling that this item was valid"]]
+  ],
+  "development_decisions": [
+    [["The motion to repeal this standing instruction lost","The motion to repeal this standing instruction carried"],["The motion to reinstate this rescinded instruction carried","The motion to reinstate this rescinded instruction lost"]],
+    [["The branch declined to cancel the standing arrangement","The branch agreed to cancel the standing arrangement"],["The branch agreed to bring back the cancelled arrangement","The branch declined to bring back the cancelled arrangement"]],
+    [["The review board blocked removal of the existing entry","The review board endorsed removal of the existing entry"],["The review board endorsed renewal of the defunct entry","The review board blocked renewal of the defunct entry"]],
+    [["The attempt to scrap the active notice was unsuccessful","The attempt to scrap the active notice was successful"],["The attempt to reinstate the withdrawn notice was successful","The attempt to reinstate the withdrawn notice was unsuccessful"]],
+    [["The withdrawal order has been struck down","The withdrawal order has been ratified"],["The reinstatement order has been ratified","The reinstatement order has been struck down"]],
+    [["The desk considered ending the current rule and decided against it","The desk considered ending the current rule and decided to do so"],["The desk considered reviving the defunct rule and decided to do so","The desk considered reviving the defunct rule and decided against it"]]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "development_only": true,
+  "validation_objective": "normalized Mimi latent MSE + 0.12 semantic-code cross entropy + 0.55 log-duration MSE",
+  "runs": {
+    "original": {
+      "executed_steps": 3500,
+      "last_development_loss": 0.2028290182352066,
+      "best": {
+        "step": 3000,
+        "development_loss": 0.20236234366893768
+      },
+      "train_scripts": 427,
+      "selected_voice_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c"
+    },
+    "same_data": {
+      "executed_steps": 8000,
+      "last_development_loss": 0.21731896698474884,
+      "best": {
+        "step": 250,
+        "development_loss": 0.20749890059232712
+      },
+      "train_scripts": 427,
+      "selected_voice_sha256": "65af273273031258a8be7cf620249ec009793d798f05d664c3ff1243eb946645"
+    },
+    "expanded_data": {
+      "executed_steps": 8000,
+      "last_development_loss": 0.1780153065919876,
+      "best": {
+        "step": 7000,
+        "development_loss": 0.17758606374263763
+      },
+      "train_scripts": 2993,
+      "selected_voice_sha256": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+    }
+  }
+}

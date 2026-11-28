@@ -1,0 +1,14 @@
+{
+  "split": "external-confirmation",
+  "language": "en",
+  "retrieved": "2026-11-28",
+  "protocol": "Six new publishers. Each question is bounded by the quoted service and applicable period. Each query specifies weekday (Monday=0), opening and closing clock occurrence (zero based or null). Retain raw English typography with HTML whitespace normalized. Freeze the panel before the fit. Fixed final checkpoint, seed 37. Compare the deployed parent path, the parent with the same clock spelling support, and the trained pointer on the same audio.",
+  "sources": [
+    {"id":"medway","site":"library","locator":"Luton Library, first four weekday rows","url":"https://www.medway.gov.uk/lutonlibrary","body":"Monday - closed\nTuesday - 2pm to 5pm\nWednesday - 9am to 1pm\nThursday - 9am to 6pm","clocks":["14:00","17:00","09:00","13:00","09:00","18:00"],"queries":[[0,null,null],[1,0,1],[2,2,3],[3,4,5]],"closed_days":[0]},
+    {"id":"hertfordshire","site":"library","locator":"Hoddesdon Library, Christmas and New Year dated hours from 28 to 31 December","url":"https://www.hertfordshire.gov.uk/services/libraries-and-archives/library-opening-hours/hoddesdon-library.aspx","body":"Monday 28 December – closed (bank holiday)\nTuesday 29 December – 9am–6pm\nWednesday 30 December – 9am–7pm\nThursday 31 December – 9am–5pm","clocks":["09:00","18:00","09:00","19:00","09:00","17:00"],"queries":[[0,null,null],[1,0,1],[2,2,3],[3,4,5]],"closed_days":[0]},
+    {"id":"alabama","site":"office","locator":"University Registrar, front desk walk-in hours","url":"https://registrar.ua.edu/","body":"open to walk-in visitors between 8:00 a.m. and 5:00 p.m., Monday through Friday.","clocks":["08:00","17:00"],"queries":[[1,0,1]],"closed_days":[]},
+    {"id":"boston","site":"office","locator":"City Hall general hours","url":"https://www.boston.gov/departments/mayors-office/contact-boston-city-hall","body":"The general hours of operation for City Hall are Monday through Friday, 8:30 a.m. - 5 p.m","clocks":["08:30","17:00"],"queries":[[3,0,1]],"closed_days":[]},
+    {"id":"tulane","site":"clinic","locator":"Health Center Uptown, Tuesday through Thursday rows","url":"https://campushealth.tulane.edu/about/locations-and-hours","body":"Tuesday: 8:30 a.m. to 5 p.m.\nWednesday: 9:30 a.m. to 5 p.m.\nThursday: 8:30 a.m. to 5 p.m.","clocks":["08:30","17:00","09:30","17:00","08:30","17:00"],"queries":[[1,0,1],[2,2,3],[3,4,5]],"closed_days":[]},
+    {"id":"csusb","site":"clinic","locator":"Student Health Center appointments, first campus hours block","url":"https://www.csusb.edu/student-health-center/appointments","body":"Monday and Friday from 9:00 a.m. to 5:00 p.m.\nTuesday, Wednesday, and Thursday from 8:00 a.m. to 5:00 p.m.","clocks":["09:00","17:00","08:00","17:00"],"queries":[[0,0,1],[2,2,3],[4,0,1]],"closed_days":[]}
+  ]
+}

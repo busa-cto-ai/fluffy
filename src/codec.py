@@ -16,12 +16,12 @@ FRAME = 1920
 
 
 class MimiCodec:
-    def __init__(self, device="cpu", threads=None, cpu_bf16=False):
+    def __init__(self, device="cpu", threads=None, cpu_bf16=False, *, weights=None):
         if cpu_bf16 and device != "cpu":
             raise ValueError("--cpu-bf16 requires the CPU device")
         if threads is not None:
             torch.set_num_threads(threads)
-        path = hf_hub_download(REPO, WEIGHTS, revision=REVISION)
+        path = weights or hf_hub_download(REPO, WEIGHTS, revision=REVISION)
         self.device = device
         self.model = (
             get_mimi(path, device=device, num_codebooks=8).eval().requires_grad_(False)

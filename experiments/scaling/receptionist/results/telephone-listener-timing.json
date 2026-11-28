@@ -1,0 +1,123 @@
+{
+  "word_timing": "50fdcdccb4b14c8b3137f5bc254f1a10f21b03f89a84df9f423cbb35e01f1d75",
+  "counts": {
+    "original-scoped-human": {
+      "requests": 36,
+      "asr_located_hours_onset": 32,
+      "asr_end_in_trailing_padding": 27,
+      "joint": 8,
+      "joint_one_lookup": 8,
+      "joint_after_annotated_end": 8,
+      "joint_with_one_lookup_after_asr_hours_onset": 6,
+      "primary": 36,
+      "primary_joint_after_annotated_end": 8
+    },
+    "wording-scoped-human": {
+      "requests": 36,
+      "asr_located_hours_onset": 32,
+      "asr_end_in_trailing_padding": 27,
+      "joint": 12,
+      "joint_one_lookup": 12,
+      "joint_after_annotated_end": 12,
+      "joint_with_one_lookup_after_asr_hours_onset": 10,
+      "primary": 36,
+      "primary_joint_after_annotated_end": 12
+    },
+    "lexical-scoped-human": {
+      "requests": 36,
+      "asr_located_hours_onset": 32,
+      "asr_end_in_trailing_padding": 27,
+      "joint": 18,
+      "joint_one_lookup": 18,
+      "joint_after_annotated_end": 18,
+      "joint_with_one_lookup_after_asr_hours_onset": 16,
+      "primary": 36,
+      "primary_joint_after_annotated_end": 18
+    },
+    "wording-native-human": {
+      "requests": 36,
+      "asr_located_hours_onset": 32,
+      "asr_end_in_trailing_padding": 27,
+      "joint": 0,
+      "joint_one_lookup": 0,
+      "joint_after_annotated_end": 0,
+      "joint_with_one_lookup_after_asr_hours_onset": 0,
+      "primary": 36,
+      "primary_joint_after_annotated_end": 0
+    },
+    "lexical-native-human": {
+      "requests": 36,
+      "asr_located_hours_onset": 32,
+      "asr_end_in_trailing_padding": 27,
+      "joint": 1,
+      "joint_one_lookup": 1,
+      "joint_after_annotated_end": 1,
+      "joint_with_one_lookup_after_asr_hours_onset": 1,
+      "primary": 36,
+      "primary_joint_after_annotated_end": 1
+    },
+    "original-scoped-introduced": {
+      "requests": 11,
+      "asr_located_hours_onset": 10,
+      "asr_end_in_trailing_padding": 9,
+      "joint": 1,
+      "joint_one_lookup": 0,
+      "joint_after_annotated_end": 0,
+      "joint_with_one_lookup_after_asr_hours_onset": 0,
+      "primary": 6,
+      "primary_joint_after_annotated_end": 0
+    },
+    "wording-scoped-introduced": {
+      "requests": 11,
+      "asr_located_hours_onset": 10,
+      "asr_end_in_trailing_padding": 9,
+      "joint": 5,
+      "joint_one_lookup": 3,
+      "joint_after_annotated_end": 3,
+      "joint_with_one_lookup_after_asr_hours_onset": 3,
+      "primary": 6,
+      "primary_joint_after_annotated_end": 2
+    },
+    "lexical-scoped-introduced": {
+      "requests": 11,
+      "asr_located_hours_onset": 10,
+      "asr_end_in_trailing_padding": 9,
+      "joint": 6,
+      "joint_one_lookup": 4,
+      "joint_after_annotated_end": 3,
+      "joint_with_one_lookup_after_asr_hours_onset": 3,
+      "primary": 6,
+      "primary_joint_after_annotated_end": 2
+    },
+    "wording-native-introduced": {
+      "requests": 11,
+      "asr_located_hours_onset": 10,
+      "asr_end_in_trailing_padding": 9,
+      "joint": 1,
+      "joint_one_lookup": 0,
+      "joint_after_annotated_end": 0,
+      "joint_with_one_lookup_after_asr_hours_onset": 0,
+      "primary": 6,
+      "primary_joint_after_annotated_end": 0
+    },
+    "lexical-native-introduced": {
+      "requests": 11,
+      "asr_located_hours_onset": 10,
+      "asr_end_in_trailing_padding": 9,
+      "joint": 2,
+      "joint_one_lookup": 1,
+      "joint_after_annotated_end": 0,
+      "joint_with_one_lookup_after_asr_hours_onset": 0,
+      "primary": 6,
+      "primary_joint_after_annotated_end": 0
+    }
+  },
+  "early_positive_examples": {
+    "9aaffb9ac967432e": {
+      "input": "5ec7cb8d3dc0343ec3d388437cc5833fd9c493b1ecdc812bca046399891e02c0",
+      "call_end_s": 4.23,
+      "lookup_s": 1.04,
+      "hours_s": null
+    }
+  }
+}

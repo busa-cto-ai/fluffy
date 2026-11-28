@@ -1,0 +1,36 @@
+{
+  "reader": "2c3803847abae2f2e94afdc80ffaa68489bf3bdf9f753f8ea20cf6facd12b0ed",
+  "decisions": "73ec4dd3b69f9ed7357f8de3e7fc598455d856a5bfad5ebf91e61aecb50747b0",
+  "code": "ed5208a570e70227498d6d935b76a907aa120fc51efe4f82e0067dfb02d81dae",
+  "scores": {
+    "whole": {
+      "bodies": 768,
+      "exact": 238,
+      "sentences": 2304,
+      "correct_status": 1576,
+      "returned_withdrawn": 134
+    },
+    "notice": {
+      "bodies": 768,
+      "exact": 163,
+      "sentences": 2304,
+      "correct_status": 1342,
+      "returned_withdrawn": 100
+    },
+    "fact": {
+      "bodies": 768,
+      "exact": 108,
+      "sentences": 2304,
+      "correct_status": 923,
+      "returned_withdrawn": 615
+    },
+    "final_notice_word": {
+      "bodies": 768,
+      "exact": 96,
+      "sentences": 2304,
+      "correct_status": 1048,
+      "returned_withdrawn": 249
+    }
+  },
+  "condition": "same frozen weights, complete contextual READ; vary token averaging only at status readout"
+}

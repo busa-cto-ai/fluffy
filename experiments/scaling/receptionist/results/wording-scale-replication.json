@@ -1,0 +1,30 @@
+{
+  "design": "990d5fe1e12be5c8a812a0486cc233e4cb902ed5026cb23443704083e67e9f5b",
+  "scope": "Same seed, regenerated data and independently trained endpoints. Compare every model tensor, every calibration count at every checkpoint and every passage fingerprint.",
+  "narrow": {
+    "weights_sha256": [
+      "6fdb89ba35773b3f072c2f0121c346dccd3d45c04e6d487c87f4b3056eb7c5d0",
+      "b8aa0fb733e9251693b886eb4289501f81d3ae61cad086cf5f401c200d27c864"
+    ],
+    "tensor_count": 54,
+    "all_tensors_identical": true,
+    "max_tensor_difference": 0.0,
+    "identical_curve": true
+  },
+  "varied": {
+    "weights_sha256": [
+      "f5b04bd6e8626a85c8233f73a985ca80906369b243cb13ff1a4c957f403f1d31",
+      "201c7c0212f68cf627405ec2ff89219c09672db14a3315025d813419ac858142"
+    ],
+    "tensor_count": 54,
+    "all_tensors_identical": true,
+    "max_tensor_difference": 0.0,
+    "identical_curve": true
+  },
+  "passage_manifests": {
+    "narrow": 768,
+    "varied": 768,
+    "calibration": 128,
+    "development": 288
+  }
+}

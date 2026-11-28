@@ -1,0 +1,90 @@
+{
+  "split": "development",
+  "design": "Nine version-fixed handbooks. Each of 18 wording/service/field groups asks for all five weekdays in the same voice. Three exception values per group differ from each other and the default.",
+  "panels": {
+    "baseline": {
+      "panel": "weekdays",
+      "split": "development",
+      "recordings": 90,
+      "trials": 90,
+      "weights": {
+        "listener": "903f306e00f1a1b0dad91a37b576fb6d34bcd6c84ce6e0581669567a2357b53f",
+        "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+      },
+      "scores": {
+        "default": {
+          "total": 36,
+          "source_correct": 35,
+          "span_correct": 32,
+          "content_correct": 32,
+          "spoken_correct": 32
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 45,
+          "content_correct": 45,
+          "spoken_correct": 43
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 17,
+          "span_correct": 10,
+          "content_correct": 10,
+          "spoken_correct": 10
+        },
+        "request_slots_correct": 79,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 76,
+          "total": 79
+        }
+      }
+    },
+    "ctc_training": {
+      "panel": "weekdays",
+      "split": "development",
+      "recordings": 90,
+      "trials": 90,
+      "weights": {
+        "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+        "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+      },
+      "scores": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 32,
+          "content_correct": 32,
+          "spoken_correct": 32
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 48,
+          "content_correct": 48,
+          "spoken_correct": 46
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 11,
+          "content_correct": 11,
+          "spoken_correct": 9
+        },
+        "request_slots_correct": 88,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 80,
+          "total": 88
+        }
+      }
+    }
+  }
+}

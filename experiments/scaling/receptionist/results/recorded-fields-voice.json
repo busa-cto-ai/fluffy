@@ -1,0 +1,168 @@
+{
+  "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "teacher": "13ea8cc2a2742b2ee5b6d1407b6aba099b4904478dd9ce9f45b2bebab0bed74f",
+  "style": "af_heart",
+  "anchors": "2308c5fd5a73c6ce646fa894721decc00438e66d457ff13a67b3860d677c35a9",
+  "examples": [
+    {
+      "words": "We open at seven a.m. We close at six oh five p.m.",
+      "source_playout": "4ab3c5f3fb2a8d003266852b95162621a01230762a029f9a9eb2778a867de4a5",
+      "codes": [
+        "5c3af8ba5bf1039a41846538f04d4105190b504fe4f5089edeb35711c31d30ed",
+        "9aa5570964886e035cb34c3bbae368721685c071993f7aa41dd58b9c40b0419d"
+      ],
+      "boundary_sample": 55680,
+      "prosody": {
+        "voiced": true,
+        "duration_ratio": 1.2374311047208244,
+        "f0_contour_correlation": 0.39459827367323946,
+        "median_f0_error_semitones": 1.7010618853718942,
+        "f0_range_ratio": 0.821248035665157
+      },
+      "conditions": {
+        "full": {
+          "heard": "We open at 7 a.m. We close at 6 or 5 p.m.",
+          "exact_words": false,
+          "sha256": "b1e84f376f525a608e77e317b2080c8616c28853f44e9ea406e1f76f8a8ef9d2"
+        },
+        "closing-crop": {
+          "heard": "We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "7fca0ff07dda79b3e3206d0e40af1ea5db765f33483e273097bfa5b60b29d59a"
+        },
+        "closing-alone": {
+          "heard": "We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "fffda47abbcfe2d7928af96f0a5b9425e9d8a74d59fcaa10f8aaaf025f9469ff"
+        },
+        "reset": {
+          "heard": "We open at 7 a.m. We close at 6 or 5 p.m.",
+          "exact_words": false,
+          "sha256": "8ae7f5a6134f99787ac34ff4da90ef4365ea82e829a69d0a2d529183177b308d"
+        },
+        "reset-gap160": {
+          "heard": "We open at 7 a.m. We close at 6 or 5 p.m.",
+          "exact_words": false,
+          "sha256": "404d499a918d80e71722e41904187d596d3d2d5477cbfb9716c9a7c4829f0b0b"
+        },
+        "reference": {
+          "heard": "We open at 7 a.m. We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "31ae8c676f1e7397743918b94c536d0d6195ae3a6d144a7a21799ae8e0dd0257"
+        },
+        "reference-mimi": {
+          "heard": "We open at 7 a.m. We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "2cfcdc42acf91494ed4ee0b7b7cd39bd994d8054bc1e18ccfda29c44f10680d5"
+        }
+      }
+    },
+    {
+      "words": "We open at four thirty p.m. We close at five fifty p.m.",
+      "source_playout": "27cddc9f811213e6242a69747f23ab197369665d799695c8106957952961ab2e",
+      "codes": [
+        "09832b3e0c65640c3fdcdce26580be07db15fc64428cf138eeb9d596f8fabec4",
+        "21ed8e76dd67d35d113ca8d9c5091860e775c1c2ad29ba4efb6b0ff0ddf7a212"
+      ],
+      "boundary_sample": 61440,
+      "prosody": {
+        "voiced": true,
+        "duration_ratio": 1.1663959904062293,
+        "f0_contour_correlation": 0.4602564561352303,
+        "median_f0_error_semitones": 0.6598793490871735,
+        "f0_range_ratio": 1.4601959084919311
+      },
+      "conditions": {
+        "full": {
+          "heard": "We open at 4.30 pm. We close at 5.50 pm.",
+          "exact_words": true,
+          "sha256": "6651b89d0c9681ded2fb4fdda6fa377cb88d25d506a3a86598e23deb3a9dc47a"
+        },
+        "closing-crop": {
+          "heard": "We close at 5.50 pm.",
+          "exact_words": true,
+          "sha256": "fefc3f39e330f70e64545c6da4af7b4311885ab1ccac565d2e3acd1e9cf79fd2"
+        },
+        "closing-alone": {
+          "heard": "We close at 5.50pm.",
+          "exact_words": true,
+          "sha256": "c50014999d477a0c9da1df2e1bfc606c2f61d561151ce24c567c885806b5d133"
+        },
+        "reset": {
+          "heard": "We open at 4.30 pm. We close at 5.50 pm.",
+          "exact_words": true,
+          "sha256": "35667368fdc8ca02f4f0e5bf5bc898e6fe394059b76cff935218892cce0a0e0e"
+        },
+        "reset-gap160": {
+          "heard": "We open at 4.30 pm. We close at 5.50 pm.",
+          "exact_words": true,
+          "sha256": "59a764fb242ad5cd7d034ec4071c3a779694fbd920ed5b8037fee3478b48d387"
+        },
+        "reference": {
+          "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+          "exact_words": true,
+          "sha256": "d486f581c651ea27e8255a280403d4464137cdd12a3ffc05aaad6e8fc9e76095"
+        },
+        "reference-mimi": {
+          "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+          "exact_words": true,
+          "sha256": "5cb8d5fd706ae9ac17a56fbdc6d4bd7b34e20660bed51bd14c1cf87a50f7349e"
+        }
+      }
+    },
+    {
+      "words": "We open at eleven thirty a.m. We close at six oh five p.m.",
+      "source_playout": null,
+      "codes": [
+        "74bd69ae146ea65d4595416ec8f3810430e16c3388a1adbbf8d80401659b3fc0",
+        "9aa5570964886e035cb34c3bbae368721685c071993f7aa41dd58b9c40b0419d"
+      ],
+      "boundary_sample": 65280,
+      "prosody": {
+        "voiced": true,
+        "duration_ratio": 1.1775126951190265,
+        "f0_contour_correlation": 0.2615128651060775,
+        "median_f0_error_semitones": 0.7461937358262674,
+        "f0_range_ratio": 0.9068142373831121
+      },
+      "conditions": {
+        "full": {
+          "heard": "We open at 11.30 am. We close at 6.05 pm.",
+          "exact_words": true,
+          "sha256": "ab29b4d23338de2ea2c60153b299137921a524c575748755e14bf16034b729a8"
+        },
+        "closing-crop": {
+          "heard": "We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "127ad0b1f266b72f51078a4706194b8e9b9d4aac616e4357741daa72c68e8ef4"
+        },
+        "closing-alone": {
+          "heard": "We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "fffda47abbcfe2d7928af96f0a5b9425e9d8a74d59fcaa10f8aaaf025f9469ff"
+        },
+        "reset": {
+          "heard": "We open at 11.30am. We close at 6.05pm.",
+          "exact_words": true,
+          "sha256": "698d12133caa17ad2683c80bd758cb3c95e31435ce2c2369bce4658afe0deeef"
+        },
+        "reset-gap160": {
+          "heard": "We open at 11.30am. We close at 6.05pm.",
+          "exact_words": true,
+          "sha256": "bafb8d3378842696340cb558a286192120f5ca70260e90e80c606b7b7349e9c0"
+        },
+        "reference": {
+          "heard": "We open at 11.30 a.m. We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "24e7f8dc054eb06ac53c60d720076fcaabbc2b4be5f22d7d9487f4347beb6eb1"
+        },
+        "reference-mimi": {
+          "heard": "We open at 11.30 a.m. We close at 6.05 p.m.",
+          "exact_words": true,
+          "sha256": "b8be8358f4b507d61916eedfe90680dde569aca2c6a55c0d08efb75f184aad19"
+        }
+      }
+    }
+  ]
+}

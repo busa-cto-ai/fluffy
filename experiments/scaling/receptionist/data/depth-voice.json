@@ -1,0 +1,13 @@
+{
+  "parent": "runs/receptionist-paired-carrier-01/training/voice-step-009000.pt",
+  "parent_sha256": "364f60ad91996ff18338f9d2249d1297470da9a6f572170806a4f4abe8175d88",
+  "seed": 14537, "steps": 12000, "save_every": 500, "snapshots": [3000, 6000, 9000, 12000],
+  "comparison": "Two same-size within-frame recurrent correction heads start with identical weights and process the same minibatches, losses and schedule. Both arms receive the frozen frame representation, codebook 0 and residual quantization baseline. Only the conditioned arm also feeds the selected acoustic centroid at each depth back into the learned recurrence. Both quantizers always subtract the selected centroid from the remaining residual. All decisions at inference use the model's own prefixes.",
+  "training": "One matched intonation pair, one canonical room, one nonzero-minute canonical time, two short factual lines, one richer or longer reply and one canonical or abstention line per update. Teacher durations align speech supervision. Train only the new head. Retarget later acoustic labels to the nearest centroid for the residual left by actual choices. Apply embedding, temporal difference, reconstructed waveform and paired pitch losses. Freeze the first code, durations, speech frame network, text and retrieval.",
+  "assessment": "Use the registered final step for both arms regardless of intermediate metrics. Evaluate the 48 calibration replies, canonical facts and abstention, existing 36-phrase panel, 12 qualified pitch contrasts, a fresh six-form transfer panel and the rough confirmation. Compare both arms with the identical parent. Replay the conditioned arm with the active listener, reader and retrieval. Independent trials use a fresh handbook session.",
+  "listening": "Prepare a diagnostic blind panel versus the same starting voice if the conditioned arm preserves its fresh numeric score, has at least 47/51 canonical transcripts, speaks the abstention, matches at least 6/12 pitch directions and improves the median spectral error on fresh forms and the original rough line. Release additionally requires at least 49/51 canonical transcripts, retention of both fresh sentence and value scores, no decline relative to the active voice on the paired current/revision replay, and a favorable human listen.",
+  "transfer": {"partition":"development","per_form":6,
+    "opening":["The time the desk is open is {}", "Please come to the front desk at {}"],
+    "closing":["The time the desk can close is {}", "I can repeat the time we close, {}"],
+    "room":["Please take the elevator down to room {}", "I can repeat the room number, {}"]}
+}

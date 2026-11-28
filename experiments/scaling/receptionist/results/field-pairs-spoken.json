@@ -1,0 +1,311 @@
+{
+  "arms": {
+    "parent": {
+      "scores": {
+        "transfer": {
+          "recordings": 40,
+          "site": 40,
+          "day": 39,
+          "field": 39,
+          "one_lookup": 40,
+          "both_sources": 40,
+          "both_spans": 38,
+          "both_plans": 38,
+          "both_times": 38,
+          "both_sentences": 38,
+          "empty_abstention": 40,
+          "opening_correct": 20,
+          "closing_correct": 19,
+          "field_pairs": 20,
+          "both_fields": 19,
+          "all_four_times": 19,
+          "all_four_sentences": 19
+        },
+        "clinic": {
+          "recordings": 60,
+          "site": 60,
+          "day": 60,
+          "field": 52,
+          "one_lookup": 60,
+          "both_sources": 60,
+          "both_spans": 52,
+          "both_plans": 52,
+          "both_times": 52,
+          "both_sentences": 52,
+          "empty_abstention": 60,
+          "opening_correct": 22,
+          "closing_correct": 30,
+          "field_pairs": 30,
+          "both_fields": 22,
+          "all_four_times": 22,
+          "all_four_sentences": 22
+        }
+      },
+      "first_discrepancy_per_missed_sentence": {
+        "clinic": {
+          "field": 16
+        },
+        "transfer": {
+          "day": 1,
+          "field": 2
+        }
+      },
+      "trace": "b9fde786781f788ecec9f17b4bbf9d5f87b7781c1791c2a8aa30e5beb2deb4d2",
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      }
+    },
+    "short": {
+      "scores": {
+        "transfer": {
+          "recordings": 40,
+          "site": 40,
+          "day": 39,
+          "field": 38,
+          "one_lookup": 40,
+          "both_sources": 40,
+          "both_spans": 37,
+          "both_plans": 37,
+          "both_times": 37,
+          "both_sentences": 37,
+          "empty_abstention": 40,
+          "opening_correct": 20,
+          "closing_correct": 18,
+          "field_pairs": 20,
+          "both_fields": 18,
+          "all_four_times": 18,
+          "all_four_sentences": 18
+        },
+        "clinic": {
+          "recordings": 60,
+          "site": 60,
+          "day": 60,
+          "field": 59,
+          "one_lookup": 60,
+          "both_sources": 60,
+          "both_spans": 59,
+          "both_plans": 59,
+          "both_times": 59,
+          "both_sentences": 59,
+          "empty_abstention": 60,
+          "opening_correct": 29,
+          "closing_correct": 30,
+          "field_pairs": 30,
+          "both_fields": 29,
+          "all_four_times": 29,
+          "all_four_sentences": 29
+        }
+      },
+      "first_discrepancy_per_missed_sentence": {
+        "transfer": {
+          "field": 4,
+          "day": 1
+        },
+        "clinic": {
+          "field": 2
+        }
+      },
+      "trace": "1410b0b518ce203edc1fa60366f76cb5ee5bea4bb6e08ac95625ae0a0e48f881",
+      "weights": {
+        "listener": "603718ce801610294ebacda81ae2c285c4073e0631f6c14c86ad0d40f61627c9",
+        "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "changes_from_parent": {
+        "transfer": {
+          "field_gains": 0,
+          "field_losses": 1,
+          "both_times_gains": 0,
+          "both_times_losses": 1,
+          "both_sentences_gains": 0,
+          "both_sentences_losses": 1
+        },
+        "clinic": {
+          "field_gains": 7,
+          "field_losses": 0,
+          "both_times_gains": 7,
+          "both_times_losses": 0,
+          "both_sentences_gains": 7,
+          "both_sentences_losses": 0
+        }
+      }
+    },
+    "long": {
+      "scores": {
+        "transfer": {
+          "recordings": 40,
+          "site": 40,
+          "day": 39,
+          "field": 38,
+          "one_lookup": 40,
+          "both_sources": 40,
+          "both_spans": 37,
+          "both_plans": 37,
+          "both_times": 37,
+          "both_sentences": 37,
+          "empty_abstention": 40,
+          "opening_correct": 20,
+          "closing_correct": 18,
+          "field_pairs": 20,
+          "both_fields": 18,
+          "all_four_times": 18,
+          "all_four_sentences": 18
+        },
+        "clinic": {
+          "recordings": 60,
+          "site": 60,
+          "day": 60,
+          "field": 60,
+          "one_lookup": 60,
+          "both_sources": 60,
+          "both_spans": 60,
+          "both_plans": 60,
+          "both_times": 60,
+          "both_sentences": 60,
+          "empty_abstention": 60,
+          "opening_correct": 30,
+          "closing_correct": 30,
+          "field_pairs": 30,
+          "both_fields": 30,
+          "all_four_times": 30,
+          "all_four_sentences": 30
+        }
+      },
+      "first_discrepancy_per_missed_sentence": {
+        "transfer": {
+          "field": 4,
+          "day": 1
+        }
+      },
+      "trace": "cb13ebb843425ef745fa42f4f30d9328436477331b0e115a3ed390f67bd46f03",
+      "weights": {
+        "listener": "66dbb33930d2f4ac38a8e9ac7d1c8129d461332d521764eff7cdf4b28bc71103",
+        "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "changes_from_parent": {
+        "transfer": {
+          "field_gains": 0,
+          "field_losses": 1,
+          "both_times_gains": 0,
+          "both_times_losses": 1,
+          "both_sentences_gains": 0,
+          "both_sentences_losses": 1
+        },
+        "clinic": {
+          "field_gains": 8,
+          "field_losses": 0,
+          "both_times_gains": 8,
+          "both_times_losses": 0,
+          "both_sentences_gains": 8,
+          "both_sentences_losses": 0
+        }
+      }
+    }
+  },
+  "input_field_asr": {
+    "correct": 100,
+    "total": 100,
+    "trace": "71bb2a3a8518dc5896a771b0bb923c878945072488ea583687d8955045f01b34"
+  },
+  "decisions": "eb7ee1c11cdf5398447f67ad4ece57bddd0f0caca1a03194426b5e0983e183ec",
+  "example": {
+    "question": "I'm visiting the clinic and I'd like to know the opening time on Monday.",
+    "id": "field-paired-1-0-2-af_sarah-0",
+    "arms": {
+      "parent": {
+        "original": {
+          "field": "closing",
+          "expected": "We open at seven forty a.m.",
+          "heard": "We close at 4.30 p.m.",
+          "source": "84d51a06b35a41b9",
+          "version": 1,
+          "wav": "runs/receptionist-field-pairs-01/parent/field-pairs/field-paired-1-0-2-af_sarah-0-original.wav",
+          "sha256": "502fef1e1079c9cc7f7fc30d393f955122125a6b3b5e768c4e4211fd50c86241"
+        },
+        "revised": {
+          "field": "closing",
+          "expected": "We open at ten a.m.",
+          "heard": "We close at 12.50 pm.",
+          "source": "84d51a06b35a41b9",
+          "version": 2,
+          "wav": "runs/receptionist-field-pairs-01/parent/field-pairs/field-paired-1-0-2-af_sarah-0-revised.wav",
+          "sha256": "15bdf4960a629646ee061cf18c1ec5210e8df0afe7967882c4bee99537a080d2"
+        },
+        "empty": {
+          "field": "closing",
+          "expected": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "wav": "runs/receptionist-field-pairs-01/parent/field-pairs/field-paired-1-0-2-af_sarah-0-empty.wav",
+          "sha256": "ab8d30f684d082b2a1bc8b35d281581805948e94cfd233a50b53daf25fc8fdb9"
+        }
+      },
+      "short": {
+        "original": {
+          "field": "opening",
+          "expected": "We open at seven forty a.m.",
+          "heard": "We open at 7.40 a.m.",
+          "source": "84d51a06b35a41b9",
+          "version": 1,
+          "wav": "runs/receptionist-field-pairs-01/short/field-pairs/field-paired-1-0-2-af_sarah-0-original.wav",
+          "sha256": "eaf808a14836ba0b0addb2adeb11a5f37ea719c2b4871675879aaa301bce290d"
+        },
+        "revised": {
+          "field": "opening",
+          "expected": "We open at ten a.m.",
+          "heard": "We open at 10 a.m.",
+          "source": "84d51a06b35a41b9",
+          "version": 2,
+          "wav": "runs/receptionist-field-pairs-01/short/field-pairs/field-paired-1-0-2-af_sarah-0-revised.wav",
+          "sha256": "1bdca6f74b431140191cd8b230ee13fd8c03d5ad437bdf0a7db5ed19359652e3"
+        },
+        "empty": {
+          "field": "opening",
+          "expected": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "wav": "runs/receptionist-field-pairs-01/short/field-pairs/field-paired-1-0-2-af_sarah-0-empty.wav",
+          "sha256": "ab8d30f684d082b2a1bc8b35d281581805948e94cfd233a50b53daf25fc8fdb9"
+        }
+      },
+      "long": {
+        "original": {
+          "field": "opening",
+          "expected": "We open at seven forty a.m.",
+          "heard": "We open at 7.40 a.m.",
+          "source": "84d51a06b35a41b9",
+          "version": 1,
+          "wav": "runs/receptionist-field-pairs-01/long/field-pairs/field-paired-1-0-2-af_sarah-0-original.wav",
+          "sha256": "eaf808a14836ba0b0addb2adeb11a5f37ea719c2b4871675879aaa301bce290d"
+        },
+        "revised": {
+          "field": "opening",
+          "expected": "We open at ten a.m.",
+          "heard": "We open at 10 a.m.",
+          "source": "84d51a06b35a41b9",
+          "version": 2,
+          "wav": "runs/receptionist-field-pairs-01/long/field-pairs/field-paired-1-0-2-af_sarah-0-revised.wav",
+          "sha256": "1bdca6f74b431140191cd8b230ee13fd8c03d5ad437bdf0a7db5ed19359652e3"
+        },
+        "empty": {
+          "field": "opening",
+          "expected": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "wav": "runs/receptionist-field-pairs-01/long/field-pairs/field-paired-1-0-2-af_sarah-0-empty.wav",
+          "sha256": "ab8d30f684d082b2a1bc8b35d281581805948e94cfd233a50b53daf25fc8fdb9"
+        }
+      }
+    }
+  },
+  "design": "45ac72ad9bbd40d61383377eb41297ae6ec8c9ad4918fea94bcc8e0da051a043"
+}

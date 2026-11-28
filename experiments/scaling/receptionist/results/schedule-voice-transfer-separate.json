@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "manifest": "700b1e29de2a9bfbdc584dcadf05d92e9bb42d882d017c99016e0387c150458c",
+    "voice": "e516df0f26f8aac170d626f5a00479b09ecab4252f12541bd2d6e62457c4899a",
+    "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50"
+  },
+  "report": "8b2c576cf2f5bd7dc38afb549056260bcfda8d5a49825e50bbc3a808e21d9dfe",
+  "scores": {
+    "pairs": 72,
+    "qualified": 14,
+    "measured": 14,
+    "rise": 10,
+    "fall": 4,
+    "rise_correct": 6,
+    "fall_correct": 4,
+    "median_abs_semitones": 1.9968661555728389,
+    "utterances": 144,
+    "exact": 18,
+    "wer": 0.4044834307992203,
+    "correct": 10
+  },
+  "utterances": 144
+}

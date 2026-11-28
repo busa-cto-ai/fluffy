@@ -1,0 +1,772 @@
+{
+  "original": {
+    "sha256": "464bf394e5c7ef1f15ef89d37c6be2748ae68ba0a9897b4b6ded3f1fce9b276c",
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 60,
+          "meaning": 60,
+          "span": 108
+        },
+        "edition": {
+          "rows": 120,
+          "route": 38,
+          "meaning": 38,
+          "span": 62
+        },
+        "first": {
+          "rows": 60,
+          "route": 20,
+          "meaning": 20,
+          "span": 17
+        },
+        "second": {
+          "rows": 60,
+          "route": 40,
+          "meaning": 40,
+          "span": 33
+        },
+        "neither": {
+          "rows": 60,
+          "route": 0,
+          "meaning": 0,
+          "span": 16
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 0,
+          "meaning": 0,
+          "span": 42
+        },
+        "audience": {
+          "rows": 120,
+          "route": 22,
+          "meaning": 22,
+          "span": 46
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 9,
+        "all_route": 0,
+        "opposite_meaning": 9,
+        "all_meaning": 0,
+        "opposite_span": 7,
+        "all_span": 2
+      }
+    },
+    "earlier": {
+      "exact": 816,
+      "supported": 3455,
+      "null": 356,
+      "missing": 865,
+      "perfect_books": 10,
+      "books": 288
+    },
+    "earlier_route": {
+      "operator": 273,
+      "parent": 10,
+      "ordinary": 5
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          47,
+          43,
+          42,
+          28
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          48,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "single_instruction": {
+      "editions": 120,
+      "located": 120,
+      "mode": 81,
+      "exact_span": 60,
+      "quartets": 30,
+      "all_modes": 7,
+      "all_spans": 3,
+      "controls": 30,
+      "adapter_off": 30,
+      "by_modifier": {
+        "Take care to": [
+          16,
+          20
+        ],
+        "Take care never to": [
+          19,
+          20
+        ],
+        "The receptionist shall": [
+          11,
+          20
+        ],
+        "The receptionist shall not": [
+          15,
+          20
+        ],
+        "It is compulsory to": [
+          20,
+          20
+        ],
+        "It is impermissible to": [
+          0,
+          20
+        ]
+      }
+    },
+    "prose": {
+      "exact": 1835,
+      "supported": 3754,
+      "null": 416,
+      "missing": 566,
+      "perfect_books": 38,
+      "books": 288
+    }
+  },
+  "threshold": {
+    "sha256": "17f5cb077d27d1121a7f96aa969413cf7e7691c63981c1e55d8bab9c12f66560",
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 97,
+          "meaning": 97,
+          "span": 114
+        },
+        "edition": {
+          "rows": 120,
+          "route": 55,
+          "meaning": 55,
+          "span": 66
+        },
+        "first": {
+          "rows": 60,
+          "route": 17,
+          "meaning": 17,
+          "span": 18
+        },
+        "second": {
+          "rows": 60,
+          "route": 35,
+          "meaning": 35,
+          "span": 32
+        },
+        "neither": {
+          "rows": 60,
+          "route": 21,
+          "meaning": 21,
+          "span": 21
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 24,
+          "meaning": 24,
+          "span": 43
+        },
+        "audience": {
+          "rows": 120,
+          "route": 42,
+          "meaning": 42,
+          "span": 48
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 8,
+        "all_route": 2,
+        "opposite_meaning": 8,
+        "all_meaning": 2,
+        "opposite_span": 6,
+        "all_span": 1
+      }
+    },
+    "earlier": {
+      "exact": 816,
+      "supported": 3455,
+      "null": 356,
+      "missing": 865,
+      "perfect_books": 10,
+      "books": 288
+    },
+    "earlier_route": {
+      "operator": 273,
+      "parent": 10,
+      "ordinary": 5
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          47,
+          43,
+          42,
+          28
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          49,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "single_instruction": {
+      "editions": 120,
+      "located": 120,
+      "mode": 81,
+      "exact_span": 60,
+      "quartets": 30,
+      "all_modes": 7,
+      "all_spans": 3,
+      "controls": 30,
+      "adapter_off": 30,
+      "by_modifier": {
+        "Take care to": [
+          16,
+          20
+        ],
+        "Take care never to": [
+          19,
+          20
+        ],
+        "The receptionist shall": [
+          11,
+          20
+        ],
+        "The receptionist shall not": [
+          15,
+          20
+        ],
+        "It is compulsory to": [
+          20,
+          20
+        ],
+        "It is impermissible to": [
+          0,
+          20
+        ]
+      }
+    },
+    "prose": {
+      "exact": 1825,
+      "supported": 3754,
+      "null": 416,
+      "missing": 566,
+      "perfect_books": 37,
+      "books": 288
+    }
+  },
+  "locator": {
+    "sha256": "b274eb5a199d557be92ece76945953ce31aedc6b8b412940057131b6b1249679",
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 129,
+          "meaning": 129,
+          "span": 123
+        },
+        "edition": {
+          "rows": 120,
+          "route": 59,
+          "meaning": 59,
+          "span": 64
+        },
+        "first": {
+          "rows": 60,
+          "route": 10,
+          "meaning": 10,
+          "span": 19
+        },
+        "second": {
+          "rows": 60,
+          "route": 21,
+          "meaning": 21,
+          "span": 30
+        },
+        "neither": {
+          "rows": 60,
+          "route": 50,
+          "meaning": 50,
+          "span": 29
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 48,
+          "meaning": 48,
+          "span": 45
+        },
+        "audience": {
+          "rows": 120,
+          "route": 70,
+          "meaning": 70,
+          "span": 59
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 6,
+        "all_route": 5,
+        "opposite_meaning": 6,
+        "all_meaning": 5,
+        "opposite_span": 5,
+        "all_span": 1
+      }
+    },
+    "earlier": {
+      "exact": 1662,
+      "supported": 3455,
+      "null": 714,
+      "missing": 865,
+      "perfect_books": 34,
+      "books": 288
+    },
+    "earlier_route": {
+      "parent": 272,
+      "operator": 11,
+      "ordinary": 5
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          47,
+          43,
+          42,
+          28
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          49,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "single_instruction": {
+      "editions": 120,
+      "located": 120,
+      "mode": 81,
+      "exact_span": 60,
+      "quartets": 30,
+      "all_modes": 7,
+      "all_spans": 3,
+      "controls": 30,
+      "adapter_off": 30,
+      "by_modifier": {
+        "Take care to": [
+          16,
+          20
+        ],
+        "Take care never to": [
+          19,
+          20
+        ],
+        "The receptionist shall": [
+          11,
+          20
+        ],
+        "The receptionist shall not": [
+          15,
+          20
+        ],
+        "It is compulsory to": [
+          20,
+          20
+        ],
+        "It is impermissible to": [
+          0,
+          20
+        ]
+      }
+    },
+    "prose": {
+      "exact": 1837,
+      "supported": 3754,
+      "null": 417,
+      "missing": 566,
+      "perfect_books": 38,
+      "books": 288
+    }
+  },
+  "context": {
+    "sha256": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a",
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 202,
+          "meaning": 202,
+          "span": 157
+        },
+        "edition": {
+          "rows": 120,
+          "route": 92,
+          "meaning": 92,
+          "span": 80
+        },
+        "first": {
+          "rows": 60,
+          "route": 52,
+          "meaning": 52,
+          "span": 42
+        },
+        "second": {
+          "rows": 60,
+          "route": 54,
+          "meaning": 54,
+          "span": 43
+        },
+        "neither": {
+          "rows": 60,
+          "route": 47,
+          "meaning": 47,
+          "span": 28
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 49,
+          "meaning": 49,
+          "span": 44
+        },
+        "audience": {
+          "rows": 120,
+          "route": 110,
+          "meaning": 110,
+          "span": 77
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      }
+    },
+    "earlier": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 746,
+      "missing": 865,
+      "perfect_books": 34,
+      "books": 288
+    },
+    "earlier_route": {
+      "parent": 283,
+      "ordinary": 5
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          48,
+          44,
+          43,
+          29
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          49,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "single_instruction": {
+      "editions": 120,
+      "located": 120,
+      "mode": 81,
+      "exact_span": 60,
+      "quartets": 30,
+      "all_modes": 7,
+      "all_spans": 3,
+      "controls": 30,
+      "adapter_off": 30,
+      "by_modifier": {
+        "Take care to": [
+          16,
+          20
+        ],
+        "Take care never to": [
+          19,
+          20
+        ],
+        "The receptionist shall": [
+          11,
+          20
+        ],
+        "The receptionist shall not": [
+          15,
+          20
+        ],
+        "It is compulsory to": [
+          20,
+          20
+        ],
+        "It is impermissible to": [
+          0,
+          20
+        ]
+      }
+    },
+    "prose": {
+      "exact": 1826,
+      "supported": 3754,
+      "null": 415,
+      "missing": 566,
+      "perfect_books": 37,
+      "books": 288
+    }
+  },
+  "optimal_threshold": {
+    "sha256": "464bf394e5c7ef1f15ef89d37c6be2748ae68ba0a9897b4b6ded3f1fce9b276c",
+    "training_bias_shift": -9.348160637231995,
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 126,
+          "meaning": 126,
+          "span": 124
+        },
+        "edition": {
+          "rows": 120,
+          "route": 69,
+          "meaning": 69,
+          "span": 68
+        },
+        "first": {
+          "rows": 60,
+          "route": 6,
+          "meaning": 6,
+          "span": 19
+        },
+        "second": {
+          "rows": 60,
+          "route": 20,
+          "meaning": 20,
+          "span": 33
+        },
+        "neither": {
+          "rows": 60,
+          "route": 49,
+          "meaning": 49,
+          "span": 27
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 51,
+          "meaning": 51,
+          "span": 45
+        },
+        "audience": {
+          "rows": 120,
+          "route": 57,
+          "meaning": 57,
+          "span": 56
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 5,
+        "all_route": 3,
+        "opposite_meaning": 5,
+        "all_meaning": 3,
+        "opposite_span": 6,
+        "all_span": 2
+      }
+    },
+    "earlier": {
+      "exact": 1118,
+      "supported": 3455,
+      "null": 432,
+      "missing": 865,
+      "perfect_books": 18,
+      "books": 288
+    },
+    "earlier_route": {
+      "parent": 78,
+      "operator": 205,
+      "ordinary": 5
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          47,
+          43,
+          42,
+          28
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          49,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "single_instruction": {
+      "editions": 120,
+      "located": 120,
+      "mode": 81,
+      "exact_span": 60,
+      "quartets": 30,
+      "all_modes": 7,
+      "all_spans": 3,
+      "controls": 30,
+      "adapter_off": 30,
+      "by_modifier": {
+        "Take care to": [
+          16,
+          20
+        ],
+        "Take care never to": [
+          19,
+          20
+        ],
+        "The receptionist shall": [
+          11,
+          20
+        ],
+        "The receptionist shall not": [
+          15,
+          20
+        ],
+        "It is compulsory to": [
+          20,
+          20
+        ],
+        "It is impermissible to": [
+          0,
+          20
+        ]
+      }
+    },
+    "prose": {
+      "exact": 1824,
+      "supported": 3754,
+      "null": 418,
+      "missing": 566,
+      "perfect_books": 37,
+      "books": 288
+    }
+  }
+}

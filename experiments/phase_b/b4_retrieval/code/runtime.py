@@ -53,12 +53,24 @@ def catalog(profile):
     return Pack(raw)
 
 
+GUIDED_PROFILES = ("standard", "alternate", "empty")
+
+
+def guided_catalog(profile):
+    if profile not in GUIDED_PROFILES:
+        raise ValueError("Unknown demo handbook")
+    pack = catalog(profile)
+    # These three current documents retain their source identities across editions.
+    documents = [d for d in pack.docs.values() if d["id"] in {"h17", "d93", "x74"}]
+    return Pack({"scope": pack.scope, "documents": documents})
+
+
 class Retrieval:
-    def __init__(self, engine, profile="standard"):
+    def __init__(self, engine, profile="standard", *, catalog_fn=catalog):
         self.engine = engine
         self.profile = profile
         self.ledger = Ledger(
-            catalog(profile), SimpleNamespace(records=2), Role(1, "", "")
+            catalog_fn(profile), SimpleNamespace(records=2), Role(1, "", "")
         )
         self.worker = ThreadPoolExecutor(
             max_workers=1, thread_name_prefix="fluffy-tool"
@@ -69,8 +81,8 @@ class Retrieval:
         self.bank = None
         self.command = None
 
-    def close(self):
-        self.worker.shutdown(wait=True, cancel_futures=True)
+    def close(self, *, wait=True):
+        self.worker.shutdown(wait=wait, cancel_futures=True)
 
     def new_turn(self, interrupted):
         events = []

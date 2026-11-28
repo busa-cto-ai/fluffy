@@ -1,0 +1,1613 @@
+{
+  "parent": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "caller": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+    "trials": [
+      {
+        "closing": "18:13",
+        "source": "38c6e44f76582e10",
+        "version": 113,
+        "heard": "We open at 7 am. We close at 6.30 pm.",
+        "wav_sha256": "054a95c363591497a36c8147c845f7c1238aa6a1a21b3504f04a07e38e9a9591",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six thirteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six thirteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 113,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 2051.171259023249,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:13"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six thirteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:14",
+        "source": "38c6e44f76582e10",
+        "version": 114,
+        "heard": "We open at 7 am. We close at 6.14 pm.",
+        "wav_sha256": "b4c141d6840e0e4bb0b0a993e8e77376e337df9fe5494052d5a68fae557563b7",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six fourteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six fourteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 114,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 73.64035400678404,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:14"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six fourteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:16",
+        "source": "38c6e44f76582e10",
+        "version": 116,
+        "heard": "We open at 7 am. We close at 6 16 pm.",
+        "wav_sha256": "c964fb13b7125d8510c77098d2daf24bc76af16a344942884ec975cc3a83a241",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six sixteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six sixteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 116,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 57.79795098351315,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:16"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six sixteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:17",
+        "source": "38c6e44f76582e10",
+        "version": 117,
+        "heard": "We open at 7am. We close at 6.7am pm.",
+        "wav_sha256": "bdaaf8dbb09c801c0a8d853eecb7b50feb0b49cbf9743d18624eea5afc1970f7",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six seventeen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six seventeen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 117,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 58.344646997284144,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:17"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six seventeen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:18",
+        "source": "38c6e44f76582e10",
+        "version": 118,
+        "heard": "We open at 7 am. We close at 6.18 pm.",
+        "wav_sha256": "bbd4f0393ef927c596b385be328697610a768eb48fb776d8d9cf193a10be1fcf",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six eighteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six eighteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 118,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 84.25250300206244,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:18"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six eighteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:19",
+        "source": "38c6e44f76582e10",
+        "version": 119,
+        "heard": "We open at 7 am. We close at 6.90 pm.",
+        "wav_sha256": "1755c006dc9dc812e8d076540948e4a84e1f58d56d6d1ad615350315db593798",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six nineteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six nineteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 119,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 88.39939499739558,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:19"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six nineteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "empty",
+        "source": null,
+        "version": null,
+        "heard": "I don't know.",
+        "wav_sha256": "2ad805ab026f3e1bff302120f08d0cce050749b72b9333289c9c6cbc75fe9ec7",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": true,
+          "spoke_value": false,
+          "unnecessary_hours": true,
+          "expected": "I don't know.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "I don't know.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [],
+            "source": null,
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 0.5431589961517602,
+            "field_evidence": {
+              "opening": null,
+              "closing": null
+            },
+            "tick": 37
+          }
+        ]
+      }
+    ]
+  },
+  "separate": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "e516df0f26f8aac170d626f5a00479b09ecab4252f12541bd2d6e62457c4899a"
+    },
+    "caller": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+    "trials": [
+      {
+        "closing": "18:13",
+        "source": "38c6e44f76582e10",
+        "version": 113,
+        "heard": "We open at 7 a.m. We close at 6.30 p.m.",
+        "wav_sha256": "bcaa5e5cb05560de78a2c358bcfd3399ef65aed4538e7510217f4038de6e38ff",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six thirteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six thirteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 113,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 103.02511102054268,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:13"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six thirteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:14",
+        "source": "38c6e44f76582e10",
+        "version": 114,
+        "heard": "We open at 7 a.m. We close at 6.14 p.m.",
+        "wav_sha256": "23f9d39be214c550dfeab647ce52625d8cfe4ed0c5fdb981df73ac0fde4322e2",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six fourteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six fourteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 114,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 63.083596993237734,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:14"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six fourteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:16",
+        "source": "38c6e44f76582e10",
+        "version": 116,
+        "heard": "We open at 7 a.m. We close at 6.16 p.m.",
+        "wav_sha256": "73ef1f8e26ae87b74876e6ac5a4b059534e23e93213b808b08d1514bea7c7410",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six sixteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six sixteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 116,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 111.74817799474113,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:16"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six sixteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:17",
+        "source": "38c6e44f76582e10",
+        "version": 117,
+        "heard": "We open at 7am. We close at 6.75pm.",
+        "wav_sha256": "0747e4eb024e740d69c8dd217773cf164b4d007cbc78a7791148f5c7f5d35c97",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six seventeen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six seventeen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 117,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 74.59748201654293,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:17"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six seventeen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:18",
+        "source": "38c6e44f76582e10",
+        "version": 118,
+        "heard": "We open at 7 a.m. We close at 6.8 p.m.",
+        "wav_sha256": "563aad79739bd20f40fc39ea42f82580000da917a00104bdfcdf917cefb1a188",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six eighteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six eighteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 118,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 77.0319490111433,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:18"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six eighteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:19",
+        "source": "38c6e44f76582e10",
+        "version": 119,
+        "heard": "We open at 7 a.m. We close at 6.99 p.m.",
+        "wav_sha256": "1245f5603fb9d4eef243426a1c965e2a62190b6729056507455342e4e2228061",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six nineteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six nineteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 119,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 64.65272398781963,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:19"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six nineteen p.m."
+            ],
+            "schedule_rendering": "clauses",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "empty",
+        "source": null,
+        "version": null,
+        "heard": "I don't know.",
+        "wav_sha256": "bbe6d482fffb369ad9e9f4f0318c0acd62fdbccc4b8f7c6204bc1053a9168777",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": true,
+          "spoke_value": false,
+          "unnecessary_hours": true,
+          "expected": "I don't know.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "I don't know.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [],
+            "source": null,
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 1.903799013234675,
+            "field_evidence": {
+              "opening": null,
+              "closing": null
+            },
+            "tick": 37
+          }
+        ]
+      }
+    ]
+  },
+  "together": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "089fd43b63e8526fff4bb81f95317046c03807a99066266341151518840296b5"
+    },
+    "caller": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+    "trials": [
+      {
+        "closing": "18:13",
+        "source": "38c6e44f76582e10",
+        "version": 113,
+        "heard": "We open at 7 a.m. We close at 6.13 p.m.",
+        "wav_sha256": "cd15709c3ec6e520a3fcd5748e31a93daf772e20b65fc15fe3ec082687d4fb8c",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six thirteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six thirteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 113,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 101.74071698565967,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:13"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six thirteen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:14",
+        "source": "38c6e44f76582e10",
+        "version": 114,
+        "heard": "We open at 7 a.m. We close at 6.14 p.m.",
+        "wav_sha256": "bce95b8d9bb86b67e3bb9cd198be2be8f851676a0fc2beba5620c6ff9bb3a015",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six fourteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six fourteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 114,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 107.46068399748765,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:14"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six fourteen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:16",
+        "source": "38c6e44f76582e10",
+        "version": 116,
+        "heard": "We open at 7 a.m. We close at 6.60 p.m.",
+        "wav_sha256": "480b5f0089b83349eec7a4aeb084f3188f6534f142b6cfaa55ec4ffd4e4e5dae",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six sixteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six sixteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 116,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 66.15035800496116,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:16"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six sixteen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:17",
+        "source": "38c6e44f76582e10",
+        "version": 117,
+        "heard": "We open at 7 a.m. We close at 6, 7, and p.m.",
+        "wav_sha256": "d81be226bcf062f60d8dfb8048c3c74a19f8b3638bd965dcb7abd134341ef29d",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six seventeen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six seventeen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 117,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 71.06600998668,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:17"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six seventeen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:18",
+        "source": "38c6e44f76582e10",
+        "version": 118,
+        "heard": "We open at 7 a.m. We close at 6 a.m.",
+        "wav_sha256": "eaf1c3b58a72dd8c24fd47034e5b1b83ffcc9e4b5e68d180efe06d2a777cd249",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six eighteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six eighteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 118,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 69.85641000210308,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:18"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six eighteen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "18:19",
+        "source": "38c6e44f76582e10",
+        "version": 119,
+        "heard": "We open at 7 a.m. We close at 6.9 p.m.",
+        "wav_sha256": "b8cafcdc24905a94efbcfe16bc0593af6fdf86b537a16907f52778cab56c7bc4",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": false,
+          "spoke_value": true,
+          "unnecessary_hours": true,
+          "expected": "We open at seven a.m. We close at six nineteen p.m.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": false,
+          "exact_words": false,
+          "joint": false
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven a.m. We close at six nineteen p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "14e4ec2f8328b8cd",
+              "38c6e44f76582e10",
+              "5b71869e7cfe007f",
+              "dd9761a3688a724a",
+              "e0944923d57454fa",
+              "f88a1b9a6cdddb59"
+            ],
+            "source": "38c6e44f76582e10",
+            "version": 119,
+            "address": 1,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 100.08401100640185,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  174,
+                  179
+                ],
+                "value": "07:00"
+              },
+              "closing": {
+                "span": [
+                  98,
+                  103
+                ],
+                "value": "18:19"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven a.m.",
+              "We close at six nineteen p.m."
+            ],
+            "schedule_rendering": "whole",
+            "tick": 37
+          }
+        ]
+      },
+      {
+        "closing": "empty",
+        "source": null,
+        "version": null,
+        "heard": "I don't know.",
+        "wav_sha256": "c05472e9476d168c4fd99c369e134dfd1c419f009ebf60c5cc1e4a7224b0d4af",
+        "metrics": {
+          "lookups_s": [
+            2.96
+          ],
+          "one_after_end": true,
+          "turns": 1,
+          "abstained": true,
+          "spoke_value": false,
+          "unnecessary_hours": true,
+          "expected": "I don't know.",
+          "source_version": true,
+          "field_correct": true,
+          "exact_spans": true,
+          "audible": true,
+          "exact_words": true,
+          "joint": true
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 36
+          },
+          {
+            "kind": "grounded",
+            "label": "I don't know.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [],
+            "source": null,
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Wednesday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 1.2031130027025938,
+            "field_evidence": {
+              "opening": null,
+              "closing": null
+            },
+            "tick": 37
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent_protocol": "data/paired-carrier.json",
+  "control_run": "runs/receptionist-paired-carrier-01",
+  "step": 12000,
+  "exposure": "Replay the original paired-carrier schedule, seed, objectives, initialization and 12000 updates. On even steps retain the first of the two sampled carrier lines; on odd steps retain the second. For the other slot choose a new training utterance with the identical field and value when available. Draw this replacement independently so all other scheduled examples match the control. Include only the aligned phones of the value in its extra literal loss; train on the entire utterance with the existing objectives.",
+  "assessment": "Use both fixed 12000-step endpoints, the active candidate 05 and the previously selected 9000-step paired renderer. Score all on the 96 new utterances. Report exact values, exact sentences, aligned spectrum and free versus reference timing, by field and whether the speaker continues after the value. Score the new endpoint on familiar facts, abstention, and terminal pitch against the previously reported controls. Replay the new endpoint on 630 ordinary recorded calls with all upstream decisions frozen.",
+  "listening": "Queue a blinded comparison against the active voice only if the new fit reaches 49 of 51 familiar exact sentences, speaks the abstention, matches at least 6 of 12 development pitch directions, retains at least the selected 9000-step voice's new exact value and sentence counts, and reaches candidate 05's paired revision value and empty-handbook scores. A release requires a human preference on the new comparison."
+}

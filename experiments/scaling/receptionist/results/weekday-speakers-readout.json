@@ -1,0 +1,315 @@
+{
+  "design": "bd168148bb1963bd7aa1d5df2b7dbb42b599bb27de82d8ef41c7e9d9e6005462",
+  "arms": {
+    "familiar-final": {
+      "weight": "bf1a9f10499caa0407b8f53438db6bd7e36f1ab1144792b0abdaed1c2a0670e7",
+      "conditions": {
+        "parent": {
+          "diagnostic": {
+            "correct": 37,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 13,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 358,
+            "by_voice": {
+              "slt": {
+                "correct": 358,
+                "total": 360
+              }
+            }
+          }
+        },
+        "pool_only": {
+          "diagnostic": {
+            "correct": 41,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 17,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 358,
+            "by_voice": {
+              "slt": {
+                "correct": 358,
+                "total": 360
+              }
+            }
+          }
+        },
+        "classifier_only": {
+          "diagnostic": {
+            "correct": 45,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 21,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 89,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 44,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 342,
+            "by_voice": {
+              "slt": {
+                "correct": 342,
+                "total": 360
+              }
+            }
+          }
+        },
+        "both": {
+          "diagnostic": {
+            "correct": 43,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 19,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            },
+            "recovered": 9,
+            "lost": 3
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 345,
+            "by_voice": {
+              "slt": {
+                "correct": 345,
+                "total": 360
+              }
+            }
+          }
+        }
+      }
+    },
+    "varied-final": {
+      "weight": "cb30b693abb7ced538ca4a0f9ec4b2092f457870ee61ec822b58ee2f60b8c535",
+      "conditions": {
+        "parent": {
+          "diagnostic": {
+            "correct": 37,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 13,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 358,
+            "by_voice": {
+              "slt": {
+                "correct": 358,
+                "total": 360
+              }
+            }
+          }
+        },
+        "pool_only": {
+          "diagnostic": {
+            "correct": 35,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 11,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 359,
+            "by_voice": {
+              "slt": {
+                "correct": 359,
+                "total": 360
+              }
+            }
+          }
+        },
+        "classifier_only": {
+          "diagnostic": {
+            "correct": 38,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 14,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            }
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 352,
+            "by_voice": {
+              "slt": {
+                "correct": 352,
+                "total": 360
+              }
+            }
+          }
+        },
+        "both": {
+          "diagnostic": {
+            "correct": 35,
+            "by_voice": {
+              "af_sarah": {
+                "correct": 11,
+                "total": 24
+              },
+              "am_adam": {
+                "correct": 24,
+                "total": 24
+              }
+            },
+            "recovered": 0,
+            "lost": 2
+          },
+          "fresh": {
+            "correct": 90,
+            "by_voice": {
+              "af_aoede": {
+                "correct": 45,
+                "total": 45
+              },
+              "am_eric": {
+                "correct": 45,
+                "total": 45
+              }
+            }
+          },
+          "retention": {
+            "correct": 360,
+            "by_voice": {
+              "slt": {
+                "correct": 360,
+                "total": 360
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

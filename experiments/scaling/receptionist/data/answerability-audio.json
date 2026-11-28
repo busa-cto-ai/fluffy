@@ -1,0 +1,6 @@
+{
+  "split": "development",
+  "question": "When the reader selects a span for an absent field, how often does that actually produce an unsupported spoken fact?",
+  "mechanism": "Score all field requests from the previous crossed 24-handbook panel with the deployed reply grammar. Separate explicit reader nulls, spans that cannot form a valid field value, and unsupported times or rooms that can be spoken. Report paired plans and isolated frozen-voice transcripts independently of span accuracy.",
+  "audio_followup": "Use the 24 development handbooks and the existing English development call recordings. On each handbook choose one supported field and, when possible, one missing field. Assign unused recorded questions from a deterministic seed before inference, choosing missing questions first. Balance the six label and placement conditions across books, and swap the labels on the same document for each recording. Replay the full microphone-to-audio pipeline and score the actual output via Whisper. No checkpoint selection or training uses this panel."
+}

@@ -16,8 +16,8 @@ from .reader import BytePassage, passage
 
 
 class WordpiecePassage(PassageEncoder):
-    def __init__(self, width, sentence=False, local=False):
-        super().__init__(width)
+    def __init__(self, width, sentence=False, local=False, *, bert_dir=None):
+        super().__init__(width, directory=bert_dir)
         self.sentence = sentence
         self.local = local
         self.kv = nn.Linear(768 if local else (512 if sentence else 256), 2 * width)
@@ -65,10 +65,12 @@ class WordpiecePassage(PassageEncoder):
 
 
 class SpanReader(nn.Module):
-    def __init__(self, encoder, width=64, sentence=False, semantic=False, local=False):
+    def __init__(
+        self, encoder, width=64, sentence=False, semantic=False, local=False, *, bert_dir=None
+    ):
         super().__init__()
         self.encoder = (
-            WordpiecePassage(width, sentence, local)
+            WordpiecePassage(width, sentence, local, bert_dir=bert_dir)
             if encoder == "bert"
             else BytePassage(width)
         )

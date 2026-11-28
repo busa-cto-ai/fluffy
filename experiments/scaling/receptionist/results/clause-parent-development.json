@@ -1,0 +1,602 @@
+{
+  "split": "development",
+  "utterances": 24,
+  "references_sha256": "a6beebb757be9a93b496d398fe2ace2ff8381e32e9b68288f5e57693c9298fa2",
+  "voice_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "scores": {
+    "codec": {
+      "exact": 24,
+      "wer": 0.0,
+      "median_aligned_mel_db": 0.0
+    },
+    "candidate": {
+      "exact": 0,
+      "wer": 0.48214285714285715,
+      "median_aligned_mel_db": 5.827511326468634
+    },
+    "candidate_teacher_timing": {
+      "exact": 0,
+      "wer": 0.5178571428571429,
+      "median_aligned_mel_db": 5.622442429987849
+    }
+  },
+  "rows": [
+    {
+      "text": "If that time works please come to the front desk.",
+      "wav": "0-0-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "6594f1dabfbfa2584ed3a76d424aecc228f70f300ac59e880c2d09cd9c2ef2b4",
+          "transcript": "If that time works please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "0c85d6e239e6ae6ea1fccf9a980225e7a8fd9a5bb9c1d91761e52141251bd33f",
+          "transcript": "At that time, Lirx, please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 4.6391111231529685
+        },
+        "candidate_teacher_timing": {
+          "sha256": "ab30ca979717afaab2d431ab2bb2540370d7c74e3fd75fe4380622eb48cbe72f",
+          "transcript": "Without quite a task, please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 5.3249033702968624
+        }
+      }
+    },
+    {
+      "text": "If that time works, please come to the front desk.",
+      "wav": "0-0-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "cb7b81fcd3ebbe0d251f9d30d23a030902bd7568d14e8cb7a9e464ee675159f2",
+          "transcript": "If that time works, please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "acbb8790f5eb2f00f7171869feecffe7668462fcc3bfe633edca758340495f34",
+          "transcript": "Not about giant works, please come to the front desk.",
+          "word_errors": 3,
+          "aligned_mel_db": 4.682544397598854
+        },
+        "candidate_teacher_timing": {
+          "sha256": "53e7e2d52ea70c702540502d51b4da2ff8f96b9ad28255a3263af7bdab0b0a00",
+          "transcript": "Without quiet arcs, please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 4.530330647806243
+        }
+      }
+    },
+    {
+      "text": "If that time works please repeat the room number.",
+      "wav": "0-1-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "664cc72ef6ccd96a78f4813801c450829ca6c6b2a3b59e799579708574db5f4f",
+          "transcript": "If that time works please, repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "8363ab99626c0df99f1bc44d6310a7ad0a0d22635c34d6f16267d53ea78f0af4",
+          "transcript": "If that time works, please repeat the rule number.",
+          "word_errors": 1,
+          "aligned_mel_db": 6.07379573523322
+        },
+        "candidate_teacher_timing": {
+          "sha256": "062d04bd86cb31f674a14553a05ab330b2021f0665cd8bb6281d81b21de47e39",
+          "transcript": "If that behind us please the Peter and the Bear.",
+          "word_errors": 7,
+          "aligned_mel_db": 6.050919486987858
+        }
+      }
+    },
+    {
+      "text": "If that time works, please repeat the room number.",
+      "wav": "0-1-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "44a5177d157383f6d60b61a65171b8978f05fb6f3c4847efc629319c569e4d11",
+          "transcript": "If that time works, please repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "70e1254979d1a861188884f8e147073a4f2cf5f0445a90a18cf8004b32f217f6",
+          "transcript": "After that time Boris, please repeat the frame number.",
+          "word_errors": 3,
+          "aligned_mel_db": 5.363391272351077
+        },
+        "candidate_teacher_timing": {
+          "sha256": "74db4aea1c6bf940e83502433b2cf15d40d84d98188f8a1589fcf4d3d89dcaa1",
+          "transcript": "If that's why it talks, please repeat the root number.",
+          "word_errors": 5,
+          "aligned_mel_db": 5.481526270209385
+        }
+      }
+    },
+    {
+      "text": "If that time works please say which day works.",
+      "wav": "0-2-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "99fa23a1a789a048068b8c147c6e0e5fd56798a7ecffe36d2d81910ec734bf84",
+          "transcript": "If that time works please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "0e96e12ce24e4abf9e0123bb2649c2f4a089db4a3c40c65ecd1bc31bebe98ed6",
+          "transcript": "If that might want to see state-like networks.",
+          "word_errors": 7,
+          "aligned_mel_db": 6.336223650858935
+        },
+        "candidate_teacher_timing": {
+          "sha256": "5eb96f9c817c2a85ba27d6e19510e385377fe38e6c8582315747319d45a2e648",
+          "transcript": "That my works please say goodbye to yours.",
+          "word_errors": 5,
+          "aligned_mel_db": 6.266888611012488
+        }
+      }
+    },
+    {
+      "text": "If that time works, please say which day works.",
+      "wav": "0-2-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "a23be6d6d77e4ea08b59d4f8564613282694887ca402fe2d15e04bcac60eda64",
+          "transcript": "If that time works, please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "e6a648694f191b47435304c579f471da41156db6adf04ca878c614b40a004c3a",
+          "transcript": "If that hide works, please state what that gate works.",
+          "word_errors": 5,
+          "aligned_mel_db": 5.954033964736525
+        },
+        "candidate_teacher_timing": {
+          "sha256": "1a30c2b7af608ef82ac541a6a32d56d449899e5db679b327ede1fb24bf7245ad",
+          "transcript": "With that I was PZ8H8X",
+          "word_errors": 8,
+          "aligned_mel_db": 5.942283164677734
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient please come to the front desk.",
+      "wav": "1-0-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "550efbe46d0ff7614742bcafe28063d9b14afcfad80c75d07a12850ace9d2498",
+          "transcript": "If the room is convenient, please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "3e51e3e0af390bf1ecddc28fe3f136880a0cfea0e07429d8d2a59111a55a1729",
+          "transcript": "The room is convenient. Please come to the front desk.",
+          "word_errors": 1,
+          "aligned_mel_db": 5.6889439646398765
+        },
+        "candidate_teacher_timing": {
+          "sha256": "b96c28a962f682f272df080b6f81a559ed6492d4a6ba09dd850c027086bfd856",
+          "transcript": "And the room is in vain and please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 7.173730971000702
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient, please come to the front desk.",
+      "wav": "1-0-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "5ddd05caa4f2d0c7f8886c150012e0e6851b4b7dec98d1c56f586a5cefe7441d",
+          "transcript": "If the room is convenient, please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "1079db3a1efaaf1d573adf0bd3836b622d6b316db963cdcec578a29b41566ee1",
+          "transcript": "The food is convenient, please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 5.159597378363108
+        },
+        "candidate_teacher_timing": {
+          "sha256": "cbe0c1266070cc728196c73caba1850b0b6fc0531a56b7cf50a895c8c0d3862d",
+          "transcript": "Then the room is convenient. Please come to the front desk.",
+          "word_errors": 1,
+          "aligned_mel_db": 4.807532940846945
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient please repeat the room number.",
+      "wav": "1-1-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "125d7e4efebd171a2a76703dfc9b9f687c8a65a10e20d56d08c1ba4acca24a42",
+          "transcript": "If the room is convenient, please, repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "01ae678696d8acfcf4bcda354a7e785646129f01055334d6f2955dbaba846e33",
+          "transcript": "The third round is a convene and please repeat the three from her.",
+          "word_errors": 9,
+          "aligned_mel_db": 6.3254992896080395
+        },
+        "candidate_teacher_timing": {
+          "sha256": "e5688c69f27b2a91f21ce29b9c1750cb2ff94c1de2e8fe5d5518a0a680b83fb4",
+          "transcript": "The ring is done being and please repeat the remember",
+          "word_errors": 7,
+          "aligned_mel_db": 5.914357220728453
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient, please repeat the room number.",
+      "wav": "1-1-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "edfb370821418e7142c3e45b837014cd7a7c7dc0f727616cf80b4b8b2fe9248d",
+          "transcript": "If the room is convenient, please repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "ce8c534b304bedd308ff777134f84a7bd5a70b31e82d9cfdfc60d97ec36590b1",
+          "transcript": "The theorem is given and please repeat the theorem number.",
+          "word_errors": 5,
+          "aligned_mel_db": 5.749189504035123
+        },
+        "candidate_teacher_timing": {
+          "sha256": "0d343e9e5a0bd6c8efa09f775a1d8ec51fbe7ee3cd092880fd43adbd8ab10855",
+          "transcript": "The frame is convenient. Please repeat the frame render.",
+          "word_errors": 4,
+          "aligned_mel_db": 5.6205318667931765
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient please say which day works.",
+      "wav": "1-2-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "0fd38636f3972652cbf97ff0cec648c4494c170e912de210c159bff4f71875fa",
+          "transcript": "If the room is convenient, please, say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "9f5069eb4890873e5f32817e9a0c5673baa88e391d4be82a6aa5810bd09f98bb",
+          "transcript": "The room was abandoned. Please say, it works.",
+          "word_errors": 5,
+          "aligned_mel_db": 7.250316477044045
+        },
+        "candidate_teacher_timing": {
+          "sha256": "4fc667500ed84f7d48fbc09052290345b13ee35b2bec8b96f648f8e106cbdd28",
+          "transcript": "In the room, it's done. Please, sit with the caggiards.",
+          "word_errors": 7,
+          "aligned_mel_db": 6.207450548714051
+        }
+      }
+    },
+    {
+      "text": "If the room is convenient, please say which day works.",
+      "wav": "1-2-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "66767084cf00b4d0c45a67b3d90e5fa90661faa03751ad63164943c07b3c785a",
+          "transcript": "If the room is convenient, please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "b8d366c538ca408ab4ed454b590509c2f4bcf37f09122984aa00c05846ea3913",
+          "transcript": "In the room with your man, please exit the x.",
+          "word_errors": 8,
+          "aligned_mel_db": 5.905833148902144
+        },
+        "candidate_teacher_timing": {
+          "sha256": "f42972bfe4ac5066c9c40c88b0b096784fed41bdee01cc387ac24a699b45e0c9",
+          "transcript": "The room is convenient. Please stay with day X.",
+          "word_errors": 4,
+          "aligned_mel_db": 6.283540929355132
+        }
+      }
+    },
+    {
+      "text": "To confirm the time please come to the front desk.",
+      "wav": "2-0-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "b17791463dc8aaf6462b0b0a981c11572cb8a1ac2f3643d964333ef12f9c3380",
+          "transcript": "To confirm the time please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "b9ef9c557c393c32f70877a7a70568750381d7b1826369feaeb8c9db7cf29518",
+          "transcript": "The Penn Farm Battalion, please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 5.106730118585387
+        },
+        "candidate_teacher_timing": {
+          "sha256": "f248609e25f224a6122ea52a4219604e83bc03b993307d35bc61c04d38d2ca39",
+          "transcript": "The confirmed design please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 4.600207300630698
+        }
+      }
+    },
+    {
+      "text": "To confirm the time, please come to the front desk.",
+      "wav": "2-0-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "88b0314314d295d09908f9de0af7e2468562561348b9ab079d1550ccabd8dfee",
+          "transcript": "To confirm the time, please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "ae65f44945214cc89940ae1cfb7f5263fb0f360c5599661e4e30d5e9f9176899",
+          "transcript": "Please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 4.329958236727538
+        },
+        "candidate_teacher_timing": {
+          "sha256": "0dc09986ec969485218ed40555f56fa9d65885c903436e6bc83b66385d39f9e7",
+          "transcript": "Vupenfarnbattain, please come to the front desk.",
+          "word_errors": 4,
+          "aligned_mel_db": 4.06164261732554
+        }
+      }
+    },
+    {
+      "text": "To confirm the time please repeat the room number.",
+      "wav": "2-1-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "8018cf5cdaea35e61b10a0298c4e16e359e64c0346e5c6a81d2fedc7bcd649f9",
+          "transcript": "To confirm the time please, repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "b6fcd5ac5ec03d6e2a6c96708272431cf0ce24cd0a92931df16e0a2190e2aa2d",
+          "transcript": "You can fag the chai, please repeat the room, Tumbur.",
+          "word_errors": 5,
+          "aligned_mel_db": 6.062616792545963
+        },
+        "candidate_teacher_timing": {
+          "sha256": "642eac36f349649701c23ffdedee0bf617d78cc788d3188c04737837712d8c1f",
+          "transcript": "The Confined Italian, please repeat the same number.",
+          "word_errors": 5,
+          "aligned_mel_db": 5.520857478589864
+        }
+      }
+    },
+    {
+      "text": "To confirm the time, please repeat the room number.",
+      "wav": "2-1-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "7a0dcf25817967ea295b279775f5e10759714a11c21f345c929b8a4286ca049d",
+          "transcript": "To confirm the time, please repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "a177899e9a86b09cbe84ee2318e86308856307d66cd5169543a0abbf0d859d34",
+          "transcript": "The Kent of Arnditine, please repeat the room, Fauber.",
+          "word_errors": 5,
+          "aligned_mel_db": 5.162874767112786
+        },
+        "candidate_teacher_timing": {
+          "sha256": "87fcef163b66f48985964e7b296f51822ae2c315119936108acc4398af9c814d",
+          "transcript": "We can find the sign. Please repeat the ring number.",
+          "word_errors": 5,
+          "aligned_mel_db": 4.715196389153262
+        }
+      }
+    },
+    {
+      "text": "To confirm the time please say which day works.",
+      "wav": "2-2-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "6d730667d1d184bc75a5090612af0da07ce23f884154cf1a2ac27bc5930fb0d4",
+          "transcript": "To confirm the time please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "28d0c278e5cc41decd95e7d9a4fccc863afe03dc5fc61857a874047d71fa420d",
+          "transcript": "Can front the time please date what date it takes?",
+          "word_errors": 7,
+          "aligned_mel_db": 5.916400815253882
+        },
+        "candidate_teacher_timing": {
+          "sha256": "9071a1057784b97f043984aa5b1ce2f50686a5a1c571990a67e5407191855730",
+          "transcript": "To confirm the time, please take a guess.",
+          "word_errors": 4,
+          "aligned_mel_db": 6.056554856832748
+        }
+      }
+    },
+    {
+      "text": "To confirm the time, please say which day works.",
+      "wav": "2-2-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "b42d51eb6c3ad86165d9b641a47b9b449a4d445baf94e10cb6e02dfa5843346a",
+          "transcript": "To confirm the time, please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "d5b2230d201d452fd9007345be84dacb9e543522c60903131e23f1beb1a44b19",
+          "transcript": "We can turn to time. Please say day to day, Eirks.",
+          "word_errors": 7,
+          "aligned_mel_db": 5.651977854661746
+        },
+        "candidate_teacher_timing": {
+          "sha256": "63fec6f0f7942c32bbe5aa09bbdd9cc9e452e71166a57ab774072ef63f921c4c",
+          "transcript": "If you're concerned with trying, please say, it matters.",
+          "word_errors": 8,
+          "aligned_mel_db": 5.624352993182523
+        }
+      }
+    },
+    {
+      "text": "For the appointment please come to the front desk.",
+      "wav": "3-0-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "457ea5726781e220ca2d4bfec5269db01860c6e4ec883d74a55158ee12185fe2",
+          "transcript": "For the appointment please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "cc871bd52dd60867b61981db7db89c396227fd84218bcc3198686d1dff965b76",
+          "transcript": "for that and please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 5.134110324437756
+        },
+        "candidate_teacher_timing": {
+          "sha256": "c78adc711f7a966b9a7734109c8181cd10c293f03222918506568d1c8abb7695",
+          "transcript": "For a porno, please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 4.887939497401584
+        }
+      }
+    },
+    {
+      "text": "For the appointment, please come to the front desk.",
+      "wav": "3-0-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "67dc2eb040d22633a45f6a56ecebbf160983ea55c6fbbe09233dc878044e5121",
+          "transcript": "For the appointment, please come to the front desk.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "0c5a37086cfc0a484eed4ee47bac7058a73741090a175e09ea221b66468d5d80",
+          "transcript": "for banking and please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 4.700004943363999
+        },
+        "candidate_teacher_timing": {
+          "sha256": "2c5a8ff5e67dae1b7fd363a311cc676c581f8c0ce84076329536f0fa3b845a2e",
+          "transcript": "For what equipment, please come to the front desk.",
+          "word_errors": 2,
+          "aligned_mel_db": 4.614677776984187
+        }
+      }
+    },
+    {
+      "text": "For the appointment please repeat the room number.",
+      "wav": "3-1-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "39b9e0103b3e9eb6fe8866ca598844339a861a7874303702d32d1518627cf353",
+          "transcript": "For the appointment, please repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "80772c49174e84f302103386294bbd22bad3972c04287855a81f54eb4486e6c1",
+          "transcript": "For more on the pain, please repeat the ha-hoo-dander.",
+          "word_errors": 6,
+          "aligned_mel_db": 6.439934391853437
+        },
+        "candidate_teacher_timing": {
+          "sha256": "9db449fa504c59a72b8f2759a63332b0232e824a1dcd64a7c9fe6188d75804c3",
+          "transcript": "For webform entities, repeat the Highlander.",
+          "word_errors": 5,
+          "aligned_mel_db": 6.485130443707134
+        }
+      }
+    },
+    {
+      "text": "For the appointment, please repeat the room number.",
+      "wav": "3-1-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "3c2d5b5b6c12b571ac5bb113ec9a6e6f21fabfa0c01eeac48050c4713af61ed4",
+          "transcript": "For the appointment, please repeat the room number.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "45d08d4fd5be6ff82afaa59cd8b478813973d05461ab6756138d955c703a5987",
+          "transcript": "For that argument, please repeat the favor, Foner.",
+          "word_errors": 4,
+          "aligned_mel_db": 6.097993886187194
+        },
+        "candidate_teacher_timing": {
+          "sha256": "d8592d514b5b857c27ae376fafd3efffbc3a6d8d05a4545f43af54347b4dab97",
+          "transcript": "For repeatant, please repeat the remember.",
+          "word_errors": 4,
+          "aligned_mel_db": 5.125306337242351
+        }
+      }
+    },
+    {
+      "text": "For the appointment please say which day works.",
+      "wav": "3-2-plain.wav",
+      "modes": {
+        "codec": {
+          "sha256": "d3fdc1e62578bc98b93f0ca8b54a64594b37f47f4ae9f0b6af4a886375820594",
+          "transcript": "For the appointment please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "ff3e85ff6f96cfdb1ab65a1d951045a1237a31d1d82eae4471955887504b0ac5",
+          "transcript": "For report and please say it to be worse.",
+          "word_errors": 6,
+          "aligned_mel_db": 6.555037205648309
+        },
+        "candidate_teacher_timing": {
+          "sha256": "62575fa6ad3647ef7cccd9748b1ad6e049574ffc706d16e63a19c7b4dbe221bb",
+          "transcript": "for the PMP ticket at Eric's.",
+          "word_errors": 6,
+          "aligned_mel_db": 6.560783053703045
+        }
+      }
+    },
+    {
+      "text": "For the appointment, please say which day works.",
+      "wav": "3-2-comma.wav",
+      "modes": {
+        "codec": {
+          "sha256": "39b6c99084eaca61d37f8d078d8132306d0634f5ca54f048a93c936f9b2b4eb6",
+          "transcript": "For the appointment, please say which day works.",
+          "word_errors": 0,
+          "aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "sha256": "df34d16bed802662709112566551ee13e30ea1c57a4a83ae9805a948ba4c7b18",
+          "transcript": "For web portent, please say take to edX.",
+          "word_errors": 5,
+          "aligned_mel_db": 6.095832933481725
+        },
+        "candidate_teacher_timing": {
+          "sha256": "01e7626fe59a8e5d74eab1e95c9d36fe1cb9f2ff0182ef30288477ea9a2d517c",
+          "transcript": "For with you and peace it's a Paris.",
+          "word_errors": 7,
+          "aligned_mel_db": 6.145098036215086
+        }
+      }
+    }
+  ]
+}

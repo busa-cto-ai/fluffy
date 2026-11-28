@@ -1,0 +1,84 @@
+{
+  "parent": {
+    "cohorts": {
+      "single_turn_control": {
+        "recordings": 45,
+        "single_after_grace": 45,
+        "both_values_before": 43,
+        "both_values_after": 43,
+        "gained": 0,
+        "lost": 0
+      },
+      "previously_split": {
+        "recordings": 45,
+        "single_after_grace": 45,
+        "both_values_before": 8,
+        "both_values_after": 39,
+        "gained": 33,
+        "lost": 2
+      }
+    },
+    "premature_playout": {
+      "first_handbook_calls": 45,
+      "generated_before_resumed_speech": 9,
+      "audible_before_resumed_speech": 9
+    },
+    "last_lookup_delay_ticks": {
+      "single_turn_control": {
+        "minimum": 2,
+        "median": 2,
+        "maximum": 2
+      },
+      "previously_split": {
+        "minimum": 2,
+        "median": 2,
+        "maximum": 2
+      }
+    },
+    "trace_hashes": [
+      "a27afe2c1c8080e0fc21a6e34cd2c3a9caa8adf31942a4fcf197fd5be6a386cb",
+      "1e3409e1b2940341f3c9cc7075daa17a9e0777deb1eaaf99a94a7baa07a73010"
+    ]
+  },
+  "utterance": {
+    "cohorts": {
+      "single_turn_control": {
+        "recordings": 45,
+        "single_after_grace": 45,
+        "both_values_before": 43,
+        "both_values_after": 43,
+        "gained": 0,
+        "lost": 0
+      },
+      "previously_split": {
+        "recordings": 45,
+        "single_after_grace": 45,
+        "both_values_before": 9,
+        "both_values_after": 39,
+        "gained": 31,
+        "lost": 1
+      }
+    },
+    "premature_playout": {
+      "first_handbook_calls": 45,
+      "generated_before_resumed_speech": 9,
+      "audible_before_resumed_speech": 9
+    },
+    "last_lookup_delay_ticks": {
+      "single_turn_control": {
+        "minimum": 2,
+        "median": 2,
+        "maximum": 2
+      },
+      "previously_split": {
+        "minimum": 2,
+        "median": 2,
+        "maximum": 2
+      }
+    },
+    "trace_hashes": [
+      "80629f3d43c9db0bd911ae46ca895071a6a83b1085ce96047d1c939bd5bf1fbf",
+      "1c2f5fb9899a1f9b881ce008c99ac8219d53df300b4932daf5f69492b61d3316"
+    ]
+  }
+}

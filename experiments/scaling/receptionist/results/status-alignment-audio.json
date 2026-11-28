@@ -1,0 +1,600 @@
+{
+  "scope": "Secondary paired acoustic replay on a subset of the wording-confirmation handbooks. Receives microphone waveform and corpus. Both readers use candidate 05's voice. One existing development input voice.",
+  "parent_reader_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "aligned_reader_sha256": "51eab2d7b4b6f4e00e7a5d5bad584176dd00326f9dcb63ca146d60f56734ec4c",
+  "source_study_sha256": "d91871e72014a41f26994eac7d94baeb97a574190f9ce5b0c471e7886b4d6b59",
+  "parent_trace_sha256": "8338eea91096dc10deac45a5dbf98400aac098f7ec583f8bab6c7990e1307dcc",
+  "trained_checkpoint_is_diagnostic_only": true,
+  "diagnostic_calibration": {
+    "step": 5000,
+    "revision": {
+      "supported_exact": 1149,
+      "supported": 1586,
+      "missing_null": 274,
+      "missing": 334
+    },
+    "ordinary": {
+      "supported_exact": 600,
+      "supported": 600,
+      "missing_null": 120,
+      "missing": 120
+    },
+    "archive": {
+      "supported_exact": 420,
+      "supported": 448,
+      "missing_null": 249,
+      "missing": 272
+    }
+  },
+  "confirmation": {
+    "episodes": 120,
+    "passages": 240,
+    "bank_sha256": "0773bd6eb12254c0b03cdec976203f3fea36d36bcd43c9bbedbf48f8d8c5bcc1",
+    "trace_sha256": "1452410eba261b35a142a00ee58656f4e42c520b7989277a904315bcd15003ff",
+    "scores": {
+      "rehearsal": {
+        "all": {
+          "supported": 2840,
+          "supported_correct": 1442,
+          "missing": 760,
+          "missing_correct": 667
+        },
+        "revision": {
+          "supported": 2840,
+          "supported_correct": 1442,
+          "missing": 760,
+          "missing_correct": 667
+        }
+      },
+      "aligned": {
+        "all": {
+          "supported": 2840,
+          "supported_correct": 1712,
+          "missing": 760,
+          "missing_correct": 501
+        },
+        "revision": {
+          "supported": 2840,
+          "supported_correct": 1712,
+          "missing": 760,
+          "missing_correct": 501
+        }
+      }
+    },
+    "revision_pairs": {
+      "rehearsal": {
+        "supported": {
+          "pairs": 1420,
+          "both": 455,
+          "one": 532,
+          "neither": 433
+        },
+        "missing": {
+          "pairs": 380,
+          "both": 324,
+          "neither": 37,
+          "one": 19
+        }
+      },
+      "aligned": {
+        "supported": {
+          "pairs": 1420,
+          "one": 674,
+          "both": 519,
+          "neither": 227
+        },
+        "missing": {
+          "pairs": 380,
+          "both": 236,
+          "one": 29,
+          "neither": 115
+        }
+      }
+    }
+  },
+  "wording_families": [
+    {
+      "markers": [
+        "This instruction has standing",
+        "This instruction has lost its standing"
+      ],
+      "paired": {
+        "rehearsal": {
+          "supported": {
+            "pairs": 225,
+            "both": 131,
+            "one": 49,
+            "neither": 45
+          },
+          "missing": {
+            "pairs": 75,
+            "both": 64,
+            "one": 5,
+            "neither": 6
+          }
+        },
+        "aligned": {
+          "supported": {
+            "pairs": 225,
+            "one": 117,
+            "both": 75,
+            "neither": 33
+          },
+          "missing": {
+            "pairs": 75,
+            "both": 50,
+            "one": 5,
+            "neither": 20
+          }
+        }
+      }
+    },
+    {
+      "markers": [
+        "The desk is sticking with this arrangement",
+        "The desk has moved on from this arrangement"
+      ],
+      "paired": {
+        "rehearsal": {
+          "supported": {
+            "pairs": 235,
+            "neither": 63,
+            "one": 91,
+            "both": 81
+          },
+          "missing": {
+            "pairs": 65,
+            "both": 54,
+            "one": 6,
+            "neither": 5
+          }
+        },
+        "aligned": {
+          "supported": {
+            "pairs": 235,
+            "one": 115,
+            "both": 88,
+            "neither": 32
+          },
+          "missing": {
+            "pairs": 65,
+            "neither": 19,
+            "both": 41,
+            "one": 5
+          }
+        }
+      }
+    },
+    {
+      "markers": [
+        "This version overrides the earlier decision",
+        "The later decision overrides this version"
+      ],
+      "paired": {
+        "rehearsal": {
+          "missing": {
+            "pairs": 55,
+            "both": 47,
+            "neither": 5,
+            "one": 3
+          },
+          "supported": {
+            "pairs": 245,
+            "neither": 99,
+            "one": 101,
+            "both": 45
+          }
+        },
+        "aligned": {
+          "missing": {
+            "pairs": 55,
+            "both": 29,
+            "one": 7,
+            "neither": 19
+          },
+          "supported": {
+            "pairs": 245,
+            "one": 88,
+            "both": 104,
+            "neither": 53
+          }
+        }
+      }
+    },
+    {
+      "markers": [
+        "This notice is the one to go by",
+        "This notice used to be the one to go by"
+      ],
+      "paired": {
+        "rehearsal": {
+          "supported": {
+            "pairs": 240,
+            "one": 102,
+            "neither": 86,
+            "both": 52
+          },
+          "missing": {
+            "pairs": 60,
+            "neither": 10,
+            "both": 46,
+            "one": 4
+          }
+        },
+        "aligned": {
+          "supported": {
+            "pairs": 240,
+            "both": 111,
+            "neither": 29,
+            "one": 100
+          },
+          "missing": {
+            "pairs": 60,
+            "neither": 31,
+            "one": 1,
+            "both": 28
+          }
+        }
+      }
+    },
+    {
+      "markers": [
+        "Visitors should observe this direction",
+        "Visitors should disregard this direction"
+      ],
+      "paired": {
+        "rehearsal": {
+          "supported": {
+            "pairs": 230,
+            "both": 69,
+            "neither": 56,
+            "one": 105
+          },
+          "missing": {
+            "pairs": 70,
+            "both": 67,
+            "neither": 3
+          }
+        },
+        "aligned": {
+          "supported": {
+            "pairs": 230,
+            "both": 12,
+            "one": 174,
+            "neither": 44
+          },
+          "missing": {
+            "pairs": 70,
+            "both": 58,
+            "neither": 10,
+            "one": 2
+          }
+        }
+      }
+    },
+    {
+      "markers": [
+        "This directive carries the director's approval",
+        "The director has rescinded approval for this directive"
+      ],
+      "paired": {
+        "rehearsal": {
+          "supported": {
+            "pairs": 245,
+            "one": 84,
+            "both": 77,
+            "neither": 84
+          },
+          "missing": {
+            "pairs": 55,
+            "both": 46,
+            "neither": 8,
+            "one": 1
+          }
+        },
+        "aligned": {
+          "supported": {
+            "pairs": 245,
+            "one": 80,
+            "both": 129,
+            "neither": 36
+          },
+          "missing": {
+            "pairs": 55,
+            "one": 9,
+            "both": 30,
+            "neither": 16
+          }
+        }
+      }
+    }
+  ],
+  "existing_audio": {
+    "answerability": {
+      "recordings": 36,
+      "trials": 72,
+      "parent": {
+        "missing_first": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "missing_second": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "supported_first": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 17,
+          "content_correct": 17,
+          "spoken_correct": 17
+        },
+        "supported_second": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 16,
+          "content_correct": 16,
+          "spoken_correct": 15
+        }
+      },
+      "challenger": {
+        "missing_first": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "missing_second": {
+          "total": 12,
+          "source_correct": 12,
+          "span_correct": 10,
+          "content_correct": 12,
+          "spoken_correct": 12
+        },
+        "supported_first": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 19,
+          "content_correct": 19,
+          "spoken_correct": 19
+        },
+        "supported_second": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 17,
+          "content_correct": 17,
+          "spoken_correct": 16
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 61,
+          "gained": 7,
+          "lost": 4
+        },
+        "content_correct": {
+          "unchanged": 63,
+          "gained": 6,
+          "lost": 3
+        },
+        "spoken_correct": {
+          "unchanged": 63,
+          "gained": 6,
+          "lost": 3
+        }
+      },
+      "correctly_spoken_both_revisions": {
+        "missing": {
+          "parent": 12,
+          "challenger": 12
+        },
+        "supported": {
+          "parent": 11,
+          "challenger": 14
+        }
+      },
+      "plan_outcomes": {
+        "parent": {
+          "missing": {
+            "correct plan": 24
+          },
+          "supported": {
+            "correct plan": 33,
+            "obsolete sentence": 6,
+            "reader returned null": 6,
+            "requested field for a different day": 3
+          }
+        },
+        "challenger": {
+          "missing": {
+            "correct plan": 24
+          },
+          "supported": {
+            "correct plan": 36,
+            "obsolete sentence": 4,
+            "reader returned null": 6,
+            "requested field for a different day": 2
+          }
+        }
+      },
+      "trace_sha256": "cd51fc79242f46c21705e1111fe6e7818da68b8d8bc74875a119ec13cfdc5f83"
+    },
+    "weekdays": {
+      "recordings": 90,
+      "trials": 90,
+      "parent": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 34,
+          "content_correct": 34,
+          "spoken_correct": 34
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 13,
+          "content_correct": 13,
+          "spoken_correct": 11
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 85,
+          "total": 89
+        }
+      },
+      "challenger": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 36,
+          "content_correct": 36,
+          "spoken_correct": 36
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 13
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 87,
+          "total": 89
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 88,
+          "gained": 2
+        },
+        "content_correct": {
+          "unchanged": 88,
+          "gained": 2
+        },
+        "spoken_correct": {
+          "unchanged": 88,
+          "gained": 2
+        }
+      },
+      "correctly_spoken_both_revisions": {},
+      "trace_sha256": "b7228cf8f095ec5c3f5e10f9c576a351dc8c59d87eb9f2c7e993f0a9783ef978"
+    }
+  },
+  "recordings": 36,
+  "trials": 72,
+  "parent": {
+    "missing_first": {
+      "total": 12,
+      "source_correct": 12,
+      "span_correct": 8,
+      "content_correct": 11,
+      "spoken_correct": 11
+    },
+    "missing_second": {
+      "total": 12,
+      "source_correct": 12,
+      "span_correct": 8,
+      "content_correct": 12,
+      "spoken_correct": 12
+    },
+    "supported_first": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 17,
+      "content_correct": 17,
+      "spoken_correct": 17
+    },
+    "supported_second": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 11,
+      "content_correct": 11,
+      "spoken_correct": 10
+    }
+  },
+  "challenger": {
+    "missing_first": {
+      "total": 12,
+      "source_correct": 12,
+      "span_correct": 6,
+      "content_correct": 8,
+      "spoken_correct": 8
+    },
+    "missing_second": {
+      "total": 12,
+      "source_correct": 12,
+      "span_correct": 6,
+      "content_correct": 9,
+      "spoken_correct": 9
+    },
+    "supported_first": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 17,
+      "content_correct": 17,
+      "spoken_correct": 17
+    },
+    "supported_second": {
+      "total": 24,
+      "source_correct": 24,
+      "span_correct": 15,
+      "content_correct": 15,
+      "spoken_correct": 13
+    }
+  },
+  "matched_changes": {
+    "span_correct": {
+      "unchanged": 58,
+      "gained": 7,
+      "lost": 7
+    },
+    "content_correct": {
+      "unchanged": 56,
+      "gained": 7,
+      "lost": 9
+    },
+    "spoken_correct": {
+      "unchanged": 57,
+      "gained": 6,
+      "lost": 9
+    }
+  },
+  "correctly_spoken_both_revisions": {
+    "missing": {
+      "parent": 11,
+      "challenger": 8
+    },
+    "supported": {
+      "parent": 9,
+      "challenger": 9
+    }
+  },
+  "trace_sha256": "af0e7400320fd8394c2e20a5d3882447f108c3261655c91c4296b3e4a37dfeaa"
+}

@@ -1,0 +1,198 @@
+{
+  "written": "660b6bb19c2b0a91de6d95500190a2a36688c15289aedd6863c831204be431ac",
+  "code": "60e96255844f6171194f0c052a6fb6d0ae94fb6dd0e436d0673cc1196400d170",
+  "estimate": "paired book bootstrap, 5000 draws, one training seed",
+  "fresh_written_effects": {
+    "exact_edition": {
+      "broader_vocabulary": {
+        "percentage_points": 0.0,
+        "descriptive_95_percent": [
+          -2.4088541666666687,
+          2.34375
+        ]
+      },
+      "crossed_clock_roles": {
+        "percentage_points": 0.0,
+        "descriptive_95_percent": [
+          -0.6510416666666657,
+          0.5859374999999944
+        ]
+      },
+      "interaction": {
+        "percentage_points": 0.78125,
+        "descriptive_95_percent": [
+          -0.13020833333333148,
+          1.692708333333337
+        ]
+      }
+    },
+    "returned_withdrawn": {
+      "broader_vocabulary": {
+        "percentage_points": 4.712041884816753,
+        "descriptive_95_percent": [
+          2.2381063202801346,
+          7.52674030292868
+        ]
+      },
+      "crossed_clock_roles": {
+        "percentage_points": -0.6108202443280981,
+        "descriptive_95_percent": [
+          -1.1324535879988584,
+          -0.1745124687596912
+        ]
+      },
+      "interaction": {
+        "percentage_points": -1.3877787807814457e-15,
+        "descriptive_95_percent": [
+          -0.7054673721340388,
+          0.7314300748126298
+        ]
+      }
+    }
+  },
+  "fresh_spoken": {
+    "start": {
+      "opening": {
+        "turns": 72,
+        "exact_transcript": 51,
+        "joint": 51,
+        "joint_exact_transcript": 51
+      },
+      "closing": {
+        "turns": 72,
+        "exact_transcript": 40,
+        "joint": 40,
+        "joint_exact_transcript": 40
+      },
+      "hours": {
+        "turns": 72,
+        "exact_transcript": 48,
+        "joint": 29,
+        "joint_exact_transcript": 29
+      }
+    },
+    "narrow-repeat": {
+      "opening": {
+        "turns": 72,
+        "exact_transcript": 53,
+        "joint": 53,
+        "joint_exact_transcript": 53
+      },
+      "closing": {
+        "turns": 72,
+        "exact_transcript": 47,
+        "joint": 47,
+        "joint_exact_transcript": 47
+      },
+      "hours": {
+        "turns": 72,
+        "exact_transcript": 58,
+        "joint": 34,
+        "joint_exact_transcript": 34
+      }
+    },
+    "broad-cross": {
+      "opening": {
+        "turns": 72,
+        "exact_transcript": 56,
+        "joint": 56,
+        "joint_exact_transcript": 56
+      },
+      "closing": {
+        "turns": 72,
+        "exact_transcript": 52,
+        "joint": 52,
+        "joint_exact_transcript": 52
+      },
+      "hours": {
+        "turns": 72,
+        "exact_transcript": 56,
+        "joint": 38,
+        "joint_exact_transcript": 38
+      }
+    }
+  },
+  "transcript_against_actual_plan": {
+    "start": {
+      "office": {
+        "per_turn": {
+          "factual": {
+            "turns": 75,
+            "exact": 75
+          },
+          "abstention": {
+            "turns": 141,
+            "exact": 141
+          }
+        },
+        "distinct_plan_waveforms": 21,
+        "distinct_plans": 20,
+        "exact_distinct_plan_waveforms": 21
+      },
+      "three_branches": {
+        "per_turn": {
+          "factual": {
+            "turns": 26,
+            "exact": 26
+          },
+          "abstention": {
+            "turns": 46,
+            "exact": 46
+          }
+        },
+        "distinct_plan_waveforms": 23,
+        "distinct_plans": 7,
+        "exact_distinct_plan_waveforms": 23
+      }
+    },
+    "narrow-repeat": {
+      "office": {
+        "per_turn": {
+          "factual": {
+            "turns": 22,
+            "exact": 22
+          },
+          "abstention": {
+            "turns": 194,
+            "exact": 194
+          }
+        },
+        "distinct_plan_waveforms": 14,
+        "distinct_plans": 13,
+        "exact_distinct_plan_waveforms": 14
+      }
+    },
+    "broad-cross": {
+      "office": {
+        "per_turn": {
+          "factual": {
+            "turns": 42,
+            "exact": 42
+          },
+          "abstention": {
+            "turns": 174,
+            "exact": 174
+          }
+        },
+        "distinct_plan_waveforms": 17,
+        "distinct_plans": 16,
+        "exact_distinct_plan_waveforms": 17
+      },
+      "three_branches": {
+        "per_turn": {
+          "factual": {
+            "turns": 16,
+            "exact": 16
+          },
+          "abstention": {
+            "turns": 56,
+            "exact": 56
+          }
+        },
+        "distinct_plan_waveforms": 19,
+        "distinct_plans": 6,
+        "exact_distinct_plan_waveforms": 19
+      }
+    }
+  }
+}

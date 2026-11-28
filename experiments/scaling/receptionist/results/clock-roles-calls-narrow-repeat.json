@@ -1,0 +1,121 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "ff06e42f96a6b68fb834a6a582689d02f3c2679301d1d12fb5579541984b198e",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "design": "4dcd63f5e91bb41da333db2272af47587ae4648edf786b9505227e03c16d9fb6",
+    "code": "54ae177abc2369afebd2d5117c3b159590df2bfefe5a704d7edc1934acda4435",
+    "generator": "50cdfab9d3c7b38ae3614d844a6024d235dbdc51ec41463c0629d4fbe5880780",
+    "inputs": {
+      "opening": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+      "closing": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+      "hours": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f"
+    },
+    "scope": "office supplied"
+  },
+  "scores": {
+    "fresh": {
+      "fields": {
+        "opening": {
+          "calls": 72,
+          "joint": 53,
+          "bound": 72,
+          "exact_spans": 53,
+          "heard_requested_field": 72,
+          "audible": 53,
+          "unsupported": 40,
+          "spoke_value_without_support": 0,
+          "supported": 32,
+          "abstained_on_supported": 19
+        },
+        "closing": {
+          "calls": 72,
+          "joint": 47,
+          "bound": 72,
+          "exact_spans": 47,
+          "heard_requested_field": 72,
+          "audible": 47,
+          "unsupported": 40,
+          "spoke_value_without_support": 0,
+          "supported": 32,
+          "abstained_on_supported": 25
+        },
+        "hours": {
+          "calls": 72,
+          "joint": 34,
+          "bound": 72,
+          "exact_spans": 34,
+          "heard_requested_field": 72,
+          "audible": 58,
+          "unsupported": 56,
+          "spoke_value_without_support": 0,
+          "supported": 16,
+          "abstained_on_supported": 14
+        }
+      },
+      "fully_correct_editions": 34,
+      "editions": 72,
+      "fully_correct_books": 0,
+      "books": 8
+    },
+    "diagnostic": {
+      "fields": {
+        "opening": {
+          "calls": 2,
+          "joint": 1,
+          "bound": 2,
+          "exact_spans": 1,
+          "heard_requested_field": 2,
+          "audible": 1,
+          "unsupported": 1,
+          "spoke_value_without_support": 0,
+          "supported": 1,
+          "abstained_on_supported": 1
+        },
+        "closing": {
+          "calls": 2,
+          "joint": 1,
+          "bound": 2,
+          "exact_spans": 1,
+          "heard_requested_field": 2,
+          "audible": 1,
+          "unsupported": 1,
+          "spoke_value_without_support": 1,
+          "supported": 1,
+          "abstained_on_supported": 0
+        },
+        "hours": {
+          "calls": 2,
+          "joint": 1,
+          "bound": 2,
+          "exact_spans": 1,
+          "heard_requested_field": 2,
+          "audible": 2,
+          "unsupported": 2,
+          "spoke_value_without_support": 0,
+          "supported": 0,
+          "abstained_on_supported": 0
+        }
+      },
+      "fully_correct_editions": 1,
+      "editions": 2,
+      "fully_correct_books": 1,
+      "books": 2
+    }
+  },
+  "books": {
+    "950000": "77a282dbee1675b16130183baea9c2bd503da506739d59b47450893e11eacad1",
+    "950002": "229a6c07e619393f9217e9d9311c30e0004b67682f802ff5e028559479fda749",
+    "950004": "cb4471726a2b4e2bcbed6d358d96890cdb7a5605f11b9bde92890dbef4960548",
+    "950006": "5f2d2042d4e3c7dbdd6612dc12c6498a3809039899e64c6915545b659a4611bd",
+    "950008": "23d37638de1ac5478e5b39536ae8ee7a9df42792a4ef66cc37f396b80f9288d5",
+    "950010": "1a4f886548ec12c21ded5659e965c780d7d43b02b96ca1a1332486d75e5ddb48",
+    "950012": "513e7f86ce89fa75842da5c1ea78a9493142bce196583b002bb3e49d6dc994a3",
+    "950014": "4fef2754f9e661c505f0a45cfd7e9f33d736d3aa8eab4e3b7a9ae8f6f8ade5f2",
+    "f39aaffdd5d046b1": "0b3e20f60286b87baa741ec793c706d3ae083912f947113a3ed668100597113b",
+    "9e05bd9ca9564089": "38ac68096551fb61e4d9c9bcc66fa6bcc569c119bb07a9957c1fdb70d1cf1230"
+  }
+}

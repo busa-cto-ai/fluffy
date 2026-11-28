@@ -1,0 +1,7 @@
+{
+  "question": "Does switching only the status labels change the selected and spoken facts?",
+  "development": "Repeat the same 45 recordings as the passage length panel. Each handbook contains two copies of its four rules with distinct fictional values, identical rule wording, order and format. Each sentence is explicitly Current or Superseded. Swap only these labels between revisions, keeping every digit in its original place. Score both spoken answers and both exact spans per question. Treat each two-revision pair as one unit.",
+  "gate_fit": "If whole-reader fine-tuning loses ordinary accuracy, freeze the original span reader. Fit a sentence-level applicability classifier on train-only ModernBERT vectors. The classifier can exclude a superseded sentence from the existing sentence attention. Null remains available. Use all four positions from the main curriculum plus equal-format rules with train-only status markers. Keep all content tokens visible to the bidirectional encoder.",
+  "selection": "Select the checkpoint by macro accuracy on superseded and applicable sentences from independent training-domain calibration episodes, allowing zero false exclusions on ordinary calibration documents. Keep deployment threshold at logit zero. Use 3000 updates and save optimizer and weights every 250 updates.",
+  "promotion": "Apply the previously specified context and ordinary development gates and require improvement on both spoken answers in the new status-swap intervention. The sealed split stays reserved."
+}

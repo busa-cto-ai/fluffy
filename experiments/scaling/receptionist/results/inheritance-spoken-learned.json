@@ -1,0 +1,90 @@
+{
+  "provenance": {
+    "model": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "6386da622277682379eac3b41f6b64b02104c45056b2e3ff355c0d99216f342c",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "protocol": "037fe40e92318fce7eaaee29c5f175afa4357713125c983c612dbafe54cc4bb3",
+    "architecture": "52724e42d06e22a1f4ff5af7eea27d8dc74b7a43b8b78e44a40e6a1379ee32f6"
+  },
+  "scores": {
+    "office": {
+      "calls": 20,
+      "both_instructions": 0,
+      "both_audible": 0,
+      "all_edits": 0,
+      "conditions": {
+        "explicit": {
+          "bound": 20,
+          "span": 10,
+          "spoken": 10,
+          "joint": 10
+        },
+        "strict": {
+          "bound": 20,
+          "span": 0,
+          "spoken": 0,
+          "joint": 0
+        },
+        "inherit": {
+          "bound": 20,
+          "span": 18,
+          "spoken": 18,
+          "joint": 18
+        },
+        "empty": {
+          "bound": 20,
+          "span": 20,
+          "spoken": 20,
+          "joint": 20
+        }
+      }
+    },
+    "library": {
+      "calls": 20,
+      "both_instructions": 5,
+      "both_audible": 5,
+      "all_edits": 2,
+      "conditions": {
+        "strict": {
+          "bound": 20,
+          "span": 5,
+          "spoken": 5,
+          "joint": 5
+        },
+        "inherit": {
+          "bound": 20,
+          "span": 12,
+          "spoken": 12,
+          "joint": 12
+        },
+        "revised": {
+          "bound": 20,
+          "span": 12,
+          "spoken": 12,
+          "joint": 12
+        },
+        "unsupported": {
+          "bound": 20,
+          "span": 6,
+          "spoken": 10,
+          "joint": 6
+        },
+        "explicit": {
+          "bound": 20,
+          "span": 14,
+          "spoken": 14,
+          "joint": 14
+        },
+        "empty": {
+          "bound": 20,
+          "span": 20,
+          "spoken": 20,
+          "joint": 20
+        }
+      }
+    }
+  }
+}

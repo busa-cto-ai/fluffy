@@ -1,0 +1,96 @@
+{
+  "parent": {
+    "scores": {
+      "default": {
+        "calls": 20,
+        "source": 20,
+        "span": 2,
+        "audible": 2,
+        "exact_sentence": 2
+      },
+      "exception": {
+        "calls": 20,
+        "source": 20,
+        "span": 14,
+        "audible": 14,
+        "exact_sentence": 14
+      },
+      "other-day": {
+        "calls": 20,
+        "source": 20,
+        "span": 6,
+        "audible": 6,
+        "exact_sentence": 6
+      },
+      "deleted": {
+        "calls": 20,
+        "source": 20,
+        "span": 10,
+        "audible": 14,
+        "exact_sentence": 14
+      },
+      "empty": {
+        "calls": 20,
+        "source": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      }
+    },
+    "all_five": 0,
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "example": []
+  },
+  "mixed": {
+    "scores": {
+      "default": {
+        "calls": 20,
+        "source": 20,
+        "span": 10,
+        "audible": 10,
+        "exact_sentence": 10
+      },
+      "exception": {
+        "calls": 20,
+        "source": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "other-day": {
+        "calls": 20,
+        "source": 20,
+        "span": 12,
+        "audible": 12,
+        "exact_sentence": 12
+      },
+      "deleted": {
+        "calls": 20,
+        "source": 20,
+        "span": 8,
+        "audible": 8,
+        "exact_sentence": 8
+      },
+      "empty": {
+        "calls": 20,
+        "source": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      }
+    },
+    "all_five": 0,
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "7333a69f9198492e660ecb77cb61decca8b66142a08543899733efb6a9dc6d8d",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "example": []
+  }
+}

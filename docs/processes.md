@@ -14,9 +14,11 @@ Paths in commands are relative to the repository root.
 | --- | --- |
 | `work/` | Reusable local inputs and scratch work. The evidence encoder defaults to `work/bert-tiny/`, corpus previews live in `work/data-review/`, and a regenerated B1 fixture can go in `work/b1-new/`. |
 | `runs/<name>/` | New training and replay outputs, including checkpoints, logs and generated audio. Use a fresh name for a new run and the same directory to resume it. |
+| `models/<release>.json` | Versioned map from source checkpoints to named inference files, with hashes and evaluation provenance. |
+| `models/weights/<release>/` | Verified local inference weights for serving and replay. Copy the directory when backing up or moving hosts. [Release commands](../models/README.md) |
 | `experiments/<phase>/<experiment>/results/` | Published experiment measurements and selected examples. Historical experiment scripts also default to their own results directory. |
 
-Git ignores `work/` and `runs/`. Python checks use the system temporary directory (usually `/tmp` on Linux) for self-cleaning intermediate files. To keep those files on the project volume for a session, run the following from the repository root. Atomic writers stage beside their selected output so a completed file or directory can be renamed into place.
+Git ignores `work/`, `runs/` and `models/weights/`. Python checks use the system temporary directory (usually `/tmp` on Linux) for self-cleaning intermediate files. To keep those files on the project volume for a session, run the following from the repository root. Atomic writers stage beside their selected output so a completed file or directory can be renamed into place.
 
 ```bash
 mkdir -p work/tmp
@@ -29,7 +31,7 @@ Keep code, acquisition and generation recipes, manifests, checksums and reviewed
 
 The following exceptions support reproducible runs.
 
-- Small WAV inputs under versioned datasets and experiment data let contributors replay the same audio. Put local experiment recordings under `data/local/` and generated replay audio under `results/`.
+- Small WAV inputs in the two named evidence panels and historical experiment data let contributors replay the same audio. Keep new caller and target-voice recordings in ignored `work/`; version reviewed manifests under `datasets/`. Local experiment recordings belong under `data/local/`.
 - The named tensor fixtures back the shipped manifests and let offline checks run from a fresh checkout. New shards beside them are ignored.
 - Three published remote kits have recorded digests so earlier transfers can be verified. New archive names are ignored.
 

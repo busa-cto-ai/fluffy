@@ -1,0 +1,14 @@
+{
+  "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "prior_states": "runs/receptionist-weekday-speakers-01",
+  "rehearsal_sha256": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+  "retention_sha256": "bf45bf70001bb6eb8bd2468cc756992aefbda97a5448e05b95242903ed4e7fac",
+  "arms": ["short", "long"],
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "seed": 25711,
+  "endpoint_grace_ticks": 2,
+  "training": "Fit the field attention pooling vector and three-class field classifier on complete English caller questions. Match the two arms by service, weekday, field, caller, family and optimizer draws. Each arm receives 180 short or two-clause recordings and the same rehearsal from training only. A fixed 480 ms endpoint retains four trailing quiet ticks for classification. Exclude a paired training item from both arms if either rendition yields multiple turns. No questions contain schedule values.",
+  "selection": "Score the fixed 6000-update endpoint of both arms. Verify other acoustic parameters are identical. Preserve candidate 05 as the comparison. Report the three field classes separately on the established 360 first/second-turn controls.",
+  "evaluation": "Use 30 opening/closing pairs at the clinic, including the 30 prior opening WAVs, and 20 transfer pairs at the office and library with another two development voices and a different wording. In each pair hold speaker, site, weekday, wording and handbook constant while replacing opening with closing. Both editions have four distinct times across the two requests and an empty catalogue control. Score both fields recognized, source, both exact spans, both audible times including meridiem, exact sentences and empty abstention. The transfer speakers do not occur in either fitting arm. Keep synthesized audio, candidate 05 renderer, backend and cache sizes fixed across policies."
+}

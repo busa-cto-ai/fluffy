@@ -29,3 +29,16 @@ LibriSpeech stays in the source pool. For each screened input, use `source: libr
 B3 binds both the prompt WAV and the case JSON, including all READ variants and expected facts. Standalone WAV replay checks the input and the English context against `speech_policy.replay_contexts`. For a reviewed new context, add the digest of `row_hash({"role": role, "concepts": concepts, "pack": pack})`, language and review reference. Structural tensor and tone checks exercise model wiring separately. Generated model speech still requires independent listening for language and speaker identity.
 
 The [content-speech reviews](content-speech.jsonl) bind the three 32-word acoustic target preparations and 93 complete English SLT sentences to their source WAVs and alignments. The [experiment](../../experiments/phase_b/content_speech/README.md) lists the corpus recipes, vocabulary and reserved prompts.
+
+## Spontaneous English turn timing
+
+The receptionist study uses the University of Edinburgh’s HCRC Map Task audio and NXT timed-unit annotations. Keep the original `q1ec1` audio and annotation archive under `work/data-review/selection/`. The two confirmation recordings use different participants and maps. The scorer verifies each WAV and the annotation archive against the recorded SHA-256 digests. It also checks giver/follower participant assignments and determines channel order from the measured level during each speaker’s solo words. [Source inventory](map-task-endpoints.json) · [Timing study](../../experiments/scaling/receptionist/turn-completion.md)
+
+```bash
+dest=work/receptionist/map-task-confirmation
+mkdir -p "$dest"
+for id in q2ec1 q3ec1; do
+  curl --fail --location --output "$dest/$id.mix.wav" \
+    "https://groups.inf.ed.ac.uk/maptask/signals/dialogues/$id.mix.wav"
+done
+```

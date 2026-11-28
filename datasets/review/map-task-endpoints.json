@@ -1,0 +1,12 @@
+{
+  "source": "University of Edinburgh HCRC Map Task Corpus",
+  "annotations": "https://groups.inf.ed.ac.uk/maptask/hcrcmaptask.nxtformatv2-2.zip",
+  "annotations_sha256": "d6126b417d111233806c6319b0c3fbddf58fa0ccb9c80405ba87f760b9504416",
+  "use": "English development confirmation of utterance timing only. Exclude both recordings and all four participants from fitting and checkpoint selection. No target voice or handbook answers.",
+  "selection": "First eye-contact conversation of quads 2 and 3. Participant IDs, recordings and maps differ from the exploratory q1ec1 conversation. Compare the prespecified 320 and 480 ms controls, both 480 ms learned gates and the follow-up fixed and acoustic 960 ms settings on both complete channels.",
+  "language_review": "The NXT timed-unit word inventories were reviewed in full for both conversations. They contain English route descriptions, acknowledgments, hesitations and partial words.",
+  "dialogues": {
+    "q2ec1": {"url": "https://groups.inf.ed.ac.uk/maptask/signals/dialogues/q2ec1.mix.wav", "sha256": "4cd5dba604181cb190a2bc93f5cafdea38b4850b8a677170cb3792420b124d5f", "participants": {"g": "q2eta1", "f": "q2etb1"}},
+    "q3ec1": {"url": "https://groups.inf.ed.ac.uk/maptask/signals/dialogues/q3ec1.mix.wav", "sha256": "e752aff8f1fa1bfbbeecf05ecb016bf655744ac8f8fff3e7cc99cbd41692121f", "participants": {"g": "q3eta1", "f": "q3etb1"}}
+  }
+}

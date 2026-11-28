@@ -1,0 +1,16 @@
+{
+  "weights": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+  "audio_trace": "5f32d003dde049ea41962f2b7097e2e9ae98ac7ae53521327dd7db8d8a26264a",
+  "proposals": "abf8a1c8aa54743b80ec10606f851b5cdcc9762dce1ef2e123714cb7bb00ed18",
+  "scores": {
+    "supported_null": 25,
+    "supported_forced_abstention": 0,
+    "supported_forced_correct_reply": 17,
+    "supported_forced_incorrect_fact": 8,
+    "missing_null": 17,
+    "missing_forced_abstention": 13,
+    "missing_forced_correct_reply": 13,
+    "missing_forced_incorrect_fact": 4
+  },
+  "scope": "Text-only intervention on populated calls. Every normal span reproduced its recorded decision. After an observed null, choose the highest-scoring written sentence with the same request and produce its normal response text."
+}

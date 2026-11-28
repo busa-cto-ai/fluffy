@@ -1,0 +1,10 @@
+{
+  "split": "development", "first_identity": 315000, "handbooks": 48,
+  "markers": [
+    ["Use these details for today's visitors", "These details are kept for the record only"],
+    ["The desk follows this notice today", "The desk used to follow this notice"],
+    ["These instructions now apply", "These instructions have been set aside"],
+    ["In force on the day of the visit", "Out of force on the day of the visit"]
+  ],
+  "design": "For each new fictional handbook, swap which edition is active while preserving the candidate values. Interleave current and obsolete sentences. Cross all five weekdays with all three request fields in each edition. The reader receives the correct acoustic slot identities for this written diagnostic. On the identical full encoded bank, first score normal extraction, then suppress only the obsolete sentence logits, and finally force the exact gold sentence or null. The token boundaries always come from the same reader. Never supply the selected literal. These interventions are evaluation-only. Restrict release decisions to measured baseline behavior and human-reviewed speech."
+}

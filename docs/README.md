@@ -1,6 +1,6 @@
 # Fluffy engineering handbook
 
-Fluffy listens and speaks on an 80 ms audio clock. SEARCH supplies a directory to the action branch. READ supplies token-level evidence to the speech branch. The next learning milestone is intelligible no-tool speech on held-out requests. [Model and run instructions](../src/README.md) · [Project plan](../plan.md)
+Fluffy listens and speaks on an 80 ms audio clock. SEARCH supplies a directory to the action branch. READ supplies token-level evidence to the speech branch. The modular B4 model is the feasibility baseline for the receptionist scaling study. [Baseline weights](../models/README.md) · [Receptionist study](../experiments/scaling/receptionist/README.md)
 
 | Topic | What to find here |
 | --- | --- |

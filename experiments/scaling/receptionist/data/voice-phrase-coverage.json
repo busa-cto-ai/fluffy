@@ -1,0 +1,58 @@
+{
+  "seed": 59173,
+  "train-phrase-coverage": {
+    "partition": "train", "values_per_form": 24,
+    "opening": [
+      "I have the time we open, {}",
+      "The front desk is open for you at {}",
+      "For the day, we open the desk at {}",
+      "I can repeat that we open at {}",
+      "We open at {} Please come to the front desk.",
+      "We open at {} I can repeat that time.",
+      "I have the time we open, {} Would that be convenient?",
+      "The desk is open at {} Please confirm the time."
+    ],
+    "closing": [
+      "I have the time we close, {}",
+      "The front desk is to close at {}",
+      "For the day, we close the desk at {}",
+      "I can repeat that we close at {}",
+      "We close at {} Please check the time.",
+      "We close at {} Would that be convenient?",
+      "The time we close is {} I can repeat the time.",
+      "The desk is to close at {} Please come to the front desk."
+    ],
+    "room": [
+      "I can check that room number for you, {}.",
+      "I have the number for the room, {}.",
+      "For the appointment, I have room {}.",
+      "The front desk gave me room {}.",
+      "Room {} is down the hall.",
+      "Please use room {} for the appointment.",
+      "I can confirm room {} for you.",
+      "The room is {}. Please take the elevator."
+    ]
+  },
+  "development-phrase-coverage": {
+    "partition": "development", "values_per_form": 8,
+    "opening": [
+      "Let me confirm the time we open, {}",
+      "The desk can open for you at {}",
+      "The front desk is open at {} Would that time be convenient?",
+      "We open at {} Please repeat the time for me."
+    ],
+    "closing": [
+      "Let me confirm the time we close, {}",
+      "The desk is to close for the day at {}",
+      "We close at {} I can check that time for you.",
+      "The front desk is to close at {} Please confirm."
+    ],
+    "room": [
+      "Let me repeat the number for the room, {}.",
+      "For the appointment, I can confirm room {}.",
+      "Room {} is the room we have for you.",
+      "Please come to room {} for the appointment."
+    ]
+  },
+  "design": "Single af_heart American-English voice. No handbook, service, weekday or question enters the teacher. Each field crosses training and development wording with disjoint whole-value partitions. Half of each time form is morning, half afternoon. Include replies that end with the value and replies where the speaker continues. Keep the existing pronunciation inventory and include 500 ms of terminal digital silence."
+}

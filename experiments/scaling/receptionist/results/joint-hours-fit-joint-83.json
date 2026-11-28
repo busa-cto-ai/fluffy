@@ -1,0 +1,124 @@
+{
+  "provenance": {
+    "mode": "joint",
+    "seed": 83,
+    "steps": 8000,
+    "features": "3ab67dfbafa712a175a603b5c343789e38be7c292bbf7e2dea1d783e7d8ca94d",
+    "fit_code": "cd66278d1e76d4214a30cb70ad0a2a9b71e64065c98b605f2ca07ccba93f9c4b"
+  },
+  "parameters_fit": 306331,
+  "minibatch_loss": {
+    "2000": 0.11948902904987335,
+    "4000": 0.0006288994918577373,
+    "6000": 4.885544058197411e-06,
+    "8000": 0.0010371346725150943
+  },
+  "test": {
+    "all": {
+      "exact_fields": 4559,
+      "exact_pairs": 2245,
+      "exact_passages": 401,
+      "supported_exact": 1858,
+      "supported": 2059,
+      "unsupported_numeric": 40,
+      "unsupported": 2741,
+      "passages": 480
+    },
+    "ordinary": {
+      "exact_fields": 895,
+      "exact_pairs": 435,
+      "exact_passages": 73,
+      "supported_exact": 503,
+      "supported": 537,
+      "unsupported_numeric": 31,
+      "unsupported": 423,
+      "passages": 96
+    },
+    "availability": {
+      "exact_fields": 958,
+      "exact_pairs": 478,
+      "exact_passages": 95,
+      "supported_exact": 385,
+      "supported": 386,
+      "unsupported_numeric": 1,
+      "unsupported": 574,
+      "passages": 96
+    },
+    "single-day": {
+      "exact_fields": 940,
+      "exact_pairs": 468,
+      "exact_passages": 84,
+      "supported_exact": 140,
+      "supported": 160,
+      "unsupported_numeric": 0,
+      "unsupported": 800,
+      "passages": 96
+    },
+    "service-period": {
+      "exact_fields": 1766,
+      "exact_pairs": 864,
+      "exact_passages": 149,
+      "supported_exact": 830,
+      "supported": 976,
+      "unsupported_numeric": 8,
+      "unsupported": 944,
+      "passages": 192
+    }
+  },
+  "reader": {
+    "joint-83": "6535780e32e9807d5cf5b8441f1804d574820cd3a753e8bcf7f859c0b20b4727",
+    "limited-83": "7ef185122801f3e0e3a73f3aa3769c44582bf84c4462b23aeb656eb4818b6432"
+  },
+  "shortlist_test": {
+    "all": {
+      "exact_fields": 4144,
+      "exact_pairs": 2030,
+      "exact_passages": 297,
+      "supported_exact": 1426,
+      "supported": 2059,
+      "unsupported_numeric": 23,
+      "unsupported": 2741,
+      "passages": 480
+    },
+    "ordinary": {
+      "exact_fields": 884,
+      "exact_pairs": 429,
+      "exact_passages": 69,
+      "supported_exact": 476,
+      "supported": 537,
+      "unsupported_numeric": 15,
+      "unsupported": 423,
+      "passages": 96
+    },
+    "availability": {
+      "exact_fields": 929,
+      "exact_pairs": 462,
+      "exact_passages": 83,
+      "supported_exact": 355,
+      "supported": 386,
+      "unsupported_numeric": 0,
+      "unsupported": 574,
+      "passages": 96
+    },
+    "single-day": {
+      "exact_fields": 925,
+      "exact_pairs": 456,
+      "exact_passages": 72,
+      "supported_exact": 125,
+      "supported": 160,
+      "unsupported_numeric": 0,
+      "unsupported": 800,
+      "passages": 96
+    },
+    "service-period": {
+      "exact_fields": 1406,
+      "exact_pairs": 683,
+      "exact_passages": 73,
+      "supported_exact": 470,
+      "supported": 976,
+      "unsupported_numeric": 8,
+      "unsupported": 944,
+      "passages": 192
+    }
+  }
+}

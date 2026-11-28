@@ -1,0 +1,111 @@
+{
+  "split": "development",
+  "change": "Frozen 40000-step renderer with only ay pronunciation changed to the American-English letter A. All 37 non-morning factual outputs and the separate abstention were byte-identical.",
+  "original_weight_bundle": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+  "revised_weight_bundle": "f803caf793ee222330192e08cc1744d968d771af5046c625e41062bc8ce4a8bf",
+  "original_scores_including_trained_abstention": {
+    "generated": {
+      "exact": 47,
+      "total": 52,
+      "wer": 0.03283582089552239,
+      "duration_ratio": 1.178399706730045,
+      "f0_contour_correlation": 0.3570699791574923,
+      "median_f0_error_semitones": 0.22963062877508023,
+      "f0_range_ratio": 0.9293561733399536
+    },
+    "reference": {
+      "exact": 47,
+      "total": 52,
+      "wer": 0.056716417910447764,
+      "duration_ratio": 1.0,
+      "f0_contour_correlation": 1.0,
+      "median_f0_error_semitones": 0.0,
+      "f0_range_ratio": 1.0
+    },
+    "codec": {
+      "exact": 51,
+      "total": 52,
+      "wer": 0.0029850746268656717,
+      "duration_ratio": 1.1862923523744788,
+      "f0_contour_correlation": 0.43718306062775275,
+      "median_f0_error_semitones": 0.21751756955711254,
+      "f0_range_ratio": 0.9604362102831049
+    }
+  },
+  "new_scores_including_trained_abstention": {
+    "generated": {
+      "exact": 48,
+      "total": 52,
+      "wer": 0.014925373134328358,
+      "duration_ratio": 1.173256010188497,
+      "f0_contour_correlation": 0.3542291530017344,
+      "median_f0_error_semitones": 0.24934392586002385,
+      "f0_range_ratio": 0.9293561733399536
+    },
+    "reference": {
+      "exact": 52,
+      "total": 52,
+      "wer": 0.0,
+      "duration_ratio": 1.0,
+      "f0_contour_correlation": 1.0,
+      "median_f0_error_semitones": 0.0,
+      "f0_range_ratio": 1.0
+    },
+    "codec": {
+      "exact": 51,
+      "total": 52,
+      "wer": 0.0029850746268656717,
+      "duration_ratio": 1.1859879915665743,
+      "f0_contour_correlation": 0.45451217205179084,
+      "median_f0_error_semitones": 0.21184732938052075,
+      "f0_range_ratio": 0.9668370737769723
+    }
+  },
+  "changed_transcripts": [
+    [
+      "We open at nine ten a.m.",
+      "We open at 9.10 am.",
+      "We open at 9.10am."
+    ],
+    [
+      "We open at seven a.m.",
+      "We open at 7 am.",
+      "We open at 7am."
+    ],
+    [
+      "We open at seven forty a.m.",
+      "We open at 7.40 am.",
+      "We open at 7.40am."
+    ],
+    [
+      "We open at eleven thirty a.m.",
+      "We open at 1130 I.M.",
+      "We open at 11.30 am."
+    ],
+    [
+      "We open at ten a.m.",
+      "We open at 10 am.",
+      "We open at 10 a.m."
+    ],
+    [
+      "We close at ten a.m.",
+      "We close at 10 am.",
+      "We close at 10am."
+    ],
+    [
+      "We close at seven a.m.",
+      "We close at 7 am.",
+      "We close at 7am."
+    ],
+    [
+      "We close at eleven thirty a.m.",
+      "We close at 11.30 am.",
+      "We close at 11.30am."
+    ],
+    [
+      "We close at nine twenty a.m.",
+      "We close at 9.20 am.",
+      "We close at 9.20am."
+    ]
+  ]
+}

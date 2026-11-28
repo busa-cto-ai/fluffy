@@ -1,0 +1,63 @@
+{
+  "development": true,
+  "browser": {
+    "kind": "finished",
+    "session": "f2981365d3004e659a175a2a575b7a53",
+    "speech_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+    "listener_sha256": "903f306e00f1a1b0dad91a37b576fb6d34bcd6c84ce6e0581669567a2357b53f",
+    "grounding_checkpoints": {
+      "listener": "903f306e00f1a1b0dad91a37b576fb6d34bcd6c84ce6e0581669567a2357b53f",
+      "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c"
+    },
+    "stopped_by_client": true,
+    "frames": 159,
+    "capture_contiguous": true,
+    "missing_mic_samples": 0,
+    "playout_misses": 0,
+    "late_packets": 0,
+    "compute_over_80ms": 2,
+    "corrections": [
+      {
+        "old_epoch": 1,
+        "onset_sample": 107522,
+        "last_audible_sample": 109788,
+        "audible_overlap": true,
+        "stop_ms": 94.42
+      }
+    ],
+    "audio_device": {
+      "baseLatency": 0.010041666666666667,
+      "outputLatency": 0.03,
+      "echoCancellation": true
+    },
+    "captured_question_sha256": [
+      "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+      "af1c83dba82da75996a893ad1568ee810b128214b5f4563af6eba61cd6f9651d"
+    ]
+  },
+  "expected": [
+    "We open at three ten p.m.",
+    "Please use room three eight seven."
+  ],
+  "played": [
+    {
+      "planned": "We open at three ten p.m.",
+      "heard": "We open",
+      "source": "ea4e36fd0c72bfc8",
+      "version": 1,
+      "first_tick": 49,
+      "last_tick": 57
+    },
+    {
+      "planned": "Please use room three eight seven.",
+      "heard": "Please use room 387.",
+      "source": "ea4e36fd0c72bfc8",
+      "version": 1,
+      "first_tick": 92,
+      "last_tick": 115
+    }
+  ],
+  "correct_complete_replacement": true
+}

@@ -1,0 +1,56 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "a2b4f220b2ecdc7f5111007bcc3d19378ee784fd7b1ca8fb13a4581187ac30fe",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "manifest": "8386329b817236fd6197e255bc7322954a6ce02b2122f3c7e1490a348eb03880",
+  "callers": "1a22c57f6e4906eb7c59cd9988a0d60d9f7d1aa2532bdf546ea84e6543429bf0",
+  "code": "475a4145d9197eefd06b766455e1efa4e271f9a670e408e927a6306a00d905b8",
+  "turns": "5cb180fb78085d49b74b10fe132708089e3c7e1d963c1cc8730d8ca754ad0bfc",
+  "scores": {
+    "raw": {
+      "turns": 32,
+      "request": 32,
+      "bound": 32,
+      "exact_span": 6,
+      "plan": 8,
+      "audible": 8,
+      "joint": 6,
+      "supported": 25,
+      "supported_audible": 1,
+      "supported_joint": 1,
+      "false_abstention": 24,
+      "unsupported_numeric": 0
+    },
+    "empty": {
+      "turns": 12,
+      "request": 12,
+      "bound": 12,
+      "exact_span": 12,
+      "plan": 12,
+      "audible": 12,
+      "joint": 12,
+      "supported": 0,
+      "supported_audible": 0,
+      "supported_joint": 0,
+      "false_abstention": 0,
+      "unsupported_numeric": 0
+    },
+    "canonical": {
+      "turns": 32,
+      "request": 32,
+      "bound": 32,
+      "exact_span": 6,
+      "plan": 9,
+      "audible": 9,
+      "joint": 6,
+      "supported": 25,
+      "supported_audible": 4,
+      "supported_joint": 4,
+      "false_abstention": 18,
+      "unsupported_numeric": 2
+    }
+  }
+}

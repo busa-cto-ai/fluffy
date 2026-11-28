@@ -1,0 +1,163 @@
+{
+  "protocol_sha256": "8bc0421f27a0615823240e43a1bc3ec9e642b3c71ac920d8aed51a59da05d174",
+  "parent_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+  "parent_facts": {
+    "exact": 48,
+    "held_out_phrases": 51,
+    "median_aligned_mel_db": 2.968218802240043
+  },
+  "parent_clauses": {
+    "exact": 0,
+    "wer": 0.6644736842105263,
+    "median_aligned_mel_db": 5.9826842765161325
+  },
+  "parent_morning_times": {
+    "utterances": 14,
+    "transcribed_a_m": 14,
+    "exact_utterance": 14
+  },
+  "curve": [
+    {
+      "step": 3000,
+      "voice_sha256": "ac8d19dc8030d5b9fec762cee09549015ea0a1f66ac2c254187f1a786a8aa04f",
+      "exact": 49,
+      "total": 51,
+      "wer": 0.006024096385542169,
+      "median_aligned_mel_db": 3.0163787790078125,
+      "median_f0_contour_correlation": 0.4008613967104145,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true,
+      "clauses": {
+        "exact": 11,
+        "wer": 0.18421052631578946,
+        "median_aligned_mel_db": 4.6093309089120496
+      },
+      "morning_times": {
+        "utterances": 14,
+        "transcribed_a_m": 14,
+        "exact_utterance": 14
+      }
+    },
+    {
+      "step": 6000,
+      "voice_sha256": "67a585284b0c93473a9fb33e966ff65749d3addf3fb86340dccbbd42506fbfb5",
+      "exact": 48,
+      "total": 51,
+      "wer": 0.009036144578313253,
+      "median_aligned_mel_db": 2.980136223288631,
+      "median_f0_contour_correlation": 0.39546824924033575,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true,
+      "clauses": {
+        "exact": 11,
+        "wer": 0.17269736842105263,
+        "median_aligned_mel_db": 4.467320241241492
+      },
+      "morning_times": {
+        "utterances": 14,
+        "transcribed_a_m": 14,
+        "exact_utterance": 14
+      }
+    },
+    {
+      "step": 9000,
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "exact": 49,
+      "total": 51,
+      "wer": 0.006024096385542169,
+      "median_aligned_mel_db": 2.952559469563262,
+      "median_f0_contour_correlation": 0.3808428318980979,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true,
+      "clauses": {
+        "exact": 15,
+        "wer": 0.16447368421052633,
+        "median_aligned_mel_db": 4.460479250852385
+      },
+      "morning_times": {
+        "utterances": 14,
+        "transcribed_a_m": 14,
+        "exact_utterance": 14
+      }
+    },
+    {
+      "step": 12000,
+      "voice_sha256": "08182c69abc57569b6cebe0491fc38a82767a01804ff48eca59e86cdd5c9ecfe",
+      "exact": 46,
+      "total": 51,
+      "wer": 0.015060240963855422,
+      "median_aligned_mel_db": 2.96979391931814,
+      "median_f0_contour_correlation": 0.3393543157063504,
+      "abstention_transcript": "I don't know.",
+      "abstention_passed": true,
+      "clauses": {
+        "exact": 19,
+        "wer": 0.13157894736842105,
+        "median_aligned_mel_db": 4.399585321821508
+      },
+      "morning_times": {
+        "utterances": 14,
+        "transcribed_a_m": 14,
+        "exact_utterance": 14
+      }
+    }
+  ],
+  "eligible_steps": [
+    3000,
+    6000,
+    9000
+  ],
+  "selected_step": 9000,
+  "selected_voice": "runs/receptionist-voice-clauses-01/training/voice-step-009000.pt",
+  "selected_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "changed_tensors": [
+    "phase.weight",
+    "phase.bias",
+    "frame.weight",
+    "frame.bias",
+    "acoustic.layers.0.self_attn.in_proj_weight",
+    "acoustic.layers.0.self_attn.in_proj_bias",
+    "acoustic.layers.0.self_attn.out_proj.weight",
+    "acoustic.layers.0.self_attn.out_proj.bias",
+    "acoustic.layers.0.linear1.weight",
+    "acoustic.layers.0.linear1.bias",
+    "acoustic.layers.0.linear2.weight",
+    "acoustic.layers.0.linear2.bias",
+    "acoustic.layers.0.norm1.weight",
+    "acoustic.layers.0.norm1.bias",
+    "acoustic.layers.0.norm2.weight",
+    "acoustic.layers.0.norm2.bias",
+    "acoustic.layers.1.self_attn.in_proj_weight",
+    "acoustic.layers.1.self_attn.in_proj_bias",
+    "acoustic.layers.1.self_attn.out_proj.weight",
+    "acoustic.layers.1.self_attn.out_proj.bias",
+    "acoustic.layers.1.linear1.weight",
+    "acoustic.layers.1.linear1.bias",
+    "acoustic.layers.1.linear2.weight",
+    "acoustic.layers.1.linear2.bias",
+    "acoustic.layers.1.norm1.weight",
+    "acoustic.layers.1.norm1.bias",
+    "acoustic.layers.1.norm2.weight",
+    "acoustic.layers.1.norm2.bias",
+    "acoustic.layers.2.self_attn.in_proj_weight",
+    "acoustic.layers.2.self_attn.in_proj_bias",
+    "acoustic.layers.2.self_attn.out_proj.weight",
+    "acoustic.layers.2.self_attn.out_proj.bias",
+    "acoustic.layers.2.linear1.weight",
+    "acoustic.layers.2.linear1.bias",
+    "acoustic.layers.2.linear2.weight",
+    "acoustic.layers.2.linear2.bias",
+    "acoustic.layers.2.norm1.weight",
+    "acoustic.layers.2.norm1.bias",
+    "acoustic.layers.2.norm2.weight",
+    "acoustic.layers.2.norm2.bias",
+    "out.0.weight",
+    "out.0.bias",
+    "out.1.weight",
+    "out.1.bias",
+    "semantic.weight",
+    "semantic.bias"
+  ],
+  "unchanged_tensors": 48,
+  "final_evaluation": "sealed"
+}

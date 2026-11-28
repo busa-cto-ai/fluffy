@@ -1,0 +1,1459 @@
+{
+  "models": {
+    "start": "2c3803847abae2f2e94afdc80ffaa68489bf3bdf9f753f8ea20cf6facd12b0ed",
+    "plain-mean": "20ca7a896049fc01826e484248832912c0c3ccddca3d876db8882b57392cc5bf",
+    "plain-attention": "9d4ea07033104afd37bfe440751346961ce442325efe07d448d52b47a286d728",
+    "composed-mean": "b07dce99c7738f5425ef3ce2fa4c94b6942c091d2980bde265e97949a40c15ea",
+    "composed-attention": "0d80aebf9946a0f283efd89540e0f998dc00532b443e957a2f1ee9002f22aba6"
+  },
+  "code": "75d6c571679b3e7910f3f97fb9486e07fc6280e018c9c1cd0a102472e57a17a9",
+  "design": "4abb438e4fa3fa7ca6adfa3aa500fed1b7ea6dbe0fdc79dd01ba53dd032feceb",
+  "prose": "55d0fd9d50b37b8b4002810535cee56806ef554efab5f6733b0201f894b05434",
+  "decisions": "259338ab4d13e48963246852c91229b6150c83f1df0b074f270d597dbc420647",
+  "scores": {
+    "start": {
+      "decisions": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 384,
+            "exact": 37,
+            "fully_current_bodies": 48,
+            "fully_current_exact": 0,
+            "current": 564,
+            "current_exact": 62,
+            "withdrawn": 588,
+            "withdrawn_returned": 112
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 16,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 37,
+            "withdrawn": 294,
+            "withdrawn_returned": 77
+          },
+          "1": {
+            "bodies": 192,
+            "exact": 21,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 25,
+            "withdrawn": 294,
+            "withdrawn_returned": 35
+          }
+        }
+      },
+      "paragraphs": {
+        "books": 96,
+        "complete_books": 3,
+        "layouts": {
+          "both": {
+            "bodies": 192,
+            "exact": 34,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 27,
+            "current": 480,
+            "current_exact": 243,
+            "withdrawn": 96,
+            "withdrawn_returned": 37
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 34,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 27,
+            "current": 480,
+            "current_exact": 243,
+            "withdrawn": 96,
+            "withdrawn_returned": 37
+          }
+        }
+      },
+      "new-role-pairs": {
+        "books": 96,
+        "complete_books": 4,
+        "layouts": {
+          "both": {
+            "bodies": 768,
+            "exact": 238,
+            "fully_current_bodies": 92,
+            "fully_current_exact": 17,
+            "current": 1158,
+            "current_exact": 553,
+            "withdrawn": 1146,
+            "withdrawn_returned": 134
+          },
+          "early": {
+            "bodies": 384,
+            "exact": 121,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 8,
+            "current": 579,
+            "current_exact": 278,
+            "withdrawn": 573,
+            "withdrawn_returned": 67
+          },
+          "late": {
+            "bodies": 384,
+            "exact": 117,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 9,
+            "current": 579,
+            "current_exact": 275,
+            "withdrawn": 573,
+            "withdrawn_returned": 67
+          }
+        }
+      },
+      "crossed": {
+        "books": 64,
+        "complete_books": 55,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 497,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 124,
+            "current": 768,
+            "current_exact": 751,
+            "withdrawn": 768,
+            "withdrawn_returned": 9
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 252,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 63,
+            "current": 384,
+            "current_exact": 378,
+            "withdrawn": 384,
+            "withdrawn_returned": 3
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 245,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 61,
+            "current": 384,
+            "current_exact": 373,
+            "withdrawn": 384,
+            "withdrawn_returned": 6
+          }
+        }
+      },
+      "novel": {
+        "books": 64,
+        "complete_books": 3,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 238,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 54,
+            "current": 768,
+            "current_exact": 488,
+            "withdrawn": 768,
+            "withdrawn_returned": 127
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 111,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 22,
+            "current": 384,
+            "current_exact": 234,
+            "withdrawn": 384,
+            "withdrawn_returned": 66
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 127,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 32,
+            "current": 384,
+            "current_exact": 254,
+            "withdrawn": 384,
+            "withdrawn_returned": 61
+          }
+        }
+      },
+      "reserved": {
+        "books": 64,
+        "complete_books": 10,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 300,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 63,
+            "current": 768,
+            "current_exact": 540,
+            "withdrawn": 768,
+            "withdrawn_returned": 43
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 152,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 32,
+            "current": 384,
+            "current_exact": 272,
+            "withdrawn": 384,
+            "withdrawn_returned": 19
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 148,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 31,
+            "current": 384,
+            "current_exact": 268,
+            "withdrawn": 384,
+            "withdrawn_returned": 24
+          }
+        }
+      },
+      "earlier-calls": {
+        "books": 42,
+        "complete_books": 34,
+        "layouts": {
+          "both": {
+            "bodies": 336,
+            "exact": 323,
+            "fully_current_bodies": 168,
+            "fully_current_exact": 162,
+            "current": 504,
+            "current_exact": 488,
+            "withdrawn": 168,
+            "withdrawn_returned": 5
+          },
+          "original": {
+            "bodies": 168,
+            "exact": 161,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 80,
+            "current": 252,
+            "current_exact": 243,
+            "withdrawn": 84,
+            "withdrawn_returned": 3
+          },
+          "moved": {
+            "bodies": 168,
+            "exact": 162,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 82,
+            "current": 252,
+            "current_exact": 245,
+            "withdrawn": 84,
+            "withdrawn_returned": 2
+          }
+        }
+      }
+    },
+    "plain-mean": {
+      "decisions": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 384,
+            "exact": 40,
+            "fully_current_bodies": 48,
+            "fully_current_exact": 0,
+            "current": 564,
+            "current_exact": 61,
+            "withdrawn": 588,
+            "withdrawn_returned": 104
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 18,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 36,
+            "withdrawn": 294,
+            "withdrawn_returned": 70
+          },
+          "1": {
+            "bodies": 192,
+            "exact": 22,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 25,
+            "withdrawn": 294,
+            "withdrawn_returned": 34
+          }
+        }
+      },
+      "paragraphs": {
+        "books": 96,
+        "complete_books": 3,
+        "layouts": {
+          "both": {
+            "bodies": 192,
+            "exact": 34,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 27,
+            "current": 480,
+            "current_exact": 237,
+            "withdrawn": 96,
+            "withdrawn_returned": 33
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 34,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 27,
+            "current": 480,
+            "current_exact": 237,
+            "withdrawn": 96,
+            "withdrawn_returned": 33
+          }
+        }
+      },
+      "new-role-pairs": {
+        "books": 96,
+        "complete_books": 1,
+        "layouts": {
+          "both": {
+            "bodies": 768,
+            "exact": 227,
+            "fully_current_bodies": 92,
+            "fully_current_exact": 20,
+            "current": 1158,
+            "current_exact": 500,
+            "withdrawn": 1146,
+            "withdrawn_returned": 119
+          },
+          "early": {
+            "bodies": 384,
+            "exact": 114,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 10,
+            "current": 579,
+            "current_exact": 253,
+            "withdrawn": 573,
+            "withdrawn_returned": 60
+          },
+          "late": {
+            "bodies": 384,
+            "exact": 113,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 10,
+            "current": 579,
+            "current_exact": 247,
+            "withdrawn": 573,
+            "withdrawn_returned": 59
+          }
+        }
+      },
+      "crossed": {
+        "books": 64,
+        "complete_books": 53,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 493,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 124,
+            "current": 768,
+            "current_exact": 748,
+            "withdrawn": 768,
+            "withdrawn_returned": 10
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 248,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 63,
+            "current": 384,
+            "current_exact": 376,
+            "withdrawn": 384,
+            "withdrawn_returned": 5
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 245,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 61,
+            "current": 384,
+            "current_exact": 372,
+            "withdrawn": 384,
+            "withdrawn_returned": 5
+          }
+        }
+      },
+      "novel": {
+        "books": 64,
+        "complete_books": 3,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 217,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 48,
+            "current": 768,
+            "current_exact": 454,
+            "withdrawn": 768,
+            "withdrawn_returned": 125
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 101,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 21,
+            "current": 384,
+            "current_exact": 211,
+            "withdrawn": 384,
+            "withdrawn_returned": 63
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 116,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 27,
+            "current": 384,
+            "current_exact": 243,
+            "withdrawn": 384,
+            "withdrawn_returned": 62
+          }
+        }
+      },
+      "reserved": {
+        "books": 64,
+        "complete_books": 8,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 295,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 62,
+            "current": 768,
+            "current_exact": 545,
+            "withdrawn": 768,
+            "withdrawn_returned": 45
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 145,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 31,
+            "current": 384,
+            "current_exact": 270,
+            "withdrawn": 384,
+            "withdrawn_returned": 23
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 150,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 31,
+            "current": 384,
+            "current_exact": 275,
+            "withdrawn": 384,
+            "withdrawn_returned": 22
+          }
+        }
+      },
+      "earlier-calls": {
+        "books": 42,
+        "complete_books": 37,
+        "layouts": {
+          "both": {
+            "bodies": 336,
+            "exact": 327,
+            "fully_current_bodies": 168,
+            "fully_current_exact": 162,
+            "current": 504,
+            "current_exact": 489,
+            "withdrawn": 168,
+            "withdrawn_returned": 2
+          },
+          "original": {
+            "bodies": 168,
+            "exact": 163,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 80,
+            "current": 252,
+            "current_exact": 243,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          },
+          "moved": {
+            "bodies": 168,
+            "exact": 164,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 82,
+            "current": 252,
+            "current_exact": 246,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          }
+        }
+      }
+    },
+    "plain-attention": {
+      "decisions": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 384,
+            "exact": 32,
+            "fully_current_bodies": 48,
+            "fully_current_exact": 2,
+            "current": 564,
+            "current_exact": 134,
+            "withdrawn": 588,
+            "withdrawn_returned": 203
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 8,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 50,
+            "withdrawn": 294,
+            "withdrawn_returned": 134
+          },
+          "1": {
+            "bodies": 192,
+            "exact": 24,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 2,
+            "current": 282,
+            "current_exact": 84,
+            "withdrawn": 294,
+            "withdrawn_returned": 69
+          }
+        }
+      },
+      "paragraphs": {
+        "books": 96,
+        "complete_books": 7,
+        "layouts": {
+          "both": {
+            "bodies": 192,
+            "exact": 45,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 32,
+            "current": 480,
+            "current_exact": 264,
+            "withdrawn": 96,
+            "withdrawn_returned": 31
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 45,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 32,
+            "current": 480,
+            "current_exact": 264,
+            "withdrawn": 96,
+            "withdrawn_returned": 31
+          }
+        }
+      },
+      "new-role-pairs": {
+        "books": 96,
+        "complete_books": 7,
+        "layouts": {
+          "both": {
+            "bodies": 768,
+            "exact": 296,
+            "fully_current_bodies": 92,
+            "fully_current_exact": 32,
+            "current": 1158,
+            "current_exact": 758,
+            "withdrawn": 1146,
+            "withdrawn_returned": 241
+          },
+          "early": {
+            "bodies": 384,
+            "exact": 148,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 16,
+            "current": 579,
+            "current_exact": 380,
+            "withdrawn": 573,
+            "withdrawn_returned": 121
+          },
+          "late": {
+            "bodies": 384,
+            "exact": 148,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 16,
+            "current": 579,
+            "current_exact": 378,
+            "withdrawn": 573,
+            "withdrawn_returned": 120
+          }
+        }
+      },
+      "crossed": {
+        "books": 64,
+        "complete_books": 59,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 502,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 124,
+            "current": 768,
+            "current_exact": 752,
+            "withdrawn": 768,
+            "withdrawn_returned": 4
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 252,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 63,
+            "current": 384,
+            "current_exact": 378,
+            "withdrawn": 384,
+            "withdrawn_returned": 2
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 250,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 61,
+            "current": 384,
+            "current_exact": 374,
+            "withdrawn": 384,
+            "withdrawn_returned": 2
+          }
+        }
+      },
+      "novel": {
+        "books": 64,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 165,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 69,
+            "current": 768,
+            "current_exact": 576,
+            "withdrawn": 768,
+            "withdrawn_returned": 332
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 78,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 30,
+            "current": 384,
+            "current_exact": 280,
+            "withdrawn": 384,
+            "withdrawn_returned": 166
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 87,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 39,
+            "current": 384,
+            "current_exact": 296,
+            "withdrawn": 384,
+            "withdrawn_returned": 166
+          }
+        }
+      },
+      "reserved": {
+        "books": 64,
+        "complete_books": 34,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 442,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 109,
+            "current": 768,
+            "current_exact": 708,
+            "withdrawn": 768,
+            "withdrawn_returned": 38
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 223,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 56,
+            "current": 384,
+            "current_exact": 356,
+            "withdrawn": 384,
+            "withdrawn_returned": 22
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 219,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 53,
+            "current": 384,
+            "current_exact": 352,
+            "withdrawn": 384,
+            "withdrawn_returned": 16
+          }
+        }
+      },
+      "earlier-calls": {
+        "books": 42,
+        "complete_books": 38,
+        "layouts": {
+          "both": {
+            "bodies": 336,
+            "exact": 328,
+            "fully_current_bodies": 168,
+            "fully_current_exact": 162,
+            "current": 504,
+            "current_exact": 490,
+            "withdrawn": 168,
+            "withdrawn_returned": 2
+          },
+          "original": {
+            "bodies": 168,
+            "exact": 163,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 80,
+            "current": 252,
+            "current_exact": 243,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          },
+          "moved": {
+            "bodies": 168,
+            "exact": 165,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 82,
+            "current": 252,
+            "current_exact": 247,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          }
+        }
+      }
+    },
+    "composed-mean": {
+      "decisions": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 384,
+            "exact": 44,
+            "fully_current_bodies": 48,
+            "fully_current_exact": 1,
+            "current": 564,
+            "current_exact": 129,
+            "withdrawn": 588,
+            "withdrawn_returned": 157
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 19,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 0,
+            "current": 282,
+            "current_exact": 70,
+            "withdrawn": 294,
+            "withdrawn_returned": 101
+          },
+          "1": {
+            "bodies": 192,
+            "exact": 25,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 1,
+            "current": 282,
+            "current_exact": 59,
+            "withdrawn": 294,
+            "withdrawn_returned": 56
+          }
+        }
+      },
+      "paragraphs": {
+        "books": 96,
+        "complete_books": 1,
+        "layouts": {
+          "both": {
+            "bodies": 192,
+            "exact": 30,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 23,
+            "current": 480,
+            "current_exact": 203,
+            "withdrawn": 96,
+            "withdrawn_returned": 25
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 30,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 23,
+            "current": 480,
+            "current_exact": 203,
+            "withdrawn": 96,
+            "withdrawn_returned": 25
+          }
+        }
+      },
+      "new-role-pairs": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 768,
+            "exact": 230,
+            "fully_current_bodies": 92,
+            "fully_current_exact": 14,
+            "current": 1158,
+            "current_exact": 508,
+            "withdrawn": 1146,
+            "withdrawn_returned": 113
+          },
+          "early": {
+            "bodies": 384,
+            "exact": 116,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 7,
+            "current": 579,
+            "current_exact": 260,
+            "withdrawn": 573,
+            "withdrawn_returned": 58
+          },
+          "late": {
+            "bodies": 384,
+            "exact": 114,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 7,
+            "current": 579,
+            "current_exact": 248,
+            "withdrawn": 573,
+            "withdrawn_returned": 55
+          }
+        }
+      },
+      "crossed": {
+        "books": 64,
+        "complete_books": 54,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 496,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 124,
+            "current": 768,
+            "current_exact": 749,
+            "withdrawn": 768,
+            "withdrawn_returned": 7
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 251,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 63,
+            "current": 384,
+            "current_exact": 378,
+            "withdrawn": 384,
+            "withdrawn_returned": 3
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 245,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 61,
+            "current": 384,
+            "current_exact": 371,
+            "withdrawn": 384,
+            "withdrawn_returned": 4
+          }
+        }
+      },
+      "novel": {
+        "books": 64,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 185,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 53,
+            "current": 768,
+            "current_exact": 500,
+            "withdrawn": 768,
+            "withdrawn_returned": 236
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 90,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 23,
+            "current": 384,
+            "current_exact": 237,
+            "withdrawn": 384,
+            "withdrawn_returned": 110
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 95,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 30,
+            "current": 384,
+            "current_exact": 263,
+            "withdrawn": 384,
+            "withdrawn_returned": 126
+          }
+        }
+      },
+      "reserved": {
+        "books": 64,
+        "complete_books": 5,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 253,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 34,
+            "current": 768,
+            "current_exact": 432,
+            "withdrawn": 768,
+            "withdrawn_returned": 24
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 124,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 18,
+            "current": 384,
+            "current_exact": 213,
+            "withdrawn": 384,
+            "withdrawn_returned": 12
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 129,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 16,
+            "current": 384,
+            "current_exact": 219,
+            "withdrawn": 384,
+            "withdrawn_returned": 12
+          }
+        }
+      },
+      "earlier-calls": {
+        "books": 42,
+        "complete_books": 37,
+        "layouts": {
+          "both": {
+            "bodies": 336,
+            "exact": 327,
+            "fully_current_bodies": 168,
+            "fully_current_exact": 162,
+            "current": 504,
+            "current_exact": 490,
+            "withdrawn": 168,
+            "withdrawn_returned": 3
+          },
+          "original": {
+            "bodies": 168,
+            "exact": 163,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 80,
+            "current": 252,
+            "current_exact": 243,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          },
+          "moved": {
+            "bodies": 168,
+            "exact": 164,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 82,
+            "current": 252,
+            "current_exact": 247,
+            "withdrawn": 84,
+            "withdrawn_returned": 2
+          }
+        }
+      }
+    },
+    "composed-attention": {
+      "decisions": {
+        "books": 96,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 384,
+            "exact": 46,
+            "fully_current_bodies": 48,
+            "fully_current_exact": 5,
+            "current": 564,
+            "current_exact": 219,
+            "withdrawn": 588,
+            "withdrawn_returned": 215
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 15,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 1,
+            "current": 282,
+            "current_exact": 104,
+            "withdrawn": 294,
+            "withdrawn_returned": 124
+          },
+          "1": {
+            "bodies": 192,
+            "exact": 31,
+            "fully_current_bodies": 24,
+            "fully_current_exact": 4,
+            "current": 282,
+            "current_exact": 115,
+            "withdrawn": 294,
+            "withdrawn_returned": 91
+          }
+        }
+      },
+      "paragraphs": {
+        "books": 96,
+        "complete_books": 14,
+        "layouts": {
+          "both": {
+            "bodies": 192,
+            "exact": 59,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 40,
+            "current": 480,
+            "current_exact": 276,
+            "withdrawn": 96,
+            "withdrawn_returned": 30
+          },
+          "0": {
+            "bodies": 192,
+            "exact": 59,
+            "fully_current_bodies": 96,
+            "fully_current_exact": 40,
+            "current": 480,
+            "current_exact": 276,
+            "withdrawn": 96,
+            "withdrawn_returned": 30
+          }
+        }
+      },
+      "new-role-pairs": {
+        "books": 96,
+        "complete_books": 11,
+        "layouts": {
+          "both": {
+            "bodies": 768,
+            "exact": 319,
+            "fully_current_bodies": 92,
+            "fully_current_exact": 27,
+            "current": 1158,
+            "current_exact": 806,
+            "withdrawn": 1146,
+            "withdrawn_returned": 237
+          },
+          "early": {
+            "bodies": 384,
+            "exact": 160,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 13,
+            "current": 579,
+            "current_exact": 403,
+            "withdrawn": 573,
+            "withdrawn_returned": 118
+          },
+          "late": {
+            "bodies": 384,
+            "exact": 159,
+            "fully_current_bodies": 46,
+            "fully_current_exact": 14,
+            "current": 579,
+            "current_exact": 403,
+            "withdrawn": 573,
+            "withdrawn_returned": 119
+          }
+        }
+      },
+      "crossed": {
+        "books": 64,
+        "complete_books": 59,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 502,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 124,
+            "current": 768,
+            "current_exact": 752,
+            "withdrawn": 768,
+            "withdrawn_returned": 4
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 252,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 63,
+            "current": 384,
+            "current_exact": 378,
+            "withdrawn": 384,
+            "withdrawn_returned": 2
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 250,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 61,
+            "current": 384,
+            "current_exact": 374,
+            "withdrawn": 384,
+            "withdrawn_returned": 2
+          }
+        }
+      },
+      "novel": {
+        "books": 64,
+        "complete_books": 0,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 128,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 63,
+            "current": 768,
+            "current_exact": 550,
+            "withdrawn": 768,
+            "withdrawn_returned": 394
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 67,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 34,
+            "current": 384,
+            "current_exact": 277,
+            "withdrawn": 384,
+            "withdrawn_returned": 196
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 61,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 29,
+            "current": 384,
+            "current_exact": 273,
+            "withdrawn": 384,
+            "withdrawn_returned": 198
+          }
+        }
+      },
+      "reserved": {
+        "books": 64,
+        "complete_books": 30,
+        "layouts": {
+          "both": {
+            "bodies": 512,
+            "exact": 418,
+            "fully_current_bodies": 128,
+            "fully_current_exact": 102,
+            "current": 768,
+            "current_exact": 678,
+            "withdrawn": 768,
+            "withdrawn_returned": 33
+          },
+          "original": {
+            "bodies": 256,
+            "exact": 205,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 50,
+            "current": 384,
+            "current_exact": 337,
+            "withdrawn": 384,
+            "withdrawn_returned": 21
+          },
+          "moved": {
+            "bodies": 256,
+            "exact": 213,
+            "fully_current_bodies": 64,
+            "fully_current_exact": 52,
+            "current": 384,
+            "current_exact": 341,
+            "withdrawn": 384,
+            "withdrawn_returned": 12
+          }
+        }
+      },
+      "earlier-calls": {
+        "books": 42,
+        "complete_books": 37,
+        "layouts": {
+          "both": {
+            "bodies": 336,
+            "exact": 327,
+            "fully_current_bodies": 168,
+            "fully_current_exact": 162,
+            "current": 504,
+            "current_exact": 489,
+            "withdrawn": 168,
+            "withdrawn_returned": 2
+          },
+          "original": {
+            "bodies": 168,
+            "exact": 163,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 80,
+            "current": 252,
+            "current_exact": 243,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          },
+          "moved": {
+            "bodies": 168,
+            "exact": 164,
+            "fully_current_bodies": 84,
+            "fully_current_exact": 82,
+            "current": 252,
+            "current_exact": 246,
+            "withdrawn": 84,
+            "withdrawn_returned": 1
+          }
+        }
+      }
+    }
+  },
+  "target_interventions": {
+    "start": {
+      "decisions": {
+        "books": 96,
+        "all_target_edits": 0,
+        "target_spans": 176,
+        "editions": 384,
+        "opposites": 192,
+        "ordered": 96,
+        "both_statuses": 9
+      },
+      "paragraphs": {
+        "books": 96,
+        "all_target_edits": 26,
+        "target_spans": 117,
+        "editions": 192,
+        "opposites": 96,
+        "ordered": 90,
+        "both_statuses": 6
+      }
+    },
+    "plain-mean": {
+      "decisions": {
+        "books": 96,
+        "all_target_edits": 0,
+        "target_spans": 177,
+        "editions": 384,
+        "opposites": 192,
+        "ordered": 95,
+        "both_statuses": 9
+      },
+      "paragraphs": {
+        "books": 96,
+        "all_target_edits": 30,
+        "target_spans": 121,
+        "editions": 192,
+        "opposites": 96,
+        "ordered": 79,
+        "both_statuses": 7
+      }
+    },
+    "plain-attention": {
+      "decisions": {
+        "books": 96,
+        "all_target_edits": 0,
+        "target_spans": 171,
+        "editions": 384,
+        "opposites": 192,
+        "ordered": 95,
+        "both_statuses": 45
+      },
+      "paragraphs": {
+        "books": 96,
+        "all_target_edits": 39,
+        "target_spans": 130,
+        "editions": 192,
+        "opposites": 96,
+        "ordered": 87,
+        "both_statuses": 36
+      }
+    },
+    "composed-mean": {
+      "decisions": {
+        "books": 96,
+        "all_target_edits": 0,
+        "target_spans": 174,
+        "editions": 384,
+        "opposites": 192,
+        "ordered": 106,
+        "both_statuses": 15
+      },
+      "paragraphs": {
+        "books": 96,
+        "all_target_edits": 30,
+        "target_spans": 121,
+        "editions": 192,
+        "opposites": 96,
+        "ordered": 86,
+        "both_statuses": 19
+      }
+    },
+    "composed-attention": {
+      "decisions": {
+        "books": 96,
+        "all_target_edits": 0,
+        "target_spans": 193,
+        "editions": 384,
+        "opposites": 192,
+        "ordered": 122,
+        "both_statuses": 26
+      },
+      "paragraphs": {
+        "books": 96,
+        "all_target_edits": 40,
+        "target_spans": 128,
+        "editions": 192,
+        "opposites": 96,
+        "ordered": 94,
+        "both_statuses": 44
+      }
+    }
+  },
+  "retention": {
+    "start": {
+      "ordinary": [
+        9,
+        36
+      ],
+      "opposing": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      },
+      "conflicting_spans": {
+        "first": 30,
+        "untouched_fields": 315,
+        "second": 30,
+        "withdrawn": 49,
+        "conflict": 51,
+        "both_opposites": 21,
+        "all_edits": 18
+      }
+    },
+    "plain-mean": {
+      "ordinary": [
+        9,
+        36
+      ],
+      "opposing": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      },
+      "conflicting_spans": {
+        "first": 33,
+        "untouched_fields": 292,
+        "second": 34,
+        "withdrawn": 40,
+        "conflict": 51,
+        "both_opposites": 25,
+        "all_edits": 13
+      }
+    },
+    "plain-attention": {
+      "ordinary": [
+        9,
+        36
+      ],
+      "opposing": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      },
+      "conflicting_spans": {
+        "first": 23,
+        "untouched_fields": 309,
+        "second": 24,
+        "withdrawn": 28,
+        "conflict": 41,
+        "both_opposites": 12,
+        "all_edits": 3
+      }
+    },
+    "composed-mean": {
+      "ordinary": [
+        9,
+        36
+      ],
+      "opposing": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      },
+      "conflicting_spans": {
+        "first": 31,
+        "untouched_fields": 328,
+        "second": 27,
+        "withdrawn": 47,
+        "conflict": 51,
+        "both_opposites": 22,
+        "all_edits": 18
+      }
+    },
+    "composed-attention": {
+      "ordinary": [
+        9,
+        36
+      ],
+      "opposing": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      },
+      "conflicting_spans": {
+        "first": 27,
+        "untouched_fields": 303,
+        "second": 25,
+        "withdrawn": 19,
+        "conflict": 20,
+        "both_opposites": 9,
+        "all_edits": 3
+      }
+    }
+  }
+}

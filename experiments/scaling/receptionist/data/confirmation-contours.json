@@ -1,0 +1,16 @@
+{
+  "parent": "runs/receptionist-phrase-coverage-01/training/voice-step-012000.pt",
+  "sha256": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+  "seed": 19064,
+  "steps": 8000,
+  "save_every": 500,
+  "snapshot_every": 2000,
+  "pairs_per_step": 6,
+  "facts_per_step": 6,
+  "terminal_frames": 4,
+  "peak_lr": 0.000085,
+  "floor_lr": 0.000005,
+  "contrast_weight": 0.65,
+  "factual_anchor_weight": 1.0,
+  "decision": "Compare the fixed final endpoint against the same updates with zero contrast weight and against the expanded parent. Evaluate the old 12 qualified pitch pairs, 72 fresh development pairs including both signs, accuracy on 96 longer factual sentences and values, and 51 ordinary replies. To advance to call replay and listening, require at least 6/12 on old pitch, fresh pitch direction above both comparators with both signs represented, at least 73/96 sentences and 95/96 values, at least 49/51 canonical sentences and a spoken abstention. Replay requires at least 83/90 paired sentences, 84/90 paired values and 90/90 empty handbooks. One listener judges texture independently."
+}

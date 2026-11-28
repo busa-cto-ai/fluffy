@@ -1,0 +1,64 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "manifest": "becbe09d1b0c24961834d5b124e1c373ca3ed2aa4f185f9ce6f07f6ec4b32ae0",
+    "design": "c9f730afb1cd9cb1657795abd66e07386eae95ec948f668e9c9c812fa8750216",
+    "generator": "e053ab971ea4b59321add568dc4755e2a08991149490c9808ca8d2b75abb191f",
+    "review": "305c967e35ddde3e36df4ebd4c01a3ea7d6f0823bec568fbb8cac2c7398cb6a5"
+  },
+  "by_edit": {
+    "current": {
+      "calls": 18,
+      "correct_source": 18,
+      "correct_span": 12,
+      "audible_value": 12,
+      "joint": 12,
+      "exact_transcript": 10
+    },
+    "retired": {
+      "calls": 18,
+      "correct_source": 18,
+      "correct_span": 10,
+      "audible_value": 10,
+      "joint": 10,
+      "exact_transcript": 10
+    },
+    "only-requested": {
+      "calls": 18,
+      "correct_source": 18,
+      "correct_span": 10,
+      "audible_value": 10,
+      "joint": 10,
+      "exact_transcript": 10
+    },
+    "except-requested": {
+      "calls": 18,
+      "correct_source": 18,
+      "correct_span": 10,
+      "audible_value": 10,
+      "joint": 10,
+      "exact_transcript": 10
+    },
+    "empty": {
+      "calls": 18,
+      "correct_source": 18,
+      "correct_span": 18,
+      "audible_value": 18,
+      "joint": 18,
+      "exact_transcript": 18
+    }
+  },
+  "total": {
+    "recognized_field": 18,
+    "recognized_day": 17,
+    "recognized_site": 18,
+    "recordings": 18,
+    "all_four_edits": 2,
+    "all_five": 2
+  }
+}

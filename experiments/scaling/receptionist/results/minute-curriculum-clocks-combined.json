@@ -1,0 +1,1522 @@
+{
+  "provenance": {
+    "voice": "97eb8a4b4c9579661515d7c93196de46bc9d7734878d646085d43372e379885c",
+    "mimi": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "whisper": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066",
+    "evaluator": "499e6a0502fac10f82603a05956ad61684baa764c55e0dea528886c18a38cd8f"
+  },
+  "scores": {
+    "fresh-voice": {
+      "utterances": 52,
+      "exact": 51,
+      "values": 51,
+      "duration_ratio": 0.994165078933043,
+      "duration_ratio_n": 52,
+      "f0_contour_correlation": 0.5851960670087828,
+      "f0_contour_correlation_n": 52,
+      "median_f0_error_semitones": -0.023111996453693884,
+      "median_f0_error_semitones_n": 52
+    },
+    "pair-voice": {
+      "utterances": 48,
+      "exact": 47,
+      "values": 47
+    },
+    "single-voice": {
+      "utterances": 51,
+      "exact": 49,
+      "values": 51
+    },
+    "abstention-voice": {
+      "utterances": 1,
+      "exact": 1,
+      "values": 1
+    }
+  },
+  "trials": {
+    "fresh-voice": [
+      {
+        "text": "We open at eight oh one a.m.",
+        "heard": "We open at 8.01 a.m.",
+        "output": "ac6501d74089c3f5beba43a67002997b0f2680b6e87457a9938183508453e88a",
+        "reference": "e151be02352345167b9996ed4c10ca555c7279ff8c668e245e536b76b6014b75",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9536423841059603,
+        "f0_contour_correlation": 0.8853794194461367,
+        "median_f0_error_semitones": -0.1221148036481079,
+        "f0_range_ratio": 1.2098789299271546
+      },
+      {
+        "text": "We close at three oh two p.m.",
+        "heard": "We close at 3.02 PM.",
+        "output": "fcf58922373a240e6b4c271fe9bf858205e85e9918df8f1aef492ea17d1f4e1b",
+        "reference": "82650204144cdcc5d33b6ac1564b5538849ff9bfe0f5f80a0fb9ed5343c30b43",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9876543209876543,
+        "f0_contour_correlation": 0.6819218116257338,
+        "median_f0_error_semitones": 0.9446173371515503,
+        "f0_range_ratio": 1.136717818719028
+      },
+      {
+        "text": "We open at three oh three a.m.",
+        "heard": "We open at 3.03 AM.",
+        "output": "7d656a96642b3fcefbe82a8c0b134c11560b3cf8f5e343aacd3b8344a6761ff9",
+        "reference": "334d9c7d5dc8bfa0022df3f27791e855fdab2613cc57a7e30bab08990b18648b",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9715909090909091,
+        "f0_contour_correlation": 0.3422956257616707,
+        "median_f0_error_semitones": -0.04810826753139352,
+        "f0_range_ratio": 0.6673901799150378
+      },
+      {
+        "text": "We close at twelve oh four a.m.",
+        "heard": "We close at 12.04 AM.",
+        "output": "82492625cd325ba0ef89d7b3e57814195385fe92ec2b18d7130064f49a2ea786",
+        "reference": "6cd9034d3968da42220aa31951958549846a4447d87851b1e00d5c11639dc2e0",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9831460674157303,
+        "f0_contour_correlation": 0.30244312679149304,
+        "median_f0_error_semitones": -0.07713885115795627,
+        "f0_range_ratio": 0.9203820110419835
+      },
+      {
+        "text": "We open at six oh five a.m.",
+        "heard": "We open at 6 and 5 a.m.",
+        "output": "e2d2be6edc578b5de56ced8a1053f774b54759635ab6db4e049354145c0772dc",
+        "reference": "a4226098c3e80072b13014ba2cd923fd3922aec26bccbf29ebb4119983d780cf",
+        "exact": false,
+        "values": false,
+        "voiced": true,
+        "duration_ratio": 0.9881656804733728,
+        "f0_contour_correlation": 0.49897520931971456,
+        "median_f0_error_semitones": 0.19417712500619544,
+        "f0_range_ratio": 0.9336375583375749
+      },
+      {
+        "text": "We close at nine oh seven a.m.",
+        "heard": "We close at 9.07 a.m.",
+        "output": "04db6ff86cc459df449481a4808956e23ae27726ef2031e9b8a58817fdf0061f",
+        "reference": "7e50765cd68757724f663a5686c50f895f934181722e1ebed0d1e44f61f91908",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0357142857142858,
+        "f0_contour_correlation": 0.7470472040178514,
+        "median_f0_error_semitones": -0.27473219917467695,
+        "f0_range_ratio": 1.0361201836327578
+      },
+      {
+        "text": "We open at eight oh eight p.m.",
+        "heard": "We open at 8.08pm.",
+        "output": "e04ee94148af3541b34d7017a3258b688ae5117f6192701a4bd1e1ee9024d0eb",
+        "reference": "136d5cf54be77def39a591c80f6891a2a31f2a24da948d7ba8953da7f0d1510e",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9627329192546584,
+        "f0_contour_correlation": 0.19836469597400216,
+        "median_f0_error_semitones": -0.09923496441039603,
+        "f0_range_ratio": 1.361217756140184
+      },
+      {
+        "text": "We close at eleven oh nine p.m.",
+        "heard": "We close at 11.09 p.m.",
+        "output": "f33f838bcb1cc344e5231d62e9a650c6b7dfbc244a8b80c2b4a8dc536855e1c3",
+        "reference": "c187ef53ec80743b34eb33aa9703578a750639b101bd347972a2de4856ac093b",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9347826086956522,
+        "f0_contour_correlation": 0.5153510147780023,
+        "median_f0_error_semitones": -0.30277284695964113,
+        "f0_range_ratio": 0.9311122943174489
+      },
+      {
+        "text": "We open at five eleven p.m.",
+        "heard": "We open at 5.11 PM.",
+        "output": "e2c56f2bd1b7e4a21640fd934553502276a32c62115146948063abda1873ac0d",
+        "reference": "e1419be85646448e90e28d8dc8d08294d0421d02471b83f782bb009db85695ed",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0350877192982457,
+        "f0_contour_correlation": 0.61881111953998,
+        "median_f0_error_semitones": 0.13964492595246547,
+        "f0_range_ratio": 1.058821260837894
+      },
+      {
+        "text": "We close at five twelve a.m.",
+        "heard": "We close at 5.12 a.m.",
+        "output": "a387123f80065a432563285056b3fd04f009b797f013c64d0829490c799916c0",
+        "reference": "dd9edc84005973af06b465bb475a8a2e916e64aab5a53d2a49b67b83f040ae27",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9617834394904459,
+        "f0_contour_correlation": 0.7054985992667384,
+        "median_f0_error_semitones": -0.023967477068374876,
+        "f0_range_ratio": 1.1146933425007788
+      },
+      {
+        "text": "We open at eight thirteen p.m.",
+        "heard": "We open at 8.13pm.",
+        "output": "2b4f23d4eea9b38637038b162bfc35543dde66308aafbd9cb21d9ca8feb8ef39",
+        "reference": "c1d3a3ff106cccd32200d69e003dc8ff3ab67772755ca528e45ed1c85467c009",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9939024390243902,
+        "f0_contour_correlation": 0.6470302336599484,
+        "median_f0_error_semitones": -0.02225651583901289,
+        "f0_range_ratio": 1.065694243606842
+      },
+      {
+        "text": "We close at eight fifteen p.m.",
+        "heard": "We close at 8.15 PM.",
+        "output": "36b2117fbfa5ce89b5a52e6eeee7714fe1bb9e32674d278a3c79da2f2099e668",
+        "reference": "c7d7f1c6690c77d63942e506a165895d62d71893c2249f8dec377ec0fb966ab9",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9940119760479041,
+        "f0_contour_correlation": 0.5030886063840619,
+        "median_f0_error_semitones": 0.15517208197787014,
+        "f0_range_ratio": 0.9344484826513744
+      },
+      {
+        "text": "We open at eight sixteen p.m.",
+        "heard": "We open at 8.16 pm.",
+        "output": "42bb78fa47017e6fde058052d9aa68c5af8cb62bc58dd28368d8628e1e7c437d",
+        "reference": "25bd41ef61617eab38608ff4e895d622d32c85fb0b7dcaead058c5483814dcd7",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0416666666666667,
+        "f0_contour_correlation": 0.6016607344947219,
+        "median_f0_error_semitones": 0.18115472706202418,
+        "f0_range_ratio": 0.9246158264219094
+      },
+      {
+        "text": "We close at four seventeen a.m.",
+        "heard": "We close at 4.17 a.m.",
+        "output": "a8c7ab31273296ddb3ece66f54a7d94f8331d979b6ec6ded38887f487383bcf1",
+        "reference": "ec73374d865c19ee5798b90c857715155acf6ee528330a20e5ffe8fb210edcaf",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9576719576719577,
+        "f0_contour_correlation": 0.6151719034707581,
+        "median_f0_error_semitones": 0.0593284397237035,
+        "f0_range_ratio": 1.0981590720756724
+      },
+      {
+        "text": "We open at two eighteen a.m.",
+        "heard": "We open at 2.18 AM.",
+        "output": "43e252d16b0e136127aab5456ac65e881409e9a9991b696ab6f57a1b7f26231c",
+        "reference": "5ea3ed36bc1730ffa4d94e7ee993c3cb6a710838936eef43f442d76e7312efdd",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0384615384615385,
+        "f0_contour_correlation": 0.5834909889052842,
+        "median_f0_error_semitones": -0.3076620758562374,
+        "f0_range_ratio": 1.7084888118021593
+      },
+      {
+        "text": "We close at eleven nineteen p.m.",
+        "heard": "We close at 11.19 p.m.",
+        "output": "2642abffacd5dca905d2691fb94dab35b9c768c64119527d38824ae041afc846",
+        "reference": "338cea4d0dc331cf57bd632b1d0f388ae9e1653259fa9d2ba5ccbd01a0421b13",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9438775510204082,
+        "f0_contour_correlation": 0.8222818093119885,
+        "median_f0_error_semitones": -0.3043283791010669,
+        "f0_range_ratio": 0.8750446838307779
+      },
+      {
+        "text": "We open at two twenty one p.m.",
+        "heard": "We open at 2.21 PM.",
+        "output": "2eb6b393bda4f5321b23974efd22bc15d9033e3adef19cbfa3835bcf3d5dec83",
+        "reference": "cee37b9bf39bb749a77ebd8f1dfb3e264efc349e01539ca6119175cdcabf3d15",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.022857142857143,
+        "f0_contour_correlation": 0.6638890219489817,
+        "median_f0_error_semitones": -0.31308431749609866,
+        "f0_range_ratio": 0.9464332920832901
+      },
+      {
+        "text": "We close at nine twenty two a.m.",
+        "heard": "We close at 9.22 a.m.",
+        "output": "892c6bcd7ed851f69e8fd90cfa37a04b558c5bfb6179415f7e194fc0b9907a2b",
+        "reference": "991f03301e62e3d7f6c2445e3d398049fdabf58f830979d5b04f9b62211a32d8",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0437158469945356,
+        "f0_contour_correlation": 0.5028461257686245,
+        "median_f0_error_semitones": -0.12770937701214535,
+        "f0_range_ratio": 1.2164216097002545
+      },
+      {
+        "text": "We open at four twenty three a.m.",
+        "heard": "We open at 4.23 a.m.",
+        "output": "4e8fe568c3b857f63b70841050d7b0cc1a3cb8b8c33deb03b517d34f9f29546d",
+        "reference": "c45f9758c151c0b415099b18a008d0bfad3909419485b4fe3c76d0f0fb6aa67b",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0437158469945356,
+        "f0_contour_correlation": 0.4777987650237273,
+        "median_f0_error_semitones": -0.8727666388070183,
+        "f0_range_ratio": 1.3175570273295933
+      },
+      {
+        "text": "We close at seven twenty five p.m.",
+        "heard": "We close at 7.25 p.m.",
+        "output": "9b9e01c5fed81d156c6499cdb7672a27ed63bb3fca78ed46fc9c0a2f14fa6073",
+        "reference": "257828aa2657aef866833d560a5dc859013ac4ace436cc6283871c2b496d81e8",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9751243781094527,
+        "f0_contour_correlation": 0.5918630984525027,
+        "median_f0_error_semitones": 0.10600245000365227,
+        "f0_range_ratio": 1.3336992688762015
+      },
+      {
+        "text": "We open at two twenty six p.m.",
+        "heard": "We open at 2.26pm.",
+        "output": "5865c7faf4cd48affcebf440f4ab9b23b57c789efea39ecd7385c2200ea218e0",
+        "reference": "99c84b9bc8e5bc4d1d1f6e17fa155d5b9e3012737014321ea88a6d412ef7dffc",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0113636363636365,
+        "f0_contour_correlation": 0.44383615897457096,
+        "median_f0_error_semitones": 0.31028379255848293,
+        "f0_range_ratio": 0.9119181557342256
+      },
+      {
+        "text": "We close at eight twenty seven p.m.",
+        "heard": "We close at 8.27 PM.",
+        "output": "bac7dd824d8714ec2bb2e6635e1aacb137fe873aedacfa24fd81d77141f5df33",
+        "reference": "c7bfbad2d71ff250af2a9f4e955da2bad2e6e76403f83dfb4a7fcbbfb00683d6",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0,
+        "f0_contour_correlation": 0.3537474257379056,
+        "median_f0_error_semitones": 0.05950826669493203,
+        "f0_range_ratio": 1.0564675699858899
+      },
+      {
+        "text": "We open at nine twenty eight a.m.",
+        "heard": "We open at 9.28 a.m.",
+        "output": "d88807bdaa7d265d6f412b907cbc3a0371f9ef3f724418aa9b01c86c641387d0",
+        "reference": "56f9c9630ae5faf6d9e3d63e351f34ce0b698ef1671588f2eafc979b115a08d6",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9719101123595506,
+        "f0_contour_correlation": 0.5598707921556689,
+        "median_f0_error_semitones": -0.10832397213865086,
+        "f0_range_ratio": 0.8697337728180956
+      },
+      {
+        "text": "We close at nine twenty nine a.m.",
+        "heard": "We close at 9.29 a.m.",
+        "output": "28ee61b4ca74a93219e673ed1e8d5d853b8f9ade502b7cf143d9a2b917145e22",
+        "reference": "47b060d17831adf28b5c655f7d546878c90fe53ad15c34a013ef4db50fc9f846",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0382513661202186,
+        "f0_contour_correlation": 0.714699124183553,
+        "median_f0_error_semitones": 0.4016208903675942,
+        "f0_range_ratio": 0.8987189993019085
+      },
+      {
+        "text": "We open at nine thirty one p.m.",
+        "heard": "We open at 9.31 p.m.",
+        "output": "91548ed3c47d4b96118be261672b26f593d51f380e70834d0c9c83194596bb89",
+        "reference": "a78eb39608ab4719ec69ba7a18acf3462de1dc2c590fc7daf7ccb6a1c79ec15c",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9617486338797814,
+        "f0_contour_correlation": 0.6229202962134114,
+        "median_f0_error_semitones": -0.013500664055738909,
+        "f0_range_ratio": 1.1129895057398664
+      },
+      {
+        "text": "We close at ten thirty two a.m.",
+        "heard": "We close at 10.32 a.m.",
+        "output": "7c955d913fdc8f291249441d7fe6ffea6911940d0afbd0ab7bfa206d9584f152",
+        "reference": "e290dfbdbb6245f344566256ddedb6bf16a3e514f3ef633bcda8b44c1396a8a8",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0331491712707181,
+        "f0_contour_correlation": 0.5869011451122813,
+        "median_f0_error_semitones": -0.03832125299207334,
+        "f0_range_ratio": 0.7169823995887717
+      },
+      {
+        "text": "We open at seven thirty three a.m.",
+        "heard": "We open at 7.33 a.m.",
+        "output": "09cbe696949977aa26703b06e568327aef9f0ebb24e2e8ccd95f0114e7aa73d2",
+        "reference": "ead223bfc7465b9ecb5c11504e9fa84a7261a191a7a65af40377036e5fcb5e0f",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0628272251308901,
+        "f0_contour_correlation": 0.5634874861223688,
+        "median_f0_error_semitones": 0.37379327778775995,
+        "f0_range_ratio": 0.8572639902926891
+      },
+      {
+        "text": "We close at three thirty four p.m.",
+        "heard": "We close at 3.34 pm.",
+        "output": "a4ce37bf509ba78c1e64d999740e5a2fada2b81526251335a038652d204cbfdd",
+        "reference": "b9bfe5d5b93826aa5949f1734e0f8b47ca6653d4892463a9d1106a8db7c83d56",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0166666666666666,
+        "f0_contour_correlation": 0.5782322258270983,
+        "median_f0_error_semitones": 0.6203887256926865,
+        "f0_range_ratio": 0.9999576440557291
+      },
+      {
+        "text": "We open at four thirty five a.m.",
+        "heard": "We open at 4.35 a.m.",
+        "output": "8239f54a06c4e0a656011833fb396b537671d49bf6d2c1a06c21a5b3338ca197",
+        "reference": "882e57205edaa6c0fa8033b181c695da08fad8b470269192aa90187dc7bedff9",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0105263157894737,
+        "f0_contour_correlation": 0.6418623484271855,
+        "median_f0_error_semitones": -0.2916969072213167,
+        "f0_range_ratio": 0.9717441102623703
+      },
+      {
+        "text": "We close at four thirty seven p.m.",
+        "heard": "We close at 4.37 p.m.",
+        "output": "45c72ec48a0e4b5454887082b5ccad02def081720202dfb564ca621a96fbbf2f",
+        "reference": "5c799c00f5078b3710004ca770e02944061addffed8c4f4b5db942065bcc951c",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9751243781094527,
+        "f0_contour_correlation": 0.386064811128038,
+        "median_f0_error_semitones": -0.15942888349394835,
+        "f0_range_ratio": 1.0764665763161014
+      },
+      {
+        "text": "We open at five thirty eight p.m.",
+        "heard": "We open at 5.38 p.m.",
+        "output": "31ed9fb8dbb0ff26a9a70c99a6091be566e1fed76295f1ccdebd0cf8aa8312fb",
+        "reference": "430010cb6c0d0b7c49d6dc4877cf310def1d6933ab9826dfaa4a6601c81ab81e",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9887005649717514,
+        "f0_contour_correlation": 0.5481969141477226,
+        "median_f0_error_semitones": -0.004927604844445099,
+        "f0_range_ratio": 1.3053160579217449
+      },
+      {
+        "text": "We close at two thirty nine a.m.",
+        "heard": "We close at 2.39 AM.",
+        "output": "66e8dcc44c7e7bd920dfe742d902c4dd37568c473a9c9a4b7a55e6be378ccc38",
+        "reference": "26b68d3f29fdad6328667a95e8fcad5c3d4364d862c0cf80fc9a6b95713ae99f",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9615384615384616,
+        "f0_contour_correlation": 0.5097823228388144,
+        "median_f0_error_semitones": -0.0095733282541417,
+        "f0_range_ratio": 0.7245674457644594
+      },
+      {
+        "text": "We open at twelve forty a.m.",
+        "heard": "We open at 12.40 a.m.",
+        "output": "6d2ad59170c41e10e8e83e5e482e2d3d667b552155033ed3729c42cc851f7f0f",
+        "reference": "702b0355127646cf684c33ca31884ed6df3023c7e4fb0b630e51b139c6a3eb36",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9333333333333333,
+        "f0_contour_correlation": 0.7578122147687124,
+        "median_f0_error_semitones": -0.4785621603628396,
+        "f0_range_ratio": 0.8889950334587924
+      },
+      {
+        "text": "We close at ten forty one a.m.",
+        "heard": "We close at 10.41 a.m.",
+        "output": "853f97518c489c5454d39848e09ffd8e51a5c3710bf978b818ed85c38b9f2623",
+        "reference": "18e8dbfd712543292bda56f4789d7a3039e8b8114cc9b6f56beb1e117e595ebf",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0282485875706215,
+        "f0_contour_correlation": 0.28683350626784376,
+        "median_f0_error_semitones": 0.46769718148515693,
+        "f0_range_ratio": 1.222746239412676
+      },
+      {
+        "text": "We open at five forty two a.m.",
+        "heard": "We open at 5.42 a.m.",
+        "output": "205fd295041c9d16176a0c8d54bbc0b9db351f4524f0748927bd01190cc0b1f3",
+        "reference": "99a19f22ea7abc8b87f64cd9f6911c6a022f2e9d470d3c5a1c6c2bd99d8a979e",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0052356020942408,
+        "f0_contour_correlation": 0.6149937692821991,
+        "median_f0_error_semitones": 0.18606736051346928,
+        "f0_range_ratio": 0.9343269010870263
+      },
+      {
+        "text": "We close at two forty three p.m.",
+        "heard": "We close at 2.43 p.m.",
+        "output": "dafcc98e0ae905c883f79d7c168344f2eaf538b888f5da9967d3a3ca04427f3e",
+        "reference": "25d9a04da611202db2ca4d7105716fd9adafd3a73c370b7752c96586b5d3fe81",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9943181818181818,
+        "f0_contour_correlation": 0.6189496975483993,
+        "median_f0_error_semitones": 0.129606308434294,
+        "f0_range_ratio": 1.037855265831682
+      },
+      {
+        "text": "We open at five forty four p.m.",
+        "heard": "We open at 5.44 p.m.",
+        "output": "5f950de4b1b7ab546d2201963144f7d4b96d1c8525b206e401bd884e745dfa16",
+        "reference": "2ec40080190afeb9d10f08e8462f4d005baa97e02c96106295cb5555e78322bf",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9748743718592965,
+        "f0_contour_correlation": 0.3278114161199826,
+        "median_f0_error_semitones": 0.29131184396618437,
+        "f0_range_ratio": 1.157934753228833
+      },
+      {
+        "text": "We close at seven forty five p.m.",
+        "heard": "We close at 7.45 p.m.",
+        "output": "aa5a990a183214d2d2138c23bdf85b03a996fbb15a723960ef1296f08740b0f1",
+        "reference": "e44d5a56050e8c45a6e0a7133fb1fc8517e0819eb6f202291684c1dd19b0a734",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0098522167487685,
+        "f0_contour_correlation": 0.7321713877321379,
+        "median_f0_error_semitones": -0.09551296510794138,
+        "f0_range_ratio": 1.1192348867505941
+      },
+      {
+        "text": "We open at seven forty six a.m.",
+        "heard": "We open at 7.46 a.m.",
+        "output": "90348b6626b82da24061d150b4692ceaea6022942986cecfd04c52b6607496db",
+        "reference": "825ca22245927ada0dcae7c202afaa078995c554aeec2e63c72d5aa1ccf75697",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9847715736040609,
+        "f0_contour_correlation": 0.39049153933414127,
+        "median_f0_error_semitones": -0.08424068428247367,
+        "f0_range_ratio": 0.9362763662153412
+      },
+      {
+        "text": "We close at seven forty seven p.m.",
+        "heard": "We close at 7.47 PM.",
+        "output": "f2c0c65a5a0aa7456c509e0b187b6a5ede5040de5b203dc188d2129e95e93b0b",
+        "reference": "b2210e28a08ac05e35b9b044a6d593dc7cf87df68a5859253475abd1abead9f7",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9952380952380953,
+        "f0_contour_correlation": 0.6216433315268818,
+        "median_f0_error_semitones": -0.344780021693726,
+        "f0_range_ratio": 1.2545009573743626
+      },
+      {
+        "text": "We open at five forty eight p.m.",
+        "heard": "We open at 5.48pm.",
+        "output": "46e21c84f0a68ac85789546264bf8f34c09a4dc2f9b4609feed89ffdd6bcb786",
+        "reference": "497a022245004d749217c9bf109f190baa34f11f85c2e6f38694fcaa4fde0a33",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0167597765363128,
+        "f0_contour_correlation": 0.6712429137011462,
+        "median_f0_error_semitones": 0.2662297481796916,
+        "f0_range_ratio": 0.8289951366961955
+      },
+      {
+        "text": "We close at two forty nine a.m.",
+        "heard": "We close at 2.49 a.m.",
+        "output": "71ff6728619f7e8dca19647c9bb01a71d3d7e48cd2adcb8e39078506b1045b8d",
+        "reference": "6324ecadb2d8eaa13ebafa483a81482a23c782243756319681924979399031d4",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.988950276243094,
+        "f0_contour_correlation": 0.43552922455755116,
+        "median_f0_error_semitones": -0.15422918140316888,
+        "f0_range_ratio": 0.8927583728429668
+      },
+      {
+        "text": "We open at six fifty a.m.",
+        "heard": "We open at 6.50am.",
+        "output": "67d8d1596a21208ffe0ba4aa69d735ded69b2a536ed0643eee249afc4d66544d",
+        "reference": "aa846a7140a9311c3be7e4f0d3d6ffec4a9be328029091b160021c8c58214b92",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0063694267515924,
+        "f0_contour_correlation": 0.4798211890178741,
+        "median_f0_error_semitones": -0.1532894658607482,
+        "f0_range_ratio": 1.1989033973482939
+      },
+      {
+        "text": "We close at five fifty one p.m.",
+        "heard": "We close at 5.51 p.m.",
+        "output": "cec7bd28e8802856d22ba500c3f33094adebbbd89e371b5c57677882ca4e35e8",
+        "reference": "7d0d91d43e05d63e27da282e7801024eb7cc371f226d808f8c245bb9931e6985",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0161290322580645,
+        "f0_contour_correlation": 0.7899912517387775,
+        "median_f0_error_semitones": 0.1027073243839034,
+        "f0_range_ratio": 1.6234840212916262
+      },
+      {
+        "text": "We open at seven fifty two a.m.",
+        "heard": "We open at 7.52 AM.",
+        "output": "7c80e2cfd7c1e67987e7da0e62a086ad148826c32aaec4134b1aba7f7c83f751",
+        "reference": "af97ecdffd45d50123e6cb8fa80f490559cc5d94e1ba9ce57af493445d1ef0e2",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 1.0199004975124377,
+        "f0_contour_correlation": 0.3872825747461227,
+        "median_f0_error_semitones": 0.4247726578962041,
+        "f0_range_ratio": 0.969765168968412
+      },
+      {
+        "text": "We close at ten fifty three p.m.",
+        "heard": "We close at 10.53 p.m.",
+        "output": "7e11288ce023c2449316a820dda208bac221d47f569260368e3fc5999d721b56",
+        "reference": "155f375d32395161346809ce05f92046ee49b2acbccfc3d197af5f0fe4c31533",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9944444444444445,
+        "f0_contour_correlation": 0.36331410903210665,
+        "median_f0_error_semitones": 0.34372678274997526,
+        "f0_range_ratio": 1.1259966055913515
+      },
+      {
+        "text": "We open at six fifty four p.m.",
+        "heard": "We open at 6.54 PM.",
+        "output": "08344a1598147af052b89dd9969803a90f254b800e7fa46161a0662743870e37",
+        "reference": "3165ee7bb95dcbeaea40479b5bd3b547794112f1811d34b70ae4a569bd1e5a87",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9639175257731959,
+        "f0_contour_correlation": 0.5593544789635759,
+        "median_f0_error_semitones": -0.10978241172157688,
+        "f0_range_ratio": 1.9624648193198646
+      },
+      {
+        "text": "We close at eleven fifty five p.m.",
+        "heard": "We close at 11.55 p.m.",
+        "output": "87a2c70eff9c3a5bf04fc8b883905f929ef03a8b537fd2416693bbfddeaf418c",
+        "reference": "53f6fd3cf1a2dbeb627fa9581371aeaa76346c35280d2b6d3efcc419ee465ed9",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9953271028037384,
+        "f0_contour_correlation": 0.6784888919377392,
+        "median_f0_error_semitones": 0.024649774500122845,
+        "f0_range_ratio": 0.9038005923943253
+      },
+      {
+        "text": "We open at two fifty six p.m.",
+        "heard": "We open at 2.56 PM.",
+        "output": "4cc3cd760b53fef1cdb6457604b00b616442a06f417bf975c5b01656272bbab6",
+        "reference": "35172ee23e9a60c6668a3165ae9498550808643a71fbfa7814a9b0582e714559",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.978021978021978,
+        "f0_contour_correlation": 0.6041994138818141,
+        "median_f0_error_semitones": 0.06310410803261313,
+        "f0_range_ratio": 1.4085451122736279
+      },
+      {
+        "text": "We close at two fifty seven p.m.",
+        "heard": "We close at 2.57 PM.",
+        "output": "1c3881e668bba963608087c9a3c9772daf36ce611a37ced1c4b27da6289597e4",
+        "reference": "847f512e48e408719aca3b069f8fcc0531325cdf760b5c4cca2aa18571bcf57a",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9742268041237113,
+        "f0_contour_correlation": 0.6331417747100494,
+        "median_f0_error_semitones": -0.08741888757054994,
+        "f0_range_ratio": 1.1201824392607214
+      },
+      {
+        "text": "We open at twelve fifty eight a.m.",
+        "heard": "We open at 12.58 a.m.",
+        "output": "f9c322fb9e8793a874c5282bb7c55d8c90b129b698643e4b132a844cbe31c301",
+        "reference": "09f0690b3a7bc0284fdb4f02e8fc4832fe661e533d7421757c8683f8915c608d",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.994475138121547,
+        "f0_contour_correlation": 0.6725020535575811,
+        "median_f0_error_semitones": -0.3639144442331155,
+        "f0_range_ratio": 0.9905223206354062
+      },
+      {
+        "text": "We close at four fifty nine p.m.",
+        "heard": "We close at 4.59pm.",
+        "output": "7394b56e5138df510efcde622d677ab63df1d86cada5e0e2340bed4b7c9189a6",
+        "reference": "0975307ba42f0b4992b6cf42616ceaf8c929059f04ca9d7d34e5ac8b05265b6a",
+        "exact": true,
+        "values": true,
+        "voiced": true,
+        "duration_ratio": 0.9738219895287958,
+        "f0_contour_correlation": 0.39315522653697227,
+        "median_f0_error_semitones": -0.31340615874797706,
+        "f0_range_ratio": 1.0195133850062092
+      }
+    ],
+    "pair-voice": [
+      {
+        "text": "We open at seven a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7 a.m. We close at 9.20 a.m.",
+        "output": "448c3b1e82b7c17a2e39c74737b4af4f0a29fa00b3ed64d6da0e4f6b4d0ae615",
+        "reference": "aaa6e20cf8db1311c5f94ac91d7c8dcd9eab8a7234126844b9d07b452f247c59",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at ten a.m.",
+        "heard": "We open at 7 a.m. We close at 10 a.m.",
+        "output": "b90ea4663188057374e996be407354aac8109322cf9cf5512cab1a810b1108ee",
+        "reference": "e3749bee275e0a7e386752c7f9e3a867fc4ec0195233979d75e7522d001c146b",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7 a.m. We close at 10.55 a.m.",
+        "output": "73aefc4f8b0432e2c3e6e86f39239c8f37d8fc9741ddd4271bdeb26bc6d98b86",
+        "reference": "ea288e8db900abbec6beb20a2e9e15b698e13ce2afb845715cb6d8e3159c7d7b",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7 a.m. We close at 11.30 a.m.",
+        "output": "b7d62db07243b442c670d588aeecb192dc72674d4c81652de6e992383cc8c55c",
+        "reference": "aad38e93b534013bedd0008571bb009ed295ed02e7a70ec28416fec636bf38c6",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at five ten p.m.",
+        "heard": "We open at 7 a.m. We close at 5.10 p.m.",
+        "output": "60a7df423c20488bf6768536f715d9b673806d3f7b33237ad4173bedc55afc49",
+        "reference": "7e3abc4d0b03f943907c79ec9b407d140763e1f93342659723f4c556ac31029f",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at five fifty p.m.",
+        "heard": "We open at 7 a.m. We close at 5.50 p.m.",
+        "output": "509253f73b276d372431f77eca50c7d3cee020f129f06df8233d8a0016fd0a40",
+        "reference": "3ab1223d016b93e091b8f3fb450fdf301c3eafd6f37b8e70c07ab4bd25ae9061",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m. We close at six oh five p.m.",
+        "heard": "We open at 7 a.m. We close at 6 o' 5 p.m.",
+        "output": "8d1e372e34da8b3a8c9f5be789b00c056640ea464f4c48d8881922116824e676",
+        "reference": "31ae8c676f1e7397743918b94c536d0d6195ae3a6d144a7a21799ae8e0dd0257",
+        "exact": false,
+        "values": false
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine ten a.m.",
+        "heard": "We open at 7.40 a.m. We close at 9.10 a.m.",
+        "output": "3a654aaf07e2f2c5e24d9d981b9ff1f9f918f8e0a1dd132984e4a4e708d33be1",
+        "reference": "7d9c41ff74445f19fedafc128161eb9d6fbc1c55a909b49a90bfa6398c010fac",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7 40 a.m. We close at 9 20 a.m.",
+        "output": "f567b68061b8ec31d8da703f21199d8e692f1e110c5b68f2b1ab92d03ec47ac0",
+        "reference": "740e1d0785bc66db0478bfcabd11f510e47e96b4b33aebcefeb137612b7ee0ec",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten a.m.",
+        "heard": "We open at 7.40am. We close at 10am.",
+        "output": "c71b9126747f167e4ba60a8838127c751befb7f072bfbd1d76f6985254f488d7",
+        "reference": "6638853ea988d1e27893d0da51bc9c572b2d9c4f506d83179eaf786d701d8caa",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7.40am. We close at 10.55am.",
+        "output": "b08299e73b1b4d98ce5ba09bc3fe58cb0d4aba06af55fd18425ababd2226840c",
+        "reference": "6e3e63d8566a1c73f132fbf66d0c771e414130b82a1c27f3566288c95a68e4f9",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7.40 a.m. We close at 11.30 a.m.",
+        "output": "20d034565f2ec8cff6e9cafe29e16c980762bdaddb856e0cfa93de27afe3658f",
+        "reference": "500387f93e124075b60a38a12b2d96b90eeba0fa8d7ddd03fa18f79622481b16",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at three ten p.m.",
+        "heard": "We open at 7 40 a.m. We close at 3 10 p.m.",
+        "output": "906ca3533fcd7044f2c41e7d98dc9635d75eb091da08f8858ecf04b54451ddfb",
+        "reference": "36ea293df0022fadd2de47f4fcce244adf23ba6cee733dff3cb4b9dc5e9cb373",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at four thirty p.m.",
+        "heard": "We open at 7.40am. We close at 4.30pm.",
+        "output": "4e7c2deae26882b1f628f4f2d1b8e09d6e7c1912ec588f261b8518f96a760db2",
+        "reference": "455836ebc30e9d4cec244b80e2b5acc32f1b6917fc2f3e1b0aba2475b1fb3118",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at five ten p.m.",
+        "heard": "We open at 7.40am. We close at 5.10pm.",
+        "output": "e4275a5ec31bda206eab9b717bdb1df03e57003ba47ae19183aa31b6aeb448eb",
+        "reference": "058eac4ffff73e53ed950fde7629ac085d50e8c6de73ce882e78a313666947a3",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m. We close at six oh five p.m.",
+        "heard": "We open at 7.40am. We close at 6.05pm.",
+        "output": "0f1e2099f38135c9a708dd716872518e9657397cbfd111d472fadf14015e170b",
+        "reference": "bec72f842005baf067765e5e51b2a2f7c7d2695a983cae7162721277714aed66",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at nine twenty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 9.20 a.m.",
+        "output": "a33080b518bdbccd989d90032c27bde6ac5b6dce04c68c450a1ea9906ee8190e",
+        "reference": "f3dd81f4a3c47d54e8799f7f3227d440614baf448cf7f821e44116d5d628e266",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at ten a.m.",
+        "heard": "We open at 9.10 a.m. We close at 10 a.m.",
+        "output": "0d7602bd2032105b8a874a21d7825797c6ed5c49f9b2be6911adbfc4e58bdd93",
+        "reference": "1da912443276dcea824fd15d361a6f4ce4a8b3c962b48308776af38522717d7d",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+        "output": "bb71c5541e576834558efcfdce320bbbf3e33c53dfc697caaa40e83e1015c8dc",
+        "reference": "b4d991a37fcd24d8fd78d3b9c89615a8e97a0a3cae98678145877aedc9f1f6df",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 12.50 p.m.",
+        "output": "b952bc96d1daec3a01bc55253eec064823fd349e3560ab524c66f43df46949c9",
+        "reference": "60f674f1bc7c8d875abe317f4332010eb3440f99fa9e7209a5ec4b43ca920352",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at three ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 3.10 p.m.",
+        "output": "5b108227d06f68464bed0ad3992181db211da08d0613f414f3d96021c4cb2ad7",
+        "reference": "d592f6f5bc381c63c29a6d1171f848046055bdaa2326869815ace27211c73423",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 4.30 p.m.",
+        "output": "5bfdca45b385146bf60bbe1e05f566a1e3e91a6fbecf50a7547ca89a1ab78c29",
+        "reference": "fae2526d607538722f3124991ee8189d8d824ef9d3715b0752797834c0e03ad5",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.10 p.m.",
+        "output": "6228b5034e9602a589441484eb9ce7f36b1be340c38f48349448229d476e64ce",
+        "reference": "750de86f1928eed11d5d63d323a6e838de92b09b2701afac856d77515aa90ad4",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.50 p.m.",
+        "output": "cfb93081941c368649364014040f9484d435c47c84ecaf7f597dd8c38baf711e",
+        "reference": "f3e95aa3e86ccf63a428fb77c6a15253ddafcad85997f3a6fa55d767291aad62",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.10 a.m. We close at 6.05 p.m.",
+        "output": "dacdd2b5f64c08e3057d9fa65b03ec23e793a63870ed026b5b04796a3ab7d498",
+        "reference": "42a1bbee2992a9db283b348a8e9101004ccc56b2c2252550bcb40fd324f88b91",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at ten a.m.",
+        "heard": "We open at 9.20 a.m. We close at 10 a.m.",
+        "output": "100ad9b5c2a1575b751a7ab8648092029f3fc58678fdaf6a4246b6c45d5db71b",
+        "reference": "d218756e88f1b16b45b3bb3a90d7a21a44fa7f331dbedc616c446904d94947ea",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.20 a.m. We close at 12.50 p.m.",
+        "output": "f083eb50515042efa1ecf69019f0b9ad9a5af45c3c146b613a82a0defca6048d",
+        "reference": "1edc600b1518fb27295a837fe7c7eeb23621f2214b81e631bb3c610df0f6d88c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at three ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 3.10 p.m.",
+        "output": "51174cb09c9035d13c29201c48610b30c36b4a27c41dd03f0ef4dc96d62a36c7",
+        "reference": "87e8ab7b6acb8f3db0e2b5b2b975e5299f73d1780495b2091ad6144930ffd99c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 5.10 p.m.",
+        "output": "98c5e7d2576b55af285f301ada49b2c0545327f8ca75959b79cbbf7fe01210ac",
+        "reference": "a6f36df771c9f53937fbdeb3bb23da505381e0a8f0567a6686564c1aa267a243",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.20 AM. We close at 5.50 PM.",
+        "output": "9b2ca37785a93a62fe6d0c7d5e36f13ecee6429102f3d7288deff32d2d458d07",
+        "reference": "f4ae5e334e0c00c0a00bbefca27f74fb9aaba4c550d26bff8552983f25f727dd",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.20 a.m. We close at 6.05 p.m.",
+        "output": "ba9c5369e744ae8e118b5b5506aa560306acad337e2eff311e5a6e3cb892bc1f",
+        "reference": "ed309002a526a59d9117e5d9e8d597c77ca6ac3548cd78079a8d6b0e2b6ce416",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10 a.m. We close at 12.50 p.m.",
+        "output": "d819b9ccd819b48d84405113417857af73dbf8e866626f562e0570cb2e8987b0",
+        "reference": "612c1a3536cb0767975b8fea31077a7ec305e4405b19d9fe9491ef3b22a200e5",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten a.m. We close at three ten p.m.",
+        "heard": "We open at 10 a.m. We close at 3.10 p.m.",
+        "output": "010723325bb291d0279c89d312e06deed17b7b4259e34e50cc583e7419dd1cc2",
+        "reference": "1282f2d00ab0096cdee6f6f705d5d70d57bac86990f4af45fa188c11e6aeb443",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 10 a.m. We close at 4.30 p.m.",
+        "output": "fc08d088b10364bfecf1b05bc829c40cd969bbf880224eab99235d2cc4f45c0a",
+        "reference": "4236b6f322fdfaf678a951ec93a76a6bd5b31d032c59e3d1bfb86ca4aa1b694a",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten a.m. We close at five ten p.m.",
+        "heard": "We open at 10 AM. We close at 5.10 PM.",
+        "output": "9f1c3e9a4fb82636ef00b150357a65564de2767882a7e123f0dcab6d604b9159",
+        "reference": "e87c44d6cc1d93424f6b8017cebf2018cbe4bf2ee6e321fe1876482f2c8c1fb2",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 10.55 a.m. We close at 11.30 a.m.",
+        "output": "43d32184b87267a8790c9cd315d47fcbb6048a19c4d8718817046b850ffc8816",
+        "reference": "61cf148da50680c906160b4f85e9fadb439ca1c0fb3c03ba06c1e4e6a4c53cac",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 12.50 p.m.",
+        "output": "b8e120aecd19f6f982c01e630dee12ef97e9dd274f39ed3248a931423b7aaf18",
+        "reference": "914a75a1dc2af33f27b6c4601430650af35bb6c67444f459598f90bf08fdf3da",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at three ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 3.10 p.m.",
+        "output": "cef25af48d4b6a59800cde9e969991872d64270eb6b532baf35bebfd9aba250e",
+        "reference": "639da8ca895bf6bcac4e4d3066d65df5bc146f2e942e87b21ab034dc38e532f7",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.10 p.m.",
+        "output": "f81402926ef311945f09bb79387ac8172d4d980a82b16bf32105db1a492062fe",
+        "reference": "ccd39dc6b4d6f5c2f80ed07f22f51035ae152fd252837a82f419ce79f560da01",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.50 p.m.",
+        "output": "09c9faf34f5e653a244cb77aad3648fd72e6cb3b31ca755747d6412c8dd11eda",
+        "reference": "b271d68a4e69b56f04aab69d687711ae202835693a96b1276a5bf367eead20ed",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at four thirty p.m.",
+        "heard": "We open at 11.30 a.m. We close at 4.30 p.m.",
+        "output": "900a5f26514042688e0c04ff1ffc885d768bd8c4357f8cc1b84071ad4f46724a",
+        "reference": "e5832554f98f852ba02a844d8b1bba80c6d89fa8dcfbe345119120f35b16a6a3",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five ten p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.10 p.m.",
+        "output": "cd0b6b5cb0011e042debd5b8b6c1ba389772d9f2a10d78d183bbc2b6aef773db",
+        "reference": "743d72a59aaaac58e6233389153429b61f88bfdf02139078dcc99c94dab1fd4d",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five fifty p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.50 p.m.",
+        "output": "900c51c30d41747c2a9be65b59856642051c2876bb453aa49ddc2ebd8cd21a22",
+        "reference": "da093d9bd7aa473f963bd6409e138ec99c32708b1471dc570fdf7b078173a917",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at six oh five p.m.",
+        "heard": "We open at 11.30 a.m. We close at 6.05 p.m.",
+        "output": "4fc0492a3ecfd7c956f1cc7fdbc84a9f2b8fb199291b2230403975473d66b34c",
+        "reference": "24e7f8dc054eb06ac53c60d720076fcaabbc2b4be5f22d7d9487f4347beb6eb1",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at three ten p.m. We close at five ten p.m.",
+        "heard": "We open at 3.10 pm. We close at 5.10 pm.",
+        "output": "72b0604f2e0f8857e9788caffab851442b928574972f893b48242beeb124f238",
+        "reference": "975e81469480f9344ccfb158508c9d7ba0499367d8f9b5d04865826fc54d757f",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at three ten p.m. We close at five fifty p.m.",
+        "heard": "We open at 3.10 pm. We close at 5.50 pm.",
+        "output": "1cb4be4a2dfbc73039c501700acf1ea36c02215ed2883a5e4e6dba2cdb4124b9",
+        "reference": "f4e18e63b4addb2c2d61517b7ffc4f0f8d6758ac8a1af9e2d5c92c4facd10545",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at four thirty p.m. We close at five fifty p.m.",
+        "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+        "output": "1a7c3ac1583bbae05f4e5c6fb89775034047ba436aed0ebf0428d36ec5aba579",
+        "reference": "d486f581c651ea27e8255a280403d4464137cdd12a3ffc05aaad6e8fc9e76095",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at four thirty p.m. We close at six oh five p.m.",
+        "heard": "We open at 4.30 pm. We close at 6.05 pm.",
+        "output": "82f53c81976b6ac1c2a0e8131323716da735cde8f0308759a3929049481b759e",
+        "reference": "9775c747686d13b9a484f34d568bc348adacd34f79df922e98f46cd675700fd9",
+        "exact": true,
+        "values": true
+      }
+    ],
+    "single-voice": [
+      {
+        "text": "Please use room one five three.",
+        "heard": "Please use room 153.",
+        "output": "15bfc1adf4952ae0f16a9a156e2ab61b2d2444e106f755b5a8dc4b87be69870c",
+        "reference": "cf7eff99e9d0b87767de271772e54a7a2d9ecc09f01a58b9ff2b55c1e25adbb8",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one four zero.",
+        "heard": "Please use room 140.",
+        "output": "c47a1ff37e1fd78a3d2a8ef9a2c4ea895cd2f8d0167428f3151a877c614201ee",
+        "reference": "5c24eaa19239d19815bf6b22b4321806afbac7a0fb69274f7442d78f262cff73",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one one eight.",
+        "heard": "Please use room 118.",
+        "output": "dc2aef8af2aef63015e71acabbe5da02d9a3d2f3d9bbf640630008e07b0efc3e",
+        "reference": "77e690fc906f47058c96e6f1ec590c5f8a33b3b82cfd02c9f55f58aa99087d3f",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one seven nine.",
+        "heard": "Please use room 179.",
+        "output": "e506f65ed0081bdbc402a0cabde69b8da8707c624aec4ae1529f86b5a371eb18",
+        "reference": "61ab6ad2c7b764f37c32be349762de8ece2d5e62b49d475bb45c06fc2099e60e",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one six three.",
+        "heard": "Please use room 163.",
+        "output": "963f101ebb019034dd3cbd33db6fe97bf32ad4f18b872b9f06f6f7e841180e15",
+        "reference": "2f464d34bd33c524ee2747a098a54e1ae9f4e4aeafe77abf331518c01c868451",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one three five.",
+        "heard": "Please use room 135.",
+        "output": "e20fd3d0d3189d16fdf615f0226bf5cb5081783c2f63e70fb3adc28769ab48eb",
+        "reference": "0b4207fed94fbf8e02287e4cb7977cc26e597c32d9d7bb7865ceee960f16d867",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one two eight.",
+        "heard": "Please use Room 128.",
+        "output": "c8f0df0787e3118c81bc51f985d7f9c232dcd69824a5756afbee44f875f47b49",
+        "reference": "e4a73122306e4feda30af1943c23d6cb0416a721fcca95e1afe901dd2eddc753",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one zero six.",
+        "heard": "Please use room 106.",
+        "output": "69eaffe24612458817504d97857f73f926a043f1553ede71f26a353bd23b4923",
+        "reference": "3be8c8906d4c0f59dcba6d3453aee00d18cdc9dc56fea45c0737261af55493e0",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room one zero two.",
+        "heard": "Please use room 102.",
+        "output": "64a56249fb695b938d8311523222b7d8ed4d2115a2bef2ff29dd616e3e3433ea",
+        "reference": "407e7e551d66319543ef0e55cb954bcb63126a2fe57445d5ae9e9660ccb8e1a7",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three eight seven.",
+        "heard": "Please use room 387.",
+        "output": "269c663136d40aa269c582698a53228950f14cff6c4779593c6a4658430edcd0",
+        "reference": "747976827a40d3d079cebf15fbcaa59c2eb6fd5b5e0b6a8c8734a71c40d1d63c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three eight six.",
+        "heard": "Please use room 386.",
+        "output": "c1836f1106b68ad0b123dc9166d184b0daa77868498337cc5c5e593b4830c213",
+        "reference": "0dbad819ad26e7e4430cdec719abb9c72e5cb05f7f5967f637d822fd64affab8",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three four nine.",
+        "heard": "Please use room 349.",
+        "output": "b924146c033c6733a654ad3d69bfc05bf8ad6baf1a003404bcf2d593d8ca05b6",
+        "reference": "ca240047e2e9911b553e552ce3fa604eb2bc463cdaf3e6d9132b94a73a8809fa",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three four seven.",
+        "heard": "Please use room 347.",
+        "output": "53fa6dddfd6ae29f75ea7c790c43b13599a6a927957372aaab0710c17bcbfd63",
+        "reference": "593afa7847b66309c86750eef9852e71f5963aed616fcedd356cd1d107318039",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three nine seven.",
+        "heard": "Please use room 397.",
+        "output": "952727df5f952a3223a87929402bdc983e22f2c64c10bb9cd283fb0e3fc6a85d",
+        "reference": "c5435cc8bd1a3c538227bfad5bb7810b469cedad59c7c53bfef1e04448679204",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three nine six.",
+        "heard": "Please use Room 396.",
+        "output": "c9f8e6bead095f202b38f2b9fa3ed24f090c7ad98843deb6a61ed2e21a3a5d2b",
+        "reference": "e29cf3acac4910c6679ae5ffb3d2e5c702a995d66a89cfcc52fd915d5f07b8de",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three one seven.",
+        "heard": "Please use room 317.",
+        "output": "baea23d9e41ba774fd849229d2033b2054dbdc951739281a83ba785130c90872",
+        "reference": "2c48c354a60d8dbfff9553b87235ebaaec4dc7f2c90fb345c8fcebbac6f73323",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three seven six.",
+        "heard": "Please use Room 376.",
+        "output": "67dd128c435be794e41154ddbad17744525e806679aabdf4365c1f4911647f97",
+        "reference": "724f1efa4cb63c742b2968958b769d72e6de38a88b4bc44bb21b98586abd307c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three six nine.",
+        "heard": "Please use Room 369.",
+        "output": "625f69df997c5c69b374efa74ff9e7106dbd9e7f8adfe100a57192b9296fc303",
+        "reference": "cc21bda55c7c490efe6ca46a56b57ba3b7006e691c0201ce3f224684a063d918",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room three zero five.",
+        "heard": "Please use room 305.",
+        "output": "ed5b210ab7b7b3ad55af2a61863bfe8c0bff0cf4251e477c438fd14072284d6a",
+        "reference": "8ea096d59a7b2dfb2f8c241e16bc93c1841d87b469529edc903a66816b8b2981",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room two five four.",
+        "heard": "Please use room 254.",
+        "output": "fab0b96d5e03ddab3689d05067703364e1a0e1eba4ef820e97b89a60d7503048",
+        "reference": "186b7ee0eb1fdd191b0f1562e597f9f869c62dfc5f3a867b3d137026b14a2e59",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room two five nine.",
+        "heard": "Please use Room 259.",
+        "output": "c13d537dd4a05e32d7f122b5c070437365a8df5062c9cee813d21e38a7260248",
+        "reference": "928f668bf0532d12fc5cfc3f1c2c72bc8d4ff5a022cfa596889e4097667e238e",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room two nine three.",
+        "heard": "Please use Room 293.",
+        "output": "b68747485ce75e23c2b32328b58f76c9d0bb9e22057a57bc960a85b101b2ee6b",
+        "reference": "5252372feb107ba978de791aec1d30c72995b30c80ff090a8b00b93b12f59bce",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room two seven six.",
+        "heard": "Please use ROM 276.",
+        "output": "e97b5d77d52d9afa8adb1dfa917bad3624ab0abbddb9229fc37b650237ba987f",
+        "reference": "c11281bb21899581d15c9cddb2d1382d4f8b140fac861ce06dcea2f548b902c9",
+        "exact": false,
+        "values": true
+      },
+      {
+        "text": "Please use room two three four.",
+        "heard": "Please use room 234.",
+        "output": "d3e2f0a4fa62c294ef8aeaa3269f28878818e45cba738fad836a900eae5ad434",
+        "reference": "79c812d2a65091b724de5008289fb08dce7660333b0d19460ab56edfdc2604c4",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "Please use room two two nine.",
+        "heard": "Please use ROM 229.",
+        "output": "75cb57187fa139ab011c6e017c52ff03cab4b8021fe113c06d6a04d63bc271af",
+        "reference": "28a831e017bb15e66e0e5956048a1cca9a0e70f903d69702635da5a86fbbb6c2",
+        "exact": false,
+        "values": true
+      },
+      {
+        "text": "We close at eleven thirty a.m.",
+        "heard": "We close at 11.30 a.m.",
+        "output": "c13744031ed380ba884c27b1962ad4193bb4ad9557ae22fe4df55bf482225b69",
+        "reference": "7249206ed2d3299b30fb9bbebcfb072594ce1a75085bf42b57950eaa0d483766",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at five fifty p.m.",
+        "heard": "We close at 5.50 p.m.",
+        "output": "7c6968e98c7eb796800901b8ea2fab2308e5743b83dce98d22fefc9db331c02c",
+        "reference": "2c945ef1a536aad11a0ff9114bbbf3e6ee39c935610f74468b3df4cf5cc02e44",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at five ten p.m.",
+        "heard": "We close at 5.10 p.m.",
+        "output": "2da09dce711f3aa5c4d205122c616214b6f12bfb944fb962584110514fb799b9",
+        "reference": "fc495b24080a9b1285d87930eae219254ac9431c1f590ab88fff09fd67e2c638",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at four thirty p.m.",
+        "heard": "We close at 4.30 p.m.",
+        "output": "49fb5d104fcf68f8f34b679497eca66b3edc259088237892affb32d2794fdb3d",
+        "reference": "c0fd0d34cfb4441b3139e8eae2aebe2f4f87f67fa1736f0b7175b81657578cf5",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at nine ten a.m.",
+        "heard": "We close at 9.10 a.m.",
+        "output": "9f8a69e81225dd850aeb32e26319a8fd1a833e733238d49f16d1d411477b8b66",
+        "reference": "3dd5a01aaabf61abdd88917df2ad29d353b15ef3dfdf9529ef2c93c65e259580",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at nine twenty a.m.",
+        "heard": "We close at 9.20 AM.",
+        "output": "d6e3da4f7beb1b5c96b6db46f2996f804594c016ea8f908f404636f55fdeef4e",
+        "reference": "8447b57c972f4d8c8084690dd3816036a4359dc595cac657bafab1f550247bb3",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at seven a.m.",
+        "heard": "We close at 7 a.m.",
+        "output": "124ffad5515815f3bf8fddf3d85582e53722fd0cf77e9e66fcd5ecdc162217a7",
+        "reference": "f82407c8bb9f37bce2161bd2492df3c91aad07c7c1ed038cfc05a8e4087569ac",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at seven forty a.m.",
+        "heard": "We close at 7.40am.",
+        "output": "5f4a88d8f6ad3ac3e5ffdaf24161ec932641f12ba653a19b37179f20f30733f8",
+        "reference": "a43aed3907a7ac438d8fd53ef12871b110581289de468ec9e7cd2a4f6d0c7a58",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at six oh five p.m.",
+        "heard": "We close at 6.05 p.m.",
+        "output": "633355269865e54a538a6b4f4fc0dbea118284cb12f8a49510774637dcdcd746",
+        "reference": "f6b8faf727b597446a391e9d84c5683f3e41ceefaab566d8027167f9f903ea81",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at ten a.m.",
+        "heard": "We close at 10 a.m.",
+        "output": "f521a6e2d8dab6e1be9fe18eff3524713b99c2cfbce1b3969466cb2c00efa3a5",
+        "reference": "2c6c04d1534f79bcfa9da557369620cfb47b9bb6c35c67cb151df3cda06ce32a",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at ten fifty five a.m.",
+        "heard": "We close at 10.55 a.m.",
+        "output": "46601f1c2e807110740fe9b1ec3fca2960fcf28e1617db8c63be89bf3f6e974d",
+        "reference": "2d01aa6460e2bc256577db08899ca30150fa9efc1f1a4b175fd9f73e05e2d114",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at three ten p.m.",
+        "heard": "We close at 3.10 PM.",
+        "output": "c5bdc4fe6631f71be3907475d28ee1e12313d7c257a03929952801a06f1a5352",
+        "reference": "513cd7824914cdc86bb554ee43b22da52fb032b0f2e52160ae71dcf64243d7cf",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We close at twelve fifty p.m.",
+        "heard": "We close at 12.50 p.m.",
+        "output": "c12afbfbc805232deb6257298b054ef6731ff31060011b89d6d16ce9b14d073a",
+        "reference": "f0ece7d2b0ac78dabb459762d7a827268941ecb5844c3bc98da91569877e4b77",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at eleven thirty a.m.",
+        "heard": "We open at 11.30am.",
+        "output": "d161058a65b6222108e27613cfc447f176a47fc3d9642935e16cf08edbbb5e23",
+        "reference": "eff0f4d133cb3dc9ea7775870a168c2b7b4385073fe5abc0b70ef779a93a7dd4",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at five fifty p.m.",
+        "heard": "We open at 5.50pm.",
+        "output": "6d66a6bfd96e09d11214fead169e6206e372628bcdcdfee96647e961d0de658f",
+        "reference": "67300817077a18990cdab437ad028d6231021b6f2b4c934b27b0ea106952874c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at five ten p.m.",
+        "heard": "We open at 5.10 p.m.",
+        "output": "14fcbfe97917f26df215b9e2b5e973518697dc3b81a5aa3101f69f42f8cadafa",
+        "reference": "d855743eacfe7c6a1544871705e48e456d435f5b119a1e2f999c258061b62092",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at four thirty p.m.",
+        "heard": "We open at 4.30 p.m.",
+        "output": "b4dbbf7812005ebaf07aeb22c2d37a79f6d5ee58c9d3e8188dc776832d112104",
+        "reference": "116b4de44c0750555b793c3aa931eafed53a58ecc470de8b804c1d0b4c47d93b",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine ten a.m.",
+        "heard": "We open at 9.10 a.m.",
+        "output": "ca66d8a9bcb9260c6cf87690500e73a23c735ee4e140c53c0d3205aca3210b1b",
+        "reference": "e8fbb4243d6a1d793ef514fe6ffe1110a6a68c92d399b20272e4a1c20543946c",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at nine twenty a.m.",
+        "heard": "We open at 9.20 a.m.",
+        "output": "2f795a85f1a4f88dc83bf27fb9c4bfa8b3f86b528f7b844f022a1e434729041e",
+        "reference": "c2f23ef7acd303762ce706071b24949245263157c671e52793576c462c0b8606",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven a.m.",
+        "heard": "We open at 7 a.m.",
+        "output": "e0cd4abaf030f416b8aa6dfbf16884ccc6625997a343f46c2d8bdcf808bc441e",
+        "reference": "07905fc8eb50b8156e85e78f9b3e427a052e3247259b7a684578446bfd85a545",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at seven forty a.m.",
+        "heard": "We open at 7 40 a.m.",
+        "output": "3ceeef463a603efa12b501b188bc17b5d7604aa73dfef6be80aaa606cf114190",
+        "reference": "a0bd0e010fff293fc92c073e40a3926f2a09bbde7456ea458e7a64493e1c0ffc",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at six oh five p.m.",
+        "heard": "We open at 6.05 p.m.",
+        "output": "ac51ff7027bba81e16ce7b1de506fc966e26a0e16b17b1ab9e98f4e01bde4a13",
+        "reference": "e38217b482abd310ea3eb7badf9ed72d4965f7f0fdb0b457f9385839844b9327",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten a.m.",
+        "heard": "We open at 10 AM.",
+        "output": "ffc55d72771a51d8956710aa0a066b9a73ddf6f271a45813a0d2bf03aa3f5c2c",
+        "reference": "648c772d027b272af3596b75a207ad019871b857b3054df51f7b5601566f2a4d",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at ten fifty five a.m.",
+        "heard": "We open at 10.55 a.m.",
+        "output": "c63c6667458e34da2533ece769b02d42b5257a04cb5eb9a5ddd680e5b761d6dd",
+        "reference": "a124f00b3bbbb4f12c98a5b5bbcefca79b8ea242e8b0d34c2ef80ff681102df9",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at three ten p.m.",
+        "heard": "We open at 3.10 p.m.",
+        "output": "824891faff6b69d3de9041013b7551ba18d533dc03f829216bf056a24badb707",
+        "reference": "d144d6ff02d4706bfe9dd02540d78e77c9455e20234b7fd107d11809bfa252a6",
+        "exact": true,
+        "values": true
+      },
+      {
+        "text": "We open at twelve fifty p.m.",
+        "heard": "We open at 12.50 pm.",
+        "output": "07e3949cd2426ecb837541bdd6d50f97666186ca64a5a60f9d8bde465e963bc1",
+        "reference": "3e89a65c66cb38d7cc6eecf159dced916d80c56121d45846c1a45326f08ceaa9",
+        "exact": true,
+        "values": true
+      }
+    ],
+    "abstention-voice": [
+      {
+        "text": "I don't know.",
+        "heard": "I don't know.",
+        "output": "9e6f685abf109a1cdfb0eeccb45c761e2c3f4edc00d68a4151f1cfce60a6bac9",
+        "reference": "bb749b7b79d418775eb8921e22a19a87126f4099b0162259e54b7c6314372092",
+        "exact": true,
+        "values": true
+      }
+    ]
+  }
+}

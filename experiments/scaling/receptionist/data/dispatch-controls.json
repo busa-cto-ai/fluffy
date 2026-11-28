@@ -1,0 +1,11 @@
+{
+  "purpose": "English caller turns that do not request a schedule value. Use only in training the optional lookup action.",
+  "groups": [
+    ["I already have the office hours written down.", "There's no need to look up the opening time for me.", "I found the closing time on the sign, thank you.", "I already know the room number.", "That answers my question about the library hours.", "Thanks for telling me when the clinic closes.", "The office hours are clear to me now.", "Please leave the schedule as it is."],
+    ["Could you book a table for my family?", "Can I change my appointment?", "I would like directions to the front desk.", "How much will the visit cost?", "Could you send the address to my phone?", "Is there parking near the library?", "Can you help me pay a bill?", "What should I bring with me to the clinic?"],
+    ["The door to the room is open.", "Please close the door behind you.", "I'm happy to hear different ideas.", "Can we keep our choices open?", "Is there room in the budget?", "I was waiting for hours yesterday.", "They've been discussing this for several hours.", "That building is close to the bus stop."],
+    ["Thank you for checking that for me.", "You have already answered everything.", "Thanks very much, that will be all.", "Okay, enjoy the rest of your day.", "I appreciate your help today.", "Hi there, how are you doing?", "Just a moment while I get my notes.", "Sorry, I'm still looking for the question."],
+    ["My schedule is open this afternoon.", "I don't have a preference about the price.", "Any area of the city would suit me.", "Could I have a recommendation for lunch?", "We have some time to spend before the train.", "Do you have anything less expensive?", "My reservation was cancelled.", "I'm asking about the price, I already know when you open."],
+    ["Could you put me through to a person?", "I have something else to ask later.", "I might call the office back tomorrow.", "I got the information I was looking for.", "That's all I wanted to say.", "Can I leave a message for the clinic?", "Thanks, I've got both times now.", "I'm calling to cancel my visit to the library."]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "679ec101c1f0c1a822a77c472046d68466efec88ee8b93a8ad15e98597dffde6",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scope": "native",
+    "grace": 2,
+    "inputs": "ceafdc274b56201355990bb2b0b322315aa20cfb49996fe88a719bee02e09506",
+    "design": "c9f730afb1cd9cb1657795abd66e07386eae95ec948f668e9c9c812fa8750216",
+    "scripts": {
+      "telephone_replay": "0f4302bb8d119f4ebc4a85becea6b34f42197c36b2cf25576ddf649450bb5b53",
+      "binding_human": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+      "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+      "hours_review": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50",
+      "field_binding_data": "e053ab971ea4b59321add568dc4755e2a08991149490c9808ca8d2b75abb191f"
+    }
+  },
+  "editions": {
+    "current": {
+      "calls": 11,
+      "one_turn": 10,
+      "both_requested": 5,
+      "source_version": 3,
+      "exact_spans": 1,
+      "audible": 1,
+      "exact_sentence": 1,
+      "joint": 1
+    },
+    "opening-withdrawn": {
+      "calls": 11,
+      "one_turn": 10,
+      "both_requested": 5,
+      "source_version": 3,
+      "exact_spans": 1,
+      "audible": 8,
+      "exact_sentence": 8,
+      "joint": 1
+    },
+    "closing-withdrawn": {
+      "calls": 11,
+      "one_turn": 10,
+      "both_requested": 5,
+      "source_version": 3,
+      "exact_spans": 1,
+      "audible": 7,
+      "exact_sentence": 7,
+      "joint": 1
+    },
+    "empty": {
+      "calls": 11,
+      "one_turn": 10,
+      "both_requested": 5,
+      "source_version": 11,
+      "exact_spans": 5,
+      "audible": 11,
+      "exact_sentence": 11,
+      "joint": 5
+    }
+  },
+  "sequences": {
+    "all": {
+      "requests": 11,
+      "all_four": 1
+    },
+    "primary": {
+      "requests": 6,
+      "all_four": 1
+    }
+  }
+}

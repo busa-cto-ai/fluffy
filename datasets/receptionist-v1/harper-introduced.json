@@ -1,0 +1,210 @@
+{
+  "attribution": "Mike Wu, Jonathan Nafziger, Anthony Scodary and Andrew Maas",
+  "source": "Gridspace-Stanford HarperValleyBank",
+  "license": "CC BY 4.0",
+  "license_url": "https://github.com/cricketclub/gridspace-stanford-harper-valley/blob/0bd721e877c4a85d8c13ff837e68661ea6200a98/LICENSE",
+  "revision": "0bd721e877c4a85d8c13ff837e68661ea6200a98",
+  "transform": "Crop the caller channel using source offsets and up to 200 ms of nonoverlapping context, resample 8 to 24 kHz mono PCM16, prepend 160 ms and append 500 ms of digital silence.",
+  "split": "development",
+  "use": "Introduced requests for both branch hours. One primary recording per speaker. All six speakers are outside the earlier 36-caller panel.",
+  "rows": [
+    {
+      "id": "01f7ec3700424bc0",
+      "speaker": 37,
+      "primary": true,
+      "segment_index": 2,
+      "language": "en",
+      "start_ms": 6739,
+      "duration_ms": 6750,
+      "crop_ms": [
+        6539,
+        13689
+      ],
+      "transcript_sha256": "bceb1d1a1da419374d955a86b4f8c2ae1e108123a44ec1a709bccbf962eea36d",
+      "metadata_sha256": "61a5c8e65ece164c598c7a69487b6827a83749d0016837f10bddc02f10591362",
+      "blob": "830d4427bc93c35c5c3277e43008f56e79ffed60",
+      "source_sha256": "1fff11fe3c9293cd9aae5c388dd55b612f37f5ee6914dfc5ddce68da6cc5e1f3",
+      "wav_sha256": "7a36f581676ecb1ac6d8461d16eb58009ef0363ef30f4b1b77cd146353f3e2f2"
+    },
+    {
+      "id": "10de650dd51e4799",
+      "speaker": 55,
+      "primary": true,
+      "segment_index": 2,
+      "language": "en",
+      "start_ms": 9720,
+      "duration_ms": 6360,
+      "crop_ms": [
+        9520,
+        16280
+      ],
+      "transcript_sha256": "127113bb7c3c487b4ef65eb325b8b7cdc741eda5587567dbfad840f1da2e46fe",
+      "metadata_sha256": "aa08a1ccd95d2d4c5010989c2bf1f2c43bddd2519c45515dd81fcdf33830b5a6",
+      "blob": "818cab508daebbe6b4dae5ce73d2f17792338673",
+      "source_sha256": "57838f138d8f6a9e11e89514ee8cd04b207a607330968a5daf9be120601eea31",
+      "wav_sha256": "b9a88517e67c15207153db7e514dae8a61b7571e3f8639c025db56cb1c2b0548"
+    },
+    {
+      "id": "2a4cd03815db469a",
+      "speaker": 35,
+      "primary": true,
+      "segment_index": 2,
+      "language": "en",
+      "start_ms": 8120,
+      "duration_ms": 4470,
+      "crop_ms": [
+        7920,
+        12790
+      ],
+      "transcript_sha256": "06e6e3a38e4ecb246148b2d9245fabda054f046069bb260426ba96021715545a",
+      "metadata_sha256": "33da38e63b7606caaddb7cc3424d1db856c33e1a97d91e9af9a6872e32e92229",
+      "blob": "4d197c9f7dd006edb02d563d25d0b31aa9f1cb77",
+      "source_sha256": "85141cc6b6db1e079f35e671fcdcd8a56906678a04f5848a1a4b144f916b4306",
+      "wav_sha256": "07093c3f3af72230d8000a55bbbe2b3bf3e4d347afd7ecbcf16be47f5e055deb"
+    },
+    {
+      "id": "33e00f807c604457",
+      "speaker": 26,
+      "primary": true,
+      "segment_index": 7,
+      "language": "en",
+      "start_ms": 16020,
+      "duration_ms": 4770,
+      "crop_ms": [
+        15820,
+        20990
+      ],
+      "transcript_sha256": "4a98bca552c6aaec0fa461ae3fcecb2e3bcc158ade6a1a94cb471ece7340612a",
+      "metadata_sha256": "b62d3a41b160a2c512533264e2f21d7affe5e45fc9ba77784943ef531ea2b0cc",
+      "blob": "845ac49799af0caa7b91562ddfcb821f19f68d1c",
+      "source_sha256": "a6e16e5437b72adaebd49eba48f2375b3f5bd2590a1f0e4ede8a4de0bd577abc",
+      "wav_sha256": "5ef759ab0d35c489334094eac2eb70a080530d51ab73951b3544fdc61083bb42"
+    },
+    {
+      "id": "50273d1bd0fc4983",
+      "speaker": 55,
+      "primary": false,
+      "segment_index": 3,
+      "language": "en",
+      "start_ms": 9920,
+      "duration_ms": 4440,
+      "crop_ms": [
+        9720,
+        14560
+      ],
+      "transcript_sha256": "419e491e853464befc4edbfd3439706c53cc213125ec1a213b7a00a6209d048b",
+      "metadata_sha256": "a5fb2f6d2967d17ee59ba544fbe4fdd23b9880f0a82e588752b2be7c92e86140",
+      "blob": "f3a22f19847318bdf71294fe816e19de9b73a648",
+      "source_sha256": "daa4dd24e40280c384b9491a257113a47bd1d541015d60d95cb3a8c9e33e507a",
+      "wav_sha256": "c9f18c9c9cdde83720e7c09cc06fe16fcb162bcbb49a28a0a387a404f6c32cb4"
+    },
+    {
+      "id": "881602ec7ac94b3a",
+      "speaker": 47,
+      "primary": true,
+      "segment_index": 3,
+      "language": "en",
+      "start_ms": 6330,
+      "duration_ms": 4440,
+      "crop_ms": [
+        6130,
+        10970
+      ],
+      "transcript_sha256": "1afa676feb7e940a4ca3a411ed9dc974830c97f46c6cddaf7c9dd37684361a7e",
+      "metadata_sha256": "a294dc6761ecaf221c00fb5da2dd9a2cb7b1e152bc18c36f798654f1061df8a9",
+      "blob": "6dc9ec5a333f1d6837f8ce35d7d5d68434b7c560",
+      "source_sha256": "bf1964a530e7b5b580ab46a7310e8dd3906b3870521b078b3e7e4f29180d7bce",
+      "wav_sha256": "d7c7c398c9b0283274550843cbc9753e97972ea350d1e3f2521b571edafceea2"
+    },
+    {
+      "id": "9aaffb9ac967432e",
+      "speaker": 47,
+      "primary": false,
+      "segment_index": 4,
+      "language": "en",
+      "start_ms": 8681,
+      "duration_ms": 3870,
+      "crop_ms": [
+        8481,
+        12751
+      ],
+      "transcript_sha256": "659e58bdf31c62852fae6536ddf06c1ff4172bce955348b91b1867858a0b003a",
+      "metadata_sha256": "335c035481bd8196b0a654071b2906a05e4a0ed92c1e2313ed12f3df04d844bc",
+      "blob": "2e636d3952826bc45021611bf7e536ee9f6bc7e5",
+      "source_sha256": "786170acb051f34dd8ece1aeab7d678af78088aa9f8e3aed692ddfa6f9a338bd",
+      "wav_sha256": "5ec7cb8d3dc0343ec3d388437cc5833fd9c493b1ecdc812bca046399891e02c0"
+    },
+    {
+      "id": "a9ee422cc94d445f",
+      "speaker": 47,
+      "primary": false,
+      "segment_index": 3,
+      "language": "en",
+      "start_ms": 10460,
+      "duration_ms": 4170,
+      "crop_ms": [
+        10260,
+        14830
+      ],
+      "transcript_sha256": "933c0e88fd76e2593de03cadf5857f502c4a2d45ea4ffbc2fc220c55ec81e828",
+      "metadata_sha256": "620ddc66795083a230c57e756b513565f14bda963ea9ee813a36d2b0682109fc",
+      "blob": "9d9586699335fd32a4fbd88aabd4ceaf39b7edad",
+      "source_sha256": "58ba6d10f3358d3aa26cd3f9ff7a9334ca0b3b08bc7036833afae9eaaa53ed98",
+      "wav_sha256": "df050d02431513d782e0df683f88acdac38da9c81d468915a5498c2a171f368f"
+    },
+    {
+      "id": "b0ced65122b441a8",
+      "speaker": 26,
+      "primary": false,
+      "segment_index": 5,
+      "language": "en",
+      "start_ms": 11160,
+      "duration_ms": 4680,
+      "crop_ms": [
+        10960,
+        16040
+      ],
+      "transcript_sha256": "550e57da4e688a17f0da8f4272f930970d2dbf96a9ac329b67aa7278c37cdf89",
+      "metadata_sha256": "fbdec07a25a36b4c1e4961b8a163c7aaf258b5e6561c6f4d0cccf092b5ffc85f",
+      "blob": "1f1cf1dc280b1b4de802c8a1f580342a5a22edfa",
+      "source_sha256": "d8728ef66e47292233093abace8bc54a4ae1c2860595f9c196eb31a87a190852",
+      "wav_sha256": "c7a4a8fa51c8c37fca0a68da08d6ff800ac4192c93cf7d136ec4cf2617980679"
+    },
+    {
+      "id": "c8bb710ae62d4566",
+      "speaker": 16,
+      "primary": true,
+      "segment_index": 4,
+      "language": "en",
+      "start_ms": 11360,
+      "duration_ms": 4530,
+      "crop_ms": [
+        11160,
+        16090
+      ],
+      "transcript_sha256": "1d14a450989bfef7e07feb57f74ba3818eefcb9611193f8e3713321cf349e645",
+      "metadata_sha256": "691aca93fa29ab76977e29b5408f924ba61da5f2f64b2849db0e750fd4d4dc6a",
+      "blob": "0345119516dd319266627ffeab21239cc1ff53dc",
+      "source_sha256": "ab152ae89d845399b3f655de45f4be8443a47c0341ca11756d9e172492eb5631",
+      "wav_sha256": "d4372395675338f1895311959005b2d7c6546f53c08c24c0509f6a4cd753acb3"
+    },
+    {
+      "id": "db570fe7fb5343d3",
+      "speaker": 37,
+      "primary": false,
+      "segment_index": 3,
+      "language": "en",
+      "start_ms": 9580,
+      "duration_ms": 7890,
+      "crop_ms": [
+        9380,
+        17670
+      ],
+      "transcript_sha256": "b8a940977c13de9c184a354ec686a1116797219b869899eb048b47ad16afb94f",
+      "metadata_sha256": "b0fcf9ec3397c6eda9fbf72bc2d9af3ee5b3834d79b8d4eb282fbc6db05bce8d",
+      "blob": "2dc84224fcac64343aeda9445ac4ac0b2c4e91b9",
+      "source_sha256": "a4360f18a9068e6990636394c874c149c80de63a91616013a94675558764a3f7",
+      "wav_sha256": "2db063b211efb24e3edbc7f9305500a34140e51dd469259fd500fa659414d6cb"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "scope": "Before fitting on the new 576 training utterances. One synthetic American-English voice; Whisper small.en scores the generated audio for the 96 reserved new phrasings and values. Reference-timed output uses the aligned phones.",
+  "design": "213f2698dd8f6e89097738c4cf13685c4a546fbd6bb61e829286c91333f6b2a2",
+  "weights": {
+    "active": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "paired": "364f60ad91996ff18338f9d2249d1297470da9a6f572170806a4f4abe8175d88",
+    "paired_endpoint": "107f00b446121b4de1f1a75648dbb64f0b5b8ba36960a6dd61b79123a9b5f080"
+  },
+  "scores": {
+    "active": {
+      "codec": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 86,
+          "exact_values": 95,
+          "median_mel_db": 0.0
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 40,
+          "exact_values": 47,
+          "median_mel_db": 0.0
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 32,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 31,
+          "exact_values": 31,
+          "median_mel_db": 0.0
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 46,
+          "exact_values": 48,
+          "median_mel_db": 0.0
+        }
+      },
+      "candidate": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 18,
+          "exact_values": 67,
+          "median_mel_db": 5.131705726249927
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 13,
+          "exact_values": 26,
+          "median_mel_db": 5.089152231326965
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 9,
+          "exact_values": 23,
+          "median_mel_db": 4.949614268736278
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 2,
+          "exact_values": 21,
+          "median_mel_db": 4.99001817634665
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 7,
+          "exact_values": 23,
+          "median_mel_db": 5.20421876842004
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 5,
+          "exact_values": 41,
+          "median_mel_db": 5.22472164484309
+        }
+      },
+      "candidate_teacher_timing": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 21,
+          "exact_values": 78,
+          "median_mel_db": 4.725095134083765
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 10,
+          "exact_values": 35,
+          "median_mel_db": 4.743305517373619
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 9,
+          "exact_values": 25,
+          "median_mel_db": 4.677081411488817
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 4,
+          "exact_values": 27,
+          "median_mel_db": 4.743305517373619
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 8,
+          "exact_values": 26,
+          "median_mel_db": 4.897988649427997
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 11,
+          "exact_values": 43,
+          "median_mel_db": 4.7052432264498005
+        }
+      }
+    },
+    "paired": {
+      "codec": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 86,
+          "exact_values": 95,
+          "median_mel_db": 0.0
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 40,
+          "exact_values": 47,
+          "median_mel_db": 0.0
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 32,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 31,
+          "exact_values": 31,
+          "median_mel_db": 0.0
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 46,
+          "exact_values": 48,
+          "median_mel_db": 0.0
+        }
+      },
+      "candidate": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 58,
+          "exact_values": 88,
+          "median_mel_db": 4.238384996535244
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 33,
+          "exact_values": 44,
+          "median_mel_db": 3.8925608059783228
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 27,
+          "exact_values": 29,
+          "median_mel_db": 3.9603260304352346
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 11,
+          "exact_values": 31,
+          "median_mel_db": 4.3036546769961035
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 20,
+          "exact_values": 28,
+          "median_mel_db": 4.408913603630178
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 25,
+          "exact_values": 44,
+          "median_mel_db": 4.5821647509578955
+        }
+      },
+      "candidate_teacher_timing": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 65,
+          "exact_values": 93,
+          "median_mel_db": 3.6346063612990216
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 36,
+          "exact_values": 46,
+          "median_mel_db": 3.5478529993241956
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 32,
+          "median_mel_db": 3.580579004112785
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 32,
+          "median_mel_db": 3.6753147600751053
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 19,
+          "exact_values": 29,
+          "median_mel_db": 3.6455980439478726
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 29,
+          "exact_values": 47,
+          "median_mel_db": 3.79613859005696
+        }
+      }
+    },
+    "paired_endpoint": {
+      "codec": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 86,
+          "exact_values": 95,
+          "median_mel_db": 0.0
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 40,
+          "exact_values": 47,
+          "median_mel_db": 0.0
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 32,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 32,
+          "median_mel_db": 0.0
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 31,
+          "exact_values": 31,
+          "median_mel_db": 0.0
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 46,
+          "exact_values": 48,
+          "median_mel_db": 0.0
+        }
+      },
+      "candidate": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 62,
+          "exact_values": 91,
+          "median_mel_db": 4.216007032404686
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 36,
+          "exact_values": 44,
+          "median_mel_db": 3.8829364601899696
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 28,
+          "exact_values": 30,
+          "median_mel_db": 3.931681148553242
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 11,
+          "exact_values": 31,
+          "median_mel_db": 4.243350522903171
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 23,
+          "exact_values": 30,
+          "median_mel_db": 4.357311588773468
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 26,
+          "exact_values": 47,
+          "median_mel_db": 4.629674036533691
+        }
+      },
+      "candidate_teacher_timing": {
+        "all": {
+          "utterances": 96,
+          "exact_sentences": 69,
+          "exact_values": 91,
+          "median_mel_db": 3.6387572332972287
+        },
+        "final": {
+          "utterances": 48,
+          "exact_sentences": 38,
+          "exact_values": 44,
+          "median_mel_db": 3.5475273743379927
+        },
+        "room": {
+          "utterances": 32,
+          "exact_sentences": 26,
+          "exact_values": 31,
+          "median_mel_db": 3.5230729990574083
+        },
+        "closing": {
+          "utterances": 32,
+          "exact_sentences": 22,
+          "exact_values": 32,
+          "median_mel_db": 3.659759306229698
+        },
+        "opening": {
+          "utterances": 32,
+          "exact_sentences": 21,
+          "exact_values": 28,
+          "median_mel_db": 3.650482271807067
+        },
+        "continued": {
+          "utterances": 48,
+          "exact_sentences": 31,
+          "exact_values": 47,
+          "median_mel_db": 3.813120830913631
+        }
+      }
+    }
+  },
+  "reports": {
+    "active": "3cffe7db85cd3237de76332901a872cadc52bcb45e5137a6b31a443e697cf95e",
+    "paired": "8cabf405acf1d8df39546acc9a22f5d7bfbb9c78c514cba1a21b09c58b2627ad",
+    "paired_endpoint": "2fef3ac0c0e6355c9ed11dd61e5b4cf0a4bfb7da620bfe01ab9bcbf27b85cb0e"
+  }
+}

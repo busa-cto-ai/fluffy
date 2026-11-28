@@ -1,0 +1,15 @@
+{
+  "conditions": {
+    "seed": 37,
+    "steps": 10000,
+    "starting": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "base": "5cc23b43b55dcad96dc4b25cc83bbd3081970418ee5eb7ebba81db4de9ad7289",
+    "additional": "249de066e38f7f5769a967a77e9e1058fed0709e53415e160d04d0e418535136",
+    "reserved": "ebdf03269b75f774db544787c2e059d51475957d871151c6c3f0fa04c0164569",
+    "code": "7b3af7c58d7a0bf3955b37ed03022ed9461efe5203165f75c56ee72b72b1896d"
+  },
+  "reader": "17744e2150229d46193a6acda22af53855a46b788b00bddb4abb7bc433dda9f6",
+  "completed": 10000,
+  "paired_books": 640,
+  "trainable": 306634
+}

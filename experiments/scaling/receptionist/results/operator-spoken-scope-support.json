@@ -1,0 +1,109 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "a4187048c28bd8e42843aa5a2e486892caab3ac40f39930991821a284dbd3f8a",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "design": "1b3389e733fa21fe1799d14a6fd4a36df6fc14d822ef664cd8572d1a865d7533",
+    "script": "783d56e539e8120bb041c46cff805c25bf438fdbc33caeb0a9631c59f1f746e1",
+    "module": "5025e6c28f8d6d756d383a739d0f8dfaf190e7ace8c6a316cf113114fe4b31d5",
+    "library": "037fe40e92318fce7eaaee29c5f175afa4357713125c983c612dbafe54cc4bb3"
+  },
+  "scores": {
+    "original-00": {
+      "calls": 20,
+      "source": 20,
+      "span": 11,
+      "audible": 11,
+      "joint": 11
+    },
+    "original-01": {
+      "calls": 20,
+      "source": 20,
+      "span": 17,
+      "audible": 17,
+      "joint": 17
+    },
+    "original-10": {
+      "calls": 20,
+      "source": 20,
+      "span": 17,
+      "audible": 17,
+      "joint": 17
+    },
+    "original-11": {
+      "calls": 20,
+      "source": 20,
+      "span": 11,
+      "audible": 11,
+      "joint": 11
+    },
+    "reserved-00": {
+      "calls": 20,
+      "source": 20,
+      "span": 12,
+      "audible": 12,
+      "joint": 12
+    },
+    "reserved-01": {
+      "calls": 20,
+      "source": 20,
+      "span": 10,
+      "audible": 10,
+      "joint": 10
+    },
+    "reserved-10": {
+      "calls": 20,
+      "source": 20,
+      "span": 15,
+      "audible": 15,
+      "joint": 15
+    },
+    "reserved-11": {
+      "calls": 20,
+      "source": 20,
+      "span": 15,
+      "audible": 15,
+      "joint": 15
+    },
+    "revised": {
+      "calls": 20,
+      "source": 20,
+      "span": 10,
+      "audible": 10,
+      "joint": 10
+    },
+    "unsupported": {
+      "calls": 20,
+      "source": 20,
+      "span": 11,
+      "audible": 11,
+      "joint": 11
+    },
+    "explicit": {
+      "calls": 20,
+      "source": 20,
+      "span": 8,
+      "audible": 8,
+      "joint": 8
+    },
+    "empty": {
+      "calls": 20,
+      "source": 20,
+      "span": 20,
+      "audible": 20,
+      "joint": 20
+    }
+  },
+  "complete": {
+    "original": 9,
+    "reserved": 8,
+    "all_controls": 1
+  },
+  "example": {
+    "reserved": "field-paired-2-0-0-af_aoede-0",
+    "original": "field-paired-2-0-0-af_aoede-1"
+  }
+}

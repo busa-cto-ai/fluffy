@@ -1,0 +1,860 @@
+{
+  "provenance": {
+    "voice": "089fd43b63e8526fff4bb81f95317046c03807a99066266341151518840296b5",
+    "mimi": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "scorer": "8e81f338dad1e07426481192fdacdf579a9044ed3cd9c311c407a6386ae4a892",
+    "whisper": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066"
+  },
+  "counts": {
+    "pair-separate": {
+      "utterances": 48,
+      "exact": 45,
+      "values": 45,
+      "duration_ratio": 1.219569052352623,
+      "duration_ratio_n": 48,
+      "f0_contour_correlation": 0.25814213513490525,
+      "f0_contour_correlation_n": 48,
+      "median_f0_error_semitones": -0.40062026757642233,
+      "median_f0_error_semitones_n": 48,
+      "aligned_mel_db": 4.784545263836221,
+      "aligned_mel_db_n": 48
+    },
+    "pair-together": {
+      "utterances": 48,
+      "exact": 44,
+      "values": 44,
+      "duration_ratio": 1.0800846884495745,
+      "duration_ratio_n": 48,
+      "f0_contour_correlation": 0.19326512373817406,
+      "f0_contour_correlation_n": 48,
+      "median_f0_error_semitones": -0.01185746503172247,
+      "median_f0_error_semitones_n": 48,
+      "aligned_mel_db": 5.230235961670015,
+      "aligned_mel_db_n": 48
+    },
+    "single-single": {
+      "utterances": 51,
+      "exact": 49,
+      "values": 49
+    },
+    "abstention-single": {
+      "utterances": 1,
+      "exact": 1,
+      "values": 1
+    }
+  },
+  "anchors": {
+    "pair-separate": [
+      {
+        "text": "We open at seven a.m. We close at six oh five p.m.",
+        "heard": "We open at 7 a.m. We close at 6 or 5 p.m.",
+        "output": "dc17a05b0c506cd0f5b3f1614bff01096c342840935fc8050315fa5d7f1d3b0f"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at six oh five p.m.",
+        "heard": "We open at 11.30 a.m. We close at 6 or 5 p.m.",
+        "output": "e15ceb267a59303c0c3b5ec710560945d2c6a6d711d7180807b878a5b538b31e"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at five fifty p.m.",
+        "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+        "output": "06ac8aa53a321bcfc5d2da9f8d9d30b435415a75d91e7c9bc194bd449777ed74"
+      }
+    ],
+    "pair-together": [
+      {
+        "text": "We open at seven a.m. We close at six oh five p.m.",
+        "heard": "We open at 7 a.m. We close at 6.65 p.m.",
+        "output": "34eac4d83b1b8ad003c33fa5ad9c1d2f123d625f5ec53c4acfd7cd971bef53ef"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at six oh five p.m.",
+        "heard": "We open at 11.30 a.m. We close at 6.05 p.m.",
+        "output": "e9dd0c917bc2a3a0b9115e60e821aa6a398341cdc787af9caa4b02743e5724db"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at five fifty p.m.",
+        "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+        "output": "d4c7ab280d2e2e76c7db7857c1e16f954de5655da8a5ac5969d8c00fd4494b5d"
+      }
+    ]
+  },
+  "fresh_pairs": {
+    "pair-separate": {
+      "utterances": 45,
+      "exact": 44,
+      "values": 44,
+      "duration_ratio": 1.221334945641634,
+      "duration_ratio_n": 45,
+      "f0_contour_correlation": 0.2555680716155749,
+      "f0_contour_correlation_n": 45,
+      "median_f0_error_semitones": -0.3270941698981886,
+      "median_f0_error_semitones_n": 45,
+      "aligned_mel_db": 4.780835929617773,
+      "aligned_mel_db_n": 45
+    },
+    "pair-together": {
+      "utterances": 45,
+      "exact": 42,
+      "values": 42,
+      "duration_ratio": 1.0806195637464167,
+      "duration_ratio_n": 45,
+      "f0_contour_correlation": 0.19239906811207805,
+      "f0_contour_correlation_n": 45,
+      "median_f0_error_semitones": -0.010702940618232404,
+      "median_f0_error_semitones_n": 45,
+      "aligned_mel_db": 5.22716404265727,
+      "aligned_mel_db_n": 45
+    }
+  },
+  "cases": {
+    "pair-separate": [
+      {
+        "text": "We open at seven a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7 a.m. We close at 9.20 a.m.",
+        "sha256": "ee4af1e296673cc25ede9d71955829e6692aff9050f609e7813669ce7f3ce793"
+      },
+      {
+        "text": "We open at seven a.m. We close at ten a.m.",
+        "heard": "We open at 7 a.m. We close at 10 a.m.",
+        "sha256": "48ca93ca0db4fb42b05ad041d1ad150e8d1b3b55708d27bb1e368a91830b265d"
+      },
+      {
+        "text": "We open at seven a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7 a.m. We close at 10.55 a.m.",
+        "sha256": "2c05d5422619b8d84375c57c1bfddc7abc5e32561c633d69265f1366dd428a0a"
+      },
+      {
+        "text": "We open at seven a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7 a.m. We close at 11.30 a.m.",
+        "sha256": "d07f935fe5de2e62cae6e8e2a0e08afe9013da35400f93b1fe9f837095ccef43"
+      },
+      {
+        "text": "We open at seven a.m. We close at five ten p.m.",
+        "heard": "We open at 7 a.m. We close at 5.10 p.m.",
+        "sha256": "4b444a878d4f12aecb30453e66b73aeb3f1990cd5dfb59580ac642af01002827"
+      },
+      {
+        "text": "We open at seven a.m. We close at five fifty p.m.",
+        "heard": "We open at 7 a.m. We close at 5.50 p.m.",
+        "sha256": "98c751c683f3feb1a063e5302be779d5e32fd9f0a1ecb4d7629ad27053cbf25c"
+      },
+      {
+        "text": "We open at seven a.m. We close at six oh five p.m.",
+        "heard": "We open at 7 a.m. We close at 6 or 5 p.m.",
+        "sha256": "dc17a05b0c506cd0f5b3f1614bff01096c342840935fc8050315fa5d7f1d3b0f"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine ten a.m.",
+        "heard": "We open at 7.40 a.m. We close at 9.10 a.m.",
+        "sha256": "2cdc1900bf08ca98152820f45cce75de8a98c899c67242fbf4a34512f7855fdd"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7 40 a.m. We close at 9 20 a.m.",
+        "sha256": "4591941b95a7ddc587a6ea332ca464be3d42e23401a64e08139cc02646c00e8e"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten a.m.",
+        "heard": "We open at 7.40 a.m. We close at 10 a.m.",
+        "sha256": "e26c4eaf221fd3bc402f427df0db5d046c3e5ca61ffb287cfffb62d5599e0f19"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7.40 a.m. We close at 10.55 a.m.",
+        "sha256": "64752603e8d0a5c9589bb4818e7f873491242a6986cecd2e3ccddf073297ff95"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7.40 a.m. We close at 11.30 a.m.",
+        "sha256": "03e1cfda96a422c759ffbf0fe5a98baecfd14ecf9938466d25abae7e076bae89"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at three ten p.m.",
+        "heard": "We open at 7.40 a.m. We close at 3.10 p.m.",
+        "sha256": "e289cfbb9fce35c025641f67cb1545df2e41ffe6d6c944ce7ccd797c813ebbd1"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at four thirty p.m.",
+        "heard": "We open at 7.40 a.m. We close at 4.30 p.m.",
+        "sha256": "f23b34609eda44f02e0df072c2abf5cbb044719b598f86988a41627c377955aa"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at five ten p.m.",
+        "heard": "We open at 7.40 a.m. We close at 5.10 p.m.",
+        "sha256": "be7e2ef08a7edb2404a006ae66a6eede68cb89e0e9a49833da61c3f08f4abbb9"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at six oh five p.m.",
+        "heard": "We open at 7.40 a.m. We close at 6.05 p.m.",
+        "sha256": "0a89b34a0dee3e2e755e931ba37c3e3398758288f21503649a632c448f8995d4"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at nine twenty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 9.20 a.m.",
+        "sha256": "4df14a0ec68c51fc5ea55f8adede5ec2223a2d924b3902169c0a64fbcaaf1965"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at ten a.m.",
+        "heard": "We open at 9.10 a.m. We close at 10 a.m.",
+        "sha256": "e946da6a554c49d27a89f30d9e2e2805aef964e47e0a7ad5a31958d4db49632a"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+        "sha256": "2156ceef0e51664a524adae7ba1c55419aae96a60483ecdb01d9106271541e84"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 12.50 p.m.",
+        "sha256": "c2eab447a341f49bcd3a3700d32782c0c3c4f591c9febce0584d362dd08e1932"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at three ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 3.10 p.m.",
+        "sha256": "be7934b8c474f0e7d980b729e82e0daeefae24c29d5edea2a01ff3d7e65fc937"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 4.30 p.m.",
+        "sha256": "783c23c3ac19e4c6ff03a859411aeb77135959e7f9f414a624a2d0dbfe00b7f8"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.10 p.m.",
+        "sha256": "0d6d702f5253c73cf4c960246bf772fc9f40538b8aaee2901de4dec5f4f7a69b"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.50 p.m.",
+        "sha256": "465362065962d8808b5d1fe55b27c204531caf15019baf192bc88e055540b573"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.10 a.m. We close at 6.05 p.m.",
+        "sha256": "f6f743d14bfe8cd95fd481aa8093d740e23a4eb7c297daa4a0b4df00111c2c98"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at ten a.m.",
+        "heard": "We open at 9.20 a.m. We close at 10 a.m.",
+        "sha256": "17918b7904baa679a59310fd6f878d4f24786677ff5c91edc389f4f70ef6a440"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.20 a.m. We close at 12.50 p.m.",
+        "sha256": "a1f064686814f2aed77aff20e65af927771acfccf76ac8d1d773e761d95dc33e"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at three ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 3.10 p.m.",
+        "sha256": "262f31284e7ffcf3c3a407decf39d96ed9aeba2c767b2aac00c847606d9b0a7b"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 5.10 p.m.",
+        "sha256": "6a2fb38d7febfc71b338706f5c66b2106568b62580c11e67b79f8f6d6e8e28ea"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.20 a.m. We close at 5.50 p.m.",
+        "sha256": "44614952fe585d5a7e6f728cf1b47c67cbe39cb3469e7828be7a7a4456145247"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.20 a.m. We close at 6 or 5 p.m.",
+        "sha256": "c09a304aab6583d0c8d7c8ddb81bfd7c664907100899b15014a6f8fd720e4356"
+      },
+      {
+        "text": "We open at ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10 a.m. We close at 12.50 p.m.",
+        "sha256": "a115893a29115fa7bac10c9d37851aba495a98eea0cbd32e834ec2870560ec34"
+      },
+      {
+        "text": "We open at ten a.m. We close at three ten p.m.",
+        "heard": "We open at 10 a.m. We close at 3.10 p.m.",
+        "sha256": "3418ac1de6892d174a3b863cb549989a1dd32c3ad059c2e86b333acdcd30b563"
+      },
+      {
+        "text": "We open at ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 10 a.m. We close at 4.30 p.m.",
+        "sha256": "791a4e37c051b6fd5d3bb3aff6ccabbade6cce8a9f21775247a214f4546baecf"
+      },
+      {
+        "text": "We open at ten a.m. We close at five ten p.m.",
+        "heard": "We open at 10 a.m. We close at 5.10 p.m.",
+        "sha256": "5f6697440d79d6f7698461607ba3a2a5a2a43223ff6bc16bbdde06e703d33cb6"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 10.55 a.m. We close at 11.30 a.m.",
+        "sha256": "dc8f4efc649ea7aa9baeece02e04febbc9f975415dc029927f3fae37bbe37461"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 12.50 p.m.",
+        "sha256": "54fdc0237d34dde6aa6c0cd9accc7fedda8581ce9e4db75fecf5991eeb7ef65b"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at three ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 3.10 p.m.",
+        "sha256": "9de556f9d3a70043bf5aa626795631846db8b8cfd85b6e62386b43d7ea861eca"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.10 p.m.",
+        "sha256": "d878cb0d15ae4f677a3c2fe31ad5711049b1b697539980463b390c5e188a73d0"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.50 p.m.",
+        "sha256": "dd7c51932eb5b6009b15fade983340f26dee18813300212e5b1f4b10cc3df3a0"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at four thirty p.m.",
+        "heard": "We open at 11.30am. We close at 4.30pm.",
+        "sha256": "129bf4dd737c14dc5a6e9b8b7f5fd57b9122f420b107060db584acfcf7176a0f"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five ten p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.10 p.m.",
+        "sha256": "1e8be99fb5570262d690fcadcc6cb3595ced0e3ac7744bad0539ab413736559c"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five fifty p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.50 p.m.",
+        "sha256": "04b20860dff5c59fcfe909f051194ab0a1168efb2152c7fc2a0cd951b744d436"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at six oh five p.m.",
+        "heard": "We open at 11.30 a.m. We close at 6 or 5 p.m.",
+        "sha256": "e15ceb267a59303c0c3b5ec710560945d2c6a6d711d7180807b878a5b538b31e"
+      },
+      {
+        "text": "We open at three ten p.m. We close at five ten p.m.",
+        "heard": "We open at 3.10 p.m. We close at 5.10 p.m.",
+        "sha256": "edcd9e3e55d3946208c1dc7fe90ecaa12265bbb9cd127f2cd4a163c3f927a1d5"
+      },
+      {
+        "text": "We open at three ten p.m. We close at five fifty p.m.",
+        "heard": "We open at 3.10 pm. We close at 5.50 pm.",
+        "sha256": "191bee70ca580be17d53b0fe2e615a88fc57547c745843db8258bc7d0de6a376"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at five fifty p.m.",
+        "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+        "sha256": "06ac8aa53a321bcfc5d2da9f8d9d30b435415a75d91e7c9bc194bd449777ed74"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at six oh five p.m.",
+        "heard": "We open at 4.30 p.m. We close at 6.05 p.m.",
+        "sha256": "81ea69e281f8790a6eb754a1e9003f1c4398042f8130e92400e1229dc30b22e8"
+      }
+    ],
+    "pair-together": [
+      {
+        "text": "We open at seven a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7 a.m. We close at 9 20 a.m.",
+        "sha256": "ec67e241e5be2671375c8056a349741a45260ce5e66b216640d3c73a8d0339ff"
+      },
+      {
+        "text": "We open at seven a.m. We close at ten a.m.",
+        "heard": "We open at 7 a.m. We close at 10 a.m.",
+        "sha256": "0c3bd61da76fc41329faf299620dc604008e564cb5d25700b040726ae328a7a9"
+      },
+      {
+        "text": "We open at seven a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7 am. We close at 10.55 am.",
+        "sha256": "065dba454e90d56e36ce1f2ea303c6e3e59975d6e576e9228b6140fafce82dec"
+      },
+      {
+        "text": "We open at seven a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7 a.m. We close at 11.30 a.m.",
+        "sha256": "9d3470eb7b3b64595d6e14a0e1c7e939592e2d7c601b4e0e70a07d22c7dda155"
+      },
+      {
+        "text": "We open at seven a.m. We close at five ten p.m.",
+        "heard": "We open at 7 a.m. We close at 5.10 p.m.",
+        "sha256": "1a1b3d9171648e97b0fd1548624f75eec7e51bbc7839602303c84cfb634317fa"
+      },
+      {
+        "text": "We open at seven a.m. We close at five fifty p.m.",
+        "heard": "We open at 7 a.m. We close at 5.50 p.m.",
+        "sha256": "a768e6725f0cc6e278878ebeff24fd92f3fb39d36603dfcd7e8c3323c420915a"
+      },
+      {
+        "text": "We open at seven a.m. We close at six oh five p.m.",
+        "heard": "We open at 7 a.m. We close at 6.65 p.m.",
+        "sha256": "34eac4d83b1b8ad003c33fa5ad9c1d2f123d625f5ec53c4acfd7cd971bef53ef"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine ten a.m.",
+        "heard": "We open at 7.40 a.m. We close at 9.10 a.m.",
+        "sha256": "422d123da29abc4b4b5c33092b8f3dc8e0c89202f4e954936fcee76a0159ee9e"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at nine twenty a.m.",
+        "heard": "We open at 7.40 a.m. We close at 9.20 a.m.",
+        "sha256": "3151731c06f33c0c6f73b8d4ec12161b3bf23d1572b352b985df99cdf499ca35"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten a.m.",
+        "heard": "We open at 7.40 a.m. We close at 10 a.m.",
+        "sha256": "0bfc4136b0e149be17865e7aa74f456743031a71d3add2a24fe4bbf07fdda0cb"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at ten fifty five a.m.",
+        "heard": "We open at 7.40 a.m. We close at 10.55 a.m.",
+        "sha256": "8934d3b41c290a7d549a83d133a756f6028edd7f19c9d885e04ad65ab525709e"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 7.40 a.m. We close at 11.30 a.m.",
+        "sha256": "76c3d6f6668051ab6a1f8cf2dc1fc0fc6cc17004c009aa567a635fada2283c1d"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at three ten p.m.",
+        "heard": "We open at 7.40 a.m. We close at 3.10 p.m.",
+        "sha256": "5a0c13f73c32154250a42dd4d3cf698c0b0e9022f3ba7544f2b7867f532b699c"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at four thirty p.m.",
+        "heard": "We open at 7.40 AM. We close at 4.30 PM.",
+        "sha256": "38e6bd5ab5b74960293c682cc4ea5f064ebcd6cb40f8f5aedc1184c6b34dba18"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at five ten p.m.",
+        "heard": "We open at 7.40 a.m. We close at 5.10 p.m.",
+        "sha256": "87b6acce7f04d44ff32b878e8b03cdb5097f5c6096b019d6e6c9595428fdcd73"
+      },
+      {
+        "text": "We open at seven forty a.m. We close at six oh five p.m.",
+        "heard": "We open at 7.40 a.m. We close at 6 at 5 p.m.",
+        "sha256": "4f9db5a987183e04dd60593ca31f82b6b1dfece53ca5155e40aaf6b10647ff7c"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at nine twenty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 9.20 a.m.",
+        "sha256": "00b6ac5eae81147184ea3ec388cb562dd65750ff40e89a35b094f1f6a79a9fec"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at ten a.m.",
+        "heard": "We open at 9.10 a.m. We close at 10 a.m.",
+        "sha256": "4f6302f5d6b87d242d729ba9e694b4a9d61d3f95610c199f3f4a122a850804da"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+        "sha256": "84648244b66fee301592080ed6dac57b1ea189c0ce19051522f490d9c08d4290"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 12.50 p.m.",
+        "sha256": "37c3c36aadb60ea99e8ce7e09326f96392c31ac50cee3d8e1263477dcf509837"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at three ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 3.10 p.m.",
+        "sha256": "90edb3aa125c6d1193aa798ea51d3affbf64b6059af8878d4ad5df4e0f4aad0f"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 4.30 p.m.",
+        "sha256": "55f10ddecc3bdfc01c52b3c3a06650c67364894b49d616b27612aeb9d44abdb7"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five ten p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.10 p.m.",
+        "sha256": "6b6c93fff4b273a5a6d40d1aeeb676e3aa4bbe297dd8273d881d0becf89c91ff"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.10 a.m. We close at 5.50 p.m.",
+        "sha256": "171087657d2be945b1832c7e44a4b9ae0f5772fe4fff65a37b7b1ad27d10d09c"
+      },
+      {
+        "text": "We open at nine ten a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.10 a.m. We close at 6.05 p.m.",
+        "sha256": "8f194b73eee8b399d9554f82ea1f6bfe9d609a33be16430ad3e9ec080c99934d"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at ten a.m.",
+        "heard": "We open at 9.20 a.m. We close at 10 a.m.",
+        "sha256": "57c7dd343dc548f0e17f0a4522efdcd47ec36e4314997217e634ae2a2e41c958"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 9.20 a.m. We close at 12.50 p.m.",
+        "sha256": "14e8752db9d473c59cd02ec75ea9ee724ed2f7a17314cdc0793b310586c762b4"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at three ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 3.10 p.m.",
+        "sha256": "8d5e4621f0ec79882c63d5488acbe4186e29c5fd57199afae8f132c2135a23d4"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five ten p.m.",
+        "heard": "We open at 9.20 a.m. We close at 5.10 p.m.",
+        "sha256": "220f03ed7857718a8863b9f4be1c74df99adcf1d4d07e6ecf4dddd0bbe1c27a7"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at five fifty p.m.",
+        "heard": "We open at 9.20 AM. We close at 5.50 PM.",
+        "sha256": "d2f368f8be80fa244bb80fa253aec8bb0f499d77f2130515f294f59aee5a31b8"
+      },
+      {
+        "text": "We open at nine twenty a.m. We close at six oh five p.m.",
+        "heard": "We open at 9.20 a.m. We close at 6 to 5 p.m.",
+        "sha256": "f82e2005337dc26e8a67d01747eca2e4304947be1df47bf092ba71d771a28c82"
+      },
+      {
+        "text": "We open at ten a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10 a.m. We close at 12.50 p.m.",
+        "sha256": "8e5cf3129e0281366d20f157b0e90663b82c0a7fc57d7bb66367b2ee7a0ce50c"
+      },
+      {
+        "text": "We open at ten a.m. We close at three ten p.m.",
+        "heard": "We open at 10 a.m. We close at 3.10 p.m.",
+        "sha256": "6e3dcdf5727bdd89353a5a23cc5e05c3a013c12bafbf03fc14f9d5fece8a482b"
+      },
+      {
+        "text": "We open at ten a.m. We close at four thirty p.m.",
+        "heard": "We open at 10 a.m. We close at 4.30 p.m.",
+        "sha256": "4e799dafe7c4ea5d16b4631a272309aaaefb8ab2a5d9ea583f86643b031e0307"
+      },
+      {
+        "text": "We open at ten a.m. We close at five ten p.m.",
+        "heard": "We open at 10 a.m. We close at 5, 10 p.m.",
+        "sha256": "7970e3bd2c5c064ead86e3726f8bbb75f910d5b112849bc93c903dd618d045bd"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at eleven thirty a.m.",
+        "heard": "We open at 10.55 a.m. We close at 11.30 a.m.",
+        "sha256": "2a83139d69f80c77f6f951fa7fe858a37be3d0e0110226c1c8e1bbbcdc3e4416"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at twelve fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 12.50 p.m.",
+        "sha256": "5cc8d65da337965d9d84dd629b53dd37f986dc27f1852d4588f1bcbd99e494b8"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at three ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 3.10 p.m.",
+        "sha256": "06e419d55f6007a3da63c837b318b1909731aa1dc299ed3ade06d6839f7a584a"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five ten p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.10 p.m.",
+        "sha256": "33bea69f8672613710377fd03415e3034517f7b9c654138c36b4a56b8e119c81"
+      },
+      {
+        "text": "We open at ten fifty five a.m. We close at five fifty p.m.",
+        "heard": "We open at 10.55 a.m. We close at 5.50 p.m.",
+        "sha256": "d9744375a9d6a4ccab7c49660be4825df217cbb1706f956f06055c4566da4893"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at four thirty p.m.",
+        "heard": "We open at 11.30 a.m. We close at 4.30 p.m.",
+        "sha256": "5e8c0973fdfa6ebbc404b604340e06380e0169d48c442201d4765b55a02c83ef"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five ten p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.10 p.m.",
+        "sha256": "1eb206729021f1aecd3f2ab58b81a8211e9dd1ff2e159bed59f28f5724ca6ab8"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at five fifty p.m.",
+        "heard": "We open at 11.30 a.m. We close at 5.50 p.m.",
+        "sha256": "e20ef5b424418f25b7ee7faed4c3558f9862aa4ac14184132d0196449125aa13"
+      },
+      {
+        "text": "We open at eleven thirty a.m. We close at six oh five p.m.",
+        "heard": "We open at 11.30 a.m. We close at 6.05 p.m.",
+        "sha256": "e9dd0c917bc2a3a0b9115e60e821aa6a398341cdc787af9caa4b02743e5724db"
+      },
+      {
+        "text": "We open at three ten p.m. We close at five ten p.m.",
+        "heard": "We open at 3.10 p.m. We close at 5.10 p.m.",
+        "sha256": "8e36dcc4592de9affdb23e6117a31382b63dc36ee4465a0ba226e57e750657a3"
+      },
+      {
+        "text": "We open at three ten p.m. We close at five fifty p.m.",
+        "heard": "We open at 3.10 pm. We close at 5.50 pm.",
+        "sha256": "f5e7722b258dec549bd6e5341673e9c86b84838b1e38a5129153adf2747de437"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at five fifty p.m.",
+        "heard": "We open at 4.30 p.m. We close at 5.50 p.m.",
+        "sha256": "d4c7ab280d2e2e76c7db7857c1e16f954de5655da8a5ac5969d8c00fd4494b5d"
+      },
+      {
+        "text": "We open at four thirty p.m. We close at six oh five p.m.",
+        "heard": "We open at 4.30 pm. We close at 6 to 5 pm.",
+        "sha256": "28b1c429557637ce12eec9441eabe0d81ada77f4c135dd3af4b985e851077f9a"
+      }
+    ],
+    "single-single": [
+      {
+        "text": "Please use room one five three.",
+        "heard": "Please use room 153.",
+        "sha256": "b3b6f5ec96f915f99193cd1e1466c5b7c17453fcbe1c33f998fedbf997d78b0f"
+      },
+      {
+        "text": "Please use room one four zero.",
+        "heard": "Please use room 140.",
+        "sha256": "535a80babb051d240b7b40bf34e54cf75a8dca4f05de58e39ab3f50b9485c592"
+      },
+      {
+        "text": "Please use room one one eight.",
+        "heard": "Please use room 118.",
+        "sha256": "4da28fbfb3b6d5b370929f0d774b3ebe701b9e9dec67b9ba80ef29772707cc45"
+      },
+      {
+        "text": "Please use room one seven nine.",
+        "heard": "Please use room 179.",
+        "sha256": "1b039ef3b524fb2c46d5bcf7917a004454668487d9b56eeeace4cc84dd074d65"
+      },
+      {
+        "text": "Please use room one six three.",
+        "heard": "Please use room 163.",
+        "sha256": "5ef32d4a6955fb3ce64c4417ab805c72278bfd3c35e166493ba6e45f2c6bc531"
+      },
+      {
+        "text": "Please use room one three five.",
+        "heard": "Please use room 135.",
+        "sha256": "b7ad1db9e2e10b3955be44cf5d16fbedb81e526f263fd5501d673f943035fdce"
+      },
+      {
+        "text": "Please use room one two eight.",
+        "heard": "Please use room 128.",
+        "sha256": "dd2f75209d2cd27a60c1c1dc732dc0368836ea03ecd4d6cf767a8eacc9b88cf8"
+      },
+      {
+        "text": "Please use room one zero six.",
+        "heard": "Please use room 106.",
+        "sha256": "35c7dcd8c40b3473c15907a44165d70e225517cd0ed41264802a954625d1b217"
+      },
+      {
+        "text": "Please use room one zero two.",
+        "heard": "Please use room 102.",
+        "sha256": "e2e9910e77c98ac9c8852ae68cf7fb8a865aea46b34f462f20ebc0bd7c24ce5e"
+      },
+      {
+        "text": "Please use room three eight seven.",
+        "heard": "Please use room 387.",
+        "sha256": "9836f8d903da6b267fc127ad6afcad5b92410af215f774b479009825dac94434"
+      },
+      {
+        "text": "Please use room three eight six.",
+        "heard": "Please use room 3 at sex.",
+        "sha256": "590bcf7598ebf1b645d1d249c4b840fd860c3342b1b2f819e8b4cf873ea69081"
+      },
+      {
+        "text": "Please use room three four nine.",
+        "heard": "Please use room 349.",
+        "sha256": "f09d156f32080a8ea69fd2c7ced7d30d7c04cd9304a62832d21aad145a27df96"
+      },
+      {
+        "text": "Please use room three four seven.",
+        "heard": "Please use room 347.",
+        "sha256": "5ba7851fc0686695315d136c07b37a0818d23e5a26d31b2dc9cfa67816878cd1"
+      },
+      {
+        "text": "Please use room three nine seven.",
+        "heard": "Please use Room 397.",
+        "sha256": "d2beb208a9f71bc545b361e1305bb52fe5fe5e0d7a0c87fcc9eb4f66d87cbbcd"
+      },
+      {
+        "text": "Please use room three nine six.",
+        "heard": "Please use Room 396.",
+        "sha256": "b262746d895bc131af8b1e0fe817a672f9be1dfbeb3723409ce47b5d6ef2b846"
+      },
+      {
+        "text": "Please use room three one seven.",
+        "heard": "Please use room 317.",
+        "sha256": "9f84f5bee796b8d9c16d2f665800d30e9124e24662b5723d4fcdacd6a7ba4289"
+      },
+      {
+        "text": "Please use room three seven six.",
+        "heard": "Please use room 376.",
+        "sha256": "cb45c62c47532b352451d176dfa803b2f2738562a32a52dd85c69e3bb802fb56"
+      },
+      {
+        "text": "Please use room three six nine.",
+        "heard": "Please use room 369.",
+        "sha256": "392c48ed3ff2621116c89eba5e32ceb82e7f995906cc5e253f01dd21ca3d9b94"
+      },
+      {
+        "text": "Please use room three zero five.",
+        "heard": "Please use room 305.",
+        "sha256": "f2e3763c2f716ef38a1ffe20e4eb742fd1d14e3117d61f036b2b9758803b33d2"
+      },
+      {
+        "text": "Please use room two five four.",
+        "heard": "Please use room 254.",
+        "sha256": "596bb0df7501c687217d0fe3a724090b7bdf3afa980056930ab010cd46630f4b"
+      },
+      {
+        "text": "Please use room two five nine.",
+        "heard": "Please use room 259.",
+        "sha256": "2e48762028895478a90a5d106b5c31401c681b588def3f6f562bb9c4a286a8d5"
+      },
+      {
+        "text": "Please use room two nine three.",
+        "heard": "Please use room 293.",
+        "sha256": "c5e0f8fa4e758e3d2a72f820baaf1edc9a5dbaa046ecc0468b707a402b8fdec3"
+      },
+      {
+        "text": "Please use room two seven six.",
+        "heard": "Please use Room 276.",
+        "sha256": "8d331a3295273185a70d09a22294237ee340f53727a89903d9b2245f4c7328c4"
+      },
+      {
+        "text": "Please use room two three four.",
+        "heard": "Please use Room 234.",
+        "sha256": "9ac9e51e3cb12af9972d1e85d4536234f23f60207a9076223a6c36836c32cb3f"
+      },
+      {
+        "text": "Please use room two two nine.",
+        "heard": "Please use Room 229.",
+        "sha256": "b1b9510d54bae97966313ae53a6a547c48145bfdc0ba839bc9948aef8d9b8a5d"
+      },
+      {
+        "text": "We close at eleven thirty a.m.",
+        "heard": "We close at 11.30 a.m.",
+        "sha256": "e6f837473c35017ccce0464f80d06d63ebb6d6b25418f06d9f329f4e4f965315"
+      },
+      {
+        "text": "We close at five fifty p.m.",
+        "heard": "We close at 5.50 p.m.",
+        "sha256": "682a0c2212ed955c2d54beadbd2a41c96895fd626329c11d69c8cc44f5906ae6"
+      },
+      {
+        "text": "We close at five ten p.m.",
+        "heard": "We close at 5.10 p.m.",
+        "sha256": "b6ef800525d9070024cd9452e113a303236a708ff7078f8b9e2533067288562c"
+      },
+      {
+        "text": "We close at four thirty p.m.",
+        "heard": "We close at 4.30 p.m.",
+        "sha256": "91302cc1800e9945606e01463b869f3195add36dee20cfd2b904636d07f9b901"
+      },
+      {
+        "text": "We close at nine ten a.m.",
+        "heard": "We close at 9.10 a.m.",
+        "sha256": "bb11d26c5f1da608ac2d2f5267889b3258c8c5213d110f39ed127a77e850b1e9"
+      },
+      {
+        "text": "We close at nine twenty a.m.",
+        "heard": "We close at 9.20 AM.",
+        "sha256": "ae34318efaf2d748f5e8f4bba9ae0a48c2f4c1912375991b99720cadb296c9db"
+      },
+      {
+        "text": "We close at seven a.m.",
+        "heard": "We close at 7 a.m.",
+        "sha256": "d8ce5fc25c0d36fc7074d6a25ba0fc32143b4a6e398d23f392c2e2a9f7d553ce"
+      },
+      {
+        "text": "We close at seven forty a.m.",
+        "heard": "We close at 7.40 AM.",
+        "sha256": "2d97340c6e8da26a201108dd2b7207341b0941b5015b337e04b65bf7f61d35b5"
+      },
+      {
+        "text": "We close at six oh five p.m.",
+        "heard": "We close at 6 or 5 p.m.",
+        "sha256": "3bbf8b1e01331d9566f7be3b746923909d503586f2354e963278ee16619cd9e6"
+      },
+      {
+        "text": "We close at ten a.m.",
+        "heard": "We close at 10 a.m.",
+        "sha256": "fd6ecbee1c0a1869fdafa4ab9603bc608e3697d080b8b25f23e0bd06ba9402b5"
+      },
+      {
+        "text": "We close at ten fifty five a.m.",
+        "heard": "We close at 10.55 a.m.",
+        "sha256": "3edb384e946456943c49f3aece7fc344ab95e0feb5438300769f792d389e7de6"
+      },
+      {
+        "text": "We close at three ten p.m.",
+        "heard": "We close at 3.10 PM.",
+        "sha256": "eb932c57118eb761be2c6edc51d46083cdb35734b76bfa8a762e493ac8164354"
+      },
+      {
+        "text": "We close at twelve fifty p.m.",
+        "heard": "We close at 12.50 p.m.",
+        "sha256": "de5ec46e8a637c63b08a0743b0c08b88c40b9651f70b584304a884b49609b4b1"
+      },
+      {
+        "text": "We open at eleven thirty a.m.",
+        "heard": "We open at 11.30 a.m.",
+        "sha256": "fd25d7e6bb276d1c39f711c6def4014839226b10598ffd378ea375d8083de4ae"
+      },
+      {
+        "text": "We open at five fifty p.m.",
+        "heard": "We open at 5.50pm.",
+        "sha256": "87c3190c0e846dd5eda80d8ae77c95b8dc4ad94b0a257370e4587e8c4c1679bf"
+      },
+      {
+        "text": "We open at five ten p.m.",
+        "heard": "We open at 5.10pm.",
+        "sha256": "a8c63ce29e6fab2da0440ca0a5d83ef541a6ffcfc7660fbacbf85908413a872f"
+      },
+      {
+        "text": "We open at four thirty p.m.",
+        "heard": "We open at 4.30 p.m.",
+        "sha256": "0d911e464a3b0248847e865052efe2b4aeae3cc4929320695a13fcc88c841ba4"
+      },
+      {
+        "text": "We open at nine ten a.m.",
+        "heard": "We open at 9.10 a.m.",
+        "sha256": "c0962382ba2eb476d80addff4e83b7b4ebeed91db3dcb7989b04804855d38759"
+      },
+      {
+        "text": "We open at nine twenty a.m.",
+        "heard": "We open at 9.20 a.m.",
+        "sha256": "a319cfb3e55b00ff58ca406f83ac8f194ecb487e4d4ec87c3635b5d72e5ba0be"
+      },
+      {
+        "text": "We open at seven a.m.",
+        "heard": "We open at 7 a.m.",
+        "sha256": "09030467976243b66e5ad66f03c4f9b189821c6810c7da7affab2abcbe1ed73b"
+      },
+      {
+        "text": "We open at seven forty a.m.",
+        "heard": "We open at 7.40 a.m.",
+        "sha256": "f29ffd968c19f3d157623efc46d1d37d2cef3afc7d66ce9427786eb337b383c4"
+      },
+      {
+        "text": "We open at six oh five p.m.",
+        "heard": "We open at 6.05 p.m.",
+        "sha256": "eba90a64a8f6a301add57f3898c697e8b96172e3ddfcceafb8c944e034214366"
+      },
+      {
+        "text": "We open at ten a.m.",
+        "heard": "We open at 10 a.m.",
+        "sha256": "078074738bc746d70ea921c598bbc52510de4b6124df160328e479c4fa261b28"
+      },
+      {
+        "text": "We open at ten fifty five a.m.",
+        "heard": "We open at 10.55 a.m.",
+        "sha256": "3a8e5fddf4eb178a3e2072e379a2fb53c5d0b4a66142b7779a0e7565c0cdd754"
+      },
+      {
+        "text": "We open at three ten p.m.",
+        "heard": "We open at 3.10 p.m.",
+        "sha256": "724811ba74361b453b80412140257dc0e62852bcafa0620e74848c550ced02fb"
+      },
+      {
+        "text": "We open at twelve fifty p.m.",
+        "heard": "We open at 12.50 pm.",
+        "sha256": "bf4cf083f7fe39d6aaf388820fba8323a0596fbfa4bb59d1c6c3b319f850307d"
+      }
+    ],
+    "abstention-single": [
+      {
+        "text": "I don't know.",
+        "heard": "I don't know.",
+        "sha256": "110b4881660e27d58659a7947009d60eaea1711fcad32b6fa4862b778e1d265f"
+      }
+    ]
+  }
+}

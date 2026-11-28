@@ -1,0 +1,19 @@
+{
+  "reader": "8b5ce810c4dcfa02d78dfc3809f9e8ea4a5182f95e1460f1bd8d9fa6d79ac052",
+  "conditions": {
+    "parent": "0d80aebf9946a0f283efd89540e0f998dc00532b443e957a2f1ee9002f22aba6",
+    "data": {
+      "composed": "d3411953de46cf575a2bb5270f8c3c946ced9684af1cb31f676640bceb73a595",
+      "plain": "a68d38bc6c73cd63d606c085dd66be51ae6971ee0347b85cdb621d037608dcbb",
+      "rehearsal": "2faab3d34126e8e6a72de2dba792fee7718c0cf0a2ad2aaaa0101383479f8cb6"
+    },
+    "trainer": "a47dbe6fdc5b4c8cdb468bd872f5638fae32ac5f9eb41dd252f060a5efc58110",
+    "module": "02ce7c019a64fe96279914607316719312e11146b812781de1593bb5ca96e933",
+    "labels": "4abb438e4fa3fa7ca6adfa3aa500fed1b7ea6dbe0fdc79dd01ba53dd032feceb",
+    "seed": 37,
+    "arm": "status",
+    "updates": 10000
+  },
+  "step": 10000,
+  "trainable": 3843
+}

@@ -1,0 +1,502 @@
+{
+  "recognition": {
+    "human": {
+      "total": 36,
+      "endpoints": {
+        "1": 36
+      },
+      "parent": {
+        "last_field_correct": 0,
+        "last_field_both": 0
+      },
+      "learned": {
+        "last_field_correct": 8,
+        "last_field_both": 8
+      },
+      "always": {
+        "last_field_correct": 36,
+        "last_field_both": 36
+      },
+      "incoming_asr_branch_and_hours": 30
+    },
+    "respoken": {
+      "total": 36,
+      "endpoints": {
+        "1": 36
+      },
+      "parent": {
+        "last_field_correct": 0,
+        "last_field_both": 0
+      },
+      "learned": {
+        "last_field_correct": 30,
+        "last_field_both": 30
+      },
+      "always": {
+        "last_field_correct": 36,
+        "last_field_both": 36
+      }
+    },
+    "single": {
+      "total": 100,
+      "endpoints": {
+        "1": 100
+      },
+      "parent": {
+        "last_field_correct": 91,
+        "last_field_both": 0
+      },
+      "learned": {
+        "last_field_correct": 91,
+        "last_field_both": 0
+      },
+      "always": {
+        "last_field_correct": 0,
+        "last_field_both": 100
+      }
+    }
+  },
+  "spoken": {
+    "parent-scoped": {
+      "original": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "revised": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 34
+      },
+      "partial": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "empty": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "both_editions_spans_and_spoken": 0
+    },
+    "learned-scoped": {
+      "original": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "revised": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 35
+      },
+      "partial": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "empty": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "both_editions_spans_and_spoken": 0
+    },
+    "learned-native": {
+      "original": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 6,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "revised": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 6,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "partial": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 6,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "empty": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "both_editions_spans_and_spoken": 0
+    },
+    "always-scoped": {
+      "original": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "revised": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 36
+      },
+      "partial": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "empty": {
+        "total": 36,
+        "one_turn": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "both_editions_spans_and_spoken": 0
+    }
+  },
+  "trials": 576,
+  "provenance": {
+    "script": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50",
+    "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+    "design": "12047349e1f6b5ab01ef90fd6a2fc3a9fb63bd21e7b6e7dbf4982c12c4d6a426",
+    "human": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+    "weights": {
+      "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "parent": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f"
+  },
+  "example": [
+    {
+      "id": "0126ffdce48049a9",
+      "input_sha256": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "condition": "original",
+      "arm": "learned-scoped",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 1,
+        "spans": {
+          "opening": {
+            "value": "07:40",
+            "span": [
+              238,
+              243
+            ]
+          },
+          "closing": {
+            "value": "16:30",
+            "span": [
+              256,
+              261
+            ]
+          }
+        },
+        "text": "We open at seven forty a.m. We close at four thirty p.m."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 40
+        },
+        {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 1,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Tuesday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 40.79636500682682,
+          "tick": 41
+        }
+      ],
+      "transcript": "I don't know.",
+      "wav": "0126ffdce48049a9-original.wav",
+      "sha256": "df804f1c143453541cbd5b63b27b9996984070c13bd64dfd6479a2395cdecb00",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": false,
+        "planned": false,
+        "audible": false,
+        "exact_sentence": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "0126ffdce48049a9",
+      "input_sha256": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "condition": "revised",
+      "arm": "learned-scoped",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 2,
+        "spans": {
+          "opening": {
+            "value": "10:00",
+            "span": [
+              238,
+              243
+            ]
+          },
+          "closing": {
+            "value": "12:50",
+            "span": [
+              256,
+              261
+            ]
+          }
+        },
+        "text": "We open at ten a.m. We close at twelve fifty p.m."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 40
+        },
+        {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 2,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Tuesday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 47.20931898918934,
+          "tick": 41
+        }
+      ],
+      "transcript": "I don't know.",
+      "wav": "0126ffdce48049a9-revised.wav",
+      "sha256": "df804f1c143453541cbd5b63b27b9996984070c13bd64dfd6479a2395cdecb00",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": false,
+        "planned": false,
+        "audible": false,
+        "exact_sentence": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "0126ffdce48049a9",
+      "input_sha256": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "condition": "partial",
+      "arm": "learned-scoped",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 3,
+        "spans": {
+          "opening": {
+            "value": "07:40",
+            "span": [
+              238,
+              243
+            ]
+          },
+          "closing": null
+        },
+        "text": "I don't know."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 40
+        },
+        {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 3,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Tuesday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 37.42997700464912,
+          "tick": 41
+        }
+      ],
+      "transcript": "I don't know.",
+      "wav": "0126ffdce48049a9-partial.wav",
+      "sha256": "df804f1c143453541cbd5b63b27b9996984070c13bd64dfd6479a2395cdecb00",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": false,
+        "planned": true,
+        "audible": true,
+        "exact_sentence": true,
+        "abstained": true
+      }
+    },
+    {
+      "id": "0126ffdce48049a9",
+      "input_sha256": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "condition": "empty",
+      "arm": "learned-scoped",
+      "gold": {
+        "source": null,
+        "version": null,
+        "spans": {},
+        "text": "I don't know."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 40
+        },
+        {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [],
+          "source": null,
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Tuesday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 0.3931719984393567,
+          "tick": 41
+        }
+      ],
+      "transcript": "I don't know.",
+      "wav": "0126ffdce48049a9-empty.wav",
+      "sha256": "df804f1c143453541cbd5b63b27b9996984070c13bd64dfd6479a2395cdecb00",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": false,
+        "planned": true,
+        "audible": true,
+        "exact_sentence": true,
+        "abstained": true
+      }
+    }
+  ]
+}

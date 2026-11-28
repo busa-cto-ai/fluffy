@@ -1,0 +1,276 @@
+{
+  "source": "Gridspace-Stanford HarperValleyBank",
+  "attribution": "Mike Wu, Jonathan Nafziger, Anthony Scodary and Andrew Maas",
+  "revision": "0bd721e877c4a85d8c13ff837e68661ea6200a98",
+  "license": "CC BY 4.0",
+  "license_url": "https://github.com/cricketclub/gridspace-stanford-harper-valley/blob/0bd721e877c4a85d8c13ff837e68661ea6200a98/LICENSE",
+  "use": "Held-out gate false-positive control. One greeting, short acknowledgment or closing per existing evaluation caller with an eligible turn.",
+  "rows": [
+    {
+      "id": "0126ffdce48049a9",
+      "speaker": 57,
+      "text": "okay thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 16,
+      "crop_ms": [
+        35350,
+        36860
+      ],
+      "source_sha256": "8d613efd1e1c140dee9b7cf4305482c26227cf91406e9fb0fc72849373560c8c",
+      "wav_sha256": "81adf5ea43baf2ac92b8701964a8c214cc1b0073dd0e6928d829b88bcb349d50"
+    },
+    {
+      "id": "04a1020bb9bc4a45",
+      "speaker": 38,
+      "text": "you have a great day",
+      "language": "en",
+      "split": "development",
+      "segment": 21,
+      "crop_ms": [
+        45320,
+        46710
+      ],
+      "source_sha256": "253111a899697c8ab1de39524e067817f313013382d73ec252440ba712d65170",
+      "wav_sha256": "00e7717142d26f2db36f9d0d60043f565688d29907bd39c926ca00fbb265baa9"
+    },
+    {
+      "id": "07c661a60f194d1b",
+      "speaker": 11,
+      "text": "no that's it thank you very much",
+      "language": "en",
+      "split": "development",
+      "segment": 9,
+      "crop_ms": [
+        30720,
+        33040
+      ],
+      "source_sha256": "34fab35b95146ff128623eedc0bb5a3958ac30ac3299502f91cd550779d843d8",
+      "wav_sha256": "44850cd836db06a178ec63e2e22abf55a958e15095a9a5c07a080852c1fa277e"
+    },
+    {
+      "id": "0ade4b6adcf941f0",
+      "speaker": 60,
+      "text": "you too thank you bye bye",
+      "language": "en",
+      "split": "development",
+      "segment": 10,
+      "crop_ms": [
+        35220,
+        36790
+      ],
+      "source_sha256": "d2722951581d0e07cf2368d4780dad34fdc57c2436040a2b066530c63944ab06",
+      "wav_sha256": "2d220881ecfa3b2c6976189ffd84fd1f6f529b6cc1ce1ddfb131199845806582"
+    },
+    {
+      "id": "0d48b37580c94ea6",
+      "speaker": 0,
+      "text": "okay great thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 6,
+      "crop_ms": [
+        33390,
+        34870
+      ],
+      "source_sha256": "6e25cf0545e9c6337a1d48ad6909c2825e4b363ec2dfd996c7a82de244301a45",
+      "wav_sha256": "2568f2f83f64e63e97a36c730c95b5d1b30e82bc72251ad21692c218563461cb"
+    },
+    {
+      "id": "0d7efd9a397e4e02",
+      "speaker": 32,
+      "text": "thank you you too",
+      "language": "en",
+      "split": "development",
+      "segment": 13,
+      "crop_ms": [
+        34819,
+        36059
+      ],
+      "source_sha256": "47d2de3504b581b1b79ace9f33a5837c29fc161307de5342c7ea70c15e1e409f",
+      "wav_sha256": "08da64aed0a0db3781def30483a9dcee1c891bc781825fc98fc014b651c69cd0"
+    },
+    {
+      "id": "10161def7657450f",
+      "speaker": 48,
+      "text": "okay um",
+      "language": "en",
+      "split": "development",
+      "segment": 5,
+      "crop_ms": [
+        24290,
+        26040
+      ],
+      "source_sha256": "3b64429996a3a3c64022df630af1c2d784a2152c3f7aa4bc6e5c3f0b1ee278de",
+      "wav_sha256": "95adcc52cf9ae9eff3ee74450e639ff7198ead87461c97c71807435219549c25"
+    },
+    {
+      "id": "160200fdf7aa42c2",
+      "speaker": 29,
+      "text": "alright thanks",
+      "language": "en",
+      "split": "development",
+      "segment": 6,
+      "crop_ms": [
+        37580,
+        38790
+      ],
+      "source_sha256": "34548444695f4fe41b39accd3c43ec0520571b5f04718ad3b803eca117752690",
+      "wav_sha256": "839d0c3f0a44392fd71553c10146097e00b2fe74e37e3b3630ffa321229f1842"
+    },
+    {
+      "id": "466b7f9ee32b438d",
+      "speaker": 58,
+      "text": "okay you too",
+      "language": "en",
+      "split": "development",
+      "segment": 12,
+      "crop_ms": [
+        35990,
+        37770
+      ],
+      "source_sha256": "66db44b04d2087d2af142d88e916ac788bb76d6c95f4ca7cdd5cf73173c907f0",
+      "wav_sha256": "d7a50ba9be574c62098aeb7b6eaef66457efcca8590e0aae5036a4757ce77f9e"
+    },
+    {
+      "id": "4dbb9033cf4146bd",
+      "speaker": 19,
+      "text": "no thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 7,
+      "crop_ms": [
+        31420,
+        32720
+      ],
+      "source_sha256": "3a02032ca4de71ca66fc872645f2a80010b67e3c6e0fca4213fce11d0df007a6",
+      "wav_sha256": "adc9c02410b7d934ad42b908671428d9a23216c91fe2cbc538bca7488b3fd5e1"
+    },
+    {
+      "id": "53087739bb1b4dbb",
+      "speaker": 28,
+      "text": "okay thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 9,
+      "crop_ms": [
+        30020,
+        31140
+      ],
+      "source_sha256": "4adb3f67d90122f1ccd05fb46f4debc4d34c22d2ddf339f4032291c7adc33607",
+      "wav_sha256": "2a6d2016e1da7f0cfb83558fc8c50c5f28b1d89ec6a4c5c187a317f0dd3950b7"
+    },
+    {
+      "id": "59a8fcb538f847b9",
+      "speaker": 53,
+      "text": "okay perfect thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 16,
+      "crop_ms": [
+        43130,
+        45000
+      ],
+      "source_sha256": "23dd9b7d679ba53e0bdfc0661505fe04fd1e73780e60dc4da87072cead13f9e5",
+      "wav_sha256": "d86a44ec4035588bd83f94fb2470eed469f3ca9ccd7de17fd39de0129033a909"
+    },
+    {
+      "id": "781b722c46b84ad2",
+      "speaker": 17,
+      "text": "you too bye",
+      "language": "en",
+      "split": "development",
+      "segment": 15,
+      "crop_ms": [
+        36590,
+        37920
+      ],
+      "source_sha256": "37bbc81428246f85d7cff0c0bcb2afdf752824f7a60abb60be8e3f38180763f5",
+      "wav_sha256": "3f869221d7e91803c34fa7e783d68d539b204ab12f2828f91b1240be4164706c"
+    },
+    {
+      "id": "7eb84995a3614310",
+      "speaker": 51,
+      "text": "you too bye",
+      "language": "en",
+      "split": "development",
+      "segment": 12,
+      "crop_ms": [
+        52090,
+        53360
+      ],
+      "source_sha256": "455f8842625fbfe940f12bf642d595c82bb60d346f3256e20de7dfbdd11931f3",
+      "wav_sha256": "8b8bdefffc87d7639017ad7ed0253b4146104b0118f4dcc8d2e5925dbd75ee32"
+    },
+    {
+      "id": "8b45f167c0b44b41",
+      "speaker": 31,
+      "text": "no that's all thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 7,
+      "crop_ms": [
+        30720,
+        32170
+      ],
+      "source_sha256": "e9b5e96fd8b375ced0e056c5af06c7006cd948a1ab4ca2695d837f2792744503",
+      "wav_sha256": "934a3cf5be08e0d51ee8aa08846167e8e2fd8e36a74279d7ea13c7b224d93cdc"
+    },
+    {
+      "id": "907e2a39de0440c4",
+      "speaker": 8,
+      "text": "no thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 8,
+      "crop_ms": [
+        28090,
+        29240
+      ],
+      "source_sha256": "99fa7764b8135a524a2d513ccbc1a48251ae739d4ebdc71ec4f31035dbb40ddd",
+      "wav_sha256": "15db7e8a3d95aebbc46fddc54cc50eed5d73e947cceee5582d28d3a7de785033"
+    },
+    {
+      "id": "a65d6d27c9dd442d",
+      "speaker": 15,
+      "text": "no that's it thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 10,
+      "crop_ms": [
+        30220,
+        32450
+      ],
+      "source_sha256": "94de59e4e15cd606a06b10b32e6019cc3bf7923c11931bedca8c98e662358d5a",
+      "wav_sha256": "f81ac3d06513c6a501aed36794ba18a0d108ac8458a9324540eb135e4e4c80f7"
+    },
+    {
+      "id": "dff3c647104c4d10",
+      "speaker": 59,
+      "text": "uh no that's all today",
+      "language": "en",
+      "split": "development",
+      "segment": 7,
+      "crop_ms": [
+        21610,
+        23480
+      ],
+      "source_sha256": "f2e7531d069fce37db839938183e29c5015de7c71746335491b475e4b0f51d14",
+      "wav_sha256": "b84c22bdd103a20992e0f8aa23ffafe090a729873814aa985ef6fafa0f15a444"
+    },
+    {
+      "id": "f39aaffdd5d046b1",
+      "speaker": 25,
+      "text": "okay thank you",
+      "language": "en",
+      "split": "development",
+      "segment": 12,
+      "crop_ms": [
+        33606,
+        35236
+      ],
+      "source_sha256": "5531b2a249461ac21ef00664a76d4c08b2871e524bec0f07e8701420ea9975aa",
+      "wav_sha256": "078c833096d1de57303b764ba1a36967b723a79933c28d125e97d24a10984557"
+    }
+  ]
+}

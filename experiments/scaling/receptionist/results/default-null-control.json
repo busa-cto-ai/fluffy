@@ -1,0 +1,89 @@
+{
+  "calibration": "48 separate synthetic training-vocabulary default-rule schedules, each in two editions. Select offsets matching at least the trained reader's calibration missing-field null count.",
+  "offsets": {
+    "shared": -10.098787307739258,
+    "per_field": {
+      "opening": -10.098787307739258,
+      "closing": -15.13774585723877,
+      "room": -7.877187252044678
+    }
+  },
+  "calibration_scores": {
+    "parent": {
+      "exact": 455,
+      "supported": 1068,
+      "null": 366,
+      "missing": 372
+    },
+    "shared_offset": {
+      "exact": 848,
+      "supported": 1068,
+      "null": 314,
+      "missing": 372
+    },
+    "per_field_offsets": {
+      "exact": 888,
+      "supported": 1068,
+      "null": 314,
+      "missing": 372
+    },
+    "trained": {
+      "exact": 1034,
+      "supported": 1068,
+      "null": 313,
+      "missing": 372
+    }
+  },
+  "default": {
+    "parent": {
+      "exact": 488,
+      "supported": 1424,
+      "null": 488,
+      "missing": 496
+    },
+    "shared_offset": {
+      "exact": 997,
+      "supported": 1424,
+      "null": 404,
+      "missing": 496
+    },
+    "per_field_offsets": {
+      "exact": 1027,
+      "supported": 1424,
+      "null": 418,
+      "missing": 496
+    },
+    "trained": {
+      "exact": 894,
+      "supported": 1424,
+      "null": 484,
+      "missing": 496
+    }
+  },
+  "daily": {
+    "parent": {
+      "exact": 1409,
+      "supported": 1424,
+      "null": 314,
+      "missing": 496
+    },
+    "shared_offset": {
+      "exact": 1409,
+      "supported": 1424,
+      "null": 173,
+      "missing": 496
+    },
+    "per_field_offsets": {
+      "exact": 1409,
+      "supported": 1424,
+      "null": 200,
+      "missing": 496
+    },
+    "trained": {
+      "exact": 1370,
+      "supported": 1424,
+      "null": 464,
+      "missing": 496
+    }
+  }
+}

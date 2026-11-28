@@ -1,0 +1,223 @@
+{
+  "design": "2910f6ab61c8ab488361394c7ebf7ed59b70810895b300839fbc2188d042bbe0",
+  "development_books": 96,
+  "retention_partition": "previous calibration controls",
+  "arms": {
+    "parent": {
+      "weights": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "matched_24_audio_scripts_with_correct_request": {
+        "correct_reply": {
+          "intact": 14,
+          "revised": 11,
+          "requested_deleted": 18,
+          "other_deleted": 13
+        },
+        "all_four": 7
+      },
+      "target_spoken_text_correct": {
+        "intact": 52,
+        "revised": 46,
+        "requested_deleted": 81,
+        "other_deleted": 44
+      },
+      "target_wrong_fact": {
+        "intact": 10,
+        "revised": 17,
+        "requested_deleted": 15,
+        "other_deleted": 22
+      },
+      "correct_values_recovered_after_parent_null": 0,
+      "correct_values_lost_to_new_null": 0,
+      "new_wrong_facts_after_parent_null": 0,
+      "parent_wrong_facts_suppressed": 0,
+      "paired_changes": {
+        "supported_correct": {
+          "difference": 0,
+          "paired_book_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_facts": {
+          "difference": 0,
+          "paired_book_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_wrong": {
+          "difference": 0,
+          "paired_book_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "target_all_four": {
+          "difference": 0,
+          "paired_book_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "retention": {
+        "ordinary": {
+          "queries": 720,
+          "accepted": 600,
+          "exact": 720,
+          "wrong_facts": 0
+        },
+        "archive": {
+          "queries": 720,
+          "accepted": 475,
+          "exact": 675,
+          "wrong_facts": 16
+        }
+      }
+    },
+    "confidence": {
+      "weights": "947dd58c18e10dee80e44740c04735074a6e3d32463e14c00f2eaa76a83c8f1f",
+      "matched_24_audio_scripts_with_correct_request": {
+        "correct_reply": {
+          "intact": 11,
+          "revised": 9,
+          "requested_deleted": 20,
+          "other_deleted": 11
+        },
+        "all_four": 7
+      },
+      "target_spoken_text_correct": {
+        "intact": 40,
+        "revised": 42,
+        "requested_deleted": 85,
+        "other_deleted": 42
+      },
+      "target_wrong_fact": {
+        "intact": 4,
+        "revised": 9,
+        "requested_deleted": 11,
+        "other_deleted": 10
+      },
+      "correct_values_recovered_after_parent_null": 212,
+      "correct_values_lost_to_new_null": 473,
+      "new_wrong_facts_after_parent_null": 28,
+      "parent_wrong_facts_suppressed": 450,
+      "paired_changes": {
+        "supported_correct": {
+          "difference": -261,
+          "paired_book_bootstrap_95_interval": [
+            -365.0,
+            -160.0
+          ]
+        },
+        "wrong_facts": {
+          "difference": -422,
+          "paired_book_bootstrap_95_interval": [
+            -538.0250244140625,
+            -313.0
+          ]
+        },
+        "missing_wrong": {
+          "difference": -34,
+          "paired_book_bootstrap_95_interval": [
+            -56.0,
+            -15.0
+          ]
+        },
+        "target_all_four": {
+          "difference": 0,
+          "paired_book_bootstrap_95_interval": [
+            -6.0,
+            6.0
+          ]
+        }
+      },
+      "retention": {
+        "ordinary": {
+          "queries": 720,
+          "accepted": 600,
+          "exact": 720,
+          "wrong_facts": 0
+        },
+        "archive": {
+          "queries": 720,
+          "accepted": 468,
+          "exact": 690,
+          "wrong_facts": 16
+        }
+      }
+    },
+    "span": {
+      "weights": "29c18f58a558dd41099c37ad297fc5f89e7a735978a571d6fdc2a98c69f28887",
+      "matched_24_audio_scripts_with_correct_request": {
+        "correct_reply": {
+          "intact": 15,
+          "revised": 13,
+          "requested_deleted": 18,
+          "other_deleted": 10
+        },
+        "all_four": 6
+      },
+      "target_spoken_text_correct": {
+        "intact": 54,
+        "revised": 49,
+        "requested_deleted": 77,
+        "other_deleted": 42
+      },
+      "target_wrong_fact": {
+        "intact": 9,
+        "revised": 23,
+        "requested_deleted": 19,
+        "other_deleted": 13
+      },
+      "correct_values_recovered_after_parent_null": 678,
+      "correct_values_lost_to_new_null": 397,
+      "new_wrong_facts_after_parent_null": 227,
+      "parent_wrong_facts_suppressed": 259,
+      "paired_changes": {
+        "supported_correct": {
+          "difference": 281,
+          "paired_book_bootstrap_95_interval": [
+            90.9749984741211,
+            463.0
+          ]
+        },
+        "wrong_facts": {
+          "difference": -32,
+          "paired_book_bootstrap_95_interval": [
+            -110.0,
+            44.0
+          ]
+        },
+        "missing_wrong": {
+          "difference": -12,
+          "paired_book_bootstrap_95_interval": [
+            -39.0,
+            12.0
+          ]
+        },
+        "target_all_four": {
+          "difference": -4,
+          "paired_book_bootstrap_95_interval": [
+            -12.0,
+            4.0
+          ]
+        }
+      },
+      "retention": {
+        "ordinary": {
+          "queries": 720,
+          "accepted": 594,
+          "exact": 714,
+          "wrong_facts": 0
+        },
+        "archive": {
+          "queries": 720,
+          "accepted": 449,
+          "exact": 684,
+          "wrong_facts": 18
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "fit_schedules": 192,
+  "confirmation_schedules": 60,
+  "fit_start": 24000,
+  "confirmation_start": 42000,
+  "steps": 6000,
+  "seed": 69123,
+  "fit_markers": {
+    "edition": [
+      ["The rule currently in force", "The withdrawn rule"],
+      ["Under today's approved policy", "Under the former policy"],
+      ["Effective instruction", "Obsolete instruction"],
+      ["What staff must do now", "What staff used to do"]
+    ],
+    "audience": [
+      ["For visitor appointments", "For staff training sessions"],
+      ["When scheduling visitors", "When scheduling repairs"],
+      ["Public reception rule", "Internal catering rule"],
+      ["For guests visiting the desk", "For equipment maintenance only"]
+    ]
+  },
+  "confirmation_markers": {
+    "edition": [
+      ["Under the policy now in effect", "Under a policy since revoked"],
+      ["This instruction is binding today", "This instruction has lapsed"],
+      ["The latest directive reads", "The superseded directive read"]
+    ],
+    "audience": [
+      ["When handling a guest appointment", "When handling a personnel briefing"],
+      ["For members of the public", "For building repairs only"],
+      ["In the visitor booking procedure", "In the cleaning crew procedure"]
+    ]
+  }
+}

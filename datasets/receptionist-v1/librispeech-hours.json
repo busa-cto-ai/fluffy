@@ -1,0 +1,324 @@
+{
+  "source": "OpenSLR 12, LibriSpeech train-clean-100",
+  "language": "en",
+  "role": "input, auxiliary word recognition only",
+  "review": "Selected English publisher transcripts. Preparation matches the source identifier and native digest to the pinned catalogue, hashes the prepared 24 kHz WAV, and checks an independent English speech transcription.",
+  "source_sha256": "e9d702ed5aec526991d85805ff2ceace2e1393e8626622f11dc2fed3933cd6ce",
+  "rows": [
+    {
+      "id": "1355-39947-0045",
+      "speaker": "librispeech-reader-1355",
+      "word": "HOURS",
+      "pcm16_sha256": "3431b71249a9613c06cd3c7d2df53d4c7a1d1926f8e8bf46a0f40b20a0eb2771",
+      "wav_sha256": "95cf36ccc4bed177ed46250ed25c0b950ec8e0790658aa4920ffa23a9b977394"
+    },
+    {
+      "id": "1867-154071-0005",
+      "speaker": "librispeech-reader-1867",
+      "word": "HOURS",
+      "pcm16_sha256": "07762002ed18367ca03f63016756f2022d1a14480a23f42f78410c7626f5459f",
+      "wav_sha256": "0318f5fc826e814d67321334b1f0541d19578f505a900241b850293ce1e87e6f"
+    },
+    {
+      "id": "730-358-0035",
+      "speaker": "librispeech-reader-730",
+      "word": "HOURS",
+      "pcm16_sha256": "0d88c8dba145ce42ee0e6bb885970201fd9327cda58c5745c38626a3ffb75d45",
+      "wav_sha256": "1ef8c2435a9526cec760947c23de60be6a8de80b85e881347c18a0971c5898a9"
+    },
+    {
+      "id": "198-126831-0053",
+      "speaker": "librispeech-reader-198",
+      "word": "HOURS",
+      "pcm16_sha256": "161a9fcfab3dca75acbc9019196fc5df539325da8f0a86a5af94169853f6e47a",
+      "wav_sha256": "bdfbeae1b02d3753b5b3b52c1133e3efa5dbade06cf2bb0e1ab93a79e5451e71"
+    },
+    {
+      "id": "7190-90542-0052",
+      "speaker": "librispeech-reader-7190",
+      "word": "HOURS",
+      "pcm16_sha256": "326bc2dd1fb17a23282837a1ca1034cea0cef49d1e75d753867ea38cd31d1748",
+      "wav_sha256": "1d198d7206f8cd7feeae69e77aee90df030168e5635dab2eeb552befd7bb8eaf"
+    },
+    {
+      "id": "730-358-0027",
+      "speaker": "librispeech-reader-730",
+      "word": "HOURS",
+      "pcm16_sha256": "df89faef8a8b5e689d98d78b9345ac761461de48f04af0556c05d05f432c534c",
+      "wav_sha256": "1e7638871a54297fcacccca076469d57dbfbe0a6bb4f7b55f126172640762c11"
+    },
+    {
+      "id": "328-129766-0025",
+      "speaker": "librispeech-reader-328",
+      "word": "HOURS",
+      "pcm16_sha256": "cf8646c5a736d002e27aaf110346166a60bdbdae15cdbb3e7edcfe7d0a1d8bae",
+      "wav_sha256": "62dbec132de3151c2576e53bb11fa7be8fa973d6e186d87d76e135fd5934fdf1"
+    },
+    {
+      "id": "4014-186176-0021",
+      "speaker": "librispeech-reader-4014",
+      "word": "HOURS",
+      "pcm16_sha256": "82484657c039a085379277cc0c368a389b1c7d985c92524103b77733fb4dc4c5",
+      "wav_sha256": "c802bb6f810f24bb2d70e77633b00406337caf2a1cea341bce66a03e7fbe6332"
+    },
+    {
+      "id": "7067-76048-0048",
+      "speaker": "librispeech-reader-7067",
+      "word": "HOURS",
+      "pcm16_sha256": "57dbbbda67f7364e4d2c01316eea17b4a948fdffed8af43f18a53582a1ca5894",
+      "wav_sha256": "9923e6f0df99a5e330a3be95aaae5dc7f8f5cf56a37654e607af6c8be0634298"
+    },
+    {
+      "id": "307-127540-0025",
+      "speaker": "librispeech-reader-307",
+      "word": "HOURS",
+      "pcm16_sha256": "93b17a43c7ff25096aa8ece1f5b2227a44637564a0cb36570199596b2202e9bf",
+      "wav_sha256": "904594259d42db75d97851c8e99d3eb8766d0ebe82f46ce9d516e9198d6924b8"
+    },
+    {
+      "id": "4014-186179-0013",
+      "speaker": "librispeech-reader-4014",
+      "word": "HOURS",
+      "pcm16_sha256": "b8149b30b7d3979b5953d609574f6dd0426c38574c82f11be74243bafc2bb5f3",
+      "wav_sha256": "8a3856b152ad25606b88781e9f0c986566d64046d0a5e73fdbb80a3f3a85fb2c"
+    },
+    {
+      "id": "5339-14133-0018",
+      "speaker": "librispeech-reader-5339",
+      "word": "HOURS",
+      "pcm16_sha256": "8ec39c8f96056b40a924b8a932d13b59a702a1267baf7d89c371ddbe64a8d075",
+      "wav_sha256": "bbea8172f16e9dd764669c9719f6d82c601b98025db3b87989c14573ad5d87bc"
+    },
+    {
+      "id": "78-368-0016",
+      "speaker": "librispeech-reader-78",
+      "word": "HOURS",
+      "pcm16_sha256": "745b86ffedbe7fd618f90574471959b071139d8431495b14dcd0dfdef01b89d1",
+      "wav_sha256": "08296c64189a59aa65c1a496fbdfafee76dd121a52511053ad8cf8e04e046248"
+    },
+    {
+      "id": "7148-59157-0000",
+      "speaker": "librispeech-reader-7148",
+      "word": "HOURS",
+      "pcm16_sha256": "e6e14e99b26ff5aed271e0efbdc49a1ed6caaeaabe6d7e9e1e15e30f67f2ffbc",
+      "wav_sha256": "5a8db3daa37f2b4ac741422959b843056ea272b7fc86063ad7be0741c2eefded"
+    },
+    {
+      "id": "7402-90848-0033",
+      "speaker": "librispeech-reader-7402",
+      "word": "HOURS",
+      "pcm16_sha256": "4be665fabbc30092908934a45572df6ebd2e94ce60156923702549cc637417f2",
+      "wav_sha256": "29cc76b4b158bfac98d8d92f4ba1b5ee36b53a3c6746ff41a71d2342b140174e"
+    },
+    {
+      "id": "4853-27670-0017",
+      "speaker": "librispeech-reader-4853",
+      "word": "HOURS",
+      "pcm16_sha256": "498cd18b86f313a48aaaea1c1542137e3cfb7b589e157c53aff7cf28c554b90a",
+      "wav_sha256": "2ad62661ecf648e2ff81991ee40bc7044e7f4739826abe542e80ad7c331ff9b5"
+    },
+    {
+      "id": "4853-27671-0001",
+      "speaker": "librispeech-reader-4853",
+      "word": "HOURS",
+      "pcm16_sha256": "a0e0bb29eafbf6d6e3a326c7bdd4e83aa26ce5ba4b3ea83db4f6b4e553310998",
+      "wav_sha256": "d5bf2742e345aeee1270f3d7e379f3a3e7c0f769707d6b62bb79ff92b64cac8f"
+    },
+    {
+      "id": "7190-90542-0080",
+      "speaker": "librispeech-reader-7190",
+      "word": "HOURS",
+      "pcm16_sha256": "38940dd257d985a010323c2f00fed847b882f28ebbecc5df276aa974afe174e6",
+      "wav_sha256": "e3c1402e85d70d3c33d18d96af75ff1388fe09fa1fe975d3cab3552ef5879c7d"
+    },
+    {
+      "id": "5022-29405-0006",
+      "speaker": "librispeech-reader-5022",
+      "word": "HOURS",
+      "pcm16_sha256": "dadb9ad0f7d8caf64de18f1f9e2bd1412634e581f4d06d92f5083862749eb058",
+      "wav_sha256": "86a740bc226d3f834eb6b543cd7a82195f2094718aa18c8fd938e986679ac12d"
+    },
+    {
+      "id": "19-227-0072",
+      "speaker": "librispeech-reader-19",
+      "word": "HOURS",
+      "pcm16_sha256": "67bf3b72f19a56b7e66cbadd1551ef82ca6609a6e02e52026fd43545a3fccc34",
+      "wav_sha256": "54cb81ffba2c778f125942e4eef3bec215731b5277353fa48168ece8ffcdb3fe"
+    },
+    {
+      "id": "4830-25898-0046",
+      "speaker": "librispeech-reader-4830",
+      "word": "HOURS",
+      "pcm16_sha256": "27ab93bde5383e9b35e325c8b7875a0373a6c580e3ab97c58ac6cef062e2f4e0",
+      "wav_sha256": "26a369d844994fdd803ba7609250959973632ed401884b6f673a259887028472"
+    },
+    {
+      "id": "8747-293952-0030",
+      "speaker": "librispeech-reader-8747",
+      "word": "HOUR",
+      "pcm16_sha256": "7b6830727b0aa5566d1f683f6f881677273d8c24e2a80b1f0110924dffe99d59",
+      "wav_sha256": "d11d80215660e82da7b281796042f3832dd8d13ad1231cdc3e7fd0e04252aaf4"
+    },
+    {
+      "id": "4406-16882-0027",
+      "speaker": "librispeech-reader-4406",
+      "word": "HOUR",
+      "pcm16_sha256": "2bff387c6601642e3b891ab0ff708c47f61340143b4060a389308b82006ac764",
+      "wav_sha256": "0b4ee7ff3ebcb3947c2669dce2fefaa3b7cae113de54e6622f7cf20d7aa5c320"
+    },
+    {
+      "id": "2391-145015-0107",
+      "speaker": "librispeech-reader-2391",
+      "word": "HOUR",
+      "pcm16_sha256": "38b2b8ded4eef2844b6ffec44abda3a52a2f6632e310a6a2c633d933a7cdf53f",
+      "wav_sha256": "d8c92993b25602f62bb160dc24ec1b57206bc0b82710f08e2392bc4493299d93"
+    },
+    {
+      "id": "211-122442-0019",
+      "speaker": "librispeech-reader-211",
+      "word": "HOUR",
+      "pcm16_sha256": "ebc093a87bba107366faee2a1c3de74802b0380770aebfbe873f92b37800acc4",
+      "wav_sha256": "022c8f848a45d03a50735c3a996c1cd0a3be6091503a039f9b7d48c6873568eb"
+    },
+    {
+      "id": "6531-61334-0067",
+      "speaker": "librispeech-reader-6531",
+      "word": "HOUR",
+      "pcm16_sha256": "5670fdc5b18b1529776781426d568e745c7c1cc5a7bfa93a6e351b62d6befb10",
+      "wav_sha256": "6657ec89b04ae6399df7d057e25b19b51f55acf7a3df04a5edea1d8009393183"
+    },
+    {
+      "id": "2836-5354-0040",
+      "speaker": "librispeech-reader-2836",
+      "word": "HOUR",
+      "pcm16_sha256": "1baf859b68197f894f828de4631abfa0f460cd92162f0b2b6f381ef2feae81d9",
+      "wav_sha256": "cc573eab4b6fd6e157d415b28ce692456f0cd1765648a3fed769de455b85a7ca"
+    },
+    {
+      "id": "5456-62043-0013",
+      "speaker": "librispeech-reader-5456",
+      "word": "HOUR",
+      "pcm16_sha256": "0c6a80cba7af8a6b6c37748e9b627fefe86b2d76a64b5b00ae86b761f5c64cef",
+      "wav_sha256": "c2083af4c291b968b4175a586a417d661e73f6621aaeb7d7e6081de77f7e4e14"
+    },
+    {
+      "id": "2391-145015-0061",
+      "speaker": "librispeech-reader-2391",
+      "word": "HOUR",
+      "pcm16_sha256": "4eb7fc062d0eab28ee0a105f0a78c4e0583c0ddc2682cda3dd9f44d23066bc68",
+      "wav_sha256": "6795a785faaf4ac6d08ce3eae6f82508c64c03124aa9e54a82a7585f5f10bbf9"
+    },
+    {
+      "id": "1578-140049-0025",
+      "speaker": "librispeech-reader-1578",
+      "word": "HOUR",
+      "pcm16_sha256": "046493ee8c1ff36e989d7b54ec257826c8feb684c3661263ee136071d169f48c",
+      "wav_sha256": "525c703b0e43476880c833947dd0ace62376ff299f0da082f6a872608e246f26"
+    },
+    {
+      "id": "730-358-0049",
+      "speaker": "librispeech-reader-730",
+      "word": "HOUR",
+      "pcm16_sha256": "75954486f89fa5b824df6f21ab3b623b4d09d9fd85dc7fdc1fa563775ac74e1b",
+      "wav_sha256": "425e17fff7a6eac47738c59693236735444e52deb913806e8c0cac4613ac2c2b"
+    },
+    {
+      "id": "89-219-0035",
+      "speaker": "librispeech-reader-89",
+      "word": "HOUR",
+      "pcm16_sha256": "4e6613adf908ffe1f844f8024a96ca6a975df40b2a45971d37cdbcb684e70244",
+      "wav_sha256": "82c842c63565c4dbd18d0c235b1d6341c5a575c25fadec5b76801de91e897231"
+    },
+    {
+      "id": "3440-171009-0008",
+      "speaker": "librispeech-reader-3440",
+      "word": "HOUR",
+      "pcm16_sha256": "de94b7f2b7a46ca1f29e5b7e66a8ab29b6d2139e5e5b358f6f7682fe1f51965c",
+      "wav_sha256": "40007d062480f57fc650abd59545e7a08d0471b9cda4afc1f5e334f9427d8913"
+    },
+    {
+      "id": "328-129766-0005",
+      "speaker": "librispeech-reader-328",
+      "word": "OUR",
+      "pcm16_sha256": "34e23831184ef0bd2afc1a549d910a2143a93b1b31ad6e5620827f2cacdf4f51",
+      "wav_sha256": "f694e42c37194699d3a9a806e7c943b3e9b42630eea8ecce3b9591425dc209d1"
+    },
+    {
+      "id": "1040-133433-0078",
+      "speaker": "librispeech-reader-1040",
+      "word": "OUR",
+      "pcm16_sha256": "58b630062d603da6fcd3bbc8b172cb0d4cf2e2593815a285c8578141fbf02715",
+      "wav_sha256": "0c8dc0ce310fe72da86b05ad029f6eb819ec0577cb31a3d39abd150748a616df"
+    },
+    {
+      "id": "5463-39174-0016",
+      "speaker": "librispeech-reader-5463",
+      "word": "OUR",
+      "pcm16_sha256": "1457757b4c90ed77a4b7a54ef4b7b65f5e56d16053912fe8ed02b6b7128be110",
+      "wav_sha256": "c7a8b64fa53e2855c1859b9338dba52e4c6cc666cfd1541e2ae9045dfbdb1b19"
+    },
+    {
+      "id": "2002-139469-0040",
+      "speaker": "librispeech-reader-2002",
+      "word": "OUR",
+      "pcm16_sha256": "ae7f5f92a6939338b85dcd98c80ea7684e970d9eb54dcadf117147f76c195b57",
+      "wav_sha256": "41179b344053d882b47e63701c8791ede107f23c6bde7da6200e4b3044975c17"
+    },
+    {
+      "id": "1183-133256-0025",
+      "speaker": "librispeech-reader-1183",
+      "word": "OUR",
+      "pcm16_sha256": "526095779d7498cbc5042e6610f3d0af7f14b9755262efaba0befb291019069c",
+      "wav_sha256": "c9dd933f9ed1afc4b7021952dbc20518f61cfb102d62b7a627b2c4c1d7d06b58"
+    },
+    {
+      "id": "1737-142397-0011",
+      "speaker": "librispeech-reader-1737",
+      "word": "OUR",
+      "pcm16_sha256": "4be4e6046d491928f5ed0c77a8c9d17c3f16ac317d7457014741f61bb9a6d5ea",
+      "wav_sha256": "3c3422b7d94cbab36c465634f2258ec19a05ffdf8971e58c26b7a0a94e36d196"
+    },
+    {
+      "id": "4088-158077-0056",
+      "speaker": "librispeech-reader-4088",
+      "word": "OUR",
+      "pcm16_sha256": "e3b4eb8862d1a44b1db4d0adfd3a152b888ded424dedebb39a2775566154d78f",
+      "wav_sha256": "33e5ba7712ec86573b6d1ed3263fd98b3237a226f64031570b68e056529b26b3"
+    },
+    {
+      "id": "2843-152918-0075",
+      "speaker": "librispeech-reader-2843",
+      "word": "OUR",
+      "pcm16_sha256": "57d2e37a5805d10339255d91119dae66ed9d0bc6721c9fa67f0a711067ca20dd",
+      "wav_sha256": "dd5efecedff0eb1102327ccd925b415c2f000d096365d6d57f9e365b7ac65e5f"
+    },
+    {
+      "id": "1970-10594-0014",
+      "speaker": "librispeech-reader-1970",
+      "word": "OUR",
+      "pcm16_sha256": "75c5e71a702ce7e4e35212cf97a5b8578984306404af788b751086e79163188e",
+      "wav_sha256": "7af0a107d4fedf483dc018f002813c9205285ace9d8a79b05732b3acadbb0254"
+    },
+    {
+      "id": "2391-145015-0105",
+      "speaker": "librispeech-reader-2391",
+      "word": "OURS",
+      "pcm16_sha256": "a8eb58e05db894ba64e77970d1ec103b97d082f52395033f6397a78989ac5839",
+      "wav_sha256": "fa392562eb5e75985ebb6b12c4b7994312f08cd8a3779781ec64b3312acdc89b"
+    },
+    {
+      "id": "311-124404-0113",
+      "speaker": "librispeech-reader-311",
+      "word": "OURS",
+      "pcm16_sha256": "8ee291cdae75ba4764eddf1e1c76e3bff8586ca2b7858db406fb4fa2f499056f",
+      "wav_sha256": "a2dda447c65e1f8cdc636e20bb5449b04524a1b835bdbc18c26e98740de662f2"
+    },
+    {
+      "id": "3112-9555-0008",
+      "speaker": "librispeech-reader-3112",
+      "word": "OURS",
+      "pcm16_sha256": "59a0dec805105557576d9e051100001bd2d45ab408708673029dfa5f28430772",
+      "wav_sha256": "66f866978be009bff9571f817a21c461f658a423b5290c0af1f6d458c914db0f"
+    }
+  ]
+}

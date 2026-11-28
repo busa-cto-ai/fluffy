@@ -1,0 +1,296 @@
+{
+  "stage": "Exploratory scoped human replay after the primary default-only result. Same trained weights and caller audio. Empty directory unchanged and scored in the primary replay.",
+  "weights": {
+    "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "trials": 108,
+  "scores": {
+    "original": {
+      "total": 36,
+      "source_version": 36,
+      "two_spans": 8,
+      "exact_sentence": 8,
+      "audible": 8,
+      "abstained": 0
+    },
+    "revised": {
+      "total": 36,
+      "source_version": 36,
+      "two_spans": 8,
+      "exact_sentence": 8,
+      "audible": 8,
+      "abstained": 0
+    },
+    "partial": {
+      "total": 36,
+      "source_version": 36,
+      "two_spans": 0,
+      "exact_sentence": 20,
+      "audible": 20,
+      "abstained": 20
+    }
+  },
+  "both_editions_spans_and_spoken": 8,
+  "example": [
+    {
+      "id": "1258ddf80f084499",
+      "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+      "condition": "original",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 1,
+        "spans": {
+          "opening": {
+            "span": [
+              541,
+              546
+            ],
+            "value": "07:40"
+          },
+          "closing": {
+            "span": [
+              559,
+              564
+            ],
+            "value": "16:30"
+          }
+        },
+        "text": "We open at seven forty a.m. We close at four thirty p.m."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 29
+        },
+        {
+          "kind": "grounded",
+          "label": "We open at seven forty a.m. We close at four thirty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 1,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 54.202694998821244,
+          "field_evidence": {
+            "opening": {
+              "span": [
+                541,
+                546
+              ],
+              "value": "07:40"
+            },
+            "closing": {
+              "span": [
+                559,
+                564
+              ],
+              "value": "16:30"
+            }
+          },
+          "spoken_clauses": [
+            "We open at seven forty a.m.",
+            "We close at four thirty p.m."
+          ],
+          "tick": 30
+        }
+      ],
+      "wav": "1258ddf80f084499-original.wav",
+      "sha256": "a30996bdf9ecf5777b0847f9aeda316b9f5ac94e5b3ca5e53b82eea1e29d2270",
+      "transcript": "We open at 7.40am. We close at 4.30pm.",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": true,
+        "planned": true,
+        "audible": true,
+        "exact_sentence": true,
+        "abstained": false
+      }
+    },
+    {
+      "id": "1258ddf80f084499",
+      "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+      "condition": "revised",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 2,
+        "spans": {
+          "opening": {
+            "span": [
+              541,
+              546
+            ],
+            "value": "10:00"
+          },
+          "closing": {
+            "span": [
+              559,
+              564
+            ],
+            "value": "12:50"
+          }
+        },
+        "text": "We open at ten a.m. We close at twelve fifty p.m."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 29
+        },
+        {
+          "kind": "grounded",
+          "label": "We open at ten a.m. We close at twelve fifty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 2,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 53.09598799794912,
+          "field_evidence": {
+            "opening": {
+              "span": [
+                541,
+                546
+              ],
+              "value": "10:00"
+            },
+            "closing": {
+              "span": [
+                559,
+                564
+              ],
+              "value": "12:50"
+            }
+          },
+          "spoken_clauses": [
+            "We open at ten a.m.",
+            "We close at twelve fifty p.m."
+          ],
+          "tick": 30
+        }
+      ],
+      "wav": "1258ddf80f084499-revised.wav",
+      "sha256": "2b38f87cb0a48e0c5e4ce6590db68353aa68731da18493758eb3c9669ef6b3b1",
+      "transcript": "We open at 10 am. We close at 12.50 pm.",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": true,
+        "planned": true,
+        "audible": true,
+        "exact_sentence": true,
+        "abstained": false
+      }
+    },
+    {
+      "id": "1258ddf80f084499",
+      "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+      "condition": "partial",
+      "gold": {
+        "source": "d95ddb148218808c",
+        "version": 3,
+        "spans": {
+          "opening": {
+            "span": [
+              469,
+              474
+            ],
+            "value": "07:40"
+          },
+          "closing": null
+        },
+        "text": "I don't know."
+      },
+      "events": [
+        {
+          "kind": "lookup",
+          "revision": 2,
+          "endpoint_grace_ticks": 2,
+          "tick": 29
+        },
+        {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "d95ddb148218808c",
+            "f2adbbd3fc0192fa"
+          ],
+          "source": "d95ddb148218808c",
+          "version": 3,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 67.35065998509526,
+          "field_evidence": {
+            "opening": {
+              "span": [
+                469,
+                474
+              ],
+              "value": "07:40"
+            },
+            "closing": {
+              "span": [
+                450,
+                465
+              ],
+              "value": "Friday: opening"
+            }
+          },
+          "tick": 30
+        }
+      ],
+      "wav": "1258ddf80f084499-partial.wav",
+      "sha256": "6e2132f1cd70b03ea004484a4d195ef3f5f33d8c2cadcaf1ab5009056ef7863b",
+      "transcript": "I don't know.",
+      "scores": {
+        "turns": 1,
+        "one_turn": true,
+        "source_version": true,
+        "two_spans": false,
+        "planned": true,
+        "audible": true,
+        "exact_sentence": true,
+        "abstained": true
+      }
+    }
+  ]
+}

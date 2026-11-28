@@ -1,0 +1,137 @@
+{
+  "split": "development",
+  "reader_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "study_sha256": "7a3c7854cb78f8fab1bb3ba2415faf0cd83fa95ee6014a4b75c0572e15402455",
+  "scope": "The same 90 recorded English requests under seven corpus conditions. Each arm uses its own real generated audio and Whisper transcript.",
+  "recordings": 90,
+  "trials": 630,
+  "parent": {
+    "current": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "revision": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "empty": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "irrelevant": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "archived": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "swap_descriptions": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 84
+    },
+    "missing_field": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 88
+    },
+    "both_versions_source_correct": 90,
+    "both_versions_span_correct": 84,
+    "both_versions_content_correct": 84,
+    "both_versions_spoken_correct": 78
+  },
+  "challenger": {
+    "current": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "revision": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 83,
+      "content_correct": 83,
+      "spoken_correct": 80
+    },
+    "empty": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "irrelevant": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "archived": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "swap_descriptions": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 84
+    },
+    "missing_field": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 89,
+      "content_correct": 89,
+      "spoken_correct": 89
+    },
+    "both_versions_source_correct": 90,
+    "both_versions_span_correct": 83,
+    "both_versions_content_correct": 83,
+    "both_versions_spoken_correct": 77
+  },
+  "matched_changes": {
+    "span_correct": {
+      "unchanged": 625,
+      "gained": 2,
+      "lost": 3
+    },
+    "content_correct": {
+      "unchanged": 625,
+      "gained": 2,
+      "lost": 3
+    },
+    "spoken_correct": {
+      "unchanged": 625,
+      "gained": 2,
+      "lost": 3
+    }
+  },
+  "correctly_spoken_both_revisions": {},
+  "trace_sha256": "255ea733f7420c8949a515abc47832f59b40a60b71ffa44675768d22048b16c3"
+}

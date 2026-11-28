@@ -1,0 +1,175 @@
+{
+  "weight": "6dda307de69438d90ea1d55353e3d715c6c799aa8a2c69e22585ce96a10d9de3",
+  "panels": {
+    "support-deletion": {
+      "recordings": 24,
+      "trials": 72,
+      "parent": {
+        "intact": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 19,
+          "content_correct": 19,
+          "spoken_correct": 19
+        },
+        "requested_deleted": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 11,
+          "content_correct": 18,
+          "spoken_correct": 18
+        },
+        "other_deleted": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 20,
+          "content_correct": 20,
+          "spoken_correct": 20
+        }
+      },
+      "challenger": {
+        "intact": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 13,
+          "content_correct": 14,
+          "spoken_correct": 14
+        },
+        "requested_deleted": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 14,
+          "content_correct": 18,
+          "spoken_correct": 18
+        },
+        "other_deleted": {
+          "total": 24,
+          "source_correct": 24,
+          "span_correct": 14,
+          "content_correct": 16,
+          "spoken_correct": 16
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 57,
+          "lost": 12,
+          "gained": 3
+        },
+        "content_correct": {
+          "unchanged": 63,
+          "lost": 9
+        },
+        "spoken_correct": {
+          "unchanged": 63,
+          "lost": 9
+        }
+      },
+      "correctly_spoken_both_revisions": {},
+      "trace_sha256": "e22ccdfceb4719f75f9605498277945fb7c9032c1d87a5f9b36b586eecf331ef"
+    },
+    "interleaved-rules": {
+      "recordings": 48,
+      "trials": 96,
+      "parent": {
+        "missing_first": {
+          "total": 16,
+          "source_correct": 16,
+          "span_correct": 16,
+          "content_correct": 16,
+          "spoken_correct": 16
+        },
+        "missing_second": {
+          "total": 16,
+          "source_correct": 16,
+          "span_correct": 15,
+          "content_correct": 16,
+          "spoken_correct": 16
+        },
+        "supported_first": {
+          "total": 32,
+          "source_correct": 32,
+          "span_correct": 14,
+          "content_correct": 14,
+          "spoken_correct": 14
+        },
+        "supported_second": {
+          "total": 32,
+          "source_correct": 32,
+          "span_correct": 13,
+          "content_correct": 13,
+          "spoken_correct": 13
+        }
+      },
+      "challenger": {
+        "missing_first": {
+          "total": 16,
+          "source_correct": 16,
+          "span_correct": 16,
+          "content_correct": 16,
+          "spoken_correct": 16
+        },
+        "missing_second": {
+          "total": 16,
+          "source_correct": 16,
+          "span_correct": 15,
+          "content_correct": 16,
+          "spoken_correct": 16
+        },
+        "supported_first": {
+          "total": 32,
+          "source_correct": 32,
+          "span_correct": 10,
+          "content_correct": 10,
+          "spoken_correct": 10
+        },
+        "supported_second": {
+          "total": 32,
+          "source_correct": 32,
+          "span_correct": 12,
+          "content_correct": 12,
+          "spoken_correct": 12
+        }
+      },
+      "matched_changes": {
+        "span_correct": {
+          "unchanged": 91,
+          "lost": 5
+        },
+        "content_correct": {
+          "unchanged": 91,
+          "lost": 5
+        },
+        "spoken_correct": {
+          "unchanged": 91,
+          "lost": 5
+        }
+      },
+      "correctly_spoken_both_revisions": {
+        "missing": {
+          "parent": 16,
+          "challenger": 16
+        },
+        "supported": {
+          "parent": 12,
+          "challenger": 9
+        }
+      },
+      "trace_sha256": "692b28eb5609ca280c0577aec06f4a8250be69cf3df65fd5ef1017af6e8e1a6e"
+    },
+    "deletion_triplets": {
+      "original": {
+        "source_correct": 24,
+        "span_correct": 8,
+        "content_correct": 15,
+        "spoken_correct": 15
+      },
+      "filtered": {
+        "source_correct": 24,
+        "span_correct": 6,
+        "content_correct": 11,
+        "spoken_correct": 11
+      }
+    }
+  }
+}

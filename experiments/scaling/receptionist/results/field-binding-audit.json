@@ -1,0 +1,259 @@
+{
+  "base_revision": "2619b0f7303f871105715f66949e9406c171b3b9",
+  "code": {
+    "binding_audit.py": "832ba1cbe02277c90f9446d95288cedd3c0e28881663f558d4b434fe566ad50d",
+    "evidence.py": "5baca12a503c753906c3ebfdedbc97e05500d6193ce2dad36bb00153de282bf8",
+    "binding_oracle.py": "e02dd435787fefb455f115a86fcd5ca75c54b7c693b571d82863fae8ecd53a24",
+    "binding_review.py": "305c967e35ddde3e36df4ebd4c01a3ea7d6f0823bec568fbb8cac2c7398cb6a5",
+    "binding_callers.py": "5d142b9d7566a5abe067696d6940b45572fe2234dcb5297c2da8ab1037c264d2",
+    "binding_conflicts.py": "166745bf023ec1280a4a10f9ff42ee73279510f5dfd08e81973ebdbd05ff8175",
+    "authority_span_fit.py": "68eac54cf5866583ca44135e079633540bdff63e7445a9b30c5e5c2895bb3498",
+    "binding_reader.py": "fc034bf1e3e280e23f458fa12f956d8eb1dc80254404830d996bc2a28e202ecf",
+    "binding_browser.py": "61667b7a8ae6f64cbb290e59be363e0e52e35a65bf21f8d4d0bd404d50e76f58",
+    "test_field_binding.py": "d919145e7ed9d2c69f93cde348e82856037f4bd803d8b8c51208c16df8a04c93",
+    "field_binding_data.py": "e053ab971ea4b59321add568dc4755e2a08991149490c9808ca8d2b75abb191f",
+    "binding_human.py": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+    "binding_fit.py": "30d74800cc50d1e86a39572b952a7dd11ed890a23230eeb7050e8af49d70e744"
+  },
+  "training": {
+    "admission": {
+      "step": 6000,
+      "sha256": "5340965c4c046612f08c9fb7322a4caf3aa24bee33c18710be46448fa2a6eb3e",
+      "updated_parameters": 72202,
+      "provenance": {
+        "parent": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a",
+        "data": {
+          "authority": "122d553e332c29f3800adfc0aca5dc907d08f1bf6f13dfab15659c8f1075144a",
+          "ordinary": "9a36dfd3347b5ae85e6826bc1966fe70e38cdfa0e1af92297baa6e525846a83f",
+          "weekday": "756183a3fad5ea4fd53acbcf79e667fb919dab509ba84d93efbf23ebac50f4a2",
+          "scope": "6f2eaaf57fd91c866664fd20ec14269b437ebe770b1ab5e8ae3965a275deddf8",
+          "quartets": "2234c1b643187eed159830173b38f2a89d615c99f312727a26211a5bda37debe",
+          "earlier": "e67372e5c42bdeeb6ee20fc7b749ca90538401fbd737261533ade20148ee927c"
+        },
+        "design": "188df2ef690bbede48bf469cb7423e12c4f54a36d0706d7f3b2263c8ba66b49f",
+        "arm": "admission",
+        "trainer": "68eac54cf5866583ca44135e079633540bdff63e7445a9b30c5e5c2895bb3498",
+        "module": "34d33e20f74092fcec2cbe7b99569085e4478bab1bf4a78c1387862b85f558db"
+      }
+    },
+    "copy": {
+      "step": 6000,
+      "sha256": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+      "updated_parameters": 72202,
+      "provenance": {
+        "parent": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a",
+        "data": {
+          "authority": "122d553e332c29f3800adfc0aca5dc907d08f1bf6f13dfab15659c8f1075144a",
+          "ordinary": "9a36dfd3347b5ae85e6826bc1966fe70e38cdfa0e1af92297baa6e525846a83f",
+          "weekday": "756183a3fad5ea4fd53acbcf79e667fb919dab509ba84d93efbf23ebac50f4a2",
+          "scope": "6f2eaaf57fd91c866664fd20ec14269b437ebe770b1ab5e8ae3965a275deddf8",
+          "quartets": "2234c1b643187eed159830173b38f2a89d615c99f312727a26211a5bda37debe",
+          "earlier": "e67372e5c42bdeeb6ee20fc7b749ca90538401fbd737261533ade20148ee927c"
+        },
+        "design": "188df2ef690bbede48bf469cb7423e12c4f54a36d0706d7f3b2263c8ba66b49f",
+        "arm": "copy",
+        "trainer": "68eac54cf5866583ca44135e079633540bdff63e7445a9b30c5e5c2895bb3498",
+        "module": "34d33e20f74092fcec2cbe7b99569085e4478bab1bf4a78c1387862b85f558db"
+      }
+    },
+    "factored": {
+      "step": 6000,
+      "sha256": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "updated_parameters": 4614,
+      "provenance": {
+        "source": "efd68c17b9783d718feab2aae8ea4326c1558e2a0b3949931fa4742b7c8f4355",
+        "config": "c9f730afb1cd9cb1657795abd66e07386eae95ec948f668e9c9c812fa8750216",
+        "training": "122d553e332c29f3800adfc0aca5dc907d08f1bf6f13dfab15659c8f1075144a",
+        "background": "74876cfb2800fbdda98ed2ab9969fc890e4754b1a9a5809cfc1121d5cde6c46d",
+        "head": "fc034bf1e3e280e23f458fa12f956d8eb1dc80254404830d996bc2a28e202ecf",
+        "trainer": "30d74800cc50d1e86a39572b952a7dd11ed890a23230eeb7050e8af49d70e744"
+      }
+    }
+  },
+  "passages": {
+    "train": {
+      "rows": 2112,
+      "distinct_bodies": 2112,
+      "observed_pairs": 48,
+      "bank": "122d553e332c29f3800adfc0aca5dc907d08f1bf6f13dfab15659c8f1075144a"
+    },
+    "seen": {
+      "rows": 240,
+      "distinct_bodies": 240,
+      "observed_pairs": 47,
+      "bank": "8acc4bcf89e618731b067c4ce624037ee110f36e02a3a83e0e053b9bc494ea96"
+    },
+    "crossed": {
+      "rows": 240,
+      "distinct_bodies": 240,
+      "observed_pairs": 16,
+      "bank": "48d438017e2f3a43bf3e405e3d1a23b75baddf948f4671a10fa61b6b3734c875"
+    },
+    "novel": {
+      "rows": 240,
+      "distinct_bodies": 240,
+      "observed_pairs": 16,
+      "bank": "0bf78e0bca1faf11552ce3656a4760558124bbc22e09546658e0069ac12bc51c"
+    }
+  },
+  "new-callers": {
+    "paired": {
+      "copy": {
+        "compared_editions": 90,
+        "same_plan": 64,
+        "same_trimmed_pcm": 64
+      },
+      "factored": {
+        "compared_editions": 90,
+        "same_plan": 56,
+        "same_trimmed_pcm": 56
+      }
+    },
+    "grounded_phrases": {
+      "We close at six oh five p.m.": {
+        "heard": "We close at 6.05 p.m.",
+        "exact": true,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-0-1-af_nova-current.wav",
+        "sha256": "deb20a680e9f3b00eefe9418c8c69faa6ddc3b81bee51185afc5ac9bdf3f11c3",
+        "reference": "f6b8faf727b597446a391e9d84c5683f3e41ceefaab566d8027167f9f903ea81",
+        "voiced": true,
+        "duration_ratio": 1.1515649546827795,
+        "f0_contour_correlation": 0.0969707635054313,
+        "median_f0_error_semitones": -0.4007184669770627,
+        "f0_range_ratio": 0.8566643158885314
+      },
+      "We open at three ten p.m.": {
+        "heard": "We open at 3.10 p.m.",
+        "exact": true,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-1-0-af_nova-only-requested.wav",
+        "sha256": "4d404b735dc5b6d95a7a450c63503814a684431079fbfbbd7014eb686b7fe82b",
+        "reference": "d144d6ff02d4706bfe9dd02540d78e77c9455e20234b7fd107d11809bfa252a6",
+        "voiced": true,
+        "duration_ratio": 1.2128456686971052,
+        "f0_contour_correlation": 0.5061416028245483,
+        "median_f0_error_semitones": -0.18774272392821523,
+        "f0_range_ratio": 1.3349125036552014
+      },
+      "Please use room one zero two.": {
+        "heard": "Please use room 102.",
+        "exact": true,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-1-2-af_nova-current.wav",
+        "sha256": "ee13d441ace6838d017f8db1593718b198262f693c6a450c34e7487d07c64cc9",
+        "reference": "407e7e551d66319543ef0e55cb954bcb63126a2fe57445d5ae9e9660ccb8e1a7",
+        "voiced": true,
+        "duration_ratio": 1.1733771972896003,
+        "f0_contour_correlation": 0.40663318780200236,
+        "median_f0_error_semitones": 0.418864246026013,
+        "f0_range_ratio": 0.946005704865015
+      },
+      "We open at ten a.m.": {
+        "heard": "We open at 10 a.m.",
+        "exact": true,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-2-0-af_nova-current.wav",
+        "sha256": "418f7b6ab530e47c04293f9226ee68715ce590c35f3308fd7832a545667b644e",
+        "reference": "648c772d027b272af3596b75a207ad019871b857b3054df51f7b5601566f2a4d",
+        "voiced": true,
+        "duration_ratio": 1.1797016730497882,
+        "f0_contour_correlation": 0.367003998317493,
+        "median_f0_error_semitones": 0.12655358446871823,
+        "f0_range_ratio": 0.9949361690630258
+      },
+      "We close at twelve fifty p.m.": {
+        "heard": "We close at 12.50 pm.",
+        "exact": true,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-2-1-af_nova-current.wav",
+        "sha256": "ecf6c9c9aeab1db9b765a26052b4b9eacd034cd66989313bcb1d76a9219676fd",
+        "reference": "f0ece7d2b0ac78dabb459762d7a827268941ecb5844c3bc98da91569877e4b77",
+        "voiced": true,
+        "duration_ratio": 1.1594689968072593,
+        "f0_contour_correlation": 0.24164867709505175,
+        "median_f0_error_semitones": -0.021046474221723344,
+        "f0_range_ratio": 0.797442956879118
+      },
+      "Please use room two nine three.": {
+        "heard": "Please use ROM 293.",
+        "exact": false,
+        "audio": "runs/receptionist-field-binding-01/new-callers/factored/binding-2-2-af_nova-current.wav",
+        "sha256": "cf4e0c8bf0b9f782bb0e51a04bb356a62c85397da5a61072a3a72a1af215f945",
+        "reference": "5252372feb107ba978de791aec1d30c72995b30c80ff090a8b00b93b12f59bce",
+        "voiced": true,
+        "duration_ratio": 1.2129753305165598,
+        "f0_contour_correlation": 0.1773592760466874,
+        "median_f0_error_semitones": 0.22957987727101425,
+        "f0_range_ratio": 0.9402518570677213
+      }
+    }
+  },
+  "telephone-withdrawals": {
+    "paired": {
+      "factored": {
+        "compared_editions": 144,
+        "same_plan": 102,
+        "same_trimmed_pcm": 102
+      }
+    },
+    "grounded_phrases": {}
+  },
+  "voice": {
+    "reference": "af_heart",
+    "matched_distinct_phrases": 6,
+    "exact_transcripts": 5,
+    "medians": {
+      "duration_ratio": 1.1765394351696943,
+      "f0_contour_correlation": 0.3043263377062724,
+      "f0_range_ratio": 0.9431287809663682
+    }
+  },
+  "browser": {
+    "baseline-original": {
+      "turns": 8,
+      "correct": 4,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "copy-original": {
+      "turns": 8,
+      "correct": 6,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "factored-original": {
+      "turns": 8,
+      "correct": 8,
+      "complete_sessions": 2,
+      "frames": 1085,
+      "continuous": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "copy-crossed": {
+      "turns": 8,
+      "correct": 4,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "factored-crossed": {
+      "turns": 8,
+      "correct": 8,
+      "complete_sessions": 2,
+      "frames": 1085,
+      "continuous": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "steps": 6000,
+  "examples_used": [
+    576,
+    1152
+  ],
+  "trainable": 2910,
+  "reader": "5e31ca6d5d8bcc29715ca0afb4cd5073441e000e1450277692e3af35bd1c707e",
+  "provenance": {
+    "trainer": "aa7afbcaac323241d0fb7c978ac6ea813371f5cbbe75509520b85b561687a2d0",
+    "starting_reader": "6386da622277682379eac3b41f6b64b02104c45056b2e3ff355c0d99216f342c",
+    "ordinary_fit": "756183a3fad5ea4fd53acbcf79e667fb919dab509ba84d93efbf23ebac50f4a2",
+    "rehearsal": "e67372e5c42bdeeb6ee20fc7b749ca90538401fbd737261533ade20148ee927c",
+    "seed": 90811,
+    "steps": 6000,
+    "architecture": "52724e42d06e22a1f4ff5af7eea27d8dc74b7a43b8b78e44a40e6a1379ee32f6"
+  },
+  "metrics": {
+    "earlier": {
+      "exact": 1677,
+      "supported": 3455,
+      "null": 779,
+      "missing": 865,
+      "perfect_books": 37,
+      "books": 288
+    },
+    "plain_and_daily": {
+      "exact": 1999,
+      "supported": 2848,
+      "null": 950,
+      "missing": 992,
+      "perfect_books": 81,
+      "books": 256
+    },
+    "paired": {
+      "exact": 1750,
+      "supported": 3740,
+      "null": 485,
+      "missing": 580,
+      "perfect_books": 33,
+      "books": 288
+    }
+  }
+}

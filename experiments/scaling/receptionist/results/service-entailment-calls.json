@@ -1,0 +1,139 @@
+{
+  "confirmation": "7713632db90a35e6449389e5641c615ac3ddf928f315c9672515ad1326704e18",
+  "frozen_components": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "distinct_input_recordings": 16,
+  "arms": {
+    "pointer": {
+      "scores": {
+        "external": {
+          "supported": 14,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 10,
+          "planned_supported": 9,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "role-edits": {
+          "supported": 6,
+          "joint_supported": 4,
+          "exact_supported": 4,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 4,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 43.46990400517825,
+        "p95": 53.35374944697833,
+        "max": 1495.5097970087081
+      }
+    },
+    "zero": {
+      "scores": {
+        "external": {
+          "supported": 14,
+          "joint_supported": 1,
+          "exact_supported": 1,
+          "unsupported": 10,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 8,
+          "planned_supported": 1,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        },
+        "role-edits": {
+          "supported": 6,
+          "joint_supported": 3,
+          "exact_supported": 3,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 3,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 69.48687799740583,
+        "p95": 138.6835367506137,
+        "max": 250.78239000868052
+      }
+    },
+    "context-37": {
+      "scores": {
+        "external": {
+          "supported": 14,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 3,
+          "numeric_unsupported": 7,
+          "planned_supported": 9,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 3
+        },
+        "role-edits": {
+          "supported": 6,
+          "joint_supported": 6,
+          "exact_supported": 6,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 6,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 54.510771500645205,
+        "p95": 60.30266455345554,
+        "max": 63.6433289910201
+      }
+    },
+    "nli-37": {
+      "scores": {
+        "external": {
+          "supported": 14,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 3,
+          "numeric_unsupported": 7,
+          "planned_supported": 9,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 3
+        },
+        "role-edits": {
+          "supported": 6,
+          "joint_supported": 6,
+          "exact_supported": 6,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 6,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 71.0115239926381,
+        "p95": 82.97125344251981,
+        "max": 90.56162598426454
+      }
+    }
+  },
+  "audited_utterances": 128,
+  "distinct_plans": 17,
+  "repeated_plans": 16,
+  "plans_with_multiple_active_pcm_digests": 0
+}

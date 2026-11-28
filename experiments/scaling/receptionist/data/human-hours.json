@@ -1,0 +1,11 @@
+{
+  "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "seed": 36481,
+  "endpoint_grace_ticks": 2,
+  "fit": "Add one full-schedule gate on the frozen candidate 05 speech states. Fit it on synthetic English questions only, equally sampling wideband and telephone-band variants of intact turns. Each update draws 24 full-schedule questions, 24 other new questions and 16 prior single-field training examples. No handbook values or human audio enter fitting. Use the final checkpoint and zero logit threshold.",
+  "evaluation": "36 distinct HarperValleyBank callers, one request per speaker, plus the same transcripts spoken by a held-out synthesized voice. Report endpoint counts and last-field decisions on the full inventory. Measure full-schedule false positives on 100 held-out synthesized opening/closing requests. Compare the parent, learned gate and always-both field policy. No human single-field comparisons are available here.",
+  "books": "Use one current branch office and an archived edition. The deployment-scoped control sets the site to office. Also replay the learned site without the override. Use one timetable valid on every represented weekday, because callers mention neither a modeled service nor a day. Score the same human PCM under original 07:40/16:30, revised 10:00/12:50, absent closing and empty directories. Retain source, version, both spans, spoken values with meridiem and exact Whisper transcripts. An absent required boundary should trigger abstention."
+}

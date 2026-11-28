@@ -1,0 +1,208 @@
+{
+  "source": "3584dcc913ceda7f9d2a0bf227eaf8be1a7cfb6fb9b5f82c7b34995d63913c47",
+  "code": "36f58bd45cb7ec5a61bd3fdf37bf4fdd0d70db5a440e4f28ed03e4f11b498471",
+  "gate": {
+    "factors-37": {
+      "decisions": {
+        "explicit": 1152,
+        "detected": 1132,
+        "ordinary": 0,
+        "ordinary_routed": 0
+      },
+      "recombined": {
+        "explicit": 384,
+        "detected": 384,
+        "ordinary": 768,
+        "ordinary_routed": 421
+      }
+    },
+    "factors-83": {
+      "decisions": {
+        "explicit": 1152,
+        "detected": 1133,
+        "ordinary": 0,
+        "ordinary_routed": 0
+      },
+      "recombined": {
+        "explicit": 384,
+        "detected": 384,
+        "ordinary": 768,
+        "ordinary_routed": 406
+      }
+    }
+  },
+  "scores": {
+    "factors-37": {
+      "decisions": {
+        "learned": {
+          "editions": 384,
+          "exact": 169,
+          "target_exact": 292
+        },
+        "gate": {
+          "editions": 384,
+          "exact": 173,
+          "target_exact": 293
+        },
+        "action": {
+          "editions": 384,
+          "exact": 234,
+          "target_exact": 322
+        },
+        "outcome": {
+          "editions": 384,
+          "exact": 222,
+          "target_exact": 318
+        },
+        "both-components": {
+          "editions": 384,
+          "exact": 315,
+          "target_exact": 348
+        },
+        "all-components": {
+          "editions": 384,
+          "exact": 322,
+          "target_exact": 350
+        },
+        "status": {
+          "editions": 384,
+          "exact": 322,
+          "target_exact": 350
+        },
+        "status-and-field": {
+          "editions": 384,
+          "exact": 384,
+          "target_exact": 384
+        }
+      },
+      "recombined": {
+        "learned": {
+          "editions": 384,
+          "exact": 133,
+          "target_exact": 352
+        },
+        "gate": {
+          "editions": 384,
+          "exact": 350,
+          "target_exact": 352
+        },
+        "action": {
+          "editions": 384,
+          "exact": 133,
+          "target_exact": 352
+        },
+        "outcome": {
+          "editions": 384,
+          "exact": 133,
+          "target_exact": 352
+        },
+        "both-components": {
+          "editions": 384,
+          "exact": 133,
+          "target_exact": 352
+        },
+        "all-components": {
+          "editions": 384,
+          "exact": 350,
+          "target_exact": 352
+        },
+        "status": {
+          "editions": 384,
+          "exact": 350,
+          "target_exact": 352
+        },
+        "status-and-field": {
+          "editions": 384,
+          "exact": 383,
+          "target_exact": 383
+        }
+      }
+    },
+    "factors-83": {
+      "decisions": {
+        "learned": {
+          "editions": 384,
+          "exact": 105,
+          "target_exact": 252
+        },
+        "gate": {
+          "editions": 384,
+          "exact": 101,
+          "target_exact": 252
+        },
+        "action": {
+          "editions": 384,
+          "exact": 102,
+          "target_exact": 253
+        },
+        "outcome": {
+          "editions": 384,
+          "exact": 304,
+          "target_exact": 347
+        },
+        "both-components": {
+          "editions": 384,
+          "exact": 315,
+          "target_exact": 348
+        },
+        "all-components": {
+          "editions": 384,
+          "exact": 322,
+          "target_exact": 350
+        },
+        "status": {
+          "editions": 384,
+          "exact": 322,
+          "target_exact": 350
+        },
+        "status-and-field": {
+          "editions": 384,
+          "exact": 384,
+          "target_exact": 384
+        }
+      },
+      "recombined": {
+        "learned": {
+          "editions": 384,
+          "exact": 266,
+          "target_exact": 355
+        },
+        "gate": {
+          "editions": 384,
+          "exact": 349,
+          "target_exact": 351
+        },
+        "action": {
+          "editions": 384,
+          "exact": 266,
+          "target_exact": 355
+        },
+        "outcome": {
+          "editions": 384,
+          "exact": 267,
+          "target_exact": 356
+        },
+        "both-components": {
+          "editions": 384,
+          "exact": 267,
+          "target_exact": 356
+        },
+        "all-components": {
+          "editions": 384,
+          "exact": 350,
+          "target_exact": 352
+        },
+        "status": {
+          "editions": 384,
+          "exact": 350,
+          "target_exact": 352
+        },
+        "status-and-field": {
+          "editions": 384,
+          "exact": 383,
+          "target_exact": 383
+        }
+      }
+    }
+  }
+}

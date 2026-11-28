@@ -1,0 +1,10 @@
+{
+  "scope": "Post-hoc diagnostic on the 20 spoken weekday requests. One applicable row per day by construction. Two voices repeat each question. Counts describe decisions on existing traces. No changed voice output was rendered.",
+  "counts": {
+    "correct_supported": 42,
+    "correct_supported_vetoed": 0,
+    "unsupported_spoken": 12,
+    "other_fields_on_applicable_2": 12,
+    "unsupported_vetoed": 12
+  }
+}

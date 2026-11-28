@@ -1,0 +1,437 @@
+{
+  "context": {
+    "reader": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a",
+    "authority": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 29,
+          "correct_supporting_sentence": 30,
+          "correct_value_with_gold_sentence": 179
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 143
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 9,
+          "correct_supporting_sentence": 9,
+          "correct_value_with_gold_sentence": 59,
+          "missing": 120,
+          "correct_abstention": 107
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 54,
+          "supported": 120,
+          "correct_value": 22,
+          "correct_supporting_sentence": 23,
+          "correct_value_with_gold_sentence": 119
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 1,
+      "all_edits_every_field": 0
+    },
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 202,
+          "meaning": 202,
+          "span": 157
+        },
+        "edition": {
+          "rows": 120,
+          "route": 92,
+          "meaning": 92,
+          "span": 80
+        },
+        "first": {
+          "rows": 60,
+          "route": 52,
+          "meaning": 52,
+          "span": 42
+        },
+        "second": {
+          "rows": 60,
+          "route": 54,
+          "meaning": 54,
+          "span": 43
+        },
+        "neither": {
+          "rows": 60,
+          "route": 47,
+          "meaning": 47,
+          "span": 28
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 49,
+          "meaning": 49,
+          "span": 44
+        },
+        "audience": {
+          "rows": 120,
+          "route": 110,
+          "meaning": 110,
+          "span": 77
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      }
+    },
+    "earlier": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 746,
+      "missing": 865,
+      "perfect_books": 34,
+      "books": 288
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 268,
+      "by_edit": {
+        "complete": [
+          72,
+          48,
+          44,
+          43,
+          29
+        ],
+        "no-opening": [
+          72,
+          31,
+          51,
+          47,
+          15
+        ],
+        "no-closing": [
+          72,
+          57,
+          48,
+          51,
+          35
+        ],
+        "no-room": [
+          72,
+          48,
+          48,
+          49,
+          31
+        ]
+      },
+      "episodes": 36,
+      "full": 9,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "prose": {
+      "exact": 1826,
+      "supported": 3754,
+      "null": 415,
+      "missing": 566,
+      "perfect_books": 37,
+      "books": 288
+    }
+  },
+  "admission": {
+    "reader": "ae41ac9e4764858873a534a095c0d74a1f9a3afb94e030be91c7cc596d13b413",
+    "authority": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 161,
+          "correct_supporting_sentence": 162,
+          "correct_value_with_gold_sentence": 179
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 25
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 51,
+          "correct_supporting_sentence": 51,
+          "correct_value_with_gold_sentence": 60,
+          "missing": 120,
+          "correct_abstention": 16
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 8,
+          "supported": 120,
+          "correct_value": 104,
+          "correct_supporting_sentence": 105,
+          "correct_value_with_gold_sentence": 119
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 0,
+      "all_edits_every_field": 0
+    },
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 202,
+          "meaning": 202,
+          "span": 157
+        },
+        "edition": {
+          "rows": 120,
+          "route": 92,
+          "meaning": 92,
+          "span": 80
+        },
+        "first": {
+          "rows": 60,
+          "route": 52,
+          "meaning": 52,
+          "span": 42
+        },
+        "second": {
+          "rows": 60,
+          "route": 54,
+          "meaning": 54,
+          "span": 43
+        },
+        "neither": {
+          "rows": 60,
+          "route": 47,
+          "meaning": 47,
+          "span": 28
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 49,
+          "meaning": 49,
+          "span": 44
+        },
+        "audience": {
+          "rows": 120,
+          "route": 110,
+          "meaning": 110,
+          "span": 77
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      }
+    },
+    "earlier": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 701,
+      "missing": 865,
+      "perfect_books": 31,
+      "books": 288
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 280,
+      "by_edit": {
+        "complete": [
+          72,
+          51,
+          44,
+          47,
+          30
+        ],
+        "no-opening": [
+          72,
+          30,
+          50,
+          49,
+          15
+        ],
+        "no-closing": [
+          72,
+          59,
+          51,
+          53,
+          38
+        ],
+        "no-room": [
+          72,
+          53,
+          51,
+          41,
+          30
+        ]
+      },
+      "episodes": 36,
+      "full": 10,
+      "hours": 14,
+      "all_edits": 4
+    },
+    "prose": {
+      "exact": 1760,
+      "supported": 3754,
+      "null": 424,
+      "missing": 566,
+      "perfect_books": 38,
+      "books": 288
+    }
+  },
+  "copy": {
+    "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+    "authority": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 151,
+          "correct_supporting_sentence": 152,
+          "correct_value_with_gold_sentence": 179
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 37
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 47,
+          "correct_supporting_sentence": 47,
+          "correct_value_with_gold_sentence": 60,
+          "missing": 120,
+          "correct_abstention": 29
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 25,
+          "supported": 120,
+          "correct_value": 71,
+          "correct_supporting_sentence": 71,
+          "correct_value_with_gold_sentence": 120
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 0,
+      "all_edits_every_field": 0
+    },
+    "scope": {
+      "by_condition": {
+        "all": {
+          "rows": 240,
+          "route": 202,
+          "meaning": 202,
+          "span": 157
+        },
+        "edition": {
+          "rows": 120,
+          "route": 92,
+          "meaning": 92,
+          "span": 80
+        },
+        "first": {
+          "rows": 60,
+          "route": 52,
+          "meaning": 52,
+          "span": 42
+        },
+        "second": {
+          "rows": 60,
+          "route": 54,
+          "meaning": 54,
+          "span": 43
+        },
+        "neither": {
+          "rows": 60,
+          "route": 47,
+          "meaning": 47,
+          "span": 28
+        },
+        "explicit": {
+          "rows": 60,
+          "route": 49,
+          "meaning": 49,
+          "span": 44
+        },
+        "audience": {
+          "rows": 120,
+          "route": 110,
+          "meaning": 110,
+          "span": 77
+        }
+      },
+      "paired": {
+        "schedules": 60,
+        "opposite_route": 49,
+        "all_route": 35,
+        "opposite_meaning": 49,
+        "all_meaning": 35,
+        "opposite_span": 37,
+        "all_span": 15
+      }
+    },
+    "earlier": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 731,
+      "missing": 865,
+      "perfect_books": 33,
+      "books": 288
+    },
+    "ordinary": {
+      "rows": 288,
+      "ordinary_gate": 272,
+      "by_edit": {
+        "complete": [
+          72,
+          49,
+          29,
+          56,
+          22
+        ],
+        "no-opening": [
+          72,
+          30,
+          31,
+          52,
+          12
+        ],
+        "no-closing": [
+          72,
+          53,
+          53,
+          55,
+          33
+        ],
+        "no-room": [
+          72,
+          51,
+          44,
+          42,
+          29
+        ]
+      },
+      "episodes": 36,
+      "full": 7,
+      "hours": 9,
+      "all_edits": 4
+    },
+    "prose": {
+      "exact": 1746,
+      "supported": 3754,
+      "null": 395,
+      "missing": 566,
+      "perfect_books": 42,
+      "books": 288
+    }
+  }
+}

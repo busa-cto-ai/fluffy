@@ -1,0 +1,15 @@
+{
+  "transcripts": "85f1d9dda8e074652834d5ec2d7330d96c5d38cc422309cdebe7b7e827ecd703",
+  "by_voice": {
+    "af_aoede": {
+      "total": 45,
+      "question_exact": 45,
+      "weekday_exact": 45
+    },
+    "am_eric": {
+      "total": 45,
+      "question_exact": 45,
+      "weekday_exact": 45
+    }
+  }
+}

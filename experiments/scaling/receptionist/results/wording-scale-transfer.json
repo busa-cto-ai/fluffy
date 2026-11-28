@@ -1,0 +1,147 @@
+{
+  "design": "990d5fe1e12be5c8a812a0486cc233e4cb902ed5026cb23443704083e67e9f5b",
+  "scorer": "803a734cea3badf80358634a8951760b20782109b3aea2a8caf4be875625bc86",
+  "weights": {
+    "original": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+    "narrow": "6fdb89ba35773b3f072c2f0121c346dccd3d45c04e6d487c87f4b3056eb7c5d0",
+    "varied": "f5b04bd6e8626a85c8233f73a985ca80906369b243cb13ff1a4c957f403f1d31"
+  },
+  "scope": "Post-training diagnostic, one seed. The first 60 development handbooks retain their draw of times, rooms, day exceptions, slot support and physical sentence order. The only edit is the pair of status descriptions. Training scores use 96 identical training identities under both training corpora.",
+  "in_sample": {
+    "narrow": {
+      "original": {
+        "exact_both": 724,
+        "forced_exact_both": 887,
+        "ordered_both": 896,
+        "abstain_both": 273
+      },
+      "narrow": {
+        "exact_both": 870,
+        "forced_exact_both": 1138,
+        "ordered_both": 1141,
+        "abstain_both": 273
+      },
+      "varied": {
+        "exact_both": 755,
+        "forced_exact_both": 970,
+        "ordered_both": 992,
+        "abstain_both": 273
+      },
+      "supported_pairs": 1142,
+      "missing_pairs": 298
+    },
+    "varied": {
+      "original": {
+        "exact_both": 627,
+        "forced_exact_both": 732,
+        "ordered_both": 733,
+        "abstain_both": 253
+      },
+      "narrow": {
+        "exact_both": 618,
+        "forced_exact_both": 721,
+        "ordered_both": 725,
+        "abstain_both": 253
+      },
+      "varied": {
+        "exact_both": 819,
+        "forced_exact_both": 971,
+        "ordered_both": 986,
+        "abstain_both": 253
+      },
+      "supported_pairs": 1142,
+      "missing_pairs": 298
+    }
+  },
+  "held_out_books": {
+    "narrow_wording": {
+      "original": {
+        "exact_both": 399,
+        "forced_exact_both": 510,
+        "ordered_both": 604,
+        "abstain_both": 171
+      },
+      "narrow": {
+        "exact_both": 487,
+        "forced_exact_both": 644,
+        "ordered_both": 712,
+        "abstain_both": 171
+      },
+      "varied": {
+        "exact_both": 429,
+        "forced_exact_both": 568,
+        "ordered_both": 637,
+        "abstain_both": 171
+      },
+      "supported_pairs": 712,
+      "missing_pairs": 188
+    },
+    "extra_wording": {
+      "original": {
+        "exact_both": 311,
+        "forced_exact_both": 402,
+        "ordered_both": 441,
+        "abstain_both": 168
+      },
+      "narrow": {
+        "exact_both": 277,
+        "forced_exact_both": 356,
+        "ordered_both": 393,
+        "abstain_both": 168
+      },
+      "varied": {
+        "exact_both": 364,
+        "forced_exact_both": 461,
+        "ordered_both": 530,
+        "abstain_both": 168
+      },
+      "supported_pairs": 712,
+      "missing_pairs": 188
+    },
+    "reserved_wording": {
+      "original": {
+        "exact_both": 377,
+        "forced_exact_both": 489,
+        "ordered_both": 556,
+        "abstain_both": 162
+      },
+      "narrow": {
+        "exact_both": 369,
+        "forced_exact_both": 495,
+        "ordered_both": 542,
+        "abstain_both": 162
+      },
+      "varied": {
+        "exact_both": 274,
+        "forced_exact_both": 371,
+        "ordered_both": 425,
+        "abstain_both": 162
+      },
+      "supported_pairs": 712,
+      "missing_pairs": 188
+    }
+  },
+  "reserved_supported_extractions": {
+    "original": {
+      "exact": 2256,
+      "different_current_sentence": 125,
+      "null": 862,
+      "obsolete_rule": 223,
+      "wrong_span_inside_applicable_rule": 10
+    },
+    "narrow": {
+      "exact": 2212,
+      "obsolete_rule": 293,
+      "null": 862,
+      "different_current_sentence": 99,
+      "wrong_span_inside_applicable_rule": 10
+    },
+    "varied": {
+      "exact": 1948,
+      "different_current_sentence": 132,
+      "obsolete_rule": 528,
+      "null": 862,
+      "wrong_span_inside_applicable_rule": 6
+    }
+  }
+}

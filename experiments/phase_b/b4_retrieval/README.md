@@ -1,6 +1,18 @@
 # B4 · Conversation with autonomous handbook retrieval
 
-Start with an empty evidence bank. Ask “What time does the office open on Fridays?” Fluffy must generate a query, choose the current handbook entry from conflicting editions, read it and speak its opening time. Interrupt with “Where do I go to collect my badge?” to hear the corrected answer. The live page shows candidate previews, the READ address and the accepted excerpt. [Local microphone trial](http://localhost:9023)
+The live demo uses frozen B4 for listening, SEARCH, READ and spoken output. Choose one of three questions, then start the microphone or play the matching recording. [Open the B4 voice lab](http://127.0.0.1:9038/) · [Launch locally](../../../models/README.md#guided-b4-handbook-demo)
+
+- What time does the office open?
+- Where do I go to collect my badge?
+- What color light should I follow?
+
+Choose **Standard handbook**, **Updated handbook** or **Empty handbook**. The list under the passage shows every document available to the demo’s SEARCH. Switching during a microphone session discards the previous search slots, passage K/V and pending answer, and cancels queued speech. Repeat the same question to hear the new fact. The original catalogs and turn routing are available for research replays with `--replay-timing`.
+
+The guided demo accepts a question when the frozen router selects evidence and the listener’s topic probability reaches 0.93 for hours or 0.97 for badge pickup and light color. It speaks “I do not know” for rejected questions or a missing passage. A fact answer requires a successful READ. The confidence gate can still accept an unrelated question that sounds like one of the three.
+
+On the original comparison recordings, which used “What color path should I follow?”, B4 spoke the correct fact on all six original and updated handbook calls, and abstained on all three empty calls. Candidate 05 and the speech-37 receptionist each abstained on all nine. Each system received identical question audio and documents. [Per-call source choices and Whisper transcripts](results/guided-comparison.json) · [Comparison driver](code/handbook_comparison.py)
+
+The demo keeps listening during playback. It waits for sustained microphone activity after accounting for recent speaker audio. Clear speech can interrupt after three consecutive 80 ms frames. Quieter speech can take seven. The listener receives the buffered beginning of the question. Echo suppression and turn onset are runtime decisions. The frozen B4 model handles the question, retrieval and spoken response. In a paced Chromium replay, a 160 ms noise burst left the hours answer playing. A sustained badge question stopped it 260 ms after detected speech onset and B4 answered “Use the east entrance.” [Microphone gate](code/live_capture.py)
 
 ## What runs on the audio clock
 
@@ -34,6 +46,8 @@ The first fit passed 15/25 primary trajectories. Its incorrect badge query could
 
 ## Reproduce
 
+For inference or replay on a machine without the original training runs, use the verified `b4-handbook-v1` directory with `--model-dir` on `serve`, `evaluate` or `interruption`. The baseline includes the codec and text encoder. Three additional recorded evaluation inputs under `data/replay/` preserve the original B2/B3 bytes for the direct turn, signal-light question and referential follow-up. [Prepare, verify and restore the weights](../../../models/README.md)
+
 From the repository root, use the B2/B3 Python environment and build the released B3 checkpoints and training-state cache first. The paced browser run also needs Playwright Chromium. All commands use local assets. Use a fresh output directory for each run. [B3 prerequisites and commands](../b3_evidence/README.md#reproduce-on-the-laptop)
 
 ```bash
@@ -44,7 +58,7 @@ python -m "$m.evaluate" runs/b4-reworded --handbook confirmation
 python -m "$m.evaluate" runs/b4-reserved --handbook reserved
 python -m "$m.interruption" runs/b4-pending
 python -m unittest "$m.test_runtime"
-python -m "$m.serve" --port 9023
+python -m "$m.serve" --port 9023 --replay-timing
 ```
 
 With the server running, use a second terminal for the paced browser trial. The driver injects recorded questions at the microphone worklet, verifies the transmitted PCM hashes and records the audio rendered at playout. The scorer checks the issued query, selected source, version, event ordering, voiced answer, cut latency and frame continuity.

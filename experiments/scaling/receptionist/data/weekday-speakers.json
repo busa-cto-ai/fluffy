@@ -1,0 +1,14 @@
+{
+  "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "fit_female": ["af_bella", "af_jessica", "af_sky"],
+  "fit_male": ["am_michael", "am_echo", "am_fenrir"],
+  "calibration": ["af_kore", "am_liam"],
+  "fresh": ["af_aoede", "am_eric"],
+  "first_handbook": 450000,
+  "seed": 21803,
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "training": "Fit only the weekday attention pooling vector and weekday classifier on frozen causal states. Both arms use the same 135 scripts twice per pass, the same first-turn feature extraction, and matched rehearsal from previous training. Familiar uses two fitting voices. Varied rotates six across five-day groups.",
+  "selection": "Choose the checkpoint with the largest minimum number of correct weekdays across the two calibration speakers, then the largest pooled count, then the earliest step. Keep step zero eligible. Evaluate on the diagnostic recordings and two fresh voices with distinct wording only after selection.",
+  "replay": "Hold candidate 05 voice, retrieval and reader fixed. On 90 fresh recordings vary the real handbook between original, revised and empty. Each five-day group shares the same catalogue in each condition. Score input, correct document and revision, full spoken reply, and empty-catalogue abstention. Compare all listeners against the same recordings."
+}

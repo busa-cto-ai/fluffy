@@ -1,0 +1,34 @@
+{
+  "split": "development",
+  "review": "review-02",
+  "sentence": "We open at nine ten a.m.",
+  "old_voice_sha256": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c",
+  "expanded_voice_sha256": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e",
+  "clips": [
+    {
+      "clip": "1A.wav",
+      "condition": "original",
+      "text": "We open at nine ten a.m.",
+      "gain": 1.4493548990297696,
+      "sha256": "145f7cc382da8041c3c4026c08ff8df9f69a06065eeca9cd926bb304293fdffa"
+    },
+    {
+      "clip": "1B.wav",
+      "condition": "codec",
+      "text": "We open at nine ten a.m.",
+      "gain": 1.1828235172335133,
+      "sha256": "cfa6fcd5b538cd10b858694cb82d5ec253e7fea9f644709baa6c6c311d2a4d19"
+    },
+    {
+      "clip": "1C.wav",
+      "condition": "candidate",
+      "text": "We open at nine ten a.m.",
+      "gain": 1.4503773448639325,
+      "sha256": "3c2d129081bb63bc6a575962f2d6f6d3ff6a7cf2abb2da40101bc995b13a8399"
+    }
+  ],
+  "listener_count": 1,
+  "listener_verbatim": "1A, 1C not clear enough. (1A being only slightly better but no passing the quality level)\n1B ok",
+  "transcription": null,
+  "decision": "Both generated voices failed the listening threshold. Only the codec reconstruction passed. The original renderer was slightly preferred over the expanded renderer."
+}

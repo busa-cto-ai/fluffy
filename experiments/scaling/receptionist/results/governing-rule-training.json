@@ -1,0 +1,572 @@
+{
+  "parent": {
+    "development": {
+      "all": {
+        "exact": 2451,
+        "supported": 5244,
+        "null": 453,
+        "missing": 756,
+        "perfect_books": 24,
+        "books": 400
+      },
+      "inline": {
+        "exact": 1674,
+        "supported": 2622,
+        "null": 285,
+        "missing": 378,
+        "perfect_books": 24,
+        "books": 200
+      },
+      "default": {
+        "exact": 459,
+        "supported": 1054,
+        "null": 111,
+        "missing": 146,
+        "perfect_books": 5,
+        "books": 80
+      },
+      "exception": {
+        "exact": 506,
+        "supported": 1066,
+        "null": 81,
+        "missing": 134,
+        "perfect_books": 4,
+        "books": 80
+      },
+      "moved": {
+        "exact": 489,
+        "supported": 1066,
+        "null": 82,
+        "missing": 134,
+        "perfect_books": 5,
+        "books": 80
+      },
+      "deleted": {
+        "exact": 455,
+        "supported": 992,
+        "null": 98,
+        "missing": 208,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "revised": {
+        "exact": 542,
+        "supported": 1066,
+        "null": 81,
+        "missing": 134,
+        "perfect_books": 7,
+        "books": 80
+      },
+      "paragraph": {
+        "exact": 777,
+        "supported": 2622,
+        "null": 168,
+        "missing": 378,
+        "perfect_books": 0,
+        "books": 200
+      },
+      "all_layouts_and_edits": {
+        "correct": 0,
+        "episodes": 40
+      }
+    },
+    "retention": {
+      "all": {
+        "exact": 1774,
+        "supported": 3455,
+        "null": 494,
+        "missing": 865,
+        "perfect_books": 55,
+        "books": 288
+      },
+      "revision": {
+        "exact": 771,
+        "supported": 2394,
+        "null": 181,
+        "missing": 486,
+        "perfect_books": 0,
+        "books": 192
+      },
+      "ordinary": {
+        "exact": 629,
+        "supported": 640,
+        "null": 75,
+        "missing": 80,
+        "perfect_books": 36,
+        "books": 48
+      },
+      "archive": {
+        "exact": 374,
+        "supported": 421,
+        "null": 238,
+        "missing": 299,
+        "perfect_books": 19,
+        "books": 48
+      }
+    },
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166"
+  },
+  "previous": {
+    "development": {
+      "all": {
+        "exact": 2708,
+        "supported": 5244,
+        "null": 544,
+        "missing": 756,
+        "perfect_books": 16,
+        "books": 400
+      },
+      "inline": {
+        "exact": 1685,
+        "supported": 2622,
+        "null": 336,
+        "missing": 378,
+        "perfect_books": 16,
+        "books": 200
+      },
+      "default": {
+        "exact": 563,
+        "supported": 1054,
+        "null": 120,
+        "missing": 146,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "exception": {
+        "exact": 532,
+        "supported": 1066,
+        "null": 101,
+        "missing": 134,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "moved": {
+        "exact": 529,
+        "supported": 1066,
+        "null": 99,
+        "missing": 134,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "deleted": {
+        "exact": 522,
+        "supported": 992,
+        "null": 123,
+        "missing": 208,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "revised": {
+        "exact": 562,
+        "supported": 1066,
+        "null": 101,
+        "missing": 134,
+        "perfect_books": 4,
+        "books": 80
+      },
+      "paragraph": {
+        "exact": 1023,
+        "supported": 2622,
+        "null": 208,
+        "missing": 378,
+        "perfect_books": 0,
+        "books": 200
+      },
+      "all_layouts_and_edits": {
+        "correct": 0,
+        "episodes": 40
+      }
+    },
+    "retention": {
+      "all": {
+        "exact": 1679,
+        "supported": 3455,
+        "null": 732,
+        "missing": 865,
+        "perfect_books": 52,
+        "books": 288
+      },
+      "revision": {
+        "exact": 679,
+        "supported": 2394,
+        "null": 385,
+        "missing": 486,
+        "perfect_books": 0,
+        "books": 192
+      },
+      "ordinary": {
+        "exact": 610,
+        "supported": 640,
+        "null": 78,
+        "missing": 80,
+        "perfect_books": 32,
+        "books": 48
+      },
+      "archive": {
+        "exact": 390,
+        "supported": 421,
+        "null": 269,
+        "missing": 299,
+        "perfect_books": 20,
+        "books": 48
+      }
+    },
+    "reader": "7333a69f9198492e660ecb77cb61decca8b66142a08543899733efb6a9dc6d8d"
+  },
+  "latent": {
+    "development": {
+      "all": {
+        "exact": 2428,
+        "supported": 5244,
+        "null": 52,
+        "missing": 756,
+        "perfect_books": 13,
+        "books": 400
+      },
+      "inline": {
+        "exact": 1236,
+        "supported": 2622,
+        "null": 20,
+        "missing": 378,
+        "perfect_books": 9,
+        "books": 200
+      },
+      "default": {
+        "exact": 585,
+        "supported": 1054,
+        "null": 20,
+        "missing": 146,
+        "perfect_books": 13,
+        "books": 80
+      },
+      "exception": {
+        "exact": 462,
+        "supported": 1066,
+        "null": 4,
+        "missing": 134,
+        "perfect_books": 0,
+        "books": 80
+      },
+      "moved": {
+        "exact": 455,
+        "supported": 1066,
+        "null": 4,
+        "missing": 134,
+        "perfect_books": 0,
+        "books": 80
+      },
+      "deleted": {
+        "exact": 455,
+        "supported": 992,
+        "null": 20,
+        "missing": 208,
+        "perfect_books": 0,
+        "books": 80
+      },
+      "revised": {
+        "exact": 471,
+        "supported": 1066,
+        "null": 4,
+        "missing": 134,
+        "perfect_books": 0,
+        "books": 80
+      },
+      "paragraph": {
+        "exact": 1192,
+        "supported": 2622,
+        "null": 32,
+        "missing": 378,
+        "perfect_books": 4,
+        "books": 200
+      },
+      "all_layouts_and_edits": {
+        "correct": 0,
+        "episodes": 40
+      }
+    },
+    "retention": {
+      "all": {
+        "exact": 469,
+        "supported": 3455,
+        "null": 454,
+        "missing": 865,
+        "perfect_books": 15,
+        "books": 288
+      },
+      "revision": {
+        "exact": 239,
+        "supported": 2394,
+        "null": 173,
+        "missing": 486,
+        "perfect_books": 0,
+        "books": 192
+      },
+      "ordinary": {
+        "exact": 165,
+        "supported": 640,
+        "null": 24,
+        "missing": 80,
+        "perfect_books": 0,
+        "books": 48
+      },
+      "archive": {
+        "exact": 65,
+        "supported": 421,
+        "null": 257,
+        "missing": 299,
+        "perfect_books": 15,
+        "books": 48
+      }
+    },
+    "reader": "7cc858704d337deef96b17687206a2105ee7aaddfc17892de7ceca12de841134",
+    "fit": {
+      "design": "831d8914f3d8035340aac90eb18ebeb1255dc10fb6b852fc1b27d35e9ac9664e",
+      "data": "3dcb5f253e94d2655416e5043bf69325807e9cc0454ad2710d91ab1a241c324d",
+      "trainer": "1d16e11409c15272db6e64ee61510ea4fbf72efacea1ad9d105167f8c89b035e",
+      "architecture": "bd4e15ac7282d051edef1ca36ebc7c6287f89de714f015193e87b721a8f1fb17",
+      "parent": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "arm": "latent"
+    },
+    "trainable": 110313,
+    "updates": 6000
+  },
+  "supervised": {
+    "development": {
+      "all": {
+        "exact": 2989,
+        "supported": 5244,
+        "null": 444,
+        "missing": 756,
+        "perfect_books": 17,
+        "books": 400
+      },
+      "inline": {
+        "exact": 1444,
+        "supported": 2622,
+        "null": 180,
+        "missing": 378,
+        "perfect_books": 6,
+        "books": 200
+      },
+      "default": {
+        "exact": 693,
+        "supported": 1054,
+        "null": 96,
+        "missing": 146,
+        "perfect_books": 7,
+        "books": 80
+      },
+      "exception": {
+        "exact": 556,
+        "supported": 1066,
+        "null": 75,
+        "missing": 134,
+        "perfect_books": 0,
+        "books": 80
+      },
+      "moved": {
+        "exact": 590,
+        "supported": 1066,
+        "null": 76,
+        "missing": 134,
+        "perfect_books": 5,
+        "books": 80
+      },
+      "deleted": {
+        "exact": 576,
+        "supported": 992,
+        "null": 123,
+        "missing": 208,
+        "perfect_books": 3,
+        "books": 80
+      },
+      "revised": {
+        "exact": 574,
+        "supported": 1066,
+        "null": 74,
+        "missing": 134,
+        "perfect_books": 2,
+        "books": 80
+      },
+      "paragraph": {
+        "exact": 1545,
+        "supported": 2622,
+        "null": 264,
+        "missing": 378,
+        "perfect_books": 11,
+        "books": 200
+      },
+      "all_layouts_and_edits": {
+        "correct": 0,
+        "episodes": 40
+      }
+    },
+    "retention": {
+      "all": {
+        "exact": 525,
+        "supported": 3455,
+        "null": 542,
+        "missing": 865,
+        "perfect_books": 0,
+        "books": 288
+      },
+      "revision": {
+        "exact": 169,
+        "supported": 2394,
+        "null": 331,
+        "missing": 486,
+        "perfect_books": 0,
+        "books": 192
+      },
+      "ordinary": {
+        "exact": 254,
+        "supported": 640,
+        "null": 36,
+        "missing": 80,
+        "perfect_books": 0,
+        "books": 48
+      },
+      "archive": {
+        "exact": 102,
+        "supported": 421,
+        "null": 175,
+        "missing": 299,
+        "perfect_books": 0,
+        "books": 48
+      }
+    },
+    "reader": "7e7d89dc0db50783083308d92b5646eff3a99c314d39d9801c8c12ce353edd58",
+    "fit": {
+      "design": "831d8914f3d8035340aac90eb18ebeb1255dc10fb6b852fc1b27d35e9ac9664e",
+      "data": "3dcb5f253e94d2655416e5043bf69325807e9cc0454ad2710d91ab1a241c324d",
+      "trainer": "1d16e11409c15272db6e64ee61510ea4fbf72efacea1ad9d105167f8c89b035e",
+      "architecture": "bd4e15ac7282d051edef1ca36ebc7c6287f89de714f015193e87b721a8f1fb17",
+      "parent": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "arm": "supervised"
+    },
+    "trainable": 110313,
+    "updates": 6000
+  },
+  "augmented": {
+    "reader": "4214bcb82aadfb85c1515657a6eb28a81caf7de72aec57a2b03138efbfcc71a2",
+    "updates": 6000,
+    "development": {
+      "all": {
+        "exact": 3281,
+        "supported": 5244,
+        "null": 507,
+        "missing": 756,
+        "perfect_books": 48,
+        "books": 400
+      },
+      "inline": {
+        "exact": 1464,
+        "supported": 2622,
+        "null": 211,
+        "missing": 378,
+        "perfect_books": 15,
+        "books": 200
+      },
+      "default": {
+        "exact": 763,
+        "supported": 1054,
+        "null": 112,
+        "missing": 146,
+        "perfect_books": 20,
+        "books": 80
+      },
+      "exception": {
+        "exact": 625,
+        "supported": 1066,
+        "null": 86,
+        "missing": 134,
+        "perfect_books": 6,
+        "books": 80
+      },
+      "moved": {
+        "exact": 650,
+        "supported": 1066,
+        "null": 94,
+        "missing": 134,
+        "perfect_books": 8,
+        "books": 80
+      },
+      "deleted": {
+        "exact": 607,
+        "supported": 992,
+        "null": 129,
+        "missing": 208,
+        "perfect_books": 8,
+        "books": 80
+      },
+      "revised": {
+        "exact": 636,
+        "supported": 1066,
+        "null": 86,
+        "missing": 134,
+        "perfect_books": 6,
+        "books": 80
+      },
+      "paragraph": {
+        "exact": 1817,
+        "supported": 2622,
+        "null": 296,
+        "missing": 378,
+        "perfect_books": 33,
+        "books": 200
+      },
+      "all_layouts_and_edits": {
+        "correct": 0,
+        "episodes": 40
+      }
+    },
+    "retention": {
+      "all": {
+        "exact": 606,
+        "supported": 3455,
+        "null": 584,
+        "missing": 865,
+        "perfect_books": 2,
+        "books": 288
+      },
+      "revision": {
+        "exact": 201,
+        "supported": 2394,
+        "null": 357,
+        "missing": 486,
+        "perfect_books": 0,
+        "books": 192
+      },
+      "ordinary": {
+        "exact": 311,
+        "supported": 640,
+        "null": 49,
+        "missing": 80,
+        "perfect_books": 1,
+        "books": 48
+      },
+      "archive": {
+        "exact": 94,
+        "supported": 421,
+        "null": 178,
+        "missing": 299,
+        "perfect_books": 1,
+        "books": 48
+      }
+    },
+    "trainable": 110313,
+    "fit": {
+      "design": "831d8914f3d8035340aac90eb18ebeb1255dc10fb6b852fc1b27d35e9ac9664e",
+      "language": "9aa919736052b04804e439612a110fdef97ae7ab4e3fecc91785ae26bec823ba",
+      "original": "3dcb5f253e94d2655416e5043bf69325807e9cc0454ad2710d91ab1a241c324d",
+      "rewrite": "ab4789775ececdadff82692b5b3f3b25c76d4b280e2da8fc00815fbaedf7caef",
+      "source": "e5a569b8e6d6d8c3751378bc8b0226b99d813b1a8dd87909a757c0d699eb9ae0",
+      "encoder": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+      "tokenizer": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+      "banks": "c7be96ce62fb8f8a6473c19f99b5f53933b83d3aa09ff1da89f78751a7b2c8bf",
+      "parent": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "architecture": "bd4e15ac7282d051edef1ca36ebc7c6287f89de714f015193e87b721a8f1fb17"
+    },
+    "extra_vocabulary_evaluation": "governing-rule-language.json"
+  }
+}

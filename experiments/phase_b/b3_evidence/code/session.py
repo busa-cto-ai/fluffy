@@ -19,12 +19,20 @@ from .span_reader import SpanReader
 
 
 class Engine(DuplexEngine):
-    def __init__(self, reader_path, audio_path, device="cuda", voice=None, route=None):
-        super().__init__(
-            Path("runs/b2-duplex-01/listener.pt"),
-            Path("runs/content-speech-connected-01/model.pt"),
-            device,
-        )
+    def __init__(
+        self,
+        reader_path,
+        audio_path,
+        device="cuda",
+        voice=None,
+        route=None,
+        *,
+        listener_path=Path("runs/b2-duplex-01/listener.pt"),
+        speech_path=Path("runs/content-speech-connected-01/model.pt"),
+        mimi_path=None,
+        bert_dir=None,
+    ):
+        super().__init__(listener_path, speech_path, device, mimi_path=mimi_path)
         q = torch.load(
             audio_path / "questions.pt", weights_only=True, map_location="cpu"
         )
@@ -44,9 +52,10 @@ class Engine(DuplexEngine):
                 sentence=r.get("sentence", False),
                 semantic=r.get("semantic", False),
                 local=r.get("roles", False),
+                bert_dir=bert_dir,
             )
         else:
-            self.reader = GroundedReader(r["encoder"])
+            self.reader = GroundedReader(r["encoder"], bert_dir=bert_dir)
         self.reader.eval()
         missing, extra = self.reader.load_state_dict(r["weights"], strict=False)
         if extra or any(not k.startswith("encoder.bert.") for k in missing):
@@ -141,6 +150,9 @@ class SuppliedBank:
 
 
 class Session(DuplexSession):
+    question_intents = (*TOPICS, "repeat")
+    confidence_by_intent = {}
+
     def __init__(self, engine):
         super().__init__(engine)
         self.notes = SuppliedBank(engine.reader)
@@ -171,12 +183,12 @@ class Session(DuplexSession):
         if (
             self.overflow
             or direct_turn
-            or intent == "other"
-            or float(probs.max()) < 0.60
+            or intent not in self.question_intents
+            or float(probs.max()) < self.confidence_by_intent.get(intent, 0.60)
         ):
             self.query = None
             self.answer = None
-            return super().decide(seq)
+            return self.unmatched_turn(seq, intent, float(probs.max()), direct_turn)
         # Only the continuous acoustic state carries the referent into cross-attention.
         if intent in TOPICS:
             self.memory = hidden.cpu()
@@ -190,6 +202,12 @@ class Session(DuplexSession):
                 "confidence": round(float(probs.max()), 4),
             }
         ]
+
+    def unmatched_turn(self, seq, intent, confidence, direct_turn):
+        return super().decide(seq)
+
+    def answer_label(self, logits):
+        return ANSWERS[int(logits.argmax())] if self.memory is not None else "unknown"
 
     def before_output(self, events):
         pub = self.notes.poll()
@@ -211,7 +229,7 @@ class Session(DuplexSession):
                 self.answer = None
             return
         logits = self.engine.reader(self.query, self.notes.bank)[0]
-        answer = ANSWERS[int(logits.argmax())] if self.memory is not None else "unknown"
+        answer = self.answer_label(logits)
         if answer == self.answer:
             return
         if self.stream is not None:

@@ -1,0 +1,28 @@
+{
+  "additional_modifiers": [
+    ["Make sure you", "Make sure you do not"],
+    ["You are instructed to", "You are instructed not to"],
+    ["Staff are expected to", "Staff are expected never to"],
+    ["It is obligatory to", "It is unlawful to"],
+    ["The clerk is directed to", "The clerk is ordered not to"],
+    ["Be careful to", "Be careful not to"],
+    ["You are authorized to", "You are barred from taking action to"],
+    ["You are asked to", "You are asked to refrain from taking action to"],
+    ["Under all circumstances", "Under no circumstances"],
+    ["It is mandatory to", "It is prohibited to"],
+    ["Remember to", "Remember never to"],
+    ["Staff have a duty to", "Staff have a duty not to"],
+    ["Your instructions are to", "Your instructions are never to"],
+    ["It is essential to", "It is forbidden here to"],
+    ["Without fail", "On no account"]
+  ],
+  "confirmation_modifiers": [
+    ["Take care to", "Take care never to"],
+    ["The receptionist shall", "The receptionist shall not"],
+    ["It is compulsory to", "It is impermissible to"],
+    ["Make certain you", "Make certain you do not"]
+  ],
+  "confirmation_verbs": [["employ", "eschew"], ["utilize", "sidestep"], ["incorporate", "abandon"]],
+  "confirmation_start": 900,
+  "method": "Use the original number of books, facts, seed, batch draws and steps. Expand only the set of modifier phrases in training and focus the modifier-token target on the changed words. The prior modifier holdout informed the intervention. Retain separate held-out verb and modifier strings and new schedule identities for confirmation."
+}

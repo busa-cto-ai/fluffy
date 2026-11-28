@@ -1,0 +1,28 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "97eb8a4b4c9579661515d7c93196de46bc9d7734878d646085d43372e379885c"
+  },
+  "code": "00e008bea1c6f9efe38bb1c4b6a0f2c812c049eba22da96a5f0cfb8a7d9ba618",
+  "confirmation": "5dea76b4b91a27910873e0e563a59680d38929d16222583f51ff16afab9182d6",
+  "callers": "1a22c57f6e4906eb7c59cd9988a0d60d9f7d1aa2532bdf546ea84e6543429bf0",
+  "traces": "e78e2c9b9d573afc7d50c77190b36d9cf7fd2f1266958f8e353d16ec5cb852dd",
+  "scores": {
+    "revised": {
+      "turns": 12,
+      "request": 12,
+      "bound": 12,
+      "exact_spans": 12,
+      "correct_plan": 12,
+      "spoken": 12,
+      "supported": 12,
+      "supported_spoken": 12,
+      "whole_sentence": 12,
+      "matches_plan": 12,
+      "joint": 12,
+      "unsupported_numeric": 0
+    }
+  }
+}

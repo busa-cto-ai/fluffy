@@ -1,0 +1,47 @@
+{
+  "scope": "Known weekday and field; independent editorial interventions on fictional handbooks. A scalar offset applies to the frozen reader's null decision.",
+  "design": "a473c9bae3ac5ec6201f6d39f009d6917111b001d1eae2d003e3941f6e535119",
+  "reader": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+  "encoder": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "threshold": 8.772004127502441,
+  "calibration": {
+    "native": {
+      "handbooks": 48,
+      "intact_exact": 46,
+      "missing_abstained": 14,
+      "control_exact": 46,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 12
+    },
+    "fitted": {
+      "handbooks": 48,
+      "intact_exact": 32,
+      "missing_abstained": 40,
+      "control_exact": 44,
+      "false_refusals_on_supported": 20,
+      "complete_triplets": 24
+    }
+  },
+  "fresh": {
+    "native": {
+      "handbooks": 96,
+      "intact_exact": 63,
+      "missing_abstained": 49,
+      "control_exact": 68,
+      "false_refusals_on_supported": 41,
+      "complete_triplets": 26
+    },
+    "fitted": {
+      "handbooks": 96,
+      "intact_exact": 27,
+      "missing_abstained": 88,
+      "control_exact": 48,
+      "false_refusals_on_supported": 107,
+      "complete_triplets": 22
+    }
+  },
+  "traces": {
+    "calibration": "cb8abf6c51cfd3b09e7e0264a24d27510433c15dffb70693906eb5b93eeb1760",
+    "fresh": "47c45bc2129b2a3483f80b3f36c945e999e81a49c6a34c3d86b876f5bc2a4e65"
+  }
+}

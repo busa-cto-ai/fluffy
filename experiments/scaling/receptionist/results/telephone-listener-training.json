@@ -1,0 +1,50 @@
+{
+  "continued": {
+    "step": 6000,
+    "checkpoint": "eda1df3b41e59c2fe53d9c1de9f4dc57247e57bd2d7dd7513143a2f812f4f0be",
+    "listener": "f2126d4123e10393079bd5a1e05398b4fcc75ce769756e8408bdfef65fb805f6",
+    "provenance": {
+      "parent": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+      "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+      "wording": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+      "lexical": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+      "trainer": "710520a161114b84378c211eeb2c06a3a57b6628e7cbac065e2a3806c2510d9d",
+      "arm": "continued",
+      "steps": 6000,
+      "seed": 8123
+    }
+  },
+  "wording": {
+    "step": 6000,
+    "checkpoint": "53a49c75a56c70b4f93d402e18aa3eceffa4c91efbd6ffc37337b911da5c6097",
+    "listener": "679ec101c1f0c1a822a77c472046d68466efec88ee8b93a8ad15e98597dffde6",
+    "provenance": {
+      "parent": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+      "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+      "wording": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+      "lexical": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+      "trainer": "710520a161114b84378c211eeb2c06a3a57b6628e7cbac065e2a3806c2510d9d",
+      "arm": "wording",
+      "steps": 6000,
+      "seed": 8123
+    }
+  },
+  "lexical": {
+    "step": 6000,
+    "checkpoint": "babce29e67c6f4eca2072b6eca2dca7673edbf36d442fe54781e03b6b240b40a",
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "provenance": {
+      "parent": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+      "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+      "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+      "wording": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+      "lexical": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+      "trainer": "710520a161114b84378c211eeb2c06a3a57b6628e7cbac065e2a3806c2510d9d",
+      "arm": "lexical",
+      "steps": 6000,
+      "seed": 8123
+    }
+  }
+}

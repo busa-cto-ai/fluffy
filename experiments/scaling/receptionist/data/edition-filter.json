@@ -1,0 +1,12 @@
+{
+  "thresholds": [-12, -8, -5, -3, -2, -1, 0, 1, 2, 3, 5, 8, 12],
+  "method": "After the frozen fact ranker has scored all candidate sentences, veto only sentences whose learned publication-time superseded logit exceeds one calibrated threshold. Preserve null and span logits. Include the original unfiltered reader in calibration.",
+  "selection": "Use the existing ordinary, archive and interleaved training-partition calibration banks. Require intact supported exact spans and final missing-answer abstentions on both retention panels and at least the original missing abstentions on interleaved schedules. Maximize interleaved supported answers exact under both revisions, then total correct supported spans, then prefer the less restrictive threshold. Also assess the best nonidentity alternative if the original wins.",
+  "transfer": {"split":"development","first_identity":329000,"handbooks":32,"markers":[
+    ["Staff should consult this version for new arrivals","Staff should file this version with past notices"],
+    ["Visitors can rely on this rule today","Visitors should disregard this earlier rule"],
+    ["The desk operates under the following entry","The desk has retired the following entry"],
+    ["The following rule has taken effect","The following rule has lapsed"]
+  ]},
+  "replay": "With the active voice and listener, compare the learned threshold to the original fact ranker on the previously registered 96 interleaved-revision calls and 72 single-field deletion calls."
+}

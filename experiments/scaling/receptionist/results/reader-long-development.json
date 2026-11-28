@@ -1,0 +1,471 @@
+{
+  "split": "development",
+  "training": {
+    "provenance": {
+      "seed": 357,
+      "steps": 12000,
+      "batch_passages": 16,
+      "device": "cuda",
+      "parent": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+      "train_passages": 3456,
+      "banks": {
+        "train": "c5c2572f799ee0040d5fa4cb391e54c14f8ab96063683c38ddce2d505980cc34",
+        "train-extra": "1a1c0b988e2abefc6c9e276b99ed5b28744efefb0cff0bbb2855df54bc2350df",
+        "development": "3cac373088da0254baa2509797b7a314b9a0fc18e52a5dab76444acc304cd60f"
+      }
+    },
+    "history": [
+      {
+        "step": 0,
+        "correct": 1136,
+        "total": 1200
+      },
+      {
+        "step": 500,
+        "correct": 1157,
+        "total": 1200
+      },
+      {
+        "step": 1000,
+        "correct": 1159,
+        "total": 1200
+      },
+      {
+        "step": 1500,
+        "correct": 1150,
+        "total": 1200
+      },
+      {
+        "step": 2000,
+        "correct": 1170,
+        "total": 1200
+      },
+      {
+        "step": 2500,
+        "correct": 1174,
+        "total": 1200
+      },
+      {
+        "step": 3000,
+        "correct": 1171,
+        "total": 1200
+      },
+      {
+        "step": 3500,
+        "correct": 1171,
+        "total": 1200
+      },
+      {
+        "step": 4000,
+        "correct": 1170,
+        "total": 1200
+      },
+      {
+        "step": 4500,
+        "correct": 1171,
+        "total": 1200
+      },
+      {
+        "step": 5000,
+        "correct": 1171,
+        "total": 1200
+      },
+      {
+        "step": 5500,
+        "correct": 1170,
+        "total": 1200
+      },
+      {
+        "step": 6000,
+        "correct": 1170,
+        "total": 1200
+      },
+      {
+        "step": 6500,
+        "correct": 1168,
+        "total": 1200
+      },
+      {
+        "step": 7000,
+        "correct": 1171,
+        "total": 1200
+      },
+      {
+        "step": 7500,
+        "correct": 1174,
+        "total": 1200
+      },
+      {
+        "step": 8000,
+        "correct": 1172,
+        "total": 1200
+      },
+      {
+        "step": 8500,
+        "correct": 1172,
+        "total": 1200
+      },
+      {
+        "step": 9000,
+        "correct": 1174,
+        "total": 1200
+      },
+      {
+        "step": 9500,
+        "correct": 1173,
+        "total": 1200
+      },
+      {
+        "step": 10000,
+        "correct": 1172,
+        "total": 1200
+      },
+      {
+        "step": 10500,
+        "correct": 1172,
+        "total": 1200
+      },
+      {
+        "step": 11000,
+        "correct": 1174,
+        "total": 1200
+      },
+      {
+        "step": 11500,
+        "correct": 1173,
+        "total": 1200
+      },
+      {
+        "step": 12000,
+        "correct": 1172,
+        "total": 1200
+      }
+    ]
+  },
+  "selected_step": 2500,
+  "interpretation": "Compare reader weights with identical listener, retriever, voice and input recordings. The weekday panel asks two phrasings per weekday; the seven interventions reuse 15 recordings.",
+  "oracle_source_day_field": {
+    "split": "development",
+    "intervention": "Use gold source, day and field in the same nine handbook passages as the spoken weekday panel. Two recordings per site/field/day share one oracle decision.",
+    "scores": {
+      "previous": {
+        "total": 90,
+        "correct": 88,
+        "errors": [
+          {
+            "question": "development-slt-0-1-4-0",
+            "scope": "development-handbook-6",
+            "rule": "exception",
+            "expected": {
+              "span": [
+                245,
+                250
+              ],
+              "value": "10:55",
+              "rule": "exception"
+            },
+            "returned": {
+              "span": [
+                409,
+                414
+              ],
+              "value": "09:20"
+            }
+          },
+          {
+            "question": "development-slt-1-1-4-0",
+            "scope": "development-handbook-6",
+            "rule": "exception",
+            "expected": {
+              "span": [
+                245,
+                250
+              ],
+              "value": "10:55",
+              "rule": "exception"
+            },
+            "returned": {
+              "span": [
+                409,
+                414
+              ],
+              "value": "09:20"
+            }
+          }
+        ],
+        "reader_sha256": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c"
+      },
+      "long": {
+        "total": 90,
+        "correct": 88,
+        "errors": [
+          {
+            "question": "development-slt-0-1-4-0",
+            "scope": "development-handbook-6",
+            "rule": "exception",
+            "expected": {
+              "span": [
+                245,
+                250
+              ],
+              "value": "10:55",
+              "rule": "exception"
+            },
+            "returned": {
+              "span": [
+                409,
+                414
+              ],
+              "value": "09:20"
+            }
+          },
+          {
+            "question": "development-slt-1-1-4-0",
+            "scope": "development-handbook-6",
+            "rule": "exception",
+            "expected": {
+              "span": [
+                245,
+                250
+              ],
+              "value": "10:55",
+              "rule": "exception"
+            },
+            "returned": {
+              "span": [
+                409,
+                414
+              ],
+              "value": "09:20"
+            }
+          }
+        ],
+        "reader_sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd"
+      }
+    }
+  },
+  "panels": {
+    "parent": {
+      "weekdays": {
+        "panel": "weekdays",
+        "split": "development",
+        "recordings": 90,
+        "trials": 90,
+        "weights": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+        },
+        "scores": {
+          "default": {
+            "total": 36,
+            "source_correct": 36,
+            "span_correct": 32,
+            "content_correct": 32,
+            "spoken_correct": 32
+          },
+          "exception": {
+            "total": 54,
+            "source_correct": 54,
+            "span_correct": 48,
+            "content_correct": 48,
+            "spoken_correct": 46
+          },
+          "handbooks": 9,
+          "five_day_groups": 18,
+          "all_five_days": {
+            "source_correct": 18,
+            "span_correct": 11,
+            "content_correct": 11,
+            "spoken_correct": 9
+          },
+          "request_slots_correct": 88,
+          "always_default_value_correct": 36,
+          "exact_span_given_correct_request_and_source": {
+            "correct": 80,
+            "total": 88
+          }
+        }
+      },
+      "interventions": {
+        "panel": "interventions",
+        "split": "development",
+        "recordings": 15,
+        "trials": 105,
+        "weights": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+        },
+        "scores": {
+          "current": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 14,
+            "content_correct": 14,
+            "spoken_correct": 14
+          },
+          "revision": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 13,
+            "content_correct": 13,
+            "spoken_correct": 12
+          },
+          "empty": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "irrelevant": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "archived": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "swap_descriptions": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 13,
+            "content_correct": 13,
+            "spoken_correct": 13
+          },
+          "missing_field": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 12,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "both_versions_source_correct": 15,
+          "both_versions_span_correct": 13,
+          "both_versions_content_correct": 13,
+          "both_versions_spoken_correct": 12
+        }
+      }
+    },
+    "long": {
+      "weekdays": {
+        "panel": "weekdays",
+        "split": "development",
+        "recordings": 90,
+        "trials": 90,
+        "weights": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+        },
+        "scores": {
+          "default": {
+            "total": 36,
+            "source_correct": 36,
+            "span_correct": 32,
+            "content_correct": 32,
+            "spoken_correct": 32
+          },
+          "exception": {
+            "total": 54,
+            "source_correct": 54,
+            "span_correct": 47,
+            "content_correct": 47,
+            "spoken_correct": 45
+          },
+          "handbooks": 9,
+          "five_day_groups": 18,
+          "all_five_days": {
+            "source_correct": 18,
+            "span_correct": 11,
+            "content_correct": 11,
+            "spoken_correct": 9
+          },
+          "request_slots_correct": 88,
+          "always_default_value_correct": 36,
+          "exact_span_given_correct_request_and_source": {
+            "correct": 79,
+            "total": 88
+          }
+        }
+      },
+      "interventions": {
+        "panel": "interventions",
+        "split": "development",
+        "recordings": 15,
+        "trials": 105,
+        "weights": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "009b880b56e50c98c91833852fb3dfb3ece521397ff55af786cfd93180ebe14e"
+        },
+        "scores": {
+          "current": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 14,
+            "content_correct": 14,
+            "spoken_correct": 14
+          },
+          "revision": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 14,
+            "content_correct": 14,
+            "spoken_correct": 13
+          },
+          "empty": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "irrelevant": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "archived": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "swap_descriptions": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 13,
+            "content_correct": 13,
+            "spoken_correct": 13
+          },
+          "missing_field": {
+            "total": 15,
+            "source_correct": 15,
+            "span_correct": 14,
+            "content_correct": 15,
+            "spoken_correct": 15
+          },
+          "both_versions_source_correct": 15,
+          "both_versions_span_correct": 14,
+          "both_versions_content_correct": 14,
+          "both_versions_spoken_correct": 13
+        }
+      }
+    }
+  }
+}

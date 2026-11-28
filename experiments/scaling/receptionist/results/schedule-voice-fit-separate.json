@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "arm": "separate",
+    "parent": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "pairs": "731eb76f4a825cfe8ba6933a97e5cfd31a3f1e38217007e139e364b150701c75",
+    "whole_bank": null,
+    "single_bank": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+    "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "trainer": "2aad436b288e96e34f5739029b3ec10ab7f89b9ad0c9edcb79d2283b0312d914",
+    "objective": "e9a7fc73214ec41228c3f66ad3ac98a228fed59cdd4a7c5f906862816293eb00",
+    "seed": 7307,
+    "steps": 5000,
+    "training_pairs": 384,
+    "single_rehearsal": 427
+  },
+  "checkpoint": "241d5968a996246e810e64eae79fff01721c895fc0410266b0f22bfe5cedbf38",
+  "voice_sha256": "e516df0f26f8aac170d626f5a00479b09ecab4252f12541bd2d6e62457c4899a",
+  "parameters": 3521474,
+  "history": [
+    {
+      "step": 500,
+      "mean_loss": 0.154679
+    },
+    {
+      "step": 1000,
+      "mean_loss": 0.127231
+    },
+    {
+      "step": 1500,
+      "mean_loss": 0.118849
+    },
+    {
+      "step": 2000,
+      "mean_loss": 0.113993
+    },
+    {
+      "step": 2500,
+      "mean_loss": 0.110112
+    },
+    {
+      "step": 3000,
+      "mean_loss": 0.107675
+    },
+    {
+      "step": 3500,
+      "mean_loss": 0.106115
+    },
+    {
+      "step": 4000,
+      "mean_loss": 0.104948
+    },
+    {
+      "step": 4500,
+      "mean_loss": 0.103874
+    },
+    {
+      "step": 5000,
+      "mean_loss": 0.103526
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "original": {
+    "mode": {
+      "ordinary": 108,
+      "all": 108
+    },
+    "measures": {
+      "native": {
+        "both_editions": 0,
+        "recognized_both_editions": 0,
+        "deleted_correct": 0
+      },
+      "general": {
+        "both_editions": 0,
+        "recognized_both_editions": 0,
+        "deleted_correct": 0
+      },
+      "ordinary_pointer": {
+        "both_editions": 14,
+        "recognized_both_editions": 4,
+        "deleted_correct": 10
+      },
+      "given_field_sentence": {
+        "both_editions": 35,
+        "recognized_both_editions": 8,
+        "deleted_correct": 36
+      }
+    },
+    "callers": 36,
+    "recognized": 8
+  },
+  "wording": {
+    "mode": {
+      "ordinary": 108,
+      "all": 108
+    },
+    "measures": {
+      "native": {
+        "both_editions": 0,
+        "recognized_both_editions": 0,
+        "deleted_correct": 0
+      },
+      "general": {
+        "both_editions": 0,
+        "recognized_both_editions": 0,
+        "deleted_correct": 0
+      },
+      "ordinary_pointer": {
+        "both_editions": 5,
+        "recognized_both_editions": 0,
+        "deleted_correct": 15
+      },
+      "given_field_sentence": {
+        "both_editions": 35,
+        "recognized_both_editions": 8,
+        "deleted_correct": 36
+      }
+    },
+    "callers": 36,
+    "recognized": 8
+  }
+}

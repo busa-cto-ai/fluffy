@@ -1,0 +1,7 @@
+{
+  "features": "Mean of frozen ModernBERT token vectors within each physical sentence.",
+  "target": "For the same physical rule sentence and same wording, the current edition should score two units above its obsolete counterpart after the edition descriptions swap. Omit unchanged header sentences. Use both wordings in the training partition.",
+  "ridge_relative_to_mean_covariance_diagonal": 0.5,
+  "scales": [0, 1, 2, 4, 8, 16, 32],
+  "selection": "Choose the scale that maximizes supported exact spans across the four variants of each calibration question, among scales that retain the starting reader's ordinary and archive exact counts. Break ties toward the smaller scale. Fit and select before inspecting this probe on development. Assess the chosen endpoint on the same written and audio panel as the matched study. A favorable result on this reused development cohort warrants independent confirmation."
+}

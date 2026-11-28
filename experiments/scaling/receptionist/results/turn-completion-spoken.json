@@ -1,0 +1,132 @@
+{
+  "320ms": {
+    "scores": {
+      "recordings": 90,
+      "one_lookup": 45,
+      "internal_pauses": 45,
+      "internal_pauses_kept": 0,
+      "final_committed_at_320ms": 90,
+      "day": 64,
+      "complete_request": 53,
+      "both_sources": 62,
+      "both_values": 51,
+      "both_sentences": 47,
+      "empty_abstained": 90
+    },
+    "callers": {
+      "af_sarah": {
+        "recordings": 45,
+        "single_lookup": 26
+      },
+      "am_adam": {
+        "recordings": 45,
+        "single_lookup": 19
+      }
+    },
+    "trace": "a27afe2c1c8080e0fc21a6e34cd2c3a9caa8adf31942a4fcf197fd5be6a386cb",
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  },
+  "480ms": {
+    "scores": {
+      "recordings": 90,
+      "one_lookup": 90,
+      "internal_pauses": 45,
+      "internal_pauses_kept": 45,
+      "final_committed_at_320ms": 0,
+      "day": 90,
+      "complete_request": 82,
+      "both_sources": 90,
+      "both_values": 82,
+      "both_sentences": 76,
+      "empty_abstained": 90
+    },
+    "callers": {
+      "af_sarah": {
+        "recordings": 45,
+        "single_lookup": 45
+      },
+      "am_adam": {
+        "recordings": 45,
+        "single_lookup": 45
+      }
+    },
+    "trace": "1e3409e1b2940341f3c9cc7075daa17a9e0777deb1eaaf99a94a7baa07a73010",
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  },
+  "duration": {
+    "scores": {
+      "recordings": 90,
+      "one_lookup": 45,
+      "internal_pauses": 45,
+      "internal_pauses_kept": 0,
+      "final_committed_at_320ms": 90,
+      "day": 64,
+      "complete_request": 53,
+      "both_sources": 62,
+      "both_values": 51,
+      "both_sentences": 47,
+      "empty_abstained": 90
+    },
+    "callers": {
+      "af_sarah": {
+        "recordings": 45,
+        "single_lookup": 26
+      },
+      "am_adam": {
+        "recordings": 45,
+        "single_lookup": 19
+      }
+    },
+    "trace": "32f4434a25876a71294d109b6e5832840fdec5d8bf26ec6d3ada0570ffc35a29",
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "completion": "2273a0b10280855a265ed9fc676a26e2cddb1cddca11265158c7e7a1ea5bddf0"
+    }
+  },
+  "acoustic": {
+    "scores": {
+      "recordings": 90,
+      "one_lookup": 83,
+      "internal_pauses": 45,
+      "internal_pauses_kept": 38,
+      "final_committed_at_320ms": 87,
+      "day": 88,
+      "complete_request": 80,
+      "both_sources": 88,
+      "both_values": 80,
+      "both_sentences": 74,
+      "empty_abstained": 90
+    },
+    "callers": {
+      "af_sarah": {
+        "recordings": 45,
+        "single_lookup": 45
+      },
+      "am_adam": {
+        "recordings": 45,
+        "single_lookup": 38
+      }
+    },
+    "trace": "b8aa358570702469cd6351796f5876014b003d33432d6018edc1975dc39cd969",
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "completion": "e7498cd1603f891d6c096a32321daa5b1a62817bd6fd852da53a4f75443961a9"
+    }
+  }
+}

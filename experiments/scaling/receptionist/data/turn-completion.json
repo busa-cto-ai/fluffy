@@ -1,0 +1,12 @@
+{
+  "parent": "models/weights/receptionist-candidate-05",
+  "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "training_splits": ["train-extra", "train-weekday"],
+  "seed": 6319,
+  "steps": 4000,
+  "checkpoint_interval": 500,
+  "clinical_facts_in_training": false,
+  "decision": "After four quiet frames estimate whether the caller finished. Use only frames through the last voiced frame. A completion probability at least 0.5 commits the request immediately. Otherwise retain it for two more frames. Resumed speech cancels that wait.",
+  "training": "Use annotated whole English caller recordings. A 320 ms internal pause with subsequent speech is a hold example. The end of a complete question is a commit example. Split by script hash before fitting. Compare a linear head on frozen acoustic summaries and a duration-only logistic head with identical balanced labels and batches. Select the checkpoint maximizing class-balanced calibration accuracy, breaking ties at the earliest step.",
+  "evaluation": "Compare fixed 320 ms, fixed 480 ms and the selected heads on within/between pause controls and the 90-recording position panel. Compare actual spoken values under original and revised handbooks and spoken empty-catalogue abstentions. Separately check the spontaneous English Map Task development conversation q1ec1 against its timed utterance annotations. Its two participant channels share the original clock. No dialogue labels or audio enter training or model selection."
+}

@@ -1,0 +1,19 @@
+{
+  "fit_schedules": 180,
+  "confirmation_schedules": 36,
+  "steps": 6000,
+  "seed": 41033,
+  "fit_names": ["Routine weekday hours", "Usual visiting schedule", "The ordinary weekday listing", "Normal visitor timetable"],
+  "confirmation_names": ["Regular business on working days", "Usual arrangements for weekday visitors"],
+  "fit_forms": [
+    ["service begins at {}", "service ends at {}", "appointment room {}"],
+    ["opening time is {}", "closing time is {}", "room assignment is {}"],
+    ["entry from {}", "last admission ends at {}", "report to room {}"],
+    ["we open at {}", "we close at {}", "meet in room {}"]
+  ],
+  "confirmation_forms": [
+    ["visitors can enter from {}", "visiting concludes at {}", "your designated room is {}"],
+    ["the doors unlock at {}", "the doors lock at {}", "check in at room {}"]
+  ],
+  "purpose": "Extract opening, closing and room separately from a single ordinary schedule. Train exact first and last value tokens and null for absent values. Learn when a single weekday-independent rule applies using real prior training banks for negatives. Keep every previous component frozen, then score exact supported spans, missing fields, complete revised schedules, and actual caller output."
+}

@@ -1,0 +1,60 @@
+{
+  "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "selection_used": "calibration only (plus factual development guardrails)",
+  "training_sample": "Seed 5239, 30 admitted non-numeric training pairs, both punctuation variants. Sampled after freezing the acoustic checkpoint.",
+  "panels": {
+    "training": {
+      "split": "train-clauses",
+      "utterances": 60,
+      "distinct_word_sequences": 30,
+      "codec": {
+        "exact": 60,
+        "wer": 0.0,
+        "median_aligned_mel_db": 0.0
+      },
+      "candidate": {
+        "exact": 42,
+        "wer": 0.0425531914893617,
+        "median_aligned_mel_db": 3.6527050958597354
+      },
+      "raw_sha256": "1adde8b81fafc7df707a48d546ca821877b6495306eae61f2c320098d5cf73da",
+      "reference_manifest": "8bdbb79d52b65642872e34467214b0f3898aca22bf49b8abe22098eb12e64979"
+    },
+    "calibration": {
+      "split": "calibration-clauses",
+      "utterances": 60,
+      "distinct_word_sequences": 30,
+      "codec": {
+        "exact": 60,
+        "wer": 0.0,
+        "median_aligned_mel_db": 0.0
+      },
+      "candidate": {
+        "exact": 15,
+        "wer": 0.16447368421052633,
+        "median_aligned_mel_db": 4.460479250852385
+      },
+      "raw_sha256": "38923bad17225e53e0290d7845392f5c2a5f14cdac5cfdb803128f98c4220e68",
+      "reference_manifest": "78f2cf7326184a00adacbbacc4b092430c494c36bb6b483f2ff353831ba9287a"
+    },
+    "development": {
+      "split": "development",
+      "utterances": 24,
+      "distinct_word_sequences": 12,
+      "codec": {
+        "exact": 24,
+        "wer": 0.0,
+        "median_aligned_mel_db": 0.0
+      },
+      "candidate": {
+        "exact": 4,
+        "wer": 0.23214285714285715,
+        "median_aligned_mel_db": 4.869199532189324
+      },
+      "raw_sha256": "9b1d5f9dd01050053034e9c45e7e7b45fdada54ea24b1707c0963f82aabb26b8",
+      "reference_manifest": "a6beebb757be9a93b496d398fe2ace2ff8381e32e9b68288f5e57693c9298fa2"
+    }
+  },
+  "interpretation": "Error rates are lower on sampled training phrases. The cohorts have different wording, so the gap alone does not isolate model capacity, training duration or data diversity."
+}

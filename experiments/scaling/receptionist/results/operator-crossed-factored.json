@@ -1,0 +1,171 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "8c460e173474ab4b03e1dd20422d1493b6104b6df32d01e4e49ad96b62d566cc",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "files": {
+      "operator.json": "1b3389e733fa21fe1799d14a6fd4a36df6fc14d822ef664cd8572d1a865d7533",
+      "operator-transfer.json": "ac93322a09e5e36a758c8b69a13e0f55d7de84d2e7a0ab8fcdf3e83c6f564ec8",
+      "operator_crossed.py": "ca6ffc7b208369c4eee6e2ed685dd09eefef31324eb5f556bf9537edf1ce1d60",
+      "operator_data.py": "40de6c02c6c7a6833aa1a6f8bc147a8db34060af75f3d9d1cb634f1749f9b8b3",
+      "manifest.json": "114c53ff85718d9bdaf771573c3814af9efc448050872c333ab31268ed643fc9"
+    }
+  },
+  "recordings": 4,
+  "editions": 192,
+  "bound": 192,
+  "span": 120,
+  "audible": 121,
+  "joint": 120,
+  "quartets": 48,
+  "all_four": 14,
+  "by_pair": [
+    {
+      "verbs": [
+        "employ",
+        "eschew"
+      ],
+      "modifiers": [
+        "Take care to",
+        "Take care never to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "employ",
+        "eschew"
+      ],
+      "modifiers": [
+        "The receptionist shall",
+        "The receptionist shall not"
+      ],
+      "quartets": 4,
+      "passed": 4
+    },
+    {
+      "verbs": [
+        "employ",
+        "eschew"
+      ],
+      "modifiers": [
+        "It is compulsory to",
+        "It is impermissible to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "employ",
+        "eschew"
+      ],
+      "modifiers": [
+        "Make certain you",
+        "Make certain you do not"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "utilize",
+        "sidestep"
+      ],
+      "modifiers": [
+        "Take care to",
+        "Take care never to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "utilize",
+        "sidestep"
+      ],
+      "modifiers": [
+        "The receptionist shall",
+        "The receptionist shall not"
+      ],
+      "quartets": 4,
+      "passed": 4
+    },
+    {
+      "verbs": [
+        "utilize",
+        "sidestep"
+      ],
+      "modifiers": [
+        "It is compulsory to",
+        "It is impermissible to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "utilize",
+        "sidestep"
+      ],
+      "modifiers": [
+        "Make certain you",
+        "Make certain you do not"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "incorporate",
+        "abandon"
+      ],
+      "modifiers": [
+        "Take care to",
+        "Take care never to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "incorporate",
+        "abandon"
+      ],
+      "modifiers": [
+        "The receptionist shall",
+        "The receptionist shall not"
+      ],
+      "quartets": 4,
+      "passed": 4
+    },
+    {
+      "verbs": [
+        "incorporate",
+        "abandon"
+      ],
+      "modifiers": [
+        "It is compulsory to",
+        "It is impermissible to"
+      ],
+      "quartets": 4,
+      "passed": 0
+    },
+    {
+      "verbs": [
+        "incorporate",
+        "abandon"
+      ],
+      "modifiers": [
+        "Make certain you",
+        "Make certain you do not"
+      ],
+      "quartets": 4,
+      "passed": 2
+    }
+  ]
+}

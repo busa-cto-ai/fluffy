@@ -1,0 +1,22 @@
+{
+  "seed": 8183,
+  "steps": 12000,
+  "save_every": 500,
+  "checkpoints": [3000, 6000, 9000, 12000],
+  "parent_sha256": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+  "train-carriers": {
+    "partition": "train", "per_form": 24,
+    "opening": ["The desk is open at {}", "We can open at {}", "We open the front desk at {}", "The time to open is {}", "The time we can open is {}", "Please come to the desk at {}", "The front desk can open at {}", "I can confirm we open at {}", "The time we open the desk is {}", "We can meet at the desk at {}"],
+    "closing": ["We close the front desk at {}", "The time to close is {}", "The time we can close is {}", "The front desk can close at {}", "We can close at {}", "I can confirm we close at {}", "The time we close the desk is {}", "Please check the time we close, {}", "The desk is to close at {}", "We have to close the desk at {}"],
+    "room": ["The room is number {}", "Please use the room number {}", "Please come to the front desk for room {}", "The number for the room is {}", "I can confirm the room is {}", "We can meet at room {}", "Please take the elevator to room {}", "I have the room number, {}", "Please check the number for room {}", "The room we use is {}"]
+  },
+  "development-carriers": {
+    "partition": "development", "per_form": 6,
+    "opening": ["We have to open at {}", "The time the front desk can open is {}", "Come to the front desk at {}"],
+    "closing": ["We have to close at {}", "The time the front desk can close is {}", "We close the desk for the day at {}"],
+    "room": ["Please use the elevator to room {}", "The number you have for the room is {}", "Please come down the hall to room {}"]
+  },
+  "fit": "Continue the selected own-prefix voice. Train the phone context, duration, frame and acoustic weights on four new short replies and one example from each of the four original single-voice inventories per update. Supervise teacher durations, latent frames and actual codec choices. Give additional latent weight to frames before the literal value. Use a decoded spectral loss every eighth update. No location, schedule, query or document enters voice training.",
+  "selection": "On the existing 48 calibration sentences prefer checkpoints preserving the initial voice's 46 exact numeric sequences. Then minimize word error, median spectral error and step in that order. Evaluate the best trained checkpoint even if the parent is better. The 54 development sentences and original factual and intonation panels enter only after selection.",
+  "listening": "Prepare a level-matched blind comparison to candidate 05 if the selected fit improves full-sentence word error on fresh phrasings, equals or exceeds its numeric score there, retains at least 49 of 51 canonical transcripts, speaks the abstention and retains at least 4 of 12 pitch directions. A listener's texture and naturalness judgment is required for a voice change."
+}

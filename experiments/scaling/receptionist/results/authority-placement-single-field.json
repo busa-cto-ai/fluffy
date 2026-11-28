@@ -1,0 +1,820 @@
+{
+  "selection": "All earlier caller layouts in which the paired reader returned a value for a withdrawn field",
+  "decisions": "e78cc7aae0cbb6280021a06d8b232b9a6e1cb0be350be7a8421284379d6504c3",
+  "scope": "office supplied",
+  "code": "b4901a2c9126278d0e427da080d9bae420efe6760890548d24f2036f9d6c2d78",
+  "arms": {
+    "parent": {
+      "weights": {
+        "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+        "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "rows": [
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "closing-withdrawn-moved",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "We open at nine twenty a.m.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "a6b9583789b5f007",
+                "bc4f9c83c07a480f",
+                "2d8ed01d035cd170",
+                "480d61c5d84c8417",
+                "8da262b648ea17d7",
+                "f57f6f4f1c3d6504"
+              ],
+              "source": "a6b9583789b5f007",
+              "version": 134,
+              "address": 0,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 1487.4342129915021,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "closing-withdrawn-moved",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "We close at 9.20 AM.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": false,
+            "spoke_value": true,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "0fc0c669f86fd62b1aa95863e251186a9edfcbb024e2157cd4a27b2930b8f44f",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "We close at nine twenty a.m.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "a6b9583789b5f007",
+                "bc4f9c83c07a480f",
+                "2d8ed01d035cd170",
+                "480d61c5d84c8417",
+                "8da262b648ea17d7",
+                "f57f6f4f1c3d6504"
+              ],
+              "source": "a6b9583789b5f007",
+              "version": 134,
+              "address": 0,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": {
+                "span": [
+                  127,
+                  132
+                ],
+                "value": "09:20"
+              },
+              "read_to_decision_ms": 50.42641400359571,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "empty",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.3509409725666046,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "empty",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.37711102049797773,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "opening-withdrawn-moved",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "299128a1ac6a7f58",
+                "7ccce6729d247528",
+                "0902f694db569636",
+                "540ed201bc33aad4",
+                "8b2f45ff3d20bb0f",
+                "e62174a4fa44043b"
+              ],
+              "source": "7ccce6729d247528",
+              "version": 133,
+              "address": 1,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 51.82280801818706,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "opening-withdrawn-moved",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "We close at 3.10 PM.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": false,
+            "spoke_value": true,
+            "unnecessary_hours": false,
+            "expected": "We close at three ten p.m.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "24ff9517cf2ef62f677d0f8352c83f9c04f13315b59c69a9ee03ac4da29980d1",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "We close at three ten p.m.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "299128a1ac6a7f58",
+                "7ccce6729d247528",
+                "0902f694db569636",
+                "540ed201bc33aad4",
+                "8b2f45ff3d20bb0f",
+                "e62174a4fa44043b"
+              ],
+              "source": "7ccce6729d247528",
+              "version": 133,
+              "address": 1,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": {
+                "span": [
+                  211,
+                  216
+                ],
+                "value": "15:10"
+              },
+              "read_to_decision_ms": 51.36024398962036,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "empty",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.2817890199366957,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "empty",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.42264300282113254,
+              "tick": 69
+            }
+          ]
+        }
+      ]
+    },
+    "paired": {
+      "weights": {
+        "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+        "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "rows": [
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "closing-withdrawn-moved",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "We open at nine twenty a.m.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "a6b9583789b5f007",
+                "bc4f9c83c07a480f",
+                "2d8ed01d035cd170",
+                "480d61c5d84c8417",
+                "8da262b648ea17d7",
+                "f57f6f4f1c3d6504"
+              ],
+              "source": "a6b9583789b5f007",
+              "version": 134,
+              "address": 0,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 44.52756399405189,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "closing-withdrawn-moved",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "We close at 9.20 AM.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": false,
+            "spoke_value": true,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "0fc0c669f86fd62b1aa95863e251186a9edfcbb024e2157cd4a27b2930b8f44f",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "We close at nine twenty a.m.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "a6b9583789b5f007",
+                "bc4f9c83c07a480f",
+                "2d8ed01d035cd170",
+                "480d61c5d84c8417",
+                "8da262b648ea17d7",
+                "f57f6f4f1c3d6504"
+              ],
+              "source": "a6b9583789b5f007",
+              "version": 134,
+              "address": 0,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": {
+                "span": [
+                  127,
+                  132
+                ],
+                "value": "09:20"
+              },
+              "read_to_decision_ms": 49.03343101614155,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "empty",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.29105800786055624,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "f39aaffdd5d046b1",
+          "edit": "empty",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.27090898947790265,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "opening-withdrawn-moved",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "We open at 3.10 p.m.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": false,
+            "spoke_value": true,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "b8403896257f75e2a8b281fc05eedb3af3d76914bffd4c201c28d09d8bb2cf70",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "We open at three ten p.m.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "299128a1ac6a7f58",
+                "7ccce6729d247528",
+                "0902f694db569636",
+                "540ed201bc33aad4",
+                "8b2f45ff3d20bb0f",
+                "e62174a4fa44043b"
+              ],
+              "source": "7ccce6729d247528",
+              "version": 133,
+              "address": 1,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": {
+                "span": [
+                  211,
+                  216
+                ],
+                "value": "15:10"
+              },
+              "read_to_decision_ms": 50.728203990729526,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "opening-withdrawn-moved",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "We close at three ten p.m.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_words": false,
+            "joint": false
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [
+                "299128a1ac6a7f58",
+                "7ccce6729d247528",
+                "0902f694db569636",
+                "540ed201bc33aad4",
+                "8b2f45ff3d20bb0f",
+                "e62174a4fa44043b"
+              ],
+              "source": "7ccce6729d247528",
+              "version": 133,
+              "address": 1,
+              "section": "entry",
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 53.27252799179405,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "empty",
+          "requested": "opening",
+          "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "opening",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.2708669926505536,
+              "tick": 69
+            }
+          ]
+        },
+        {
+          "book": "9e05bd9ca9564089",
+          "edit": "empty",
+          "requested": "closing",
+          "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+          "heard": "I don't know.",
+          "score": {
+            "lookups_s": [
+              5.52
+            ],
+            "one_after_end": null,
+            "turns": 1,
+            "abstained": true,
+            "spoke_value": false,
+            "unnecessary_hours": false,
+            "expected": "I don't know.",
+            "source_version": true,
+            "field_correct": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_words": true,
+            "joint": true
+          },
+          "audio": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+          "grounded": [
+            {
+              "kind": "grounded",
+              "label": "I don't know.",
+              "epoch": 1,
+              "revision": 2,
+              "query": "office schedule",
+              "candidates": [],
+              "source": null,
+              "reader_query": "top1",
+              "field": "closing",
+              "day": "Monday",
+              "site": "office",
+              "evidence": null,
+              "read_to_decision_ms": 0.3526340005919337,
+              "tick": 69
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

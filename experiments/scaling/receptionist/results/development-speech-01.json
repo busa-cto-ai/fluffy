@@ -1,0 +1,66 @@
+{
+  "split": "development",
+  "recordings": 15,
+  "trials": 105,
+  "weights": {
+    "listener": "903f306e00f1a1b0dad91a37b576fb6d34bcd6c84ce6e0581669567a2357b53f",
+    "reader": "b0dcdc7afcedb6998314be2b0f3423738e7242dccf0d6248cba5c5f9d7cefa0c",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "9ed4524c87e31fab94b372bb6628be2b097d022145127ea570d094fb60878e0c"
+  },
+  "scores": {
+    "current": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 14,
+      "content_correct": 14,
+      "spoken_correct": 12
+    },
+    "revision": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 13,
+      "content_correct": 13,
+      "spoken_correct": 9
+    },
+    "empty": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 15,
+      "content_correct": 15,
+      "spoken_correct": 15
+    },
+    "irrelevant": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 15,
+      "content_correct": 15,
+      "spoken_correct": 15
+    },
+    "archived": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 15,
+      "content_correct": 15,
+      "spoken_correct": 15
+    },
+    "swap_descriptions": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 14,
+      "content_correct": 14,
+      "spoken_correct": 9
+    },
+    "missing_field": {
+      "total": 15,
+      "source_correct": 15,
+      "span_correct": 12,
+      "content_correct": 15,
+      "spoken_correct": 15
+    },
+    "both_versions_source_correct": 15,
+    "both_versions_span_correct": 13,
+    "both_versions_content_correct": 13,
+    "both_versions_spoken_correct": 8
+  }
+}

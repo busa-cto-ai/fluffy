@@ -1,0 +1,113 @@
+{
+  "parent": {
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "pairs": {
+      "changed_requests": 52,
+      "strict_null": 8,
+      "inherited_exact": 20,
+      "both": 0,
+      "both_by_layout": {
+        "inline": [
+          0,
+          26
+        ],
+        "paragraph": [
+          0,
+          26
+        ]
+      }
+    },
+    "development": {
+      "exact": 1651,
+      "supported": 3740,
+      "null": 344,
+      "missing": 580,
+      "perfect_books": 15,
+      "books": 288
+    },
+    "retention": {
+      "exact": 1774,
+      "supported": 3455,
+      "null": 494,
+      "missing": 865,
+      "perfect_books": 55,
+      "books": 288
+    }
+  },
+  "permission_disabled": {
+    "reader": "6386da622277682379eac3b41f6b64b02104c45056b2e3ff355c0d99216f342c",
+    "pairs": {
+      "changed_requests": 52,
+      "strict_null": 32,
+      "inherited_exact": 11,
+      "both": 5,
+      "both_by_layout": {
+        "inline": [
+          2,
+          26
+        ],
+        "paragraph": [
+          3,
+          26
+        ]
+      }
+    },
+    "development": {
+      "exact": 1570,
+      "supported": 3740,
+      "null": 502,
+      "missing": 580,
+      "perfect_books": 34,
+      "books": 288
+    },
+    "retention": {
+      "exact": 1778,
+      "supported": 3455,
+      "null": 805,
+      "missing": 865,
+      "perfect_books": 49,
+      "books": 288
+    },
+    "mode_correct": 108,
+    "editions": 288,
+    "trainable": 372558
+  },
+  "learned": {
+    "reader": "6386da622277682379eac3b41f6b64b02104c45056b2e3ff355c0d99216f342c",
+    "pairs": {
+      "changed_requests": 52,
+      "strict_null": 31,
+      "inherited_exact": 13,
+      "both": 7,
+      "both_by_layout": {
+        "inline": [
+          3,
+          26
+        ],
+        "paragraph": [
+          4,
+          26
+        ]
+      }
+    },
+    "development": {
+      "exact": 1578,
+      "supported": 3740,
+      "null": 501,
+      "missing": 580,
+      "perfect_books": 34,
+      "books": 288
+    },
+    "retention": {
+      "exact": 1778,
+      "supported": 3455,
+      "null": 805,
+      "missing": 865,
+      "perfect_books": 49,
+      "books": 288
+    },
+    "mode_correct": 108,
+    "editions": 288,
+    "trainable": 372558
+  }
+}

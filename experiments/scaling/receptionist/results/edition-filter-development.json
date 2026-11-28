@@ -1,0 +1,419 @@
+{
+  "scope": "The filter uses frozen learned sentence-status logits at inference. Calibration compares twenty-four-hour and room requests on training-partition values. New development identities and four new status pairs follow the calibration decision. Each of the 15 requests is verified against the real extract method under both revisions.",
+  "design": "7c5b6f5f1d595bea2a879c0aaa06d55a3ee2ed9f2cd919839affe0c9c4ffcaa0",
+  "calibration_banks": {
+    "retention": "fd2ce77ff002f2e7768437440bf36e59706718630436aec1a61576695ecea00b",
+    "interleaved": "31a1f4c027a99ff1e834a39c37a8082718e8a1b9b3354dc6efe1247da966170c"
+  },
+  "original": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+  "calibration": {
+    "curve": [
+      {
+        "threshold": null,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": -12,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 576,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 24
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 52,
+          "missing_abstentions": 271,
+          "changed_sentence_or_null": 420
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 0,
+          "missing_abstentions": 474,
+          "changed_sentence_or_null": 1316,
+          "supported_pairs": 723,
+          "both_exact": 0,
+          "both_missing_abstained": 237
+        }
+      },
+      {
+        "threshold": -8,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 244,
+          "missing_abstentions": 265,
+          "changed_sentence_or_null": 215
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 13,
+          "missing_abstentions": 474,
+          "changed_sentence_or_null": 1303,
+          "supported_pairs": 723,
+          "both_exact": 0,
+          "both_missing_abstained": 237
+        }
+      },
+      {
+        "threshold": -5,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 432,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 8
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 424,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 887,
+          "supported_pairs": 723,
+          "both_exact": 143,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": -3,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1024,
+          "missing_abstentions": 469,
+          "changed_sentence_or_null": 270,
+          "supported_pairs": 723,
+          "both_exact": 445,
+          "both_missing_abstained": 232
+        }
+      },
+      {
+        "threshold": -2,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1188,
+          "missing_abstentions": 468,
+          "changed_sentence_or_null": 94,
+          "supported_pairs": 723,
+          "both_exact": 553,
+          "both_missing_abstained": 232
+        }
+      },
+      {
+        "threshold": -1,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1256,
+          "missing_abstentions": 469,
+          "changed_sentence_or_null": 14,
+          "supported_pairs": 723,
+          "both_exact": 601,
+          "both_missing_abstained": 233
+        }
+      },
+      {
+        "threshold": 0,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 1,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 2,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 3,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 5,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 8,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      },
+      {
+        "threshold": 12,
+        "ordinary": {
+          "supported": 600,
+          "missing": 120,
+          "exact": 600,
+          "missing_abstentions": 120,
+          "changed_sentence_or_null": 0
+        },
+        "archive": {
+          "supported": 448,
+          "missing": 272,
+          "exact": 440,
+          "missing_abstentions": 258,
+          "changed_sentence_or_null": 0
+        },
+        "interleaved": {
+          "supported": 1446,
+          "missing": 474,
+          "exact": 1269,
+          "missing_abstentions": 470,
+          "changed_sentence_or_null": 0,
+          "supported_pairs": 723,
+          "both_exact": 614,
+          "both_missing_abstained": 234
+        }
+      }
+    ],
+    "accepted_threshold": null,
+    "evaluated_threshold": -1,
+    "weight": "6dda307de69438d90ea1d55353e3d715c6c799aa8a2c69e22585ce96a10d9de3"
+  },
+  "transfer": {
+    "handbooks": 32,
+    "original": {
+      "supported": 768,
+      "missing": 192,
+      "exact": 331,
+      "missing_abstentions": 192,
+      "changed_sentence_or_null": 0,
+      "supported_pairs": 384,
+      "both_exact": 123,
+      "both_missing_abstained": 96
+    },
+    "filtered": {
+      "supported": 768,
+      "missing": 192,
+      "exact": 246,
+      "missing_abstentions": 191,
+      "changed_sentence_or_null": 175,
+      "supported_pairs": 384,
+      "both_exact": 93,
+      "both_missing_abstained": 95
+    }
+  },
+  "path": "runs/receptionist-edition-filter-01/reader.pt",
+  "scorer": "ec4414c14998759801104f423c33b033955e850f7a4a6d22ba92f5c761617343"
+}

@@ -1,0 +1,19 @@
+{
+  "listener": "b160955a744530a6165f64f9aabf575a581037744940b82a2215bd26ca1a4929",
+  "checkpoint": "9610106f474d8ff5953f9bbf5cc5e9d7c52f5a913ae39dcb6771b124c86a2ed6",
+  "provenance": {
+    "parent": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "parent_heads": "babce29e67c6f4eca2072b6eca2dca7673edbf36d442fe54781e03b6b240b40a",
+    "wording": "71dfd2e33d3f9bf5605080f6c64a9e6145dc9f74f8f23dcbac256efb9fd8690c",
+    "old": "73a88f0ec23ffdf0d6e77cc56c6a5bbda39daf5adea9bb8665c09fcf9fb7a9ce",
+    "rehearsal": "3ca48cd90039e405c4603224497370c62285a79e1c84e56e23b6e68da8580c8a",
+    "lexical": "a8057828e1a970673b900d53cada7ad4b48250c4beba776b3cf120e9488dc27d",
+    "views": "60303086f326009f42b85012df35a2ea41b528da1fe1718a0e09611dc6496a47",
+    "arm": "varied-channel",
+    "steps": 8000,
+    "seed": 9503,
+    "trainer": "fb9ff8ec3f897aafbea6ca1a83701c95f1294b024c84f583a13e19274c3a402f",
+    "matched_view_pairs": 351,
+    "source_recordings": 181
+  }
+}

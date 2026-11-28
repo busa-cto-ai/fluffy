@@ -1,0 +1,56 @@
+{
+  "review": "review-05",
+  "split": "development",
+  "listener_count": 1,
+  "voice_sha256": "4e55aacc6c54b10876b85773c2029e0d87fd12096f755f34a50d6fd726671069",
+  "parent_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "blind_key_sha256": "ae254c027498f6174670cf4af9a9849d579d6086225ad5c4f63535f9791033c0",
+  "clips": [
+    {
+      "clip": "1A.wav",
+      "text": "I can check the room number.",
+      "condition": "challenger",
+      "voice_sha256": "4e55aacc6c54b10876b85773c2029e0d87fd12096f755f34a50d6fd726671069",
+      "source_sha256": "1343533d71852b17f63d6426ed6c17da7d9430e6e1a4ee8ab42981d9afe59f2f",
+      "sha256": "e563dcc53b18bde0c926ed17d057977eefebe11907150a16c84ca4d802292364",
+      "gain": 1.413773735592989
+    },
+    {
+      "clip": "1B.wav",
+      "text": "I can check the room number.",
+      "condition": "parent",
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "source_sha256": "a3ff5fb5229846b59ecc5ca3d715a51144c09361566d1a6fb66a58fb2658ee7e",
+      "sha256": "ee40783ee8084185ca1552ea71ad703b19e46d9583e1183a85d357f39bf19ceb",
+      "gain": 1.2946675227268905
+    },
+    {
+      "clip": "2A.wav",
+      "text": "Please use room three eight six.",
+      "condition": "parent",
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "source_sha256": "713b95c68e16815cc4a213944b270d4d5fc76b401b906635f1d869dd2a35d830",
+      "sha256": "9012dcac4b057b69b1fbea2873c1d7f28e146c5c9b1e5b8e85adbe9adbe26001",
+      "gain": 1.0867631663530861
+    },
+    {
+      "clip": "2B.wav",
+      "text": "Please use room three eight six.",
+      "condition": "challenger",
+      "voice_sha256": "4e55aacc6c54b10876b85773c2029e0d87fd12096f755f34a50d6fd726671069",
+      "source_sha256": "d12a5c4992e3ad31004a4dc74c8dace9f59a6f4495dacf88cdc9e892097cf078",
+      "sha256": "61d6c1938b7227419ae275051b08b1ef6aab7a865f34c6b522aac4fee8a862e8",
+      "gain": 1.1675795254990233
+    }
+  ],
+  "preferred_clips": [
+    "1B.wav",
+    "2A.wav"
+  ],
+  "listener_verbatim": "1B better than 1A\n2A better than 2B (room 386, can be heard on both tracks)",
+  "reported_room_number": {
+    "2A.wav": "386",
+    "2B.wav": "386"
+  },
+  "decision": "The listener preferred candidate 05 on both comparisons and heard room 386 from both renderers. The acoustic-code fit did not demonstrate a perceptual preference over the parent on this panel. The listener gave no separate severity ratings for croaking."
+}

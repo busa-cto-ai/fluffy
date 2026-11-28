@@ -1,0 +1,183 @@
+{
+  "paired_to_whole_fit": {
+    "controls-reference": {
+      "values": {
+        "gained": 0,
+        "lost": 4,
+        "both_correct": 44,
+        "neither": 0
+      },
+      "exact": {
+        "gained": 0,
+        "lost": 4,
+        "both_correct": 44,
+        "neither": 0
+      }
+    },
+    "controls-mimi": {
+      "values": {
+        "gained": 0,
+        "lost": 4,
+        "both_correct": 44,
+        "neither": 0
+      },
+      "exact": {
+        "gained": 0,
+        "lost": 4,
+        "both_correct": 44,
+        "neither": 0
+      }
+    },
+    "parent-separate": {
+      "values": {
+        "gained": 2,
+        "lost": 3,
+        "both_correct": 42,
+        "neither": 1
+      },
+      "exact": {
+        "gained": 2,
+        "lost": 3,
+        "both_correct": 42,
+        "neither": 1
+      }
+    },
+    "parent-together": {
+      "values": {
+        "gained": 21,
+        "lost": 2,
+        "both_correct": 23,
+        "neither": 2
+      },
+      "exact": {
+        "gained": 36,
+        "lost": 0,
+        "both_correct": 8,
+        "neither": 4
+      }
+    },
+    "separate-separate": {
+      "values": {
+        "gained": 0,
+        "lost": 3,
+        "both_correct": 44,
+        "neither": 1
+      },
+      "exact": {
+        "gained": 0,
+        "lost": 3,
+        "both_correct": 44,
+        "neither": 1
+      }
+    },
+    "separate-together": {
+      "values": {
+        "gained": 10,
+        "lost": 3,
+        "both_correct": 34,
+        "neither": 1
+      },
+      "exact": {
+        "gained": 29,
+        "lost": 3,
+        "both_correct": 15,
+        "neither": 1
+      }
+    },
+    "together-separate": {
+      "values": {
+        "gained": 1,
+        "lost": 2,
+        "both_correct": 43,
+        "neither": 2
+      },
+      "exact": {
+        "gained": 1,
+        "lost": 2,
+        "both_correct": 43,
+        "neither": 2
+      }
+    },
+    "together-together": {
+      "values": {
+        "gained": 0,
+        "lost": 0,
+        "both_correct": 44,
+        "neither": 4
+      },
+      "exact": {
+        "gained": 0,
+        "lost": 0,
+        "both_correct": 44,
+        "neither": 4
+      }
+    }
+  },
+  "sustained_speech": {
+    "controls-reference": {
+      "active_duration_ratio": 1.0,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": 0.0,
+      "f0_contour_correlation": 1.0,
+      "pitch_pairs": 48
+    },
+    "controls-mimi": {
+      "active_duration_ratio": 1.0,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": 0.0,
+      "f0_contour_correlation": 0.6796764203191378,
+      "pitch_pairs": 48
+    },
+    "parent-separate": {
+      "active_duration_ratio": 1.1255047154332347,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": 455.0,
+      "f0_contour_correlation": 0.425219092399614,
+      "pitch_pairs": 48
+    },
+    "parent-together": {
+      "active_duration_ratio": 0.9304523063143753,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": -260.0,
+      "f0_contour_correlation": 0.4774154119634386,
+      "pitch_pairs": 48
+    },
+    "separate-separate": {
+      "active_duration_ratio": 1.144636633535562,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": 525.0,
+      "f0_contour_correlation": 0.4049596623209927,
+      "pitch_pairs": 48
+    },
+    "separate-together": {
+      "active_duration_ratio": 0.9273399014778325,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": -275.0,
+      "f0_contour_correlation": 0.4399208198934484,
+      "pitch_pairs": 48
+    },
+    "together-separate": {
+      "active_duration_ratio": 1.1342434072205203,
+      "start_shift_ms": -10.0,
+      "end_shift_ms": 500.0,
+      "f0_contour_correlation": 0.42106215157704646,
+      "pitch_pairs": 48
+    },
+    "together-together": {
+      "active_duration_ratio": 0.9928671890697207,
+      "start_shift_ms": 0.0,
+      "end_shift_ms": -30.0,
+      "f0_contour_correlation": 0.5235939252755002,
+      "pitch_pairs": 48
+    }
+  },
+  "matched_calls": {
+    "editions": 210,
+    "identical_grounded_plans": 210,
+    "editions_with_one_grounded_plan_each": 210,
+    "callers": 42,
+    "both_passed": 17,
+    "gained": 0,
+    "lost": 3
+  }
+}

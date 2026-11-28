@@ -1,0 +1,56 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "e11ef1a2fc1e5b785e726bc9d577007f86e4ac5066e0e7e921be32041f4b94e3",
+  "manifest": "becbe09d1b0c24961834d5b124e1c373ca3ed2aa4f185f9ce6f07f6ec4b32ae0",
+  "audio_roles": "learned site and field, no override",
+  "scenarios": {
+    "current": {
+      "turns": 18,
+      "site": 18,
+      "field": 18,
+      "source_version": 18,
+      "spans": 12,
+      "audible": 12,
+      "exact_transcript": 12,
+      "joint": 12
+    },
+    "redistributed": {
+      "turns": 18,
+      "site": 18,
+      "field": 18,
+      "source_version": 18,
+      "spans": 12,
+      "audible": 12,
+      "exact_transcript": 12,
+      "joint": 12
+    },
+    "withdrawn": {
+      "turns": 18,
+      "site": 18,
+      "field": 18,
+      "source_version": 18,
+      "spans": 16,
+      "audible": 16,
+      "exact_transcript": 16,
+      "joint": 16
+    },
+    "empty": {
+      "turns": 18,
+      "site": 18,
+      "field": 18,
+      "source_version": 18,
+      "spans": 18,
+      "audible": 18,
+      "exact_transcript": 18,
+      "joint": 18
+    }
+  },
+  "complete_callers": 6,
+  "callers": 18,
+  "traces": "fb9699c5b3019d178ae70ad61e47dcbb9f0570cf39f73c4c73305d774e409668"
+}

@@ -1,0 +1,33 @@
+{
+  "oracle": "f4ddedb0f42f0a1ba4ed0d99e316513e30d95b061e318145ed721a89085f9157",
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337"
+  },
+  "code": "d3d140f9d5c3420be0a9347d8ff02dc0a903bb2e92a18d48e6f978a233d53e19",
+  "scores": {
+    "original": {
+      "bodies": 168,
+      "all_weekdays_exact": 165,
+      "same_spans_across_week": 168,
+      "weekday_queries": 840,
+      "exact": 825,
+      "withdrawn_field_returned": 0
+    },
+    "moved": {
+      "bodies": 168,
+      "all_weekdays_exact": 163,
+      "same_spans_across_week": 168,
+      "weekday_queries": 840,
+      "exact": 815,
+      "withdrawn_field_returned": 15
+    }
+  },
+  "paired_placement": {
+    "queries": 840,
+    "gained": 15,
+    "lost": 25
+  },
+  "rows": "888e51d4e6012fa198be4c7f299c79e4404674909500c37401d332c0857ec74f"
+}

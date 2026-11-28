@@ -1,0 +1,20 @@
+{
+  "actions": [
+    ["withdraw this active notice", "restore this retired notice"],
+    ["suspend this live listing", "reactivate this suspended listing"],
+    ["remove the current rule", "revive the retired rule"],
+    ["end the active listing", "renew the expired listing"]
+  ],
+  "outcomes": [
+    ["did not pass", "passed"],
+    ["was vetoed", "was authorized"],
+    ["was overturned", "was upheld"],
+    ["failed", "succeeded"]
+  ],
+  "orders": [
+    "The proposal to {action} {outcome}",
+    "The proposal {outcome} after a review of the request to {action}"
+  ],
+  "written_start": 1400000,
+  "audio_start": 1500000
+}

@@ -1,0 +1,13 @@
+{
+  "split": "external-joint-hours", "language": "en", "retrieved": "2026-11-28",
+  "scope": "Regular non-holiday walk-in access to the named branch. Null means this excerpt does not establish a public walk-in time. Queries give weekday (Monday=0), opening occurrence and closing occurrence. Line breaks separate publication fragments. Historical notices are snapshots.",
+  "sources": [
+    {"id":"basingstoke","site":"office","url":"https://www.basingstoke.gov.uk/visitus","body":"Reception opening hours\nMonday to Friday from 8.30am to 4.30pm\nTelephone opening hours\n8.30am to 4.30pm Mondays to Fridays","clocks":["08:30","16:30","08:30","16:30"],"queries":[[1,0,1]]},
+    {"id":"monona","site":"library","url":"https://www.mononalibrary.org/hours","body":"Building Hours\n(Curbside pickup is available at these times):\nMonday - Wednesday: 9am - 8pm\nThursday - Friday: 9am - 6pm","clocks":["09:00","20:00","09:00","18:00"],"queries":[[1,0,1],[4,2,3]]},
+    {"id":"southend","site":"office","url":"https://www.southend.gov.uk/contactus","body":"Telephone\nOpening hours: Monday to Friday 08:45 to 17:00","clocks":["08:45","17:00"],"queries":[[3,null,null]]},
+    {"id":"melton","site":"office","url":"https://www.melton.gov.uk/contact-us/other-information/contact-the-council/","body":"Our office opening hours are by appointment only:\nTuesday | 9am – 5pm\nWednesday | 9am – 4pm","clocks":["09:00","17:00","09:00","16:00"],"queries":[[1,null,null],[2,null,null]]},
+    {"id":"st-clair-shores","site":"library","url":"https://www.scsmi.net/DocumentCenter/View/10930/Current-Library-Newsletter","locator":"April–May 2026, building renovation","body":"The Library building is closed temporarily for renovation.\nWE ARE OFFERING CURBSIDE SERVICE\nMONDAY-THURSDAY: 9 AM-6:45 PM\nFRIDAY: 9 AM-4:45 PM","clocks":["09:00","18:45","09:00","16:45"],"queries":[[2,null,null],[4,null,null]]},
+    {"id":"west-lindsey","site":"office","url":"https://www.west-lindsey.gov.uk/council-democracy/contact-us","body":"Face to face\n9am to 5pm, Monday to Friday\nTelephone service\n9am to 5pm, Monday to Friday","clocks":["09:00","17:00","09:00","17:00"],"queries":[[0,0,1]]},
+    {"id":"richmond","site":"office","url":"https://www.richmond.gov.uk/news/news_november_2026/guide_to_council_services","body":"by phone between 9am and 5pm, Monday to Friday\nvisit us without an appointment between 9am and 3pm, Monday to Friday","clocks":["09:00","17:00","09:00","15:00"],"queries":[[2,2,3]]}
+  ]
+}

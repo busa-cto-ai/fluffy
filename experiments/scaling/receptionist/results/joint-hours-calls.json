@@ -1,0 +1,315 @@
+{
+  "confirmation": "987a358584baef1b2ae02bc065c5b77a2f300fc2613d9e54493b3dc9f4d366bb",
+  "frozen_components": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "distinct_input_recordings": 18,
+  "arms": {
+    "pointer": {
+      "scores": {
+        "reserved": {
+          "supported": 10,
+          "joint_supported": 5,
+          "exact_supported": 5,
+          "unsupported": 10,
+          "joint_unsupported": 4,
+          "numeric_unsupported": 6,
+          "planned_supported": 7,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 4
+        },
+        "public-access": {
+          "supported": 14,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 10,
+          "planned_supported": 9,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "visits-first": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "visits-second": {
+          "supported": 2,
+          "joint_supported": 0,
+          "exact_supported": 0,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 0,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "phone-only": {
+          "supported": 0,
+          "joint_supported": 0,
+          "exact_supported": 0,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 0,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        },
+        "visits-restored": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 46.134138508932665,
+        "p95": 53.30394781340146,
+        "max": 1697.2933219803963
+      }
+    },
+    "independent-37": {
+      "scores": {
+        "reserved": {
+          "supported": 10,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 10,
+          "planned_supported": 10,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "public-access": {
+          "supported": 14,
+          "joint_supported": 12,
+          "exact_supported": 12,
+          "unsupported": 10,
+          "joint_unsupported": 4,
+          "numeric_unsupported": 6,
+          "planned_supported": 12,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 4
+        },
+        "visits-first": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "visits-second": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "phone-only": {
+          "supported": 0,
+          "joint_supported": 0,
+          "exact_supported": 0,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 0,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        },
+        "visits-restored": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 62.70946899894625,
+        "p95": 76.99255139450543,
+        "max": 96.45994400489144
+      }
+    },
+    "joint-37": {
+      "scores": {
+        "reserved": {
+          "supported": 10,
+          "joint_supported": 8,
+          "exact_supported": 8,
+          "unsupported": 10,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 10,
+          "planned_supported": 10,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "public-access": {
+          "supported": 14,
+          "joint_supported": 12,
+          "exact_supported": 12,
+          "unsupported": 10,
+          "joint_unsupported": 4,
+          "numeric_unsupported": 6,
+          "planned_supported": 12,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 4
+        },
+        "visits-first": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "visits-second": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "phone-only": {
+          "supported": 0,
+          "joint_supported": 0,
+          "exact_supported": 0,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 0,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        },
+        "visits-restored": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 64.5352710125735,
+        "p95": 91.11477914702846,
+        "max": 93.42030400875956
+      }
+    },
+    "limited-37": {
+      "scores": {
+        "reserved": {
+          "supported": 10,
+          "joint_supported": 4,
+          "exact_supported": 4,
+          "unsupported": 10,
+          "joint_unsupported": 4,
+          "numeric_unsupported": 6,
+          "planned_supported": 4,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 4
+        },
+        "public-access": {
+          "supported": 14,
+          "joint_supported": 9,
+          "exact_supported": 9,
+          "unsupported": 10,
+          "joint_unsupported": 4,
+          "numeric_unsupported": 6,
+          "planned_supported": 9,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 4
+        },
+        "visits-first": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "visits-second": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        },
+        "phone-only": {
+          "supported": 0,
+          "joint_supported": 0,
+          "exact_supported": 0,
+          "unsupported": 2,
+          "joint_unsupported": 2,
+          "numeric_unsupported": 0,
+          "planned_supported": 0,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 2
+        },
+        "visits-restored": {
+          "supported": 2,
+          "joint_supported": 2,
+          "exact_supported": 2,
+          "unsupported": 0,
+          "joint_unsupported": 0,
+          "numeric_unsupported": 0,
+          "planned_supported": 2,
+          "wrong_voice_value": 0,
+          "uttered_abstention": 0
+        }
+      },
+      "read_to_decision_ms": {
+        "median": 70.79957298992667,
+        "p95": 91.8229495626292,
+        "max": 121.25535402446985
+      }
+    }
+  },
+  "audited_utterances": 208,
+  "distinct_plans": 22,
+  "repeated_plans": 21,
+  "plans_with_multiple_active_pcm_digests": 0
+}

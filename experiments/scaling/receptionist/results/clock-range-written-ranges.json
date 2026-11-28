@@ -1,0 +1,242 @@
+{
+  "reader": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+  "additional_confirmation": "ebdf03269b75f774db544787c2e059d51475957d871151c6c3f0fa04c0164569",
+  "parent": "f904a35ccba9691c0bcb7cc55247c92657c847969fde5f67e1caa44c7a0e5ff0",
+  "confirmation": "5dea76b4b91a27910873e0e563a59680d38929d16222583f51ff16afab9182d6",
+  "code": "c3a1806ccc646b19715ec7cc1f8da8eca5a89af524e6505a7876bf6babb47bf0",
+  "rows": "487e5fb28bcc5da00e5bd8aba32618121b748e9da795b9c9186b354b2eb77c02",
+  "scores": {
+    "parent": {
+      "generated": {
+        "editions": 384,
+        "all_fields": 0,
+        "questions": 3840,
+        "exact": 534,
+        "routed": 0,
+        "changed": 286,
+        "changed_both_exact": 6
+      },
+      "recombined": {
+        "editions": 384,
+        "all_fields": 350,
+        "range_routed": 0
+      },
+      "decisions": {
+        "editions": 384,
+        "all_fields": 165,
+        "range_routed": 0
+      },
+      "paragraphs": {
+        "editions": 192,
+        "all_fields": 29,
+        "range_routed": 0
+      },
+      "mixed": {
+        "editions": 768,
+        "all_fields": 331,
+        "range_routed": 0
+      },
+      "development-raw": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 6,
+        "correct_plan": 8,
+        "supported_exact": 1,
+        "supported_plan": 1,
+        "unsupported_numeric": 0
+      },
+      "development-canonical": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 6,
+        "correct_plan": 9,
+        "supported_exact": 4,
+        "supported_plan": 4,
+        "unsupported_numeric": 2
+      },
+      "confirmation": {
+        "questions": 32,
+        "supported": 28,
+        "exact": 2,
+        "correct_plan": 4,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "revised": {
+        "questions": 12,
+        "supported": 12,
+        "exact": 0,
+        "correct_plan": 0,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "stress": {
+        "questions": 12,
+        "supported": 6,
+        "exact": 4,
+        "correct_plan": 6,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "availability-confirmation": {
+        "questions": 14,
+        "supported": 5,
+        "exact": 7,
+        "correct_plan": 9,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      }
+    },
+    "ranges": {
+      "generated": {
+        "editions": 384,
+        "all_fields": 251,
+        "questions": 3840,
+        "exact": 3485,
+        "routed": 384,
+        "changed": 286,
+        "changed_both_exact": 248
+      },
+      "recombined": {
+        "editions": 384,
+        "all_fields": 350,
+        "range_routed": 0
+      },
+      "decisions": {
+        "editions": 384,
+        "all_fields": 165,
+        "range_routed": 0
+      },
+      "paragraphs": {
+        "editions": 192,
+        "all_fields": 29,
+        "range_routed": 0
+      },
+      "mixed": {
+        "editions": 768,
+        "all_fields": 331,
+        "range_routed": 0
+      },
+      "new_support_pairs": {
+        "editions": 192,
+        "complete": 27,
+        "questions": 1920,
+        "exact": 1283
+      },
+      "development-raw": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 26,
+        "correct_plan": 26,
+        "supported_exact": 20,
+        "supported_plan": 20,
+        "unsupported_numeric": 1
+      },
+      "development-canonical": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 28,
+        "correct_plan": 28,
+        "supported_exact": 22,
+        "supported_plan": 22,
+        "unsupported_numeric": 1
+      },
+      "confirmation": {
+        "questions": 32,
+        "supported": 28,
+        "exact": 30,
+        "correct_plan": 30,
+        "supported_exact": 28,
+        "supported_plan": 28,
+        "unsupported_numeric": 2
+      },
+      "revised": {
+        "questions": 12,
+        "supported": 12,
+        "exact": 12,
+        "correct_plan": 12,
+        "supported_exact": 12,
+        "supported_plan": 12,
+        "unsupported_numeric": 0
+      },
+      "stress": {
+        "questions": 12,
+        "supported": 6,
+        "exact": 4,
+        "correct_plan": 4,
+        "supported_exact": 4,
+        "supported_plan": 4,
+        "unsupported_numeric": 6
+      },
+      "availability-confirmation": {
+        "questions": 14,
+        "supported": 5,
+        "exact": 8,
+        "correct_plan": 8,
+        "supported_exact": 5,
+        "supported_plan": 5,
+        "unsupported_numeric": 6
+      }
+    },
+    "normalized": {
+      "development-raw": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 6,
+        "correct_plan": 8,
+        "supported_exact": 1,
+        "supported_plan": 1,
+        "unsupported_numeric": 0
+      },
+      "development-canonical": {
+        "questions": 32,
+        "supported": 25,
+        "exact": 6,
+        "correct_plan": 9,
+        "supported_exact": 4,
+        "supported_plan": 4,
+        "unsupported_numeric": 2
+      },
+      "confirmation": {
+        "questions": 32,
+        "supported": 28,
+        "exact": 2,
+        "correct_plan": 7,
+        "supported_exact": 0,
+        "supported_plan": 3,
+        "unsupported_numeric": 0
+      },
+      "revised": {
+        "questions": 12,
+        "supported": 12,
+        "exact": 0,
+        "correct_plan": 0,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "stress": {
+        "questions": 12,
+        "supported": 6,
+        "exact": 4,
+        "correct_plan": 6,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      },
+      "availability-confirmation": {
+        "questions": 14,
+        "supported": 5,
+        "exact": 7,
+        "correct_plan": 9,
+        "supported_exact": 0,
+        "supported_plan": 0,
+        "unsupported_numeric": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fluffy · Caller recordings</title>
+<style>
+:root{font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif;color:#193631;background:#f4f6f0}*{box-sizing:border-box}
+main{max-width:39rem;margin:8vh auto;padding:1.5rem}h1{font-size:2rem;margin:0}h2{font-size:1.25rem;line-height:1.45}
+section{margin:2rem 0;padding:1.25rem;background:white;border:1px solid #b8c6ba;border-radius:.5rem}button{font:inherit;padding:.65rem .9rem;border-radius:.3rem;border:1px solid #597166;background:white;color:#193631;margin:.25rem .2rem .25rem 0;cursor:pointer}
+.primary{background:#215747;color:white}button:disabled{opacity:.5}audio,meter{display:block;width:100%;margin:.75rem 0}[hidden]{display:none}small{display:block}
+</style>
+<main>
+<h1>Caller recordings</h1>
+<p>Speak English in your own words. Save each question only if it matches the prompt. Your audio stays on this computer for development evaluation.</p>
+<section><small id="progress"></small><h2 id="prompt">Loading…</h2>
+<meter id="level" hidden min="0" max="1" aria-label="Microphone level"></meter>
+<p id="status" role="status"></p>
+<audio id="preview" controls hidden></audio>
+<button class="primary" id="record" disabled>Start recording</button><button id="stop" hidden>Stop</button>
+<button class="primary" id="save" hidden>Save take</button><button id="discard" hidden>Record again</button>
+</section><button id="new" hidden>Start another caller</button>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const RATE = 24000;
+let caller = localStorage.getItem('fluffy-caller-v1');
+function newCaller() {
+  caller = Array.from(crypto.getRandomValues(new Uint8Array(8)), v => v.toString(16).padStart(2,'0')).join('');
+  localStorage.setItem('fluffy-caller-v1', caller);
+}
+if (!caller) newCaller();
+let task, ctx, stream, node, chunks = [], count = 0, pcm, url, stopping;
+async function loadPanel(){
+  const res = await fetch('/panel/'+caller);
+  if(!res.ok) throw Error(await res.text());
+  const rows=await res.json(), saved=rows.filter(r=>r.saved).length;
+  task=rows.find(r=>!r.saved);
+  el('progress').textContent=saved+' of '+rows.length+' saved';
+  el('prompt').textContent=task?task.prompt:'All recordings saved';
+  el('record').hidden=!task; el('record').disabled=!task; el('new').hidden=!!task;
+}
+function clearPreview(){
+  if(url) URL.revokeObjectURL(url);
+  el('preview').removeAttribute('src'); el('preview').hidden=true; url=null; pcm=null;
+  el('save').hidden=true; el('discard').hidden=true;
+}
+function preview(){
+  pcm=new Int16Array(count); let offset=0;
+  for(const block of chunks){pcm.set(block,offset);offset+=block.length;}
+  const buffer=new ArrayBuffer(44+pcm.byteLength), view=new DataView(buffer);
+  function str(pos,s){for(let i=0;i<s.length;i++)view.setUint8(pos+i,s.charCodeAt(i));}
+  str(0,'RIFF');view.setUint32(4,36+pcm.byteLength,true);str(8,'WAVE');str(12,'fmt ');
+  view.setUint32(16,16,true);view.setUint16(20,1,true);view.setUint16(22,1,true);view.setUint32(24,RATE,true);
+  view.setUint32(28,RATE*2,true);view.setUint16(32,2,true);view.setUint16(34,16,true);
+  str(36,'data');view.setUint32(40,pcm.byteLength,true);new Int16Array(buffer,44).set(pcm);
+  url=URL.createObjectURL(new Blob([buffer],{type:'audio/wav'}));
+  el('preview').src=url;el('preview').hidden=false;el('save').hidden=false;el('discard').hidden=false;
+  el('status').textContent='Listen back or save this take.';el('record').hidden=true;
+}
+async function stop(){if(!node||stopping)return;stopping=true;el('stop').disabled=true;node.port.postMessage('stop');}
+async function closeMic(){
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  if(node)node.disconnect();
+  if(ctx && ctx.state!=='closed')await ctx.close();
+  stream=null;node=null;ctx=null;el('level').hidden=true;el('stop').hidden=true;
+}
+el('record').onclick=async()=>{
+  el('record').disabled=true;el('status').textContent='Opening microphone…';
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1}});
+    ctx=new AudioContext({sampleRate:RATE});if(ctx.sampleRate!==RATE)throw Error('A 24 kHz audio context is required.');
+    await ctx.audioWorklet.addModule('/caller_worklet.js');await ctx.resume();
+    node=new AudioWorkletNode(ctx,'caller-capture');chunks=[];count=0;stopping=false;
+    node.port.onmessage=async({data})=>{
+      if(data==='stopped'){await closeMic();preview();return;}
+      chunks.push(data);count+=data.length;
+      let peak=0;for(const x of data)peak=Math.max(peak,Math.abs(x));
+      el('level').value=peak/32768;el('status').textContent='Recording · '+(count/RATE).toFixed(1)+' s';
+      if(count>=29*RATE)stop();
+    };
+    ctx.createMediaStreamSource(stream).connect(node);node.connect(ctx.destination);
+    el('level').hidden=false;el('stop').hidden=false;el('stop').disabled=false;el('record').hidden=true;
+  }catch(e){await closeMic();el('status').textContent=e.message;el('record').disabled=false;}
+};
+el('stop').onclick=stop;
+el('discard').onclick=()=>{clearPreview();el('status').textContent='Ready to try again.';el('record').hidden=false;el('record').disabled=false;};
+el('save').onclick=async()=>{
+  el('save').disabled=true;el('discard').disabled=true;
+  try{
+    const res=await fetch('/take/'+caller+'/'+task.id,{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:pcm});
+    if(!res.ok)throw Error(await res.text());clearPreview();el('status').textContent='Take saved.';await loadPanel();
+  }catch(e){el('status').textContent=e.message;}
+  finally{el('save').disabled=false;el('discard').disabled=false;}
+};
+el('new').onclick=()=>{newCaller();el('status').textContent='';loadPanel();};
+loadPanel().catch(e=>el('status').textContent=e.message);
+</script>
+</html>

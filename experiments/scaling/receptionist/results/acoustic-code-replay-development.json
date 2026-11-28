@@ -1,0 +1,213 @@
+{
+  "split": "development",
+  "parent": "receptionist-candidate-05",
+  "selected_step": 9000,
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "voice": "4e55aacc6c54b10876b85773c2029e0d87fd12096f755f34a50d6fd726671069"
+  },
+  "parent_scores": {
+    "current": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "revision": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 85,
+      "content_correct": 85,
+      "spoken_correct": 82
+    },
+    "empty": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "irrelevant": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "archived": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 90,
+      "content_correct": 90,
+      "spoken_correct": 90
+    },
+    "swap_descriptions": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 84
+    },
+    "missing_field": {
+      "total": 90,
+      "source_correct": 90,
+      "span_correct": 88,
+      "content_correct": 88,
+      "spoken_correct": 88
+    },
+    "both_versions_source_correct": 90,
+    "both_versions_span_correct": 84,
+    "both_versions_content_correct": 84,
+    "both_versions_spoken_correct": 78
+  },
+  "challenger": {
+    "scores": {
+      "current": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 76
+      },
+      "revision": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 80
+      },
+      "empty": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "irrelevant": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "archived": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "swap_descriptions": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 84
+      },
+      "missing_field": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 88
+      },
+      "both_versions_source_correct": 90,
+      "both_versions_span_correct": 84,
+      "both_versions_content_correct": 84,
+      "both_versions_spoken_correct": 70
+    },
+    "matched_trials": 630,
+    "changes": {
+      "source_correct": {
+        "unchanged": 630
+      },
+      "span_correct": {
+        "unchanged": 630
+      },
+      "spoken_correct": {
+        "unchanged": 602,
+        "lost": 18,
+        "gained": 10
+      }
+    },
+    "current_and_revision_utterances": {
+      "first_discrepancy": {
+        "spoken_correct": 156,
+        "transcript_differs_from_correct_plan": 14,
+        "evidence_span": 8,
+        "acoustic_request": 2
+      },
+      "correct_plans_with_transcript_errors": {
+        "Please use room two seven six.": {
+          "isolated_transcripts": {
+            "reference": "Please use room 276.",
+            "codec": "Please use ROM 276.",
+            "generated": "Please use ROM 276."
+          },
+          "replay_transcripts": {
+            "Please use ROM 276.": 9
+          }
+        },
+        "Please use room one zero two.": {
+          "isolated_transcripts": {
+            "reference": "Please use room 102.",
+            "codec": "Please use room 102.",
+            "generated": "Please use ROM 102."
+          },
+          "replay_transcripts": {
+            "Please use ROM 102.": 1
+          }
+        },
+        "Please use room three nine seven.": {
+          "isolated_transcripts": {
+            "reference": "Please use room 397.",
+            "codec": "Please use Room 397.",
+            "generated": "Please use room 397."
+          },
+          "replay_transcripts": {
+            "Please use ROM 397.": 4
+          }
+        }
+      }
+    }
+  },
+  "reference_timed_acoustic_codes": {
+    "utterances": 51,
+    "frames_per_codebook": 1569,
+    "manifest_sha256": "d8a562c995f012d4a4ac63f5343665175481f700953860e235f63183dbede455",
+    "correct_ids_1_to_7": {
+      "parent": [
+        882,
+        498,
+        364,
+        225,
+        284,
+        255,
+        297
+      ],
+      "challenger": [
+        912,
+        512,
+        323,
+        209,
+        219,
+        240,
+        224
+      ]
+    },
+    "overall_id_accuracy": {
+      "parent": 0.25539470090139305,
+      "challenger": 0.2402804333970682
+    },
+    "relative_rms_acoustic_embedding_error": {
+      "parent": 0.4335317813323417,
+      "challenger": 0.4162900354744273
+    },
+    "scope": "Same validated teacher phone durations for both voices. Reference tokens come from streaming the original waveform through Mimi. Counts cover the teacher utterance through its final duration, excluding the two added renderer tail ticks. ID matches measure agreement with one realization of the reference voice."
+  },
+  "trace_sha256": "13be7492846de977aa4256346aaeb3f05aaf9722a44d730a2fdf1cb2692bf0d2",
+  "scope": "90 synthetic English caller recordings, replayed across seven handbook conditions. Matched exact request audio, expected facts, source choices, spans and speech plans. This is an offline microphone replay."
+}

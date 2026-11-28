@@ -1,0 +1,38 @@
+{
+  "parent": {
+    "trace": "5f32d003dde049ea41962f2b7097e2e9ae98ac7ae53521327dd7db8d8a26264a",
+    "counts": {
+      "supported_spoken_correct": 35,
+      "supported_wrong_fact_planned": 12,
+      "parent_false_null": 25,
+      "recovered_spoken": 0,
+      "new_wrong_fact_on_parent_false_null": 0,
+      "empty_spoken_abstention": 24,
+      "missing_spoken_abstention": 24
+    }
+  },
+  "confidence": {
+    "trace": "fca696a39e3387025c54fa0a6745f27f03bf1dd0b19f84d3eff18781cc058914",
+    "counts": {
+      "supported_spoken_correct": 30,
+      "supported_wrong_fact_planned": 7,
+      "parent_false_null": 25,
+      "recovered_spoken": 4,
+      "new_wrong_fact_on_parent_false_null": 0,
+      "empty_spoken_abstention": 24,
+      "missing_spoken_abstention": 24
+    }
+  },
+  "span": {
+    "trace": "4eefd8cc62f469f99a63501f116d0b1ba1769fcf184642667d0037ff019f4936",
+    "counts": {
+      "supported_spoken_correct": 47,
+      "supported_wrong_fact_planned": 12,
+      "parent_false_null": 25,
+      "recovered_spoken": 16,
+      "new_wrong_fact_on_parent_false_null": 4,
+      "empty_spoken_abstention": 24,
+      "missing_spoken_abstention": 24
+    }
+  }
+}

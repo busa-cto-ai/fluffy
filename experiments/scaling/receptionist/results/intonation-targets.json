@@ -1,0 +1,27 @@
+{
+  "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "reference": "kokoro-v1.0/af_heart",
+  "splits": {
+    "train-intonation": {
+      "pairs": 256,
+      "qualified": 55,
+      "question_more_rising": 23,
+      "question_more_falling": 32,
+      "target_sha256": "048f616ca96bb36c1099d2baf22535b950560f460e8d8d97006555666f946261",
+      "audio_manifest_sha256": "b4a0c5ab2e1e41128184f3879951f002f78becdd94defaa6df42fad56ec74dd9",
+      "trace_sha256": "a1fc1620a18d5e06e201b751fbda1b57da72330255eb646a116f3822c5d76b4e"
+    },
+    "calibration-intonation": {
+      "pairs": 64,
+      "qualified": 16,
+      "question_more_rising": 10,
+      "question_more_falling": 6,
+      "target_sha256": "7804dcc57fbeac4af37cfb6ff354ae869563a9c286d49ef47ee1aa232facf05a",
+      "audio_manifest_sha256": "4b279c03c2f6ee415f6b120c3d363155ee1f7e6ba94fa3985218fea4722a658c",
+      "parent_measurable": 16,
+      "parent_correct_direction": 10,
+      "trace_sha256": "bd35c6fc8d914b49f04d2534a0582a75839381bb3ba9483be747c5e92f3cbe68"
+    }
+  }
+}

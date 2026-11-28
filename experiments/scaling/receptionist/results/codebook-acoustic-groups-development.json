@@ -1,0 +1,581 @@
+{
+  "split": "development",
+  "manifest_sha256": "d8a562c995f012d4a4ac63f5343665175481f700953860e235f63183dbede455",
+  "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "utterances": 51,
+  "median_aligned_mel_error_db": {
+    "reference-timing": 2.630590642689661,
+    "reference-first": 2.6390841412105277,
+    "reference-seven": 0.11020650897972138,
+    "reference-1-2": 2.832087395259418,
+    "reference-3-7": 2.547494284353071
+  },
+  "reference_seven_closer_than_reference_first": 51,
+  "scope": "All admitted single-voice development time and room replies. All arms use teacher durations. The outcome is spectral distance to each utterance's all-reference Mimi reconstruction. No listener rated these 51 comparisons.",
+  "reference_1_2_closer_than_reference_3_7": 4,
+  "group_controls": "The mixed arms share candidate 05's codebook 0 and reference phone durations. Each swaps a fixed subset of reference IDs into the predicted sequence. The remaining IDs are held fixed, including later residuals originally selected with a different prefix. This post-hoc oracle measures spectral change under substitution.",
+  "rows": [
+    {
+      "text": "Please use room one five three.",
+      "source_sha256": "cf7eff99e9d0b87767de271772e54a7a2d9ecc09f01a58b9ff2b55c1e25adbb8",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.71844583646602,
+        "reference-first": 2.6390841412105277,
+        "reference-seven": 0.19121882932378229,
+        "reference-1-2": 2.6757424105930894,
+        "reference-3-7": 1.923389380117471
+      }
+    },
+    {
+      "text": "Please use room one four zero.",
+      "source_sha256": "5c24eaa19239d19815bf6b22b4321806afbac7a0fb69274f7442d78f262cff73",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.9281730394360506,
+        "reference-first": 2.9445084245010182,
+        "reference-seven": 0.2701741046702039,
+        "reference-1-2": 2.832087395259418,
+        "reference-3-7": 2.7210676811813657
+      }
+    },
+    {
+      "text": "Please use room one one eight.",
+      "source_sha256": "77e690fc906f47058c96e6f1ec590c5f8a33b3b82cfd02c9f55f58aa99087d3f",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4456143487444373,
+        "reference-first": 2.4186360457710987,
+        "reference-seven": 0.1601967954786149,
+        "reference-1-2": 2.506430343456578,
+        "reference-3-7": 2.033755926001664
+      }
+    },
+    {
+      "text": "Please use room one seven nine.",
+      "source_sha256": "61ab6ad2c7b764f37c32be349762de8ece2d5e62b49d475bb45c06fc2099e60e",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6672779661286996,
+        "reference-first": 2.659755504830707,
+        "reference-seven": 0.06422321523208012,
+        "reference-1-2": 2.7065040446424717,
+        "reference-3-7": 2.5686872472253643
+      }
+    },
+    {
+      "text": "Please use room one six three.",
+      "source_sha256": "2f464d34bd33c524ee2747a098a54e1ae9f4e4aeafe77abf331518c01c868451",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7347254386159796,
+        "reference-first": 2.7266607956894595,
+        "reference-seven": 0.09259252175424046,
+        "reference-1-2": 2.8799868236175503,
+        "reference-3-7": 2.4536211629312326
+      }
+    },
+    {
+      "text": "Please use room one three five.",
+      "source_sha256": "0b4207fed94fbf8e02287e4cb7977cc26e597c32d9d7bb7865ceee960f16d867",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4151410528910495,
+        "reference-first": 2.43667318231268,
+        "reference-seven": 0.09373747153896403,
+        "reference-1-2": 2.3900670024530704,
+        "reference-3-7": 1.800407429968649
+      }
+    },
+    {
+      "text": "Please use room one two eight.",
+      "source_sha256": "e4a73122306e4feda30af1943c23d6cb0416a721fcca95e1afe901dd2eddc753",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.795586844030979,
+        "reference-first": 2.7323618127074787,
+        "reference-seven": 0.21406292014375233,
+        "reference-1-2": 2.6384219548333165,
+        "reference-3-7": 2.6275065223057505
+      }
+    },
+    {
+      "text": "Please use room one zero six.",
+      "source_sha256": "3be8c8906d4c0f59dcba6d3453aee00d18cdc9dc56fea45c0737261af55493e0",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6076690734020898,
+        "reference-first": 2.6064323107018725,
+        "reference-seven": 0.13112492057395653,
+        "reference-1-2": 2.896490406725602,
+        "reference-3-7": 2.372923007512995
+      }
+    },
+    {
+      "text": "Please use room one zero two.",
+      "source_sha256": "407e7e551d66319543ef0e55cb954bcb63126a2fe57445d5ae9e9660ccb8e1a7",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.8223014965182123,
+        "reference-first": 2.8207769381317847,
+        "reference-seven": 0.15293708883391985,
+        "reference-1-2": 2.864122856973972,
+        "reference-3-7": 3.222758654791728
+      }
+    },
+    {
+      "text": "Please use room three eight seven.",
+      "source_sha256": "747976827a40d3d079cebf15fbcaa59c2eb6fd5b5e0b6a8c8734a71c40d1d63c",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.657508642221981,
+        "reference-first": 2.672857545049618,
+        "reference-seven": 0.17616334065351352,
+        "reference-1-2": 2.767286526662161,
+        "reference-3-7": 2.3408220225511065
+      }
+    },
+    {
+      "text": "Please use room three eight six.",
+      "source_sha256": "0dbad819ad26e7e4430cdec719abb9c72e5cb05f7f5967f637d822fd64affab8",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.689465357193214,
+        "reference-first": 2.6634318393095096,
+        "reference-seven": 0.06181646557913325,
+        "reference-1-2": 2.7092798068180364,
+        "reference-3-7": 2.4646271563103026
+      }
+    },
+    {
+      "text": "Please use room three four nine.",
+      "source_sha256": "ca240047e2e9911b553e552ce3fa604eb2bc463cdaf3e6d9132b94a73a8809fa",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.485197329035606,
+        "reference-first": 2.4962948092473654,
+        "reference-seven": 0.15152353360141838,
+        "reference-1-2": 2.61070668195644,
+        "reference-3-7": 2.5888301446226665
+      }
+    },
+    {
+      "text": "Please use room three four seven.",
+      "source_sha256": "593afa7847b66309c86750eef9852e71f5963aed616fcedd356cd1d107318039",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4367848591546726,
+        "reference-first": 2.4412796434947794,
+        "reference-seven": 0.10478630938467216,
+        "reference-1-2": 2.6966513364531357,
+        "reference-3-7": 2.3060749910552203
+      }
+    },
+    {
+      "text": "Please use room three nine seven.",
+      "source_sha256": "c5435cc8bd1a3c538227bfad5bb7810b469cedad59c7c53bfef1e04448679204",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.3757254858794323,
+        "reference-first": 2.3815146023033575,
+        "reference-seven": 0.11020650897972138,
+        "reference-1-2": 2.6770049136272593,
+        "reference-3-7": 2.54697037717248
+      }
+    },
+    {
+      "text": "Please use room three nine six.",
+      "source_sha256": "e29cf3acac4910c6679ae5ffb3d2e5c702a995d66a89cfcc52fd915d5f07b8de",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4975975216382156,
+        "reference-first": 2.4987296622198762,
+        "reference-seven": 0.07540837766750828,
+        "reference-1-2": 2.6460809486169583,
+        "reference-3-7": 2.326000454265676
+      }
+    },
+    {
+      "text": "Please use room three one seven.",
+      "source_sha256": "2c48c354a60d8dbfff9553b87235ebaaec4dc7f2c90fb345c8fcebbac6f73323",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5562339553360935,
+        "reference-first": 2.581353854951782,
+        "reference-seven": 0.1338843162060309,
+        "reference-1-2": 2.7691425134443675,
+        "reference-3-7": 2.4128968357814222
+      }
+    },
+    {
+      "text": "Please use room three seven six.",
+      "source_sha256": "724f1efa4cb63c742b2968958b769d72e6de38a88b4bc44bb21b98586abd307c",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7997209031366093,
+        "reference-first": 2.7506432533026275,
+        "reference-seven": 0.14415243943797335,
+        "reference-1-2": 2.7843043231857334,
+        "reference-3-7": 2.4338887717345328
+      }
+    },
+    {
+      "text": "Please use room three six nine.",
+      "source_sha256": "cc21bda55c7c490efe6ca46a56b57ba3b7006e691c0201ce3f224684a063d918",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.455779792681146,
+        "reference-first": 2.4596469416806603,
+        "reference-seven": 0.10230196387998147,
+        "reference-1-2": 2.668704367159399,
+        "reference-3-7": 2.342790483169998
+      }
+    },
+    {
+      "text": "Please use room three zero five.",
+      "source_sha256": "8ea096d59a7b2dfb2f8c241e16bc93c1841d87b469529edc903a66816b8b2981",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.3960573587134686,
+        "reference-first": 2.3654842697004885,
+        "reference-seven": 0.09756938563411614,
+        "reference-1-2": 2.947474236677283,
+        "reference-3-7": 2.4263484599665066
+      }
+    },
+    {
+      "text": "Please use room two five four.",
+      "source_sha256": "186b7ee0eb1fdd191b0f1562e597f9f869c62dfc5f3a867b3d137026b14a2e59",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5628735949714017,
+        "reference-first": 2.56158944491382,
+        "reference-seven": 0.06075241856414666,
+        "reference-1-2": 2.5779386301344087,
+        "reference-3-7": 2.4650336316646535
+      }
+    },
+    {
+      "text": "Please use room two five nine.",
+      "source_sha256": "928f668bf0532d12fc5cfc3f1c2c72bc8d4ff5a022cfa596889e4097667e238e",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.485449050260842,
+        "reference-first": 2.4536489267897448,
+        "reference-seven": 0.18105339834090625,
+        "reference-1-2": 2.5720683188762696,
+        "reference-3-7": 2.2985210544928947
+      }
+    },
+    {
+      "text": "Please use room two nine three.",
+      "source_sha256": "5252372feb107ba978de791aec1d30c72995b30c80ff090a8b00b93b12f59bce",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.557926943234115,
+        "reference-first": 2.554140111955676,
+        "reference-seven": 0.09041367376247106,
+        "reference-1-2": 2.557820706104752,
+        "reference-3-7": 2.1128151444231995
+      }
+    },
+    {
+      "text": "Please use room two seven six.",
+      "source_sha256": "c11281bb21899581d15c9cddb2d1382d4f8b140fac861ce06dcea2f548b902c9",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5230428424724254,
+        "reference-first": 2.5112480926249923,
+        "reference-seven": 0.08194239318447691,
+        "reference-1-2": 2.761112749448188,
+        "reference-3-7": 2.529533334294277
+      }
+    },
+    {
+      "text": "Please use room two three four.",
+      "source_sha256": "79c812d2a65091b724de5008289fb08dce7660333b0d19460ab56edfdc2604c4",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.571299279742922,
+        "reference-first": 2.5493475257175775,
+        "reference-seven": 0.17132491215704335,
+        "reference-1-2": 2.927636165252453,
+        "reference-3-7": 2.4373194531174227
+      }
+    },
+    {
+      "text": "Please use room two two nine.",
+      "source_sha256": "28a831e017bb15e66e0e5956048a1cca9a0e70f903d69702635da5a86fbbb6c2",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.625536359437292,
+        "reference-first": 2.6534464444278396,
+        "reference-seven": 0.14771356883448009,
+        "reference-1-2": 2.85892180361829,
+        "reference-3-7": 2.859628566490289
+      }
+    },
+    {
+      "text": "We close at eleven thirty a.m.",
+      "source_sha256": "7249206ed2d3299b30fb9bbebcfb072594ce1a75085bf42b57950eaa0d483766",
+      "aligned_mel_error_db": {
+        "reference-timing": 3.0059677556406013,
+        "reference-first": 3.0207243858800834,
+        "reference-seven": 0.23800815912882864,
+        "reference-1-2": 2.975854082487937,
+        "reference-3-7": 2.620676436110356
+      }
+    },
+    {
+      "text": "We close at five fifty p.m.",
+      "source_sha256": "2c945ef1a536aad11a0ff9114bbbf3e6ee39c935610f74468b3df4cf5cc02e44",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6199250851532097,
+        "reference-first": 2.6047144127545327,
+        "reference-seven": 0.05220635797454315,
+        "reference-1-2": 2.856833752333037,
+        "reference-3-7": 2.5081648599403237
+      }
+    },
+    {
+      "text": "We close at five ten p.m.",
+      "source_sha256": "fc495b24080a9b1285d87930eae219254ac9431c1f590ab88fff09fd67e2c638",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.653276752178444,
+        "reference-first": 2.6327548249426025,
+        "reference-seven": 0.20486106259236458,
+        "reference-1-2": 2.81561180323498,
+        "reference-3-7": 2.826155750286739
+      }
+    },
+    {
+      "text": "We close at four thirty p.m.",
+      "source_sha256": "c0fd0d34cfb4441b3139e8eae2aebe2f4f87f67fa1736f0b7175b81657578cf5",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4413304286984197,
+        "reference-first": 2.439738523240886,
+        "reference-seven": 0.09833023499270739,
+        "reference-1-2": 2.818783688165883,
+        "reference-3-7": 2.273987973314106
+      }
+    },
+    {
+      "text": "We close at nine ten a.m.",
+      "source_sha256": "3dd5a01aaabf61abdd88917df2ad29d353b15ef3dfdf9529ef2c93c65e259580",
+      "aligned_mel_error_db": {
+        "reference-timing": 3.0363463605364984,
+        "reference-first": 3.0489507541860736,
+        "reference-seven": 0.1072540212152451,
+        "reference-1-2": 3.2226107538713546,
+        "reference-3-7": 3.099238415119181
+      }
+    },
+    {
+      "text": "We close at nine twenty a.m.",
+      "source_sha256": "8447b57c972f4d8c8084690dd3816036a4359dc595cac657bafab1f550247bb3",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7609906152262464,
+        "reference-first": 2.7527704672579727,
+        "reference-seven": 0.07878315920762527,
+        "reference-1-2": 3.2179141627755365,
+        "reference-3-7": 2.6198098072965283
+      }
+    },
+    {
+      "text": "We close at seven a.m.",
+      "source_sha256": "f82407c8bb9f37bce2161bd2492df3c91aad07c7c1ed038cfc05a8e4087569ac",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7310133615789867,
+        "reference-first": 2.6675471255761862,
+        "reference-seven": 0.09556943001602701,
+        "reference-1-2": 2.7001505741241485,
+        "reference-3-7": 2.633678661806643
+      }
+    },
+    {
+      "text": "We close at seven forty a.m.",
+      "source_sha256": "a43aed3907a7ac438d8fd53ef12871b110581289de468ec9e7cd2a4f6d0c7a58",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6804925939653605,
+        "reference-first": 2.6548941784591746,
+        "reference-seven": 0.08759107017936327,
+        "reference-1-2": 2.8347769240168725,
+        "reference-3-7": 2.534585104820178
+      }
+    },
+    {
+      "text": "We close at six oh five p.m.",
+      "source_sha256": "f6b8faf727b597446a391e9d84c5683f3e41ceefaab566d8027167f9f903ea81",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7559896351115136,
+        "reference-first": 2.691512355397308,
+        "reference-seven": 0.17401506460168786,
+        "reference-1-2": 2.9820254578744407,
+        "reference-3-7": 2.862948209108805
+      }
+    },
+    {
+      "text": "We close at ten a.m.",
+      "source_sha256": "2c6c04d1534f79bcfa9da557369620cfb47b9bb6c35c67cb151df3cda06ce32a",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5475455806389338,
+        "reference-first": 2.5475455806389338,
+        "reference-seven": 0.0,
+        "reference-1-2": 2.6295439183262523,
+        "reference-3-7": 2.595189659129473
+      }
+    },
+    {
+      "text": "We close at ten fifty five a.m.",
+      "source_sha256": "2d01aa6460e2bc256577db08899ca30150fa9efc1f1a4b175fd9f73e05e2d114",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.8635039550550077,
+        "reference-first": 2.8331205475939036,
+        "reference-seven": 0.23297770557282543,
+        "reference-1-2": 2.90321511823764,
+        "reference-3-7": 2.6153002443500593
+      }
+    },
+    {
+      "text": "We close at three ten p.m.",
+      "source_sha256": "513cd7824914cdc86bb554ee43b22da52fb032b0f2e52160ae71dcf64243d7cf",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7890214962522664,
+        "reference-first": 2.749694542103212,
+        "reference-seven": 0.25708020110006724,
+        "reference-1-2": 2.9557655747039124,
+        "reference-3-7": 2.7443308772306296
+      }
+    },
+    {
+      "text": "We close at twelve fifty p.m.",
+      "source_sha256": "f0ece7d2b0ac78dabb459762d7a827268941ecb5844c3bc98da91569877e4b77",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.606929814299346,
+        "reference-first": 2.6003328293327397,
+        "reference-seven": 0.015043452999013536,
+        "reference-1-2": 2.935575256810304,
+        "reference-3-7": 2.7161241140312558
+      }
+    },
+    {
+      "text": "We open at eleven thirty a.m.",
+      "source_sha256": "eff0f4d133cb3dc9ea7775870a168c2b7b4385073fe5abc0b70ef779a93a7dd4",
+      "aligned_mel_error_db": {
+        "reference-timing": 3.2803606616893846,
+        "reference-first": 3.255178091369246,
+        "reference-seven": 0.13630463105735136,
+        "reference-1-2": 3.1962631190228197,
+        "reference-3-7": 2.8639998644773534
+      }
+    },
+    {
+      "text": "We open at five fifty p.m.",
+      "source_sha256": "67300817077a18990cdab437ad028d6231021b6f2b4c934b27b0ea106952874c",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5279176619299424,
+        "reference-first": 2.5188120398210345,
+        "reference-seven": 0.17612906525011318,
+        "reference-1-2": 2.824301228933612,
+        "reference-3-7": 2.219241258990507
+      }
+    },
+    {
+      "text": "We open at five ten p.m.",
+      "source_sha256": "d855743eacfe7c6a1544871705e48e456d435f5b119a1e2f999c258061b62092",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6024805857836877,
+        "reference-first": 2.5943102884902562,
+        "reference-seven": 0.04770301742661958,
+        "reference-1-2": 2.767601596001327,
+        "reference-3-7": 2.3601131000008833
+      }
+    },
+    {
+      "text": "We open at four thirty p.m.",
+      "source_sha256": "116b4de44c0750555b793c3aa931eafed53a58ecc470de8b804c1d0b4c47d93b",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.630590642689661,
+        "reference-first": 2.640975626000309,
+        "reference-seven": 0.023258307516875045,
+        "reference-1-2": 2.817635046489677,
+        "reference-3-7": 2.319090668763617
+      }
+    },
+    {
+      "text": "We open at nine ten a.m.",
+      "source_sha256": "e8fbb4243d6a1d793ef514fe6ffe1110a6a68c92d399b20272e4a1c20543946c",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.8836984153578413,
+        "reference-first": 2.874277778142393,
+        "reference-seven": 0.15101411655527952,
+        "reference-1-2": 2.9027605331273243,
+        "reference-3-7": 2.7688408311731445
+      }
+    },
+    {
+      "text": "We open at nine twenty a.m.",
+      "source_sha256": "c2f23ef7acd303762ce706071b24949245263157c671e52793576c462c0b8606",
+      "aligned_mel_error_db": {
+        "reference-timing": 3.016904857141984,
+        "reference-first": 2.9928472495428817,
+        "reference-seven": 0.2747688049792147,
+        "reference-1-2": 3.0483528400383295,
+        "reference-3-7": 2.87370481484231
+      }
+    },
+    {
+      "text": "We open at seven a.m.",
+      "source_sha256": "07905fc8eb50b8156e85e78f9b3e427a052e3247259b7a684578446bfd85a545",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.784346430227312,
+        "reference-first": 2.7874568960416384,
+        "reference-seven": 0.15208910083784993,
+        "reference-1-2": 2.918963598658301,
+        "reference-3-7": 2.681939980853695
+      }
+    },
+    {
+      "text": "We open at seven forty a.m.",
+      "source_sha256": "a0bd0e010fff293fc92c073e40a3926f2a09bbde7456ea458e7a64493e1c0ffc",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.4740090423840884,
+        "reference-first": 2.472743371556278,
+        "reference-seven": 0.11781344220023049,
+        "reference-1-2": 2.9397267042984456,
+        "reference-3-7": 2.547494284353071
+      }
+    },
+    {
+      "text": "We open at six oh five p.m.",
+      "source_sha256": "e38217b482abd310ea3eb7badf9ed72d4965f7f0fdb0b457f9385839844b9327",
+      "aligned_mel_error_db": {
+        "reference-timing": 3.0657137102653027,
+        "reference-first": 3.0481059176996017,
+        "reference-seven": 0.1215660302542847,
+        "reference-1-2": 2.9726282586952992,
+        "reference-3-7": 3.108875258228643
+      }
+    },
+    {
+      "text": "We open at ten a.m.",
+      "source_sha256": "648c772d027b272af3596b75a207ad019871b857b3054df51f7b5601566f2a4d",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.5798063165957603,
+        "reference-first": 2.5802832137335048,
+        "reference-seven": 0.05746659650206167,
+        "reference-1-2": 5.675495105166807,
+        "reference-3-7": 2.679729357414179
+      }
+    },
+    {
+      "text": "We open at ten fifty five a.m.",
+      "source_sha256": "a124f00b3bbbb4f12c98a5b5bbcefca79b8ea242e8b0d34c2ef80ff681102df9",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.735129317224153,
+        "reference-first": 2.739042334985823,
+        "reference-seven": 0.041802209624803584,
+        "reference-1-2": 2.9109274622913515,
+        "reference-3-7": 2.609254702456148
+      }
+    },
+    {
+      "text": "We open at three ten p.m.",
+      "source_sha256": "d144d6ff02d4706bfe9dd02540d78e77c9455e20234b7fd107d11809bfa252a6",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.6012490721500696,
+        "reference-first": 2.583987504639569,
+        "reference-seven": 0.07234481556571605,
+        "reference-1-2": 2.9907991566488383,
+        "reference-3-7": 2.879085758393126
+      }
+    },
+    {
+      "text": "We open at twelve fifty p.m.",
+      "source_sha256": "3e89a65c66cb38d7cc6eecf159dced916d80c56121d45846c1a45326f08ceaa9",
+      "aligned_mel_error_db": {
+        "reference-timing": 2.7950584973872465,
+        "reference-first": 2.7918200225193948,
+        "reference-seven": 0.023957116266800995,
+        "reference-1-2": 6.5340376470640695,
+        "reference-3-7": 2.6215317140474546
+      }
+    }
+  ]
+}

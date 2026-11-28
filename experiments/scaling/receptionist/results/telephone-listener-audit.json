@@ -1,0 +1,270 @@
+{
+  "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "references": "5c5b048c09d851e66e4191e7b6851ab08c7e0a81e172b5ec3d15d969f7b41148",
+  "matched_replay": {
+    "wording-human": {
+      "trials": 144,
+      "same_single_plan": 132,
+      "identical_active_pcm": 132
+    },
+    "lexical-human": {
+      "trials": 144,
+      "same_single_plan": 123,
+      "identical_active_pcm": 123
+    },
+    "wording-introduced": {
+      "trials": 44,
+      "same_single_plan": 30,
+      "identical_active_pcm": 30
+    },
+    "lexical-introduced": {
+      "trials": 44,
+      "same_single_plan": 27,
+      "identical_active_pcm": 27
+    }
+  },
+  "paired_sequences": {
+    "wording-human": {
+      "neither": 23,
+      "gained": 5,
+      "both_passed": 7,
+      "lost": 1
+    },
+    "lexical-human": {
+      "neither": 18,
+      "gained": 10,
+      "both_passed": 8
+    },
+    "wording-introduced": {
+      "gained": 4,
+      "neither": 6,
+      "both_passed": 1
+    },
+    "lexical-introduced": {
+      "gained": 5,
+      "neither": 5,
+      "both_passed": 1
+    }
+  },
+  "prosody": {
+    "distinct_supported_plans": 19,
+    "exact_transcripts": 19,
+    "median": {
+      "duration_ratio": 1.2283945042894924,
+      "f0_contour_correlation": 0.26964499916886936,
+      "median_f0_error_semitones": 0.5595133910190633,
+      "f0_range_ratio": 0.9837963785448813
+    },
+    "plans": {
+      "We open at seven a.m. We close at three ten p.m.": {
+        "output": "46d73cae07aba3e31df1ac7658d73d94bfc40800cf60543fc812988f1c4a7808",
+        "reference": "3a23372ac64a87055d8bfa8bab54e7067dbe1d8e4c04763e245ffcd12508b30c",
+        "heard": "We open at 7 a.m. We close at 3.10 p.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.240110165247872,
+        "f0_contour_correlation": 0.20674376639960934,
+        "median_f0_error_semitones": 0.8648137873083144,
+        "f0_range_ratio": 0.9830320884559515
+      },
+      "We open at seven a.m. We close at eleven thirty a.m.": {
+        "output": "59b2d73ac783c1ccd32f31e4df52e41a16fd5209d24411bfdfff1143ae251b24",
+        "reference": "aad38e93b534013bedd0008571bb009ed295ed02e7a70ec28416fec636bf38c6",
+        "heard": "We open at 7 a.m. We close at 11.30 a.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2487632084534102,
+        "f0_contour_correlation": 0.2074462595634412,
+        "median_f0_error_semitones": 1.4320688378636781,
+        "f0_range_ratio": 0.9430076322522429
+      },
+      "We open at nine twenty a.m. We close at three ten p.m.": {
+        "output": "f0f16e0f783d64624f172358810894d59302f3374497772791a2fa6788c71a20",
+        "reference": "87e8ab7b6acb8f3db0e2b5b2b975e5299f73d1780495b2091ad6144930ffd99c",
+        "heard": "We open at 9.20 am. We close at 3.10 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2166245683961718,
+        "f0_contour_correlation": 0.1457359305234153,
+        "median_f0_error_semitones": -0.5118332295567498,
+        "f0_range_ratio": 1.5192693297924815
+      },
+      "We open at five fifty p.m. We close at six oh five p.m.": {
+        "output": "ad73f595481664175019bd32c390eafc14daf1a3dda55d0276e058e9664442c8",
+        "reference": "cd65d61e407d7b5a60e67da4b258ec764ccaa442f6595bbf7dc217e9d3fc4d4e",
+        "heard": "We open at 5.50 pm. We close at 6.05 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2191848852901483,
+        "f0_contour_correlation": 0.41442616029500795,
+        "median_f0_error_semitones": -0.18621193004780778,
+        "f0_range_ratio": 0.9149793629574567
+      },
+      "We open at seven a.m. We close at nine twenty a.m.": {
+        "output": "87c26a50473004487455c31c44dce9589e347f51443b4aed72cdc0a27ab93e42",
+        "reference": "aaa6e20cf8db1311c5f94ac91d7c8dcd9eab8a7234126844b9d07b452f247c59",
+        "heard": "We open at 7 a.m. We close at 9.20 a.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2817604297954144,
+        "f0_contour_correlation": 0.387712559180595,
+        "median_f0_error_semitones": 0.5595133910190633,
+        "f0_range_ratio": 0.9837963785448813
+      },
+      "We open at nine twenty a.m. We close at five fifty p.m.": {
+        "output": "62f46006ff161a0a473b7a13af238b64f72ee14d743944f7b7e399e55f66d703",
+        "reference": "f4ae5e334e0c00c0a00bbefca27f74fb9aaba4c550d26bff8552983f25f727dd",
+        "heard": "We open at 9.20 am. We close at 5.50 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.1895328045984577,
+        "f0_contour_correlation": 0.25416829194338586,
+        "median_f0_error_semitones": 0.18796440317892582,
+        "f0_range_ratio": 1.299920713736484
+      },
+      "We open at ten a.m. We close at twelve fifty p.m.": {
+        "output": "39fd31a1607fa662491bf05ca79953e91558a27bb7537f1c243742a2a9013aac",
+        "reference": "612c1a3536cb0767975b8fea31077a7ec305e4405b19d9fe9491ef3b22a200e5",
+        "heard": "We open at 10 am. We close at 12.50 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2312168596139415,
+        "f0_contour_correlation": 0.41615380513681516,
+        "median_f0_error_semitones": -0.5568901185133264,
+        "f0_range_ratio": 1.8222757874686528
+      },
+      "We open at seven forty a.m. We close at nine ten a.m.": {
+        "output": "891f866d0fc9b83eefefff24ec4aa4e7421fe196e06e0df79d3623b4953a0b41",
+        "reference": "7d9c41ff74445f19fedafc128161eb9d6fbc1c55a909b49a90bfa6398c010fac",
+        "heard": "We open at 7.40am. We close at 9.10am.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2028473791169492,
+        "f0_contour_correlation": 0.3288638203227248,
+        "median_f0_error_semitones": 0.987293090518305,
+        "f0_range_ratio": 0.8039991105936
+      },
+      "We open at ten a.m. We close at three ten p.m.": {
+        "output": "97dd5085368e73cbd0617bc7504fcadc22dd1e989b6e6196c4615dc98c2df2e4",
+        "reference": "1282f2d00ab0096cdee6f6f705d5d70d57bac86990f4af45fa188c11e6aeb443",
+        "heard": "We open at 10 AM. We close at 3.10 PM.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2283945042894924,
+        "f0_contour_correlation": 0.21675644320623214,
+        "median_f0_error_semitones": -1.0646015874169699,
+        "f0_range_ratio": 1.7149457972471076
+      },
+      "We open at seven forty a.m. We close at ten fifty five a.m.": {
+        "output": "07c3be06a59de0ae816f133e0d806d859bee0dff73fa62998a1801ffe9f19d74",
+        "reference": "6e3e63d8566a1c73f132fbf66d0c771e414130b82a1c27f3566288c95a68e4f9",
+        "heard": "We open at 7.40 a.m. We close at 10.55 a.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.1880853866897219,
+        "f0_contour_correlation": 0.2072773968102505,
+        "median_f0_error_semitones": 0.07054994512106383,
+        "f0_range_ratio": 0.8707116257258916
+      },
+      "We open at seven a.m. We close at nine ten a.m.": {
+        "output": "5ed47367e0ad14e44eea671ef3eb5836cfb7aa537757e7979113c1fb50c02905",
+        "reference": "15c05bb6f6d4c978bfe2ba2d426bc25c29a34ef89a6ebfd38eec6a56c6195369",
+        "heard": "We open at 7 AM. We close at 9 10 AM.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2331885840508046,
+        "f0_contour_correlation": 0.1579558065451781,
+        "median_f0_error_semitones": 1.0446205750937203,
+        "f0_range_ratio": 1.0171605385933418
+      },
+      "We open at ten fifty five a.m. We close at three ten p.m.": {
+        "output": "beb447214fa47825a1781323317b4a1e2e303d430ad6dad2ffcb5fea222f8a0b",
+        "reference": "639da8ca895bf6bcac4e4d3066d65df5bc146f2e942e87b21ab034dc38e532f7",
+        "heard": "We open at 10.55 a.m. We close at 3.10 p.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.203161891912477,
+        "f0_contour_correlation": 0.17322507515223376,
+        "median_f0_error_semitones": 0.2561825392501511,
+        "f0_range_ratio": 1.212774963434781
+      },
+      "We open at eleven thirty a.m. We close at six oh five p.m.": {
+        "output": "1dd54de7498b9509b5347f48e33c9e0d8494625b3669bab692520dc9bb09f97b",
+        "reference": "24e7f8dc054eb06ac53c60d720076fcaabbc2b4be5f22d7d9487f4347beb6eb1",
+        "heard": "We open at 11.30am. We close at 6.05pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.1775126951190265,
+        "f0_contour_correlation": 0.2615128651060775,
+        "median_f0_error_semitones": 0.7461937358262674,
+        "f0_range_ratio": 0.9068142373831121
+      },
+      "We open at twelve fifty p.m. We close at six oh five p.m.": {
+        "output": "115afae77c4d73944864116412550252298e763721959995507286518c20d7bc",
+        "reference": "fd9542cb558d8466a7e3affd60245c1ab47859114b6c82e76b219801407bcad1",
+        "heard": "We open at 12.50 pm. We close at 6.05 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2366210755702536,
+        "f0_contour_correlation": 0.5147535147268042,
+        "median_f0_error_semitones": 0.6004911766485037,
+        "f0_range_ratio": 0.7324111156772073
+      },
+      "We open at twelve fifty p.m. We close at three ten p.m.": {
+        "output": "47a00dc2e4c7402d8aed740a129157a4259526b33d49813fdced5e993e7e40c3",
+        "reference": "7a3fb91281560799eeff5261e199a749a26affe332c4dc4be3707fe44254d76b",
+        "heard": "We open at 12.50 pm. We close at 3.10 pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2643109376452002,
+        "f0_contour_correlation": 0.3691738022630098,
+        "median_f0_error_semitones": 0.7541231729965752,
+        "f0_range_ratio": 0.7948529310094302
+      },
+      "We open at nine ten a.m. We close at eleven thirty a.m.": {
+        "output": "583748eb7971ac7cc018ee2770610700080af11cc3b1c6c4331768e8ee124e0e",
+        "reference": "b4d991a37fcd24d8fd78d3b9c89615a8e97a0a3cae98678145877aedc9f1f6df",
+        "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.1851522145290692,
+        "f0_contour_correlation": 0.26964499916886936,
+        "median_f0_error_semitones": 1.5967192141603714,
+        "f0_range_ratio": 1.1664390674516372
+      },
+      "We open at seven forty a.m. We close at four thirty p.m.": {
+        "output": "afcd1d9dcb7eebedb8f33fb3ff3ad73b3165f14eefb66b2d511d612fb7900815",
+        "reference": "455836ebc30e9d4cec244b80e2b5acc32f1b6917fc2f3e1b0aba2475b1fb3118",
+        "heard": "We open at 7.40am. We close at 4.30pm.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.1869300582667275,
+        "f0_contour_correlation": 0.591271416197197,
+        "median_f0_error_semitones": 0.2828708627719685,
+        "f0_range_ratio": 1.0692739804806073
+      },
+      "We open at seven a.m. We close at four thirty p.m.": {
+        "output": "b14c5b5e843c5f344a3a46a6fc22c2015931c90f6d2a16358b73400b25ee5180",
+        "reference": "16aaa12c1570a4d2a83faa737c3ea916cb9e6558af85683453096d7de3b344a1",
+        "heard": "We open at 7 a.m. We close at 4.30 p.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2581043379502754,
+        "f0_contour_correlation": 0.45790339924726753,
+        "median_f0_error_semitones": 0.5734095386771063,
+        "f0_range_ratio": 0.9532383136932226
+      },
+      "We open at three ten p.m. We close at six oh five p.m.": {
+        "output": "fd2dd8daa032a7a9859c799e8d0014ad6663990a9906f6631c87b64576ce87f3",
+        "reference": "787dbdf8cb3a9b35dd3fb38194aac236759ce394a5855104712cc3719199796a",
+        "heard": "We open at 3.10 p.m. We close at 6.05 p.m.",
+        "exact_sentence": true,
+        "voiced": true,
+        "duration_ratio": 1.2502808022922636,
+        "f0_contour_correlation": 0.4145863876619311,
+        "median_f0_error_semitones": -0.8123042988335936,
+        "f0_range_ratio": 1.183585440153628
+      }
+    }
+  }
+}

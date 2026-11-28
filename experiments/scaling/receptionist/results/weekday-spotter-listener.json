@@ -1,0 +1,291 @@
+{
+  "design": "a18767e90bfbc2e078f8b47d66b49544f663408a2a769980f9e104906e2aa6dc",
+  "input_asr": 90,
+  "asr_weights": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066",
+  "manifest": "4cdc0c2019d34e0f1be3bf7a57db15f5cc04ad65c381f5ecf2d50ae8c9a5253b",
+  "recordings": 90,
+  "arms": {
+    "parent": {
+      "weights": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "scores": {
+        "retention": {
+          "all": {
+            "correct": 358,
+            "n": 360
+          },
+          "slt": {
+            "correct": 358,
+            "n": 360
+          },
+          "features": {
+            "correct": 90,
+            "n": 90
+          },
+          "second-turn": {
+            "correct": 268,
+            "n": 270
+          }
+        },
+        "diagnostic": {
+          "all": {
+            "correct": 37,
+            "n": 48
+          },
+          "af_sarah": {
+            "correct": 13,
+            "n": 24
+          },
+          "first_turn": {
+            "correct": 37,
+            "n": 48
+          },
+          "am_adam": {
+            "correct": 24,
+            "n": 24
+          }
+        },
+        "position": {
+          "all": {
+            "correct": 64,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24,
+            "fixed_time_inside": 22
+          },
+          "af_sarah": {
+            "correct": 34,
+            "n": 45,
+            "aligned": 15,
+            "peak_inside": 15
+          },
+          "first_turn": {
+            "correct": 64,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "first": {
+            "correct": 25,
+            "n": 30,
+            "aligned": 22,
+            "peak_inside": 22
+          },
+          "single_segment": {
+            "correct": 45,
+            "n": 45,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "am_adam": {
+            "correct": 30,
+            "n": 45,
+            "aligned": 9,
+            "peak_inside": 9
+          },
+          "middle": {
+            "correct": 9,
+            "n": 30,
+            "aligned": 2,
+            "peak_inside": 2
+          },
+          "split_recording": {
+            "correct": 19,
+            "n": 45
+          },
+          "last": {
+            "correct": 30,
+            "n": 30
+          }
+        }
+      }
+    },
+    "utterance": {
+      "weights": "01ccc0c4b72b976b1d39e9ad7912aad7facf90cff0a37d1eabef649c300fba80",
+      "scores": {
+        "retention": {
+          "all": {
+            "correct": 360,
+            "n": 360
+          },
+          "slt": {
+            "correct": 360,
+            "n": 360
+          },
+          "features": {
+            "correct": 90,
+            "n": 90
+          },
+          "second-turn": {
+            "correct": 270,
+            "n": 270
+          }
+        },
+        "diagnostic": {
+          "all": {
+            "correct": 48,
+            "n": 48
+          },
+          "af_sarah": {
+            "correct": 24,
+            "n": 24
+          },
+          "first_turn": {
+            "correct": 48,
+            "n": 48
+          },
+          "am_adam": {
+            "correct": 24,
+            "n": 24
+          }
+        },
+        "position": {
+          "all": {
+            "correct": 64,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24,
+            "fixed_time_inside": 22
+          },
+          "af_sarah": {
+            "correct": 35,
+            "n": 45,
+            "aligned": 15,
+            "peak_inside": 15
+          },
+          "first_turn": {
+            "correct": 64,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "first": {
+            "correct": 24,
+            "n": 30,
+            "aligned": 22,
+            "peak_inside": 22
+          },
+          "single_segment": {
+            "correct": 45,
+            "n": 45,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "am_adam": {
+            "correct": 29,
+            "n": 45,
+            "aligned": 9,
+            "peak_inside": 9
+          },
+          "middle": {
+            "correct": 10,
+            "n": 30,
+            "aligned": 2,
+            "peak_inside": 2
+          },
+          "split_recording": {
+            "correct": 19,
+            "n": 45
+          },
+          "last": {
+            "correct": 30,
+            "n": 30
+          }
+        }
+      }
+    },
+    "word_timed": {
+      "weights": "4af7e0f0c78a213a14bf542bd4d5e31c5a92a2667ea404861947ce953e036b64",
+      "scores": {
+        "retention": {
+          "all": {
+            "correct": 360,
+            "n": 360
+          },
+          "slt": {
+            "correct": 360,
+            "n": 360
+          },
+          "features": {
+            "correct": 90,
+            "n": 90
+          },
+          "second-turn": {
+            "correct": 270,
+            "n": 270
+          }
+        },
+        "diagnostic": {
+          "all": {
+            "correct": 48,
+            "n": 48
+          },
+          "af_sarah": {
+            "correct": 24,
+            "n": 24
+          },
+          "first_turn": {
+            "correct": 48,
+            "n": 48
+          },
+          "am_adam": {
+            "correct": 24,
+            "n": 24
+          }
+        },
+        "position": {
+          "all": {
+            "correct": 63,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24,
+            "fixed_time_inside": 22
+          },
+          "af_sarah": {
+            "correct": 35,
+            "n": 45,
+            "aligned": 15,
+            "peak_inside": 15
+          },
+          "first_turn": {
+            "correct": 63,
+            "n": 90,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "first": {
+            "correct": 24,
+            "n": 30,
+            "aligned": 22,
+            "peak_inside": 22
+          },
+          "single_segment": {
+            "correct": 45,
+            "n": 45,
+            "aligned": 24,
+            "peak_inside": 24
+          },
+          "am_adam": {
+            "correct": 28,
+            "n": 45,
+            "aligned": 9,
+            "peak_inside": 9
+          },
+          "middle": {
+            "correct": 9,
+            "n": 30,
+            "aligned": 2,
+            "peak_inside": 2
+          },
+          "split_recording": {
+            "correct": 18,
+            "n": 45
+          },
+          "last": {
+            "correct": 30,
+            "n": 30
+          }
+        }
+      }
+    }
+  }
+}

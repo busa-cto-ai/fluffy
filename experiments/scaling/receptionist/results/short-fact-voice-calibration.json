@@ -1,0 +1,149 @@
+{
+  "design_sha256": "b5468e07268ead067f0b30639a6859fbfec84eed8c978f37cfea5da6bcf77618",
+  "manifest_sha256": "07f14d08fc52764b5f6346cb366a30ae7848867c2534a4f5e251cb0e76745d56",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "arms": {
+    "parent": {
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "report_sha256": "b640db4c3cb1cc8171250695358e6c3fd8a1522f1f5510a6210fd1771a60ed03",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 11,
+          "wer": 0.19506172839506172,
+          "median_aligned_mel_db": 4.432012503119774
+        }
+      },
+      "by_field": {
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "numeric_exact": 45,
+            "transcript_exact": 11,
+            "median_aligned_mel_db": 4.432012503119774
+          },
+          "opening": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 0,
+            "median_aligned_mel_db": 4.434130363637905
+          },
+          "closing": {
+            "utterances": 16,
+            "numeric_exact": 14,
+            "transcript_exact": 3,
+            "median_aligned_mel_db": 4.339275172022187
+          },
+          "room": {
+            "utterances": 16,
+            "numeric_exact": 15,
+            "transcript_exact": 8,
+            "median_aligned_mel_db": 4.5600133719128175
+          }
+        },
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "numeric_exact": 48,
+            "transcript_exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        }
+      }
+    },
+    "own-prefix": {
+      "voice_sha256": "3d83adf3997638620418a7d5a58b2c864f3f0814989fb59b6b3eaf2dbd5f2b8e",
+      "report_sha256": "48b18cd84feaf8ea583e19254915c67230dfa9b04a7a92c7ae6d2172fdd0595a",
+      "scores": {
+        "codec": {
+          "exact": 46,
+          "wer": 0.0049382716049382715,
+          "median_aligned_mel_db": 0.0
+        },
+        "candidate": {
+          "exact": 17,
+          "wer": 0.16049382716049382,
+          "median_aligned_mel_db": 4.384520545381296
+        }
+      },
+      "by_field": {
+        "candidate": {
+          "all": {
+            "utterances": 48,
+            "numeric_exact": 46,
+            "transcript_exact": 17,
+            "median_aligned_mel_db": 4.384520545381296
+          },
+          "opening": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 2,
+            "median_aligned_mel_db": 4.575750580876235
+          },
+          "closing": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 5,
+            "median_aligned_mel_db": 4.3229362976146115
+          },
+          "room": {
+            "utterances": 16,
+            "numeric_exact": 14,
+            "transcript_exact": 10,
+            "median_aligned_mel_db": 4.370926126562496
+          }
+        },
+        "codec": {
+          "all": {
+            "utterances": 48,
+            "numeric_exact": 48,
+            "transcript_exact": 46,
+            "median_aligned_mel_db": 0.0
+          },
+          "opening": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 16,
+            "median_aligned_mel_db": 0.0
+          },
+          "closing": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 15,
+            "median_aligned_mel_db": 0.0
+          },
+          "room": {
+            "utterances": 16,
+            "numeric_exact": 16,
+            "transcript_exact": 15,
+            "median_aligned_mel_db": 0.0
+          }
+        }
+      }
+    }
+  },
+  "lower_spectral_error_utterances": 30,
+  "scope": "Previously unseen calibration sentences with known numeric pronunciation units. Free-running speech measured by local Whisper and against the same frozen Mimi control. No human naturalness rating on these sentences."
+}

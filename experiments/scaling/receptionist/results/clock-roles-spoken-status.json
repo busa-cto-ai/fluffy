@@ -1,0 +1,66 @@
+{
+  "learned": "20b52a475352b2ad4db31a9e5034d62c72dd1eab708f49a1ceff52553eb8ad17",
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "2c3803847abae2f2e94afdc80ffaa68489bf3bdf9f753f8ea20cf6facd12b0ed",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "9762302b186491c08aefe38d33def512f40e72ca229dfc049cf459e4e2cc92a6",
+  "intervention": "gold sentence authority on nonempty READ, learned field and exact-value pointers",
+  "scores": {
+    "fields": {
+      "opening": {
+        "calls": 72,
+        "joint": 72,
+        "bound": 72,
+        "exact_spans": 72,
+        "heard_requested_field": 72,
+        "audible": 72,
+        "unsupported": 40,
+        "spoke_value_without_support": 0,
+        "supported": 32,
+        "abstained_on_supported": 0
+      },
+      "closing": {
+        "calls": 72,
+        "joint": 72,
+        "bound": 72,
+        "exact_spans": 72,
+        "heard_requested_field": 72,
+        "audible": 72,
+        "unsupported": 40,
+        "spoke_value_without_support": 0,
+        "supported": 32,
+        "abstained_on_supported": 0
+      },
+      "hours": {
+        "calls": 72,
+        "joint": 72,
+        "bound": 72,
+        "exact_spans": 72,
+        "heard_requested_field": 72,
+        "audible": 72,
+        "unsupported": 56,
+        "spoke_value_without_support": 0,
+        "supported": 16,
+        "abstained_on_supported": 0
+      }
+    },
+    "fully_correct_editions": 72,
+    "editions": 72,
+    "fully_correct_books": 8,
+    "books": 8
+  },
+  "exact_transcript": 216,
+  "books": {
+    "950000": "e04a98f37828731536306858dfbd3040dbb9a5d8a59869c9d7abddbe3c692f82",
+    "950002": "12013dced83ccdcaab9168e548c3beaa0cb31e16008fc6de80197cb7a60713da",
+    "950004": "5b1d927202b005baec101fad5bc9f1ed34764ee2b3af91f384b8df0e3424db66",
+    "950006": "8468b5b0f1214cdb349c249db662d9257cfded0a60ddb5c3dc5a00f10f97c7a8",
+    "950008": "52374b8b6ba4bdd7da308d6759fce03a18849a1ff539868dc891067b577550a2",
+    "950010": "51ab15695cbe22b8ecc30e59fb0e71c0a6e68a231f82d1923ac40368c2d4111f",
+    "950012": "0ecb0a20be0ffb7f32c5874fbdfd06787a1bdc4de715542b4cb96615859e2494",
+    "950014": "43994d95fbf93a72dfdee74466fe24d68c29bfd7a33c71ca67be7fc56316a073"
+  }
+}

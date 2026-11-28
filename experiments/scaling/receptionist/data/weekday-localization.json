@@ -1,0 +1,13 @@
+{
+  "arm": "varied",
+  "seed": 21803,
+  "steps": 6000,
+  "interval": 500,
+  "mass_weight": 0.5,
+  "trailing_frames": 2,
+  "minimum_envelope_correlation": 0.95,
+  "new_batch": 48,
+  "rehearsal_batch": 16,
+  "selection": "Compare the fixed endpoints at 6000 updates. Run a zero-mass-loss control and require the resulting listener weights to reproduce the prior varied-voice endpoint. The other arm adds supervision of weekday attention mass on the true phoneme interval plus two causal frames. No timings are provided at inference.",
+  "evaluation": "Measure original diagnostic, weekday-final and weekday-first wordings on unchanged callers, full spoken reply across handbook revisions, empty-corpus abstention, and mid-answer corrections. Preserve site and field weights. Report original and trained controls."
+}

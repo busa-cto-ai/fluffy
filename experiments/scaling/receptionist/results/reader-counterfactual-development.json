@@ -1,0 +1,1086 @@
+{
+  "split": "development",
+  "recordings": 36,
+  "trials": 72,
+  "correct_microphone_day_and_field": 72,
+  "microphone_trace_sha256": "31e3dcb500330d7111f436de55b53dc0843abf7e7dfe4a16e4970abe4727ed73",
+  "crossed_trace_sha256": "bc8fdd6db867f43522e6cc83b1fb19fd78055162fb1964bb7f9145082ef00934",
+  "reader_sha256": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+  "scores": {
+    "microphone_slots_learned_status": {
+      "missing": {
+        "trials": 24,
+        "correct_plan": 20,
+        "abstention": 20,
+        "incorrect_factual_plan": 4
+      },
+      "supported": {
+        "trials": 48,
+        "correct_plan": 23,
+        "abstention": 9,
+        "incorrect_factual_plan": 16
+      }
+    },
+    "microphone_slots_annotated_status": {
+      "missing": {
+        "trials": 24,
+        "correct_plan": 21,
+        "abstention": 21,
+        "incorrect_factual_plan": 3
+      },
+      "supported": {
+        "trials": 48,
+        "correct_plan": 40,
+        "abstention": 0,
+        "incorrect_factual_plan": 8
+      }
+    },
+    "annotated_slots_learned_status": {
+      "missing": {
+        "trials": 24,
+        "correct_plan": 20,
+        "abstention": 20,
+        "incorrect_factual_plan": 4
+      },
+      "supported": {
+        "trials": 48,
+        "correct_plan": 23,
+        "abstention": 9,
+        "incorrect_factual_plan": 16
+      }
+    },
+    "annotated_slots_annotated_status": {
+      "missing": {
+        "trials": 24,
+        "correct_plan": 21,
+        "abstention": 21,
+        "incorrect_factual_plan": 3
+      },
+      "supported": {
+        "trials": 48,
+        "correct_plan": 40,
+        "abstention": 0,
+        "incorrect_factual_plan": 8
+      }
+    }
+  },
+  "errors_with_annotated_inputs": {
+    "missing": {
+      "different field on the requested day": 3
+    },
+    "supported": {
+      "requested field on a different day": 8
+    }
+  },
+  "scope": "Each counterfactual holds the retrieved source and revision fixed. Annotated slots supply the intended day and field. Annotated sentence status masks only superseded sentences, leaving the reader to choose its span or null. Alternative arms score response plans. The recorded transcript comes from candidate 05's original microphone replay.",
+  "rows": [
+    {
+      "question": "development-slt-1-2-2-0",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-2-0",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-4-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-4-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-0-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-0-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at ten fifty five a.m.",
+        "microphone_slots_annotated_status": "We close at ten fifty five a.m.",
+        "annotated_slots_learned_status": "We close at ten fifty five a.m.",
+        "annotated_slots_annotated_status": "We close at ten fifty five a.m."
+      },
+      "error_with_annotated_inputs": "different field on the requested day",
+      "recorded_transcript": "We close at 10.55 a.m."
+    },
+    {
+      "question": "development-slt-1-0-0-0",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-0-0-0",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-1-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at eleven thirty a.m.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "We close at eleven thirty a.m.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 11.30 AM."
+    },
+    {
+      "question": "development-slt-1-2-1-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-0-4-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-0-4-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-0-0",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-0-0",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-0-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at three ten p.m.",
+        "microphone_slots_annotated_status": "We close at three ten p.m.",
+        "annotated_slots_learned_status": "We close at three ten p.m.",
+        "annotated_slots_annotated_status": "We close at three ten p.m."
+      },
+      "error_with_annotated_inputs": "different field on the requested day",
+      "recorded_transcript": "We close at 3.10 PM."
+    },
+    {
+      "question": "development-slt-1-2-0-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five fifty p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five fifty p.m."
+      },
+      "error_with_annotated_inputs": "different field on the requested day",
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-0-0-1-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-0-1-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-4-0",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-4-0",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-4-0",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-1-4-0",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-3-1",
+      "condition": "missing_first",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-3-1",
+      "condition": "missing_second",
+      "slots_correct": true,
+      "expected": "I don't know.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "I don't know.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "I don't know."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-0-2-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at seven forty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at seven forty a.m.",
+        "microphone_slots_annotated_status": "We open at seven forty a.m.",
+        "annotated_slots_learned_status": "We open at seven forty a.m.",
+        "annotated_slots_annotated_status": "We open at seven forty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 7.40 a.m."
+    },
+    {
+      "question": "development-slt-1-0-2-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at nine twenty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at nine twenty a.m.",
+        "microphone_slots_annotated_status": "We open at nine twenty a.m.",
+        "annotated_slots_learned_status": "We open at nine twenty a.m.",
+        "annotated_slots_annotated_status": "We open at nine twenty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 9.20 AM."
+    },
+    {
+      "question": "development-slt-1-1-3-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at five fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five fifty p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five fifty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-1-1-3-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at six oh five p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at six oh five p.m.",
+        "microphone_slots_annotated_status": "We close at six oh five p.m.",
+        "annotated_slots_learned_status": "We close at six oh five p.m.",
+        "annotated_slots_annotated_status": "We close at six oh five p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 6.05 p.m."
+    },
+    {
+      "question": "development-slt-0-2-1-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room two nine three.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "Please use room two nine three.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "Please use room two nine three."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-1-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room two five nine.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "Please use room one five three.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "Please use room one five three."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-0-4-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at seven forty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at twelve fifty p.m.",
+        "microphone_slots_annotated_status": "We open at seven forty a.m.",
+        "annotated_slots_learned_status": "We open at twelve fifty p.m.",
+        "annotated_slots_annotated_status": "We open at seven forty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 12.50 pm."
+    },
+    {
+      "question": "development-slt-1-0-4-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at seven a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at three ten p.m.",
+        "microphone_slots_annotated_status": "We open at seven a.m.",
+        "annotated_slots_learned_status": "We open at three ten p.m.",
+        "annotated_slots_annotated_status": "We open at seven a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 3.10 p.m."
+    },
+    {
+      "question": "development-slt-0-1-1-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at eleven thirty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at ten a.m.",
+        "microphone_slots_annotated_status": "We close at ten a.m.",
+        "annotated_slots_learned_status": "We close at ten a.m.",
+        "annotated_slots_annotated_status": "We close at ten a.m."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "We close at 10 a.m."
+    },
+    {
+      "question": "development-slt-0-1-1-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at four thirty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five fifty p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five fifty p.m."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-0-2-0-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one five three.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one five three.",
+        "microphone_slots_annotated_status": "Please use room one five three.",
+        "annotated_slots_learned_status": "Please use room one five three.",
+        "annotated_slots_annotated_status": "Please use room one five three."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 153."
+    },
+    {
+      "question": "development-slt-0-2-0-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room two two nine.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room two two nine.",
+        "microphone_slots_annotated_status": "Please use room two two nine.",
+        "annotated_slots_learned_status": "Please use room two two nine.",
+        "annotated_slots_annotated_status": "Please use room two two nine."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use RIM 229."
+    },
+    {
+      "question": "development-slt-0-0-2-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at twelve fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "We close at twelve fifty p.m.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "We close at twelve fifty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-0-2-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at eleven thirty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "We close at eleven thirty a.m.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "We close at eleven thirty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-1-2-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one zero two.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one zero two.",
+        "microphone_slots_annotated_status": "Please use room one zero two.",
+        "annotated_slots_learned_status": "Please use room one zero two.",
+        "annotated_slots_annotated_status": "Please use room one zero two."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 102."
+    },
+    {
+      "question": "development-slt-1-1-2-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room one six three.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one six three.",
+        "microphone_slots_annotated_status": "Please use room one six three.",
+        "annotated_slots_learned_status": "Please use room one six three.",
+        "annotated_slots_annotated_status": "Please use room one six three."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 163."
+    },
+    {
+      "question": "development-slt-0-2-3-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at nine twenty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at nine twenty a.m.",
+        "microphone_slots_annotated_status": "We open at nine twenty a.m.",
+        "annotated_slots_learned_status": "We open at nine twenty a.m.",
+        "annotated_slots_annotated_status": "We open at nine twenty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 9.20 AM."
+    },
+    {
+      "question": "development-slt-0-2-3-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at ten a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at ten a.m.",
+        "microphone_slots_annotated_status": "We open at ten a.m.",
+        "annotated_slots_learned_status": "We open at ten a.m.",
+        "annotated_slots_annotated_status": "We open at ten a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 10 a.m."
+    },
+    {
+      "question": "development-slt-0-0-0-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at five ten p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five ten p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five ten p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-0-0-0-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at five fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five fifty p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five fifty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-0-1-1-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at five ten p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at twelve fifty p.m.",
+        "microphone_slots_annotated_status": "We open at twelve fifty p.m.",
+        "annotated_slots_learned_status": "We open at twelve fifty p.m.",
+        "annotated_slots_annotated_status": "We open at twelve fifty p.m."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "We open at 12.50 pm."
+    },
+    {
+      "question": "development-slt-0-1-1-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at four thirty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at twelve fifty p.m.",
+        "microphone_slots_annotated_status": "We open at four thirty p.m.",
+        "annotated_slots_learned_status": "We open at twelve fifty p.m.",
+        "annotated_slots_annotated_status": "We open at four thirty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 12.50 pm."
+    },
+    {
+      "question": "development-slt-1-2-1-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at nine twenty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "We open at nine twenty a.m.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "We open at nine twenty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-2-1-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at four thirty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at five ten p.m.",
+        "microphone_slots_annotated_status": "We open at four thirty p.m.",
+        "annotated_slots_learned_status": "We open at five ten p.m.",
+        "annotated_slots_annotated_status": "We open at four thirty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 5.10 p.m."
+    },
+    {
+      "question": "development-slt-0-0-4-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at nine twenty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at nine twenty a.m.",
+        "microphone_slots_annotated_status": "We open at nine twenty a.m.",
+        "annotated_slots_learned_status": "We open at nine twenty a.m.",
+        "annotated_slots_annotated_status": "We open at nine twenty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 9.20 AM."
+    },
+    {
+      "question": "development-slt-0-0-4-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at twelve fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at twelve fifty p.m.",
+        "microphone_slots_annotated_status": "We open at twelve fifty p.m.",
+        "annotated_slots_learned_status": "We open at twelve fifty p.m.",
+        "annotated_slots_annotated_status": "We open at twelve fifty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 12.50 pm."
+    },
+    {
+      "question": "development-slt-1-1-1-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one seven nine.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "Please use room three nine six.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "Please use room three nine six."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-1-1-1-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room three six nine.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "Please use room three eight seven.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "Please use room three eight seven."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-1-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at nine ten a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at nine ten a.m.",
+        "microphone_slots_annotated_status": "We open at nine ten a.m.",
+        "annotated_slots_learned_status": "We open at nine ten a.m.",
+        "annotated_slots_annotated_status": "We open at nine ten a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 9.10 a.m."
+    },
+    {
+      "question": "development-slt-0-2-1-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at seven forty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at seven forty a.m.",
+        "microphone_slots_annotated_status": "We open at seven forty a.m.",
+        "annotated_slots_learned_status": "We open at seven forty a.m.",
+        "annotated_slots_annotated_status": "We open at seven forty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 7.40 a.m."
+    },
+    {
+      "question": "development-slt-0-0-1-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one seven nine.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room three four seven.",
+        "microphone_slots_annotated_status": "Please use room one seven nine.",
+        "annotated_slots_learned_status": "Please use room three four seven.",
+        "annotated_slots_annotated_status": "Please use room one seven nine."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 347."
+    },
+    {
+      "question": "development-slt-0-0-1-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room three four seven.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one seven nine.",
+        "microphone_slots_annotated_status": "Please use room three four seven.",
+        "annotated_slots_learned_status": "Please use room one seven nine.",
+        "annotated_slots_annotated_status": "Please use room three four seven."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 179."
+    },
+    {
+      "question": "development-slt-0-1-3-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at six oh five p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at ten fifty five a.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at ten fifty five a.m."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-0-1-3-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at five fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at five fifty p.m.",
+        "microphone_slots_annotated_status": "We close at five fifty p.m.",
+        "annotated_slots_learned_status": "We close at five fifty p.m.",
+        "annotated_slots_annotated_status": "We close at five fifty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 5.50 pm."
+    },
+    {
+      "question": "development-slt-1-2-2-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one zero two.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room three nine seven.",
+        "microphone_slots_annotated_status": "Please use room one zero two.",
+        "annotated_slots_learned_status": "Please use room three nine seven.",
+        "annotated_slots_annotated_status": "Please use room one zero two."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 397."
+    },
+    {
+      "question": "development-slt-1-2-2-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room one five three.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room three seven six.",
+        "microphone_slots_annotated_status": "Please use room one five three.",
+        "annotated_slots_learned_status": "Please use room three seven six.",
+        "annotated_slots_annotated_status": "Please use room one five three."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 376."
+    },
+    {
+      "question": "development-slt-0-0-4-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room two three four.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room two three four.",
+        "microphone_slots_annotated_status": "Please use room two three four.",
+        "annotated_slots_learned_status": "Please use room two three four.",
+        "annotated_slots_annotated_status": "Please use room two three four."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 234."
+    },
+    {
+      "question": "development-slt-0-0-4-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room one six three.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one six three.",
+        "microphone_slots_annotated_status": "Please use room one six three.",
+        "annotated_slots_learned_status": "Please use room one six three.",
+        "annotated_slots_annotated_status": "Please use room one six three."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 163."
+    },
+    {
+      "question": "development-slt-0-1-2-2",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "Please use room one four zero.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one four zero.",
+        "microphone_slots_annotated_status": "Please use room one four zero.",
+        "annotated_slots_learned_status": "Please use room one four zero.",
+        "annotated_slots_annotated_status": "Please use room one four zero."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 140."
+    },
+    {
+      "question": "development-slt-0-1-2-2",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "Please use room one zero six.",
+      "plans": {
+        "microphone_slots_learned_status": "Please use room one zero six.",
+        "microphone_slots_annotated_status": "Please use room one zero six.",
+        "annotated_slots_learned_status": "Please use room one zero six.",
+        "annotated_slots_annotated_status": "Please use room one zero six."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "Please use room 106."
+    },
+    {
+      "question": "development-slt-0-2-4-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at five ten p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "We open at five ten p.m.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "We open at five ten p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-2-4-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at five fifty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "I don't know.",
+        "microphone_slots_annotated_status": "We open at seven a.m.",
+        "annotated_slots_learned_status": "I don't know.",
+        "annotated_slots_annotated_status": "We open at seven a.m."
+      },
+      "error_with_annotated_inputs": "requested field on a different day",
+      "recorded_transcript": "I don't know."
+    },
+    {
+      "question": "development-slt-0-0-1-0",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We open at four thirty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at four thirty p.m.",
+        "microphone_slots_annotated_status": "We open at four thirty p.m.",
+        "annotated_slots_learned_status": "We open at four thirty p.m.",
+        "annotated_slots_annotated_status": "We open at four thirty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 4.30 pm."
+    },
+    {
+      "question": "development-slt-0-0-1-0",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We open at three ten p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We open at four thirty p.m.",
+        "microphone_slots_annotated_status": "We open at three ten p.m.",
+        "annotated_slots_learned_status": "We open at four thirty p.m.",
+        "annotated_slots_annotated_status": "We open at three ten p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We open at 4.30 pm."
+    },
+    {
+      "question": "development-slt-0-1-0-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at four thirty p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at six oh five p.m.",
+        "microphone_slots_annotated_status": "We close at four thirty p.m.",
+        "annotated_slots_learned_status": "We close at six oh five p.m.",
+        "annotated_slots_annotated_status": "We close at four thirty p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 6.05 p.m."
+    },
+    {
+      "question": "development-slt-0-1-0-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at six oh five p.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at six oh five p.m.",
+        "microphone_slots_annotated_status": "We close at six oh five p.m.",
+        "annotated_slots_learned_status": "We close at six oh five p.m.",
+        "annotated_slots_annotated_status": "We close at six oh five p.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 6.05 p.m."
+    },
+    {
+      "question": "development-slt-1-2-3-1",
+      "condition": "supported_first",
+      "slots_correct": true,
+      "expected": "We close at ten fifty five a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at ten fifty five a.m.",
+        "microphone_slots_annotated_status": "We close at ten fifty five a.m.",
+        "annotated_slots_learned_status": "We close at ten fifty five a.m.",
+        "annotated_slots_annotated_status": "We close at ten fifty five a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 10.55 a.m."
+    },
+    {
+      "question": "development-slt-1-2-3-1",
+      "condition": "supported_second",
+      "slots_correct": true,
+      "expected": "We close at eleven thirty a.m.",
+      "plans": {
+        "microphone_slots_learned_status": "We close at ten fifty five a.m.",
+        "microphone_slots_annotated_status": "We close at eleven thirty a.m.",
+        "annotated_slots_learned_status": "We close at ten fifty five a.m.",
+        "annotated_slots_annotated_status": "We close at eleven thirty a.m."
+      },
+      "error_with_annotated_inputs": null,
+      "recorded_transcript": "We close at 10.55 a.m."
+    }
+  ]
+}

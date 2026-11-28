@@ -1,0 +1,447 @@
+{
+  "scores": {
+    "grid": {
+      "clock_scores": {
+        "fresh-voice": {
+          "utterances": 52,
+          "exact": 40,
+          "values": 40,
+          "duration_ratio": 0.9946349462056269,
+          "duration_ratio_n": 52,
+          "f0_contour_correlation": 0.6400345652178228,
+          "f0_contour_correlation_n": 52,
+          "median_f0_error_semitones": 0.0024906975869445347,
+          "median_f0_error_semitones_n": 52
+        },
+        "pair-voice": {
+          "utterances": 48,
+          "exact": 47,
+          "values": 47
+        },
+        "single-voice": {
+          "utterances": 51,
+          "exact": 48,
+          "values": 50
+        },
+        "abstention-voice": {
+          "utterances": 1,
+          "exact": 1,
+          "values": 1
+        }
+      },
+      "matched_minutes": {
+        "grid": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        },
+        "low": {
+          "recordings": 12,
+          "values": 6,
+          "exact": 6
+        },
+        "teens": {
+          "recordings": 12,
+          "values": 10,
+          "exact": 9
+        },
+        "compound": {
+          "recordings": 12,
+          "values": 9,
+          "exact": 9
+        }
+      },
+      "conversation": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 3,
+        "fall_correct": 3,
+        "median_abs_semitones": 3.5996719428480897,
+        "utterances": 144,
+        "exact": 7,
+        "wer": 0.5955165692007798,
+        "correct": 6
+      }
+    },
+    "minutes": {
+      "clock_scores": {
+        "fresh-voice": {
+          "utterances": 52,
+          "exact": 51,
+          "values": 51,
+          "duration_ratio": 1.0,
+          "duration_ratio_n": 52,
+          "f0_contour_correlation": 0.5343048359088369,
+          "f0_contour_correlation_n": 52,
+          "median_f0_error_semitones": 0.028197009713502474,
+          "median_f0_error_semitones_n": 52
+        },
+        "pair-voice": {
+          "utterances": 48,
+          "exact": 46,
+          "values": 46
+        },
+        "single-voice": {
+          "utterances": 51,
+          "exact": 50,
+          "values": 51
+        },
+        "abstention-voice": {
+          "utterances": 1,
+          "exact": 1,
+          "values": 1
+        }
+      },
+      "matched_minutes": {
+        "grid": {
+          "recordings": 12,
+          "values": 11,
+          "exact": 11
+        },
+        "low": {
+          "recordings": 12,
+          "values": 8,
+          "exact": 8
+        },
+        "teens": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        },
+        "compound": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        }
+      },
+      "conversation": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 7,
+        "fall_correct": 4,
+        "median_abs_semitones": 1.4519411612277606,
+        "utterances": 144,
+        "exact": 5,
+        "wer": 0.5838206627680312,
+        "correct": 11
+      }
+    },
+    "language": {
+      "clock_scores": {
+        "fresh-voice": {
+          "utterances": 52,
+          "exact": 44,
+          "values": 44,
+          "duration_ratio": 0.9837387625594923,
+          "duration_ratio_n": 52,
+          "f0_contour_correlation": 0.590249412856211,
+          "f0_contour_correlation_n": 52,
+          "median_f0_error_semitones": 0.06648126565053758,
+          "median_f0_error_semitones_n": 52
+        },
+        "pair-voice": {
+          "utterances": 48,
+          "exact": 47,
+          "values": 47
+        },
+        "single-voice": {
+          "utterances": 51,
+          "exact": 50,
+          "values": 51
+        },
+        "abstention-voice": {
+          "utterances": 1,
+          "exact": 1,
+          "values": 1
+        }
+      },
+      "matched_minutes": {
+        "grid": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        },
+        "low": {
+          "recordings": 12,
+          "values": 8,
+          "exact": 8
+        },
+        "teens": {
+          "recordings": 12,
+          "values": 10,
+          "exact": 9
+        },
+        "compound": {
+          "recordings": 12,
+          "values": 11,
+          "exact": 11
+        }
+      },
+      "conversation": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 2,
+        "fall_correct": 3,
+        "median_abs_semitones": 2.9403457200843466,
+        "utterances": 144,
+        "exact": 70,
+        "wer": 0.17543859649122806,
+        "correct": 5
+      }
+    },
+    "combined": {
+      "clock_scores": {
+        "fresh-voice": {
+          "utterances": 52,
+          "exact": 51,
+          "values": 51,
+          "duration_ratio": 0.994165078933043,
+          "duration_ratio_n": 52,
+          "f0_contour_correlation": 0.5851960670087828,
+          "f0_contour_correlation_n": 52,
+          "median_f0_error_semitones": -0.023111996453693884,
+          "median_f0_error_semitones_n": 52
+        },
+        "pair-voice": {
+          "utterances": 48,
+          "exact": 47,
+          "values": 47
+        },
+        "single-voice": {
+          "utterances": 51,
+          "exact": 49,
+          "values": 51
+        },
+        "abstention-voice": {
+          "utterances": 1,
+          "exact": 1,
+          "values": 1
+        }
+      },
+      "matched_minutes": {
+        "grid": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        },
+        "low": {
+          "recordings": 12,
+          "values": 10,
+          "exact": 10
+        },
+        "teens": {
+          "recordings": 12,
+          "values": 12,
+          "exact": 12
+        },
+        "compound": {
+          "recordings": 12,
+          "values": 11,
+          "exact": 11
+        }
+      },
+      "conversation": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 3,
+        "fall_correct": 1,
+        "median_abs_semitones": 3.406670767760846,
+        "utterances": 144,
+        "exact": 71,
+        "wer": 0.19395711500974658,
+        "correct": 4
+      }
+    }
+  },
+  "paired": {
+    "grid_to_minutes": {
+      "fresh-voice": {
+        "values": {
+          "gained": 11,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 11,
+          "lost": 0
+        }
+      },
+      "pair-voice": {
+        "values": {
+          "gained": 1,
+          "lost": 2
+        },
+        "exact": {
+          "gained": 1,
+          "lost": 2
+        }
+      },
+      "single-voice": {
+        "values": {
+          "gained": 1,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 3,
+          "lost": 1
+        }
+      },
+      "abstention-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "language_to_combined": {
+      "fresh-voice": {
+        "values": {
+          "gained": 8,
+          "lost": 1
+        },
+        "exact": {
+          "gained": 8,
+          "lost": 1
+        }
+      },
+      "pair-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "single-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 1,
+          "lost": 2
+        }
+      },
+      "abstention-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "grid_to_language": {
+      "fresh-voice": {
+        "values": {
+          "gained": 7,
+          "lost": 3
+        },
+        "exact": {
+          "gained": 7,
+          "lost": 3
+        }
+      },
+      "pair-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "single-voice": {
+        "values": {
+          "gained": 1,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 3,
+          "lost": 1
+        }
+      },
+      "abstention-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "minutes_to_combined": {
+      "fresh-voice": {
+        "values": {
+          "gained": 1,
+          "lost": 1
+        },
+        "exact": {
+          "gained": 1,
+          "lost": 1
+        }
+      },
+      "pair-voice": {
+        "values": {
+          "gained": 2,
+          "lost": 1
+        },
+        "exact": {
+          "gained": 2,
+          "lost": 1
+        }
+      },
+      "single-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 1,
+          "lost": 2
+        }
+      },
+      "abstention-voice": {
+        "values": {
+          "gained": 0,
+          "lost": 0
+        },
+        "exact": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "replays_against_candidate_05": {
+    "editions": 210,
+    "identical_grounded_plans": 210,
+    "editions_with_one_grounded_plan_each": 210,
+    "callers": 42,
+    "both_passed": 20,
+    "gained": 0,
+    "lost": 0
+  }
+}

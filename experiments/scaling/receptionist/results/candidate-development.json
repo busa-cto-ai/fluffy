@@ -1,0 +1,371 @@
+{
+  "id": "receptionist-candidate-01",
+  "split": "development",
+  "human_voice_verdict": "Mixed. Generated short time close to the control, generated long clause mumbled and distorted. See voice-review-03.json.",
+  "final_evaluation": "sealed",
+  "manifest": "models/receptionist-candidate-01.json",
+  "manifest_sha256": "6b0b66771290b98d925b324959a312cc1b1f2892549fcb6793a77cbadce477fb",
+  "weights": {
+    "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+    "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+    "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337"
+  },
+  "reader_query": "top1",
+  "reference_voice": "kokoro-v1.0/af_heart",
+  "speech_folder": "speech-meridiem-v2",
+  "factual_utterances": {
+    "voice_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+    "held_out_phrases": 51,
+    "exact": 48,
+    "wer": 0.009036144578313253,
+    "median_aligned_mel_db": 2.968218802240043,
+    "abstention_transcript": "I don't know."
+  },
+  "pause_pairs": {
+    "qualified": 12,
+    "measurable": 12,
+    "gap_increase_at_least_50ms": 12,
+    "median_absolute_difference_to_codec_ms": 45.0
+  },
+  "terminal_intonation": {
+    "pairs": 12,
+    "qualified_controls": 2,
+    "model_measurable": 2,
+    "model_matches_direction": 1,
+    "median_contrast_error_semitones": 1.297788227717875
+  },
+  "panels": {
+    "weekdays": {
+      "default": {
+        "total": 36,
+        "source_correct": 36,
+        "span_correct": 35,
+        "content_correct": 35,
+        "spoken_correct": 35
+      },
+      "exception": {
+        "total": 54,
+        "source_correct": 54,
+        "span_correct": 51,
+        "content_correct": 51,
+        "spoken_correct": 47
+      },
+      "handbooks": 9,
+      "five_day_groups": 18,
+      "all_five_days": {
+        "source_correct": 18,
+        "span_correct": 14,
+        "content_correct": 14,
+        "spoken_correct": 11
+      },
+      "request_slots_correct": 88,
+      "always_default_value_correct": 36,
+      "exact_span_given_correct_request_and_source": {
+        "correct": 86,
+        "total": 88
+      }
+    },
+    "interventions": {
+      "current": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 84,
+        "content_correct": 84,
+        "spoken_correct": 74
+      },
+      "revision": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 84,
+        "content_correct": 84,
+        "spoken_correct": 76
+      },
+      "empty": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "irrelevant": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "archived": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "swap_descriptions": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 87,
+        "content_correct": 87,
+        "spoken_correct": 80
+      },
+      "missing_field": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 88
+      },
+      "both_versions_source_correct": 90,
+      "both_versions_span_correct": 83,
+      "both_versions_content_correct": 83,
+      "both_versions_spoken_correct": 65
+    }
+  },
+  "paced": {
+    "revisions": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "9d34ac3a977a432f87d9439177a50af0",
+        "speech_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+        "listener_sha256": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+        "grounding_checkpoints": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "We open at eleven thirty a.m.",
+        "I don't know."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 3.10 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 69
+        },
+        {
+          "planned": "We open at eleven thirty a.m.",
+          "heard": "We open at 11.30am.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 2,
+          "first_tick": 152,
+          "last_tick": 177
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "first_tick": 258,
+          "last_tick": 271
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "current",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "revised",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "empty",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    },
+    "interruption": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "426f33ed08e5417ebb368e6fa44692ed",
+        "speech_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+        "listener_sha256": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+        "grounding_checkpoints": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+        },
+        "stopped_by_client": true,
+        "frames": 159,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [
+          {
+            "old_epoch": 2,
+            "onset_sample": 107522,
+            "last_audible_sample": 109844,
+            "audible_overlap": true,
+            "stop_ms": 96.75
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "af1c83dba82da75996a893ad1568ee810b128214b5f4563af6eba61cd6f9651d"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "Please use room three eight seven."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 47,
+          "last_tick": 57
+        },
+        {
+          "planned": "We close at ten fifty five a.m.",
+          "heard": "We close at 10.55 AM.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 91,
+          "last_tick": 118
+        }
+      ],
+      "correct_complete_replacement": false
+    },
+    "bundle-browser": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "62a45c1050434e05bdb968d36886f191",
+        "speech_sha256": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2",
+        "listener_sha256": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+        "grounding_checkpoints": {
+          "listener": "429f3984ae3989a965aeeda293e6a16c015ed5b5d0ce863b5ed87a5a46647094",
+          "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "1f024b7d20e0a02aa71a18507bc4d272b94ac46d19e54656c0a5cd49ccdee7f2"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "We open at eleven thirty a.m.",
+        "I don't know."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 3.10 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 69
+        },
+        {
+          "planned": "We open at eleven thirty a.m.",
+          "heard": "We open at 11.30am.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 2,
+          "first_tick": 152,
+          "last_tick": 177
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "first_tick": 258,
+          "last_tick": 271
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "current",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "revised",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "empty",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    }
+  },
+  "packaged_replay": {
+    "matched_questions": 7,
+    "matched_normalized_pcm_source_decisions_and_transcripts": true
+  },
+  "blind_audio": "runs/receptionist-candidate-01/blind-review",
+  "blind_key_sha256": "fdafec13e49dc19090384c503cae48279a654629626e301767fa86c894100c7d",
+  "scope": "Ninety distinct synthetic English recordings from one development caller. Seven corpus interventions reuse each recording. The weekday panel reuses the recordings with nine fixed handbooks. Browser revisions use one repeated recording."
+}

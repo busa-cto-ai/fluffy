@@ -1,0 +1,118 @@
+{
+  "book": 1300005,
+  "playback": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "b07dce99c7738f5425ef3ce2fa4c94b6942c091d2980bde265e97949a40c15ea",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scope": "office supplied",
+    "cases": {
+      "0ade4b6adcf941f0": {
+        "speaker": 60,
+        "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+        "same_capture": true,
+        "editions": {
+          "0-current": {
+            "one_turn": true,
+            "both_requested": true,
+            "source_version": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_sentence": false,
+            "joint": false,
+            "lookup_seconds_from_input": [
+              2.96
+            ],
+            "joint_after_annotated_end": false,
+            "heard": "I don't know.",
+            "planned": [
+              "I don't know."
+            ],
+            "turns": 1
+          },
+          "0-withdrawn": {
+            "one_turn": true,
+            "both_requested": true,
+            "source_version": true,
+            "exact_spans": false,
+            "audible": true,
+            "exact_sentence": true,
+            "joint": false,
+            "lookup_seconds_from_input": [
+              2.96
+            ],
+            "joint_after_annotated_end": false,
+            "heard": "I don't know.",
+            "planned": [
+              "I don't know."
+            ],
+            "turns": 1
+          },
+          "1-current": {
+            "one_turn": true,
+            "both_requested": true,
+            "source_version": true,
+            "exact_spans": false,
+            "audible": false,
+            "exact_sentence": false,
+            "joint": false,
+            "lookup_seconds_from_input": [
+              2.96
+            ],
+            "joint_after_annotated_end": false,
+            "heard": "I don't know.",
+            "planned": [
+              "I don't know."
+            ],
+            "turns": 1
+          },
+          "1-withdrawn": {
+            "one_turn": true,
+            "both_requested": true,
+            "source_version": true,
+            "exact_spans": false,
+            "audible": true,
+            "exact_sentence": true,
+            "joint": false,
+            "lookup_seconds_from_input": [
+              2.96
+            ],
+            "joint_after_annotated_end": false,
+            "heard": "I don't know.",
+            "planned": [
+              "I don't know."
+            ],
+            "turns": 1
+          },
+          "empty": {
+            "one_turn": true,
+            "both_requested": true,
+            "source_version": true,
+            "exact_spans": true,
+            "audible": true,
+            "exact_sentence": true,
+            "joint": true,
+            "lookup_seconds_from_input": [
+              2.96
+            ],
+            "joint_after_annotated_end": true,
+            "heard": "I don't know.",
+            "planned": [
+              "I don't know."
+            ],
+            "turns": 1
+          }
+        },
+        "trace": "916fce7d85f34686f824cead7e747b26cc3cfd0a2d59c1c196591db479d2bdfd",
+        "playout": "fd1c0d7c8d8e7a79d99af4f1716461f698d1892f4eec9427c3d364797fabdd63",
+        "frames": 651,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "compute_over_80ms": 0
+      }
+    }
+  }
+}

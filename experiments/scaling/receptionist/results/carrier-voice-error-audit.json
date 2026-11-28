@@ -1,0 +1,259 @@
+{
+  "scope": "Post-selection development diagnosis. Includes every canonical sentence with a word error and every fresh sentence with a normalized numeric mismatch. Reference-timed arms exchange codebook zero, codebooks one to seven or all eight. Scores use Whisper on audio, and cannot establish listener preference.",
+  "voice_sha256": "41ec3ed078dfe9f613a944b9b4c4336b2d527bd6938e982b6640ca6e1fc028d7",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "rows": [
+    {
+      "split": "development",
+      "text": "Please use room three eight six.",
+      "reference_sha256": "0dbad819ad26e7e4430cdec719abb9c72e5cb05f7f5967f637d822fd64affab8",
+      "modes": {
+        "free": {
+          "wav": "development-0010-free.wav",
+          "sha256": "1e5ac86636bebb28f1f4c92689e03d9c30eaec74e60ed5659eeccab8177fd530",
+          "transcript": "Please use room 3 at sex.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-timing": {
+          "wav": "development-0010-reference-timing.wav",
+          "sha256": "fae5d9ca2c39428c55447efc07fb14c5d1cfa0ab39571775573f4254239a00a3",
+          "transcript": "Please use room 3 at sex.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-first": {
+          "wav": "development-0010-reference-first.wav",
+          "sha256": "bdf113c6a45dc21bbe59b7b47c0f9125189b5a839d1da92239c5cf0cf9adacfa",
+          "transcript": "Please use room 3 at sex.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-seven": {
+          "wav": "development-0010-reference-seven.wav",
+          "sha256": "3a6c98eba650558945fd5df2ac96271169b76875370f10da1cf66c1f868e9361",
+          "transcript": "Please use Room 386.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-0010-all-reference.wav",
+          "sha256": "5bc331eb4e76411cd249210915c14449ba92a12d507ab912c15832b1aaf31e34",
+          "transcript": "Please use Room 386.",
+          "exact": true,
+          "numeric_exact": true
+        }
+      }
+    },
+    {
+      "split": "development",
+      "text": "Please use room two seven six.",
+      "reference_sha256": "c11281bb21899581d15c9cddb2d1382d4f8b140fac861ce06dcea2f548b902c9",
+      "modes": {
+        "free": {
+          "wav": "development-0022-free.wav",
+          "sha256": "bba54dfc9481f8867d32583a9c55f05eb42368d5e883c6540b2b8ac1976f6d75",
+          "transcript": "Please use ROM 276.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-timing": {
+          "wav": "development-0022-reference-timing.wav",
+          "sha256": "91ce9ea0fd6623eee9c9ad4daf2fcca8efe8c6cdd975f275f6c8680ade5ca591",
+          "transcript": "Please use ROM 276.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-first": {
+          "wav": "development-0022-reference-first.wav",
+          "sha256": "2508c051e3137f4c5f00542eb38e18abab46031dd04a9c0c7db0927852539668",
+          "transcript": "Please use ROM 276.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-seven": {
+          "wav": "development-0022-reference-seven.wav",
+          "sha256": "aaa052039587ac247cf210eead7407bfdcbd741d7dbb87ac118549651895cff7",
+          "transcript": "Please use ROM 276.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-0022-all-reference.wav",
+          "sha256": "43022cd94f2eed8f3c1362ccc53af01c23fa9197ebdd4c98e93106bdbaf922eb",
+          "transcript": "Please use ROM 276.",
+          "exact": false,
+          "numeric_exact": true
+        }
+      }
+    },
+    {
+      "split": "development",
+      "text": "Please use room two two nine.",
+      "reference_sha256": "28a831e017bb15e66e0e5956048a1cca9a0e70f903d69702635da5a86fbbb6c2",
+      "modes": {
+        "free": {
+          "wav": "development-0024-free.wav",
+          "sha256": "3427452f8a72f71723c3107d8f429ef3fc3ca7b6470f9dceb7068c8c514b52f5",
+          "transcript": "Please use ROM 229.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-timing": {
+          "wav": "development-0024-reference-timing.wav",
+          "sha256": "e6c55272c57453ca9f1b77a3a6cd46205f2730496f7f2bca683cf25e02e339ce",
+          "transcript": "Please use ROM 229.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-first": {
+          "wav": "development-0024-reference-first.wav",
+          "sha256": "2ab44eb31fd531f0b1ae38efce0ff4a78a24d43d421062bd2aa2f14963bfa038",
+          "transcript": "Please use ROM 229.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-seven": {
+          "wav": "development-0024-reference-seven.wav",
+          "sha256": "024b209ec5645284ffee2cb4476aee2dd5f7f2e66c904e3c308cea81cd868dc6",
+          "transcript": "Please use room 229.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-0024-all-reference.wav",
+          "sha256": "f596b23b344f4710dc1be9027c65b2d11c3927828b9287b952b822cdd263edcc",
+          "transcript": "Please use room 229.",
+          "exact": true,
+          "numeric_exact": true
+        }
+      }
+    },
+    {
+      "split": "development-carriers",
+      "text": "The time the front desk can open is five ten p.m.",
+      "reference_sha256": "d29944aea8569bfa133912dd0a4babe2bad5b20d3ff105e6f9d604f4cc5efbc0",
+      "modes": {
+        "free": {
+          "wav": "development-carriers-0030-free.wav",
+          "sha256": "68e620a3fb7be3243336e7a49f80af5c6a903249bbb3741bb2f7a3def29501b1",
+          "transcript": "The time the front desk can open is 5 p.m.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-timing": {
+          "wav": "development-carriers-0030-reference-timing.wav",
+          "sha256": "6e6d7b61328203013c152a3bde34419183eaed7f960f97d2d451ff33d99c4f61",
+          "transcript": "The time the front desk can open is 5.10pm.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "reference-first": {
+          "wav": "development-carriers-0030-reference-first.wav",
+          "sha256": "93eb2b3cd2b52cba6b25be8b21ddd249f1dfc5a5b93d6fe09fe8b1dd23d017a1",
+          "transcript": "The time the front desk can open is 5.10 p.m.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "reference-seven": {
+          "wav": "development-carriers-0030-reference-seven.wav",
+          "sha256": "e5433b0d76d0ac89406910540621259cfc00b155f12869a4fbf91f506a29a91f",
+          "transcript": "The time the front desk can open is 5.10pm.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-carriers-0030-all-reference.wav",
+          "sha256": "c6802330710eeeb4ecf67a2c67c10e71c511c7bb2752fe827774e2b75a9f6db5",
+          "transcript": "The time the front desk can open is 5.10 pm.",
+          "exact": true,
+          "numeric_exact": true
+        }
+      }
+    },
+    {
+      "split": "development-carriers",
+      "text": "The time the front desk can open is nine ten a.m.",
+      "reference_sha256": "2eabd47a3765f03f757e6672a76c1017b09298d8ace17a0016af5618a76743a3",
+      "modes": {
+        "free": {
+          "wav": "development-carriers-0031-free.wav",
+          "sha256": "ee2b3642856046d680d10ca9bcc97aaff0eca9ff618971fcabf738ee6d0fd0ce",
+          "transcript": "The time the front desk can open is 9am.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-timing": {
+          "wav": "development-carriers-0031-reference-timing.wav",
+          "sha256": "6849a5f43633027fe2f95f88dd0f0b85c23985ac4c2cfd56cd164b2d890bdc6f",
+          "transcript": "The time the front desk can't open is 9 a.m. a.m.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-first": {
+          "wav": "development-carriers-0031-reference-first.wav",
+          "sha256": "afee53801d7ccc137ca234a8387d565057e28e9dbfe835542acabef1b94da3ba",
+          "transcript": "The time the front desk can't open is 9.10 a.m.",
+          "exact": false,
+          "numeric_exact": true
+        },
+        "reference-seven": {
+          "wav": "development-carriers-0031-reference-seven.wav",
+          "sha256": "ddbb3ea70c6063e6edf5798d284999a7d5424fdcb8949f6f8277e6848a958483",
+          "transcript": "The time the front desk can open is 9.10 a.m.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-carriers-0031-all-reference.wav",
+          "sha256": "4659c072ebff5c30178bc7ff495b9198c884d7f74301a268d9b7e006b3cb5edf",
+          "transcript": "The time the front desk can open is 9.10 a.m.",
+          "exact": true,
+          "numeric_exact": true
+        }
+      }
+    },
+    {
+      "split": "development-carriers",
+      "text": "We have to open at six oh five p.m.",
+      "reference_sha256": "9fc2841f77df10b0bec716eff25104b67d019ab3171409ca3818111b3a4b9b52",
+      "modes": {
+        "free": {
+          "wav": "development-carriers-0051-free.wav",
+          "sha256": "39e7c82e031bec5b13176ad0b91732f83cb914d254c5f084816df19a350708ad",
+          "transcript": "We have to open at 6 o' 5 pm.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-timing": {
+          "wav": "development-carriers-0051-reference-timing.wav",
+          "sha256": "bcbc11ddc606d6fad6dcb8a87730c86a8d21a03e7c920403dfced864cede75c9",
+          "transcript": "We have to open at 6 o' 5 p.m.",
+          "exact": false,
+          "numeric_exact": false
+        },
+        "reference-first": {
+          "wav": "development-carriers-0051-reference-first.wav",
+          "sha256": "a7e63985f723d7b5cd245789335ce5a8d217a3cd1c05d65df02054846155394c",
+          "transcript": "We have to open at 6.05 PM.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "reference-seven": {
+          "wav": "development-carriers-0051-reference-seven.wav",
+          "sha256": "ca8cc9d851fdf60c1b74f1628c3e281429c7ae77d1bcde4cc4a43ff68350039b",
+          "transcript": "We have to open at 6.05 p.m.",
+          "exact": true,
+          "numeric_exact": true
+        },
+        "all-reference": {
+          "wav": "development-carriers-0051-all-reference.wav",
+          "sha256": "5e7dcc3c1990e164b2fa046c6032c785b0fa35688a5a60c4cee9769f0763429a",
+          "transcript": "We have to open at 6.05 p.m.",
+          "exact": true,
+          "numeric_exact": true
+        }
+      }
+    }
+  ]
+}

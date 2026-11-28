@@ -1,0 +1,85 @@
+{
+  "text": "I can check the room number.",
+  "split": "development",
+  "device": "cuda",
+  "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "source_sha256": {
+    "reference": "7398ff9190755eed8d09fbea6c8b53b79b34c9478660d55939729797126bb09d",
+    "mimi": "e9ece4c18ccd8763f967f4ade9d2f643a340e672d72988750cabb1f0e40b1b6a",
+    "fluffy": "a3ff5fb5229846b59ecc5ca3d715a51144c09361566d1a6fb66a58fb2658ee7e"
+  },
+  "teacher_phone_durations_25ms": [
+    15,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    14,
+    7,
+    1
+  ],
+  "conditions": {
+    "free-timing": {
+      "wav": "free-timing.wav",
+      "sha256": "ee40783ee8084185ca1552ea71ad703b19e46d9583e1183a85d357f39bf19ceb",
+      "gain": 1.2946675227268905,
+      "frames": 32,
+      "aligned_mel_error_db": 4.283107766494773
+    },
+    "reference-timing": {
+      "wav": "reference-timing.wav",
+      "sha256": "025452ab3bf33b5856f5d7b75d1d9dd44b35c0fbb7829d95a46dd6028e1af6aa",
+      "gain": 1.3769523000358554,
+      "frames": 29,
+      "aligned_mel_error_db": 4.0157314904379655
+    },
+    "reference-first": {
+      "wav": "reference-first.wav",
+      "sha256": "5932652c92fc1f97e4d047a7a0a65d417554d8e61fc5fb83210b2d45822e704d",
+      "gain": 1.363638240632742,
+      "frames": 29,
+      "aligned_mel_error_db": 3.8901486155201463
+    },
+    "reference-seven": {
+      "wav": "reference-seven.wav",
+      "sha256": "4b9318985d0692dafd3ebeda78414ae245e0eadef7a7d8006337d618d083a338",
+      "gain": 1.0384879299666347,
+      "frames": 29,
+      "aligned_mel_error_db": 0.42422770273155747
+    },
+    "all-reference": {
+      "wav": "all-reference.wav",
+      "sha256": "7644bddd0e999e8f9e8c75331f70fde9ff091daebee781d5f5559f16a010a205",
+      "gain": 1.0291657032688715,
+      "frames": 29,
+      "aligned_mel_error_db": 0.0
+    }
+  },
+  "scope": "One reviewed statement. The four aligned conditions use the original phone durations. Reference-first replaces codebook 0. Reference-seven replaces codebooks 1\u20137. All use the same streaming decoder and level-matching method. DTW log-mel error measures spectral proximity to the aligned codec control. It is not a perceptual roughness score."
+}

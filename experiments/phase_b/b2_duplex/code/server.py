@@ -97,7 +97,7 @@ class Trace:
             )
         summary = {
             "session": self.path.name,
-            "speech_sha256": REVIEWED,
+            "speech_sha256": self.checkpoints.get("voice", REVIEWED),
             "listener_sha256": self.listener_hash,
             **({"grounding_checkpoints": self.checkpoints} if self.checkpoints else {}),
             "stopped_by_client": stopped,
@@ -138,11 +138,12 @@ def make_app(
             await ws.prepare(request)
             session = session_factory(engine)
             trace = Trace(root, engine)
+            step_capture = getattr(session, "step_capture", None)
             await ws.send_json(
                 {
                     "kind": "ready",
                     "session": trace.path.name,
-                    "sha256": REVIEWED,
+                    "sha256": trace.checkpoints.get("voice", REVIEWED),
                     "frame": FRAME,
                     "rate": RATE,
                     "delay": PLAYOUT_TICKS,
@@ -177,7 +178,10 @@ def make_app(
                     msg.data, dtype="<i2", offset=HEADER.size
                 ).reshape(2, FRAME)
                 start = time.perf_counter()
-                epoch, out, events = session.step(mic)
+                if step_capture is None:
+                    epoch, out, events = session.step(mic)
+                else:
+                    epoch, out, events = step_capture(mic, played)
                 ms = (time.perf_counter() - start) * 1000
                 trace.add(
                     header,
@@ -209,11 +213,17 @@ def make_app(
             HERE / "audio.js", headers={"Content-Type": "application/javascript"}
         )
 
+    async def client(_):
+        return web.FileResponse(
+            HERE / "duplex-client.js", headers={"Content-Type": "application/javascript"}
+        )
+
     app = web.Application()
     app.add_routes(
         [
             web.get("/", index_handler or index),
             web.get("/audio.js", audio),
+            web.get("/duplex-client.js", client),
             web.get("/chat", chat),
         ]
     )

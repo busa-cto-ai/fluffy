@@ -1,0 +1,8 @@
+{
+  "task": "Select the exact opening and closing source occurrences for ordinary walk-in visitors on the requested weekday. Either field can independently be missing.",
+  "reference": "Existing clock-range reader and candidate 05 English voice",
+  "fit": {"train_documents": 3840, "held_out_generated_documents": 480, "seeds": [37,83], "updates": 8000, "batch_documents": 32, "checkpoint_interval": 500, "selection": "Use the final checkpoint for every arm. Compare seed 37 in all speech tests and both seeds on text."},
+  "comparisons": ["Unchanged range pointer", "Independent endpoint scores over all occurrences", "Same data with a learned joint endpoint score", "The joint weights with the parent's abstentions and top-two list reinstated"],
+  "reserve": {"manifest": "datasets/receptionist-v1/joint-hours-confirmation.json", "sha256": "987a358584baef1b2ae02bc065c5b77a2f300fc2613d9e54493b3dc9f4d366bb", "use": "Evaluation only. Sample English sources deliberately for weekday, service scope, shared clock values and appointment-only notices."},
+  "decision": "A development replacement must preserve or improve both exact supported spans and correct abstentions on the reserved and earlier public raw panels. Check both seeds. Attribute a gain specifically to pair scoring only against the equally trained independent head. Check actual audio and the complete-hours browser regression."
+}

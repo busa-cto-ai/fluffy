@@ -1,0 +1,51 @@
+{
+  "paired_turns": {
+    "lexical": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "matched_question_signoffs_with_endpoints": 19,
+      "question_ranked_above_signoff": 15,
+      "at_zero_accept_question_reject_signoff": 9
+    },
+    "repeat-channel": {
+      "listener": "c5ff4b79de544d319c783da605ee01389bc5db20d3962b148b6a43b768cf4b57",
+      "matched_question_signoffs_with_endpoints": 19,
+      "question_ranked_above_signoff": 16,
+      "at_zero_accept_question_reject_signoff": 10
+    },
+    "varied-channel": {
+      "listener": "b160955a744530a6165f64f9aabf575a581037744940b82a2215bd26ca1a4929",
+      "matched_question_signoffs_with_endpoints": 19,
+      "question_ranked_above_signoff": 10,
+      "at_zero_accept_question_reject_signoff": 4
+    }
+  },
+  "paired_calls": {
+    "lexical_to_repeat-channel": {
+      "both_passed": 20,
+      "gained": [],
+      "lost": []
+    },
+    "lexical_to_varied-channel": {
+      "both_passed": 19,
+      "gained": [
+        "160200fdf7aa42c2",
+        "499fe973983b49a1",
+        "0f590c57de074605"
+      ],
+      "lost": [
+        "881602ec7ac94b3a"
+      ]
+    },
+    "repeat-channel_to_varied-channel": {
+      "both_passed": 19,
+      "gained": [
+        "160200fdf7aa42c2",
+        "499fe973983b49a1",
+        "0f590c57de074605"
+      ],
+      "lost": [
+        "881602ec7ac94b3a"
+      ]
+    }
+  }
+}

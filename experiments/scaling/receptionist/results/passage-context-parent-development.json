@@ -1,0 +1,146 @@
+{
+  "split": "development",
+  "recordings": 45,
+  "trials": 360,
+  "handbooks": 9,
+  "handbook_revisions": 72,
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "scores": {
+    "current_only": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 43,
+      "content_correct": 43,
+      "spoken_correct": 42,
+      "tokens_including_metadata": [
+        116,
+        136
+      ],
+      "oracle_span_correct": 44,
+      "oracle_superseded_span": 0,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 0
+    },
+    "four_after": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 23,
+      "content_correct": 23,
+      "spoken_correct": 23,
+      "tokens_including_metadata": [
+        204,
+        224
+      ],
+      "oracle_span_correct": 24,
+      "oracle_superseded_span": 21,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 19
+    },
+    "four_before": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 20,
+      "content_correct": 20,
+      "spoken_correct": 19,
+      "tokens_including_metadata": [
+        204,
+        224
+      ],
+      "oracle_span_correct": 20,
+      "oracle_superseded_span": 24,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 23
+    },
+    "fourteen_after": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 15,
+      "content_correct": 15,
+      "spoken_correct": 14,
+      "tokens_including_metadata": [
+        424,
+        444
+      ],
+      "oracle_span_correct": 15,
+      "oracle_superseded_span": 30,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 28
+    },
+    "fourteen_split": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 14,
+      "content_correct": 14,
+      "spoken_correct": 14,
+      "tokens_including_metadata": [
+        424,
+        444
+      ],
+      "oracle_span_correct": 14,
+      "oracle_superseded_span": 29,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 28
+    },
+    "fourteen_before": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 13,
+      "content_correct": 13,
+      "spoken_correct": 12,
+      "tokens_including_metadata": [
+        424,
+        444
+      ],
+      "oracle_span_correct": 13,
+      "oracle_superseded_span": 31,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 0,
+      "spoken_losses_vs_current": 30
+    },
+    "neutral_split": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 40,
+      "content_correct": 40,
+      "spoken_correct": 39,
+      "tokens_including_metadata": [
+        338,
+        358
+      ],
+      "oracle_span_correct": 41,
+      "oracle_superseded_span": 0,
+      "wrong_spoken_with_span_on_unanswerable": 0,
+      "spoken_gains_vs_current": 1,
+      "spoken_losses_vs_current": 4
+    },
+    "history_only": {
+      "total": 45,
+      "source_correct": 45,
+      "span_correct": 0,
+      "content_correct": 0,
+      "spoken_correct": 0,
+      "tokens_including_metadata": [
+        324,
+        324
+      ],
+      "oracle_span_correct": 0,
+      "oracle_superseded_span": 45,
+      "wrong_spoken_with_span_on_unanswerable": 45
+    }
+  },
+  "artifacts": {
+    "runs/receptionist-context-01/parent/report.json": "b6866dc9b454d1ebe42b9d31c9705450cf896c555b31aae1b6e50374b6dc4fc3",
+    "runs/receptionist-context-01/parent/traces.jsonl": "cef2faf274acac8fcb3840572b02b2ffc750dc23f98678aa4e2831c9688639dd",
+    "runs/receptionist-context-01/parent-oracle.json": "ec20c8650cd0be7e826bb3272aea9706f99fc076cf3df8c1b8fe386b59a9cf14"
+  }
+}

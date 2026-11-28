@@ -1,0 +1,229 @@
+{
+  "split": "development",
+  "review": "review-04",
+  "listener_count": 1,
+  "voice_sha256": "c8e57c5771962088450ffd0d667c56bae2c365502f01cf7607b8ddb47ef04a00",
+  "baseline_voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "blind_key_sha256": "9748b0b4f8161e7e32920fbf49f2763ce1c64e8019d10c4c4a370fd6bfe15583",
+  "clips": [
+    {
+      "clip": "1A.wav",
+      "words": "I can check the room number",
+      "condition": "parent",
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "gain": 1.461017939014298,
+      "statement_question_sha256": [
+        "a3ff5fb5229846b59ecc5ca3d715a51144c09361566d1a6fb66a58fb2658ee7e",
+        "db7545745c872790737d81153af93f2acb22f313a1ccd10134c77ac249dd5bff"
+      ],
+      "sha256": "2399fcd5db560b4540c99fe92e27ec0acc2b72c3dd267b61260bf85fd95fd590",
+      "peak_dbfs": -4.25,
+      "full_scale_samples": 0
+    },
+    {
+      "clip": "1B.wav",
+      "words": "I can check the room number",
+      "condition": "challenger",
+      "voice_sha256": "c8e57c5771962088450ffd0d667c56bae2c365502f01cf7607b8ddb47ef04a00",
+      "gain": 1.2905814904711344,
+      "statement_question_sha256": [
+        "6557d3e1e4b36d3c5758b2d4e439343d13e11f3a42f5cb8dcb349a0f3423d7e4",
+        "9eda7f02008aee1ca9d4ad08d1ed1e81f266dee8b6838f116e9ed5bc61f8c7ac"
+      ],
+      "sha256": "4550e45ba9618232da2065945179611d657737410aea0343ff6b3e8fa5656551",
+      "peak_dbfs": -6.44,
+      "full_scale_samples": 0
+    },
+    {
+      "clip": "2A.wav",
+      "words": "I can repeat the day you gave me",
+      "condition": "challenger",
+      "voice_sha256": "c8e57c5771962088450ffd0d667c56bae2c365502f01cf7607b8ddb47ef04a00",
+      "gain": 1.3842991206394284,
+      "statement_question_sha256": [
+        "366b235239cbf91b7aff32972af548de00894c7cd6c0297ded71a57b974813e0",
+        "cd1952fe12821ee644a3c8f6157944e78b9f1899b03bcd54725c5ac436d5d58d"
+      ],
+      "sha256": "2eef2b51d15999906acb47e570913a13a3ca5477538b663876fe65f82fb6f92c",
+      "peak_dbfs": -5.72,
+      "full_scale_samples": 0
+    },
+    {
+      "clip": "2B.wav",
+      "words": "I can repeat the day you gave me",
+      "condition": "parent",
+      "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+      "gain": 1.352926842644779,
+      "statement_question_sha256": [
+        "7d52d9e62dd62f583b06cae10baa957a38ff948d22be544ba9ce49d14b1ce7eb",
+        "b26f73786127a96794deffe7d8459605c1b5e30d93cab68b6b11f6735210392f"
+      ],
+      "sha256": "e76366ab437b9eb1c619aed1d99fd59427dacf1f183b33d7318c6c603f1f5206",
+      "peak_dbfs": -6.92,
+      "full_scale_samples": 0
+    }
+  ],
+  "listener_verbatim": [
+    "1B, 2A\nhowever there is some cracking in the voice. it'snot very clean. sort of a digital, croaking sound while pronouncing the words. it's understandable though. just not great.",
+    "1A/B and 2A/B are all very similar.\nthe choice 1A and 2B is only ver very marginally better"
+  ],
+  "final_preferred_clips": [
+    "1A.wav",
+    "2B.wav"
+  ],
+  "preference_strength": "very marginal",
+  "human_transcript": null,
+  "decision": "Near tie. The listener's latest overall preference was candidate 05 on both pairs. Speech was understandable, with an audible digital, croaking quality. The listener did not give separate clarity and intonation ratings. Retain candidate 05.",
+  "decoder_comparison": {
+    "device": "cuda",
+    "checks": [
+      {
+        "clip": "1A.wav",
+        "text": "I can check the room number.",
+        "source_sha256": "a3ff5fb5229846b59ecc5ca3d715a51144c09361566d1a6fb66a58fb2658ee7e",
+        "frames": 32,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0008534738432656164,
+        "streamed_vs_single_peak_difference_pcm": 20
+      },
+      {
+        "clip": "1A.wav",
+        "text": "I can check the room number?",
+        "source_sha256": "db7545745c872790737d81153af93f2acb22f313a1ccd10134c77ac249dd5bff",
+        "frames": 29,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0009914725373600017,
+        "streamed_vs_single_peak_difference_pcm": 14
+      },
+      {
+        "clip": "1B.wav",
+        "text": "I can check the room number.",
+        "source_sha256": "6557d3e1e4b36d3c5758b2d4e439343d13e11f3a42f5cb8dcb349a0f3423d7e4",
+        "frames": 32,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0008379957801669326,
+        "streamed_vs_single_peak_difference_pcm": 19
+      },
+      {
+        "clip": "1B.wav",
+        "text": "I can check the room number?",
+        "source_sha256": "9eda7f02008aee1ca9d4ad08d1ed1e81f266dee8b6838f116e9ed5bc61f8c7ac",
+        "frames": 29,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0012241607699464922,
+        "streamed_vs_single_peak_difference_pcm": 57
+      },
+      {
+        "clip": "2A.wav",
+        "text": "I can repeat the day you gave me.",
+        "source_sha256": "366b235239cbf91b7aff32972af548de00894c7cd6c0297ded71a57b974813e0",
+        "frames": 33,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0007895525620288205,
+        "streamed_vs_single_peak_difference_pcm": 33
+      },
+      {
+        "clip": "2A.wav",
+        "text": "I can repeat the day you gave me?",
+        "source_sha256": "cd1952fe12821ee644a3c8f6157944e78b9f1899b03bcd54725c5ac436d5d58d",
+        "frames": 33,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.000947370675349301,
+        "streamed_vs_single_peak_difference_pcm": 28
+      },
+      {
+        "clip": "2B.wav",
+        "text": "I can repeat the day you gave me.",
+        "source_sha256": "7d52d9e62dd62f583b06cae10baa957a38ff948d22be544ba9ce49d14b1ce7eb",
+        "frames": 33,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0010803259776735019,
+        "streamed_vs_single_peak_difference_pcm": 43
+      },
+      {
+        "clip": "2B.wav",
+        "text": "I can repeat the day you gave me?",
+        "source_sha256": "b26f73786127a96794deffe7d8459605c1b5e30d93cab68b6b11f6735210392f",
+        "frames": 33,
+        "source_full_scale_samples": 0,
+        "streamed_vs_saved_relative_rms": 0.0,
+        "streamed_vs_saved_peak_pcm": 0,
+        "streamed_vs_single_relative_rms": 0.0012149544590017369,
+        "streamed_vs_single_peak_difference_pcm": 46
+      }
+    ],
+    "method": "For each original source, regenerate the predicted codes once. Decode those identical codes framewise with persistent Mimi state and in one call. Compare PCM16 before listening gain, excluding the seven added silence frames only for the single-call comparison. Relative RMS is the norm of the difference divided by the norm of the single-call waveform."
+  },
+  "texture_controls": {
+    "text": "I can check the room number.",
+    "files": {
+      "reference": {
+        "source": "work/receptionist/pitch-confirmations-v1/49-statement.wav",
+        "source_sha256": "7398ff9190755eed8d09fbea6c8b53b79b34c9478660d55939729797126bb09d",
+        "wav": "runs/receptionist-pitch-fit-01/texture-comparison/reference.wav",
+        "sha256": "e89f8b77052e779c9733210e8c77bdea865527c3da5804810b5740436eccdd15",
+        "gain": 0.956184856578289
+      },
+      "mimi": {
+        "source": "runs/receptionist-pitch-fit-01/reference-audio/development-49-statement.wav",
+        "source_sha256": "e9ece4c18ccd8763f967f4ade9d2f643a340e672d72988750cabb1f0e40b1b6a",
+        "wav": "runs/receptionist-pitch-fit-01/texture-comparison/mimi.wav",
+        "sha256": "b5670327c1798ee30bd8e15b5505d793b03aaed9cbc4230e02b59b372dcf2990",
+        "gain": 1.0291657032688715
+      },
+      "fluffy": {
+        "source": "runs/receptionist-pitch-fit-01/development-parent/49-statement.wav",
+        "source_sha256": "a3ff5fb5229846b59ecc5ca3d715a51144c09361566d1a6fb66a58fb2658ee7e",
+        "wav": "runs/receptionist-pitch-fit-01/texture-comparison/fluffy.wav",
+        "sha256": "ee40783ee8084185ca1552ea71ad703b19e46d9583e1183a85d357f39bf19ceb",
+        "gain": 1.2946675227268905
+      }
+    },
+    "method": "The same words in the clean synthetic reference, its streaming Mimi reconstruction and candidate 05. One constant gain per file using the same active-sample RMS target.",
+    "listener_verbatim": "reference and mimi are virtually identical. candidate 05 fluffy.wav is ok, but a bit croacking and rough in the sound. my personal hypothesis sometimes the wrong acustic phonems embeddings are passed to the codec. it's not a clipping problem it's a codec symbols selection problem",
+    "listener_count": 1,
+    "assessment": "On this statement the listener heard virtually identical reference and Mimi audio, with audible roughness in candidate 05. The listener suggested investigating the symbols supplied to Mimi."
+  },
+  "codebook_swap_listening": {
+    "text": "I can check the room number.",
+    "listener_count": 1,
+    "panel_sha256": "f77bcf098701e23087936c4f1e7cea5d9921b30ac497399bdf1da090dd6b3944",
+    "wav_sha256": {
+      "free-timing": "ee40783ee8084185ca1552ea71ad703b19e46d9583e1183a85d357f39bf19ceb",
+      "reference-timing": "025452ab3bf33b5856f5d7b75d1d9dd44b35c0fbb7829d95a46dd6028e1af6aa",
+      "reference-first": "5932652c92fc1f97e4d047a7a0a65d417554d8e61fc5fb83210b2d45822e704d",
+      "reference-seven": "4b9318985d0692dafd3ebeda78414ae245e0eadef7a7d8006337d618d083a338",
+      "all-reference": "7644bddd0e999e8f9e8c75331f70fde9ff091daebee781d5f5559f16a010a205"
+    },
+    "listener_verbatim": "free-timing : worst\nreference-timing, reference-first: identical, some croacking\nreference-seven, all-reference: excellent quality, tie",
+    "ranked_groups_best_first": [
+      [
+        "reference-seven",
+        "all-reference"
+      ],
+      [
+        "reference-timing",
+        "reference-first"
+      ],
+      [
+        "free-timing"
+      ]
+    ],
+    "interpretation": "On this statement, reference durations improved the overall result but left audible croaking. At those same durations, replacing codebook 0 alone sounded identical to keeping it predicted. Replacing acoustic codebooks 1–7 together while retaining the predicted codebook 0 tied the all-reference control for excellent quality."
+  }
+}

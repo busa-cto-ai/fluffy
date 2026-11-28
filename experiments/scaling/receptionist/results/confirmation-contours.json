@@ -1,0 +1,470 @@
+{
+  "design": "eb7474638c210f11a4f59ee0fcf349b4eb86830a51d9c027800af8b76cd6c39b",
+  "scores": {
+    "parent": {
+      "weight": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+      "fresh": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 3,
+        "fall_correct": 4,
+        "median_abs_semitones": 2.968986932297779,
+        "utterances": 144,
+        "exact": 77,
+        "wer": 0.13352826510721247,
+        "correct": 7
+      },
+      "trace_sha256": "26da74735dc31f286711fdb42bba99dc5663edfdb707b56932ad9f83d3bec440",
+      "familiar": {
+        "step": 12000,
+        "voice_sha256": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+        "exact": 50,
+        "total": 51,
+        "wer": 0.0030120481927710845,
+        "median_aligned_mel_db": 2.964284539386973,
+        "median_f0_contour_correlation": 0.34658583625726885,
+        "abstention_transcript": "I don't know."
+      },
+      "phrases": {
+        "utterances": 96,
+        "exact_sentences": 73,
+        "exact_values": 95,
+        "median_mel_db": 3.7919621746223897
+      },
+      "legacy_pitch": {
+        "utterances": 128,
+        "exact": 91,
+        "word_errors": 52,
+        "reference_words": 816,
+        "wer": 0.06372549019607843,
+        "pairs": 64,
+        "qualified": 12,
+        "measurable": 12,
+        "correct_direction": 5,
+        "rising_correct": 2,
+        "rising_total": 7,
+        "falling_correct": 3,
+        "falling_total": 5,
+        "median_absolute_error_semitones": 2.657612276307573
+      }
+    },
+    "absolute": {
+      "weight": "11614a7ce22ae69797ccacede03ea24ac07e45f75921d043fca6a83c166d6577",
+      "fresh": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 5,
+        "fall_correct": 3,
+        "median_abs_semitones": 3.0427874600106035,
+        "utterances": 144,
+        "exact": 78,
+        "wer": 0.11988304093567251,
+        "correct": 8
+      },
+      "trace_sha256": "fa1c2d041da2c3917316853a2f77afcd115de4e9c73903dd64021f0bde95c063",
+      "familiar": {
+        "step": 8000,
+        "voice_sha256": "11614a7ce22ae69797ccacede03ea24ac07e45f75921d043fca6a83c166d6577",
+        "exact": 50,
+        "total": 51,
+        "wer": 0.0030120481927710845,
+        "median_aligned_mel_db": 2.9751892136889544,
+        "median_f0_contour_correlation": 0.3249557607193511,
+        "abstention_transcript": "I don't know."
+      },
+      "phrases": {
+        "utterances": 96,
+        "exact_sentences": 76,
+        "exact_values": 94,
+        "median_mel_db": 3.8206200802466994
+      },
+      "legacy_pitch": {
+        "utterances": 128,
+        "exact": 89,
+        "word_errors": 59,
+        "reference_words": 816,
+        "wer": 0.07230392156862746,
+        "pairs": 64,
+        "qualified": 12,
+        "measurable": 12,
+        "correct_direction": 5,
+        "rising_correct": 3,
+        "rising_total": 7,
+        "falling_correct": 2,
+        "falling_total": 5,
+        "median_absolute_error_semitones": 2.6551320863248598
+      }
+    },
+    "contrast": {
+      "weight": "7d048ef19f3691100af2cbbb9b47df82b091c4038940acb7ef9fd038b17a0881",
+      "fresh": {
+        "pairs": 72,
+        "qualified": 14,
+        "measured": 14,
+        "rise": 10,
+        "fall": 4,
+        "rise_correct": 6,
+        "fall_correct": 3,
+        "median_abs_semitones": 2.5609246309337896,
+        "utterances": 144,
+        "exact": 82,
+        "wer": 0.10818713450292397,
+        "correct": 9
+      },
+      "trace_sha256": "381c47a4f166d7eb79d56e3959291202f52ff4bc418f9a9a5e18620999b08abf",
+      "familiar": {
+        "step": 8000,
+        "voice_sha256": "7d048ef19f3691100af2cbbb9b47df82b091c4038940acb7ef9fd038b17a0881",
+        "exact": 50,
+        "total": 51,
+        "wer": 0.0030120481927710845,
+        "median_aligned_mel_db": 2.949621547901189,
+        "median_f0_contour_correlation": 0.3454737339363623,
+        "abstention_transcript": "I don't know."
+      },
+      "phrases": {
+        "utterances": 96,
+        "exact_sentences": 72,
+        "exact_values": 95,
+        "median_mel_db": 3.806144532332825
+      },
+      "legacy_pitch": {
+        "utterances": 128,
+        "exact": 97,
+        "word_errors": 43,
+        "reference_words": 816,
+        "wer": 0.05269607843137255,
+        "pairs": 64,
+        "qualified": 12,
+        "measurable": 12,
+        "correct_direction": 7,
+        "rising_correct": 4,
+        "rising_total": 7,
+        "falling_correct": 3,
+        "falling_total": 5,
+        "median_absolute_error_semitones": 2.2867686385323203
+      }
+    }
+  },
+  "training": {
+    "absolute": {
+      "settings": {
+        "design": "eb7474638c210f11a4f59ee0fcf349b4eb86830a51d9c027800af8b76cd6c39b",
+        "arm": "absolute",
+        "parent": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+        "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+        "manifests": {
+          "train": "58a7f4bbf371f54bf58307aadc094620e4e09ec4894b4b77cafcbae5062230a8",
+          "train-phrase-coverage": "5c65c2fb0033811a0af722244160eef64f73f2338c726cf2c4b2797ac174724c",
+          "train-confirmation-contours": "767762070a421c00b450c9309abb6322c6c7724fefb37a35ca1c0d882c959f8f"
+        },
+        "target_banks": {
+          "train": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+          "train-phrase-coverage": "7230a0bf3ea868b3f409b208b2ebfb95de116e158c09a9a6b9c332b2a5cea5e8"
+        },
+        "trainer": "55624ac4514fca0d8f62869218d54991116193ca0e487bbaabdc325cd9f09e57",
+        "trainable": 344512
+      },
+      "step": 8000,
+      "history": [
+        {
+          "step": 500,
+          "absolute": 0.36062929034233093,
+          "contrast": 0.14285379648208618,
+          "factual_drift": 0.009214880876243114
+        },
+        {
+          "step": 1000,
+          "absolute": 0.35313835740089417,
+          "contrast": 0.14100097119808197,
+          "factual_drift": 0.012746883556246758
+        },
+        {
+          "step": 1500,
+          "absolute": 0.34888818860054016,
+          "contrast": 0.14287322759628296,
+          "factual_drift": 0.01451247837394476
+        },
+        {
+          "step": 2000,
+          "absolute": 0.3445945680141449,
+          "contrast": 0.13895326852798462,
+          "factual_drift": 0.015649929642677307
+        },
+        {
+          "step": 2500,
+          "absolute": 0.3434586226940155,
+          "contrast": 0.14123500883579254,
+          "factual_drift": 0.01632777974009514
+        },
+        {
+          "step": 3000,
+          "absolute": 0.3428250551223755,
+          "contrast": 0.13943034410476685,
+          "factual_drift": 0.016962047666311264
+        },
+        {
+          "step": 3500,
+          "absolute": 0.34116697311401367,
+          "contrast": 0.13970695436000824,
+          "factual_drift": 0.017229992896318436
+        },
+        {
+          "step": 4000,
+          "absolute": 0.3394491970539093,
+          "contrast": 0.13985760509967804,
+          "factual_drift": 0.01745131053030491
+        },
+        {
+          "step": 4500,
+          "absolute": 0.34006959199905396,
+          "contrast": 0.14192144572734833,
+          "factual_drift": 0.017560621723532677
+        },
+        {
+          "step": 5000,
+          "absolute": 0.33976951241493225,
+          "contrast": 0.14120757579803467,
+          "factual_drift": 0.0177102480083704
+        },
+        {
+          "step": 5500,
+          "absolute": 0.34146079421043396,
+          "contrast": 0.13780580461025238,
+          "factual_drift": 0.01755775883793831
+        },
+        {
+          "step": 6000,
+          "absolute": 0.3396153450012207,
+          "contrast": 0.14144358038902283,
+          "factual_drift": 0.017505211755633354
+        },
+        {
+          "step": 6500,
+          "absolute": 0.3368125259876251,
+          "contrast": 0.1410760134458542,
+          "factual_drift": 0.017366396263241768
+        },
+        {
+          "step": 7000,
+          "absolute": 0.3378913998603821,
+          "contrast": 0.1401067078113556,
+          "factual_drift": 0.017231646925210953
+        },
+        {
+          "step": 7500,
+          "absolute": 0.33877256512641907,
+          "contrast": 0.1412840485572815,
+          "factual_drift": 0.01717660203576088
+        },
+        {
+          "step": 8000,
+          "absolute": 0.3376699388027191,
+          "contrast": 0.13948851823806763,
+          "factual_drift": 0.017325226217508316
+        }
+      ]
+    },
+    "contrast": {
+      "settings": {
+        "design": "eb7474638c210f11a4f59ee0fcf349b4eb86830a51d9c027800af8b76cd6c39b",
+        "arm": "contrast",
+        "parent": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+        "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+        "manifests": {
+          "train": "58a7f4bbf371f54bf58307aadc094620e4e09ec4894b4b77cafcbae5062230a8",
+          "train-phrase-coverage": "5c65c2fb0033811a0af722244160eef64f73f2338c726cf2c4b2797ac174724c",
+          "train-confirmation-contours": "767762070a421c00b450c9309abb6322c6c7724fefb37a35ca1c0d882c959f8f"
+        },
+        "target_banks": {
+          "train": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+          "train-phrase-coverage": "7230a0bf3ea868b3f409b208b2ebfb95de116e158c09a9a6b9c332b2a5cea5e8"
+        },
+        "trainer": "55624ac4514fca0d8f62869218d54991116193ca0e487bbaabdc325cd9f09e57",
+        "trainable": 344512
+      },
+      "step": 8000,
+      "history": [
+        {
+          "step": 500,
+          "absolute": 0.35918521881103516,
+          "contrast": 0.13622400164604187,
+          "factual_drift": 0.012414840050041676
+        },
+        {
+          "step": 1000,
+          "absolute": 0.35076579451560974,
+          "contrast": 0.13070063292980194,
+          "factual_drift": 0.01758788339793682
+        },
+        {
+          "step": 1500,
+          "absolute": 0.34609851241111755,
+          "contrast": 0.12933188676834106,
+          "factual_drift": 0.020425690338015556
+        },
+        {
+          "step": 2000,
+          "absolute": 0.34145820140838623,
+          "contrast": 0.12328038364648819,
+          "factual_drift": 0.022333048284053802
+        },
+        {
+          "step": 2500,
+          "absolute": 0.3401416838169098,
+          "contrast": 0.12328065186738968,
+          "factual_drift": 0.02364109456539154
+        },
+        {
+          "step": 3000,
+          "absolute": 0.3392416834831238,
+          "contrast": 0.12016651779413223,
+          "factual_drift": 0.024705970659852028
+        },
+        {
+          "step": 3500,
+          "absolute": 0.33749011158943176,
+          "contrast": 0.12068980187177658,
+          "factual_drift": 0.025206107646226883
+        },
+        {
+          "step": 4000,
+          "absolute": 0.33562159538269043,
+          "contrast": 0.11814570426940918,
+          "factual_drift": 0.025900911539793015
+        },
+        {
+          "step": 4500,
+          "absolute": 0.3360885679721832,
+          "contrast": 0.11955166608095169,
+          "factual_drift": 0.026227964088320732
+        },
+        {
+          "step": 5000,
+          "absolute": 0.33571282029151917,
+          "contrast": 0.11732237786054611,
+          "factual_drift": 0.02668682672083378
+        },
+        {
+          "step": 5500,
+          "absolute": 0.33725178241729736,
+          "contrast": 0.11562065780162811,
+          "factual_drift": 0.02657642960548401
+        },
+        {
+          "step": 6000,
+          "absolute": 0.33529919385910034,
+          "contrast": 0.11750994622707367,
+          "factual_drift": 0.0264896247535944
+        },
+        {
+          "step": 6500,
+          "absolute": 0.3325577676296234,
+          "contrast": 0.11790551245212555,
+          "factual_drift": 0.026450123637914658
+        },
+        {
+          "step": 7000,
+          "absolute": 0.33349472284317017,
+          "contrast": 0.1167207881808281,
+          "factual_drift": 0.026452701538801193
+        },
+        {
+          "step": 7500,
+          "absolute": 0.33429983258247375,
+          "contrast": 0.1170181930065155,
+          "factual_drift": 0.026331359520554543
+        },
+        {
+          "step": 8000,
+          "absolute": 0.33322662115097046,
+          "contrast": 0.1159689798951149,
+          "factual_drift": 0.02655077911913395
+        }
+      ]
+    }
+  },
+  "matched_audio": {
+    "new_spoken_room_values": {
+      "parent": {
+        "correct": 71,
+        "total": 72
+      },
+      "absolute": {
+        "correct": 72,
+        "total": 72
+      },
+      "contrast": {
+        "correct": 72,
+        "total": 72
+      }
+    },
+    "paired_direction_changes": {
+      "parent": {
+        "contrast_gained": 4,
+        "contrast_lost": 2
+      },
+      "absolute": {
+        "contrast_gained": 3,
+        "contrast_lost": 2
+      }
+    },
+    "previously_listened_lines": {
+      "parent": {
+        "room_386_transcript": "Please use ROM 386.",
+        "room_number_sentence_transcript": "I can check the room number.",
+        "room_number_sentence_aligned_mel_db": 3.157914801809526
+      },
+      "absolute": {
+        "room_386_transcript": "Please use room 386.",
+        "room_number_sentence_transcript": "I can check the room number.",
+        "room_number_sentence_aligned_mel_db": 3.2897067485779816
+      },
+      "contrast": {
+        "room_386_transcript": "Please use room 386.",
+        "room_number_sentence_transcript": "I can check the room number.",
+        "room_number_sentence_aligned_mel_db": 3.234667111585299
+      }
+    }
+  },
+  "heldout_codes": {
+    "weights": {
+      "parent": "8144455be28aa9b47b4e279ef247bb4ecf8394b480dbba51e3ecc7a4e0bce99e",
+      "absolute": "11614a7ce22ae69797ccacede03ea24ac07e45f75921d043fca6a83c166d6577",
+      "contrast": "7d048ef19f3691100af2cbbb9b47df82b091c4038940acb7ef9fd038b17a0881"
+    },
+    "manifest": "700b1e29de2a9bfbdc584dcadf05d92e9bb42d882d017c99016e0387c150458c",
+    "pairs": 72,
+    "terminal_frames_per_pair": 4,
+    "error_relative_to_reference_contrast": {
+      "parent": {
+        "projected_l1": 1.0838346623651731,
+        "quantized_l1": 1.1170405646427808
+      },
+      "absolute": {
+        "projected_l1": 1.0601748958428607,
+        "quantized_l1": 1.0997205547139657
+      },
+      "contrast": {
+        "projected_l1": 1.039574607911037,
+        "quantized_l1": 1.069173423084231
+      }
+    }
+  },
+  "replay_criteria": {
+    "legacy_pitch": true,
+    "fresh_pitch": true,
+    "factual_sentences": false,
+    "factual_values": true,
+    "familiar": true,
+    "abstention": true
+  },
+  "eligible_for_replay": false,
+  "replay": null
+}

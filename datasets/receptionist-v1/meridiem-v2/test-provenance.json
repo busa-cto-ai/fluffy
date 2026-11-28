@@ -1,0 +1,24 @@
+{
+  "based_on": "receptionist-v1",
+  "voice": "af_heart",
+  "patch": "English a.m. uses the tokenization of the letter A instead of the spelling ay",
+  "old_ay": [
+    156,
+    43,
+    102
+  ],
+  "new_ay": [
+    156,
+    47,
+    102
+  ],
+  "splits": {
+    "test": {
+      "recordings": 110,
+      "regenerated": 20,
+      "copied": 90,
+      "original_manifest": "fba282c5ae96ea134c053a3678b5b644e2a849653856e1a7255328739d05e655",
+      "index_sha256": "5b5d730ef1f35cbe3553662d9a5bae415d15f842ebf408a12af326a28dc5ac4a"
+    }
+  }
+}

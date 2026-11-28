@@ -1,0 +1,162 @@
+{
+  "arms": {
+    "acoustic": {
+      "step": 500,
+      "weights": "e7498cd1603f891d6c096a32321daa5b1a62817bd6fd852da53a4f75443961a9",
+      "trainable": 769,
+      "curve": [
+        {
+          "step": 500,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 1000,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 1500,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 2000,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 2500,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 3000,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 3500,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        },
+        {
+          "step": 4000,
+          "hold_correct": 21,
+          "holds": 21,
+          "commit_correct": 135,
+          "commits": 135
+        }
+      ],
+      "fit": {
+        "hold_correct": 80,
+        "holds": 80,
+        "commit_correct": 641,
+        "commits": 641
+      },
+      "calibration": {
+        "hold_correct": 21,
+        "holds": 21,
+        "commit_correct": 135,
+        "commits": 135
+      }
+    },
+    "duration": {
+      "step": 1000,
+      "weights": "2273a0b10280855a265ed9fc676a26e2cddb1cddca11265158c7e7a1ea5bddf0",
+      "trainable": 2,
+      "curve": [
+        {
+          "step": 500,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 126,
+          "commits": 135
+        },
+        {
+          "step": 1000,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 132,
+          "commits": 135
+        },
+        {
+          "step": 1500,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 132,
+          "commits": 135
+        },
+        {
+          "step": 2000,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 131,
+          "commits": 135
+        },
+        {
+          "step": 2500,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 127,
+          "commits": 135
+        },
+        {
+          "step": 3000,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 126,
+          "commits": 135
+        },
+        {
+          "step": 3500,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 126,
+          "commits": 135
+        },
+        {
+          "step": 4000,
+          "hold_correct": 12,
+          "holds": 21,
+          "commit_correct": 126,
+          "commits": 135
+        }
+      ],
+      "fit": {
+        "hold_correct": 44,
+        "holds": 80,
+        "commit_correct": 629,
+        "commits": 641
+      },
+      "calibration": {
+        "hold_correct": 12,
+        "holds": 21,
+        "commit_correct": 132,
+        "commits": 135
+      }
+    }
+  },
+  "sources": {
+    "train-extra": "d91f6809007fce39ddc6df0f701877fe7feb812bfc088ce659b2d4299ad6857d",
+    "train-weekday": "802fd4438fcc89448335e816fc16621fd6d8a52a8e11fdc99a04d9757539d968"
+  },
+  "recordings": 675,
+  "inputs": 877,
+  "partitions": "disjoint scripts",
+  "protocol": "5dfab3bc0aae0cd75090764f2d5604a29e7a3b902c48b0fa42c5e948241a5284"
+}

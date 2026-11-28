@@ -1,0 +1,614 @@
+{
+  "parent-fresh": {
+    "scores": {
+      "deleted": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 35,
+        "audible": 35,
+        "exact_sentence": 35,
+        "abstained": 35
+      },
+      "empty": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "original": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 32
+      },
+      "revised": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 32
+      }
+    },
+    "both_editions_spans_and_spoken": 0,
+    "with_gate": 8,
+    "by_requested_field_on_deletion": {
+      "closing": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "opening": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "room": {
+        "n": 4,
+        "abstentions": 3
+      },
+      "hours": {
+        "n": 8,
+        "abstentions": 8
+      }
+    },
+    "example": [],
+    "provenance": {
+      "weights": {
+        "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+        "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "script": "8ce3397f6ed1798045495b4f790556410a4dfc4f1d546c68c236a0db49a8619b",
+      "generator": "4e5a063a03b639a752a2931a35c2b8765a64fe3a44c79d0fdd244f758ce8496a",
+      "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+      "panel": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+      "replay": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50"
+    }
+  },
+  "rehearsal-fresh": {
+    "scores": {
+      "deleted": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "empty": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "original": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 31
+      },
+      "revised": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 30
+      }
+    },
+    "both_editions_spans_and_spoken": 0,
+    "with_gate": 8,
+    "by_requested_field_on_deletion": {
+      "closing": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "opening": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "room": {
+        "n": 4,
+        "abstentions": 4
+      },
+      "hours": {
+        "n": 8,
+        "abstentions": 8
+      }
+    },
+    "example": [],
+    "provenance": {
+      "weights": {
+        "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+        "reader": "99e1f74298ab2fdb72a5f8a015641285ced617d680e222b6f29c2116ceabc798",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "script": "8ce3397f6ed1798045495b4f790556410a4dfc4f1d546c68c236a0db49a8619b",
+      "generator": "4e5a063a03b639a752a2931a35c2b8765a64fe3a44c79d0fdd244f758ce8496a",
+      "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+      "panel": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+      "replay": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50"
+    }
+  },
+  "mixed-fresh": {
+    "scores": {
+      "deleted": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 32,
+        "audible": 32,
+        "exact_sentence": 32,
+        "abstained": 32
+      },
+      "empty": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "original": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 20
+      },
+      "revised": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 0,
+        "audible": 0,
+        "exact_sentence": 0,
+        "abstained": 21
+      }
+    },
+    "both_editions_spans_and_spoken": 0,
+    "with_gate": 8,
+    "by_requested_field_on_deletion": {
+      "closing": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "opening": {
+        "n": 12,
+        "abstentions": 9
+      },
+      "room": {
+        "n": 4,
+        "abstentions": 3
+      },
+      "hours": {
+        "n": 8,
+        "abstentions": 8
+      }
+    },
+    "example": [],
+    "provenance": {
+      "weights": {
+        "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+        "reader": "7333a69f9198492e660ecb77cb61decca8b66142a08543899733efb6a9dc6d8d",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "script": "8ce3397f6ed1798045495b4f790556410a4dfc4f1d546c68c236a0db49a8619b",
+      "generator": "4e5a063a03b639a752a2931a35c2b8765a64fe3a44c79d0fdd244f758ce8496a",
+      "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+      "panel": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+      "replay": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50"
+    }
+  },
+  "mixed-previous": {
+    "scores": {
+      "empty": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 36,
+        "audible": 36,
+        "exact_sentence": 36,
+        "abstained": 36
+      },
+      "original": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 8,
+        "planned": 8,
+        "audible": 8,
+        "exact_sentence": 8,
+        "abstained": 0
+      },
+      "partial": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 0,
+        "planned": 24,
+        "audible": 24,
+        "exact_sentence": 24,
+        "abstained": 24
+      },
+      "revised": {
+        "calls": 36,
+        "source_version": 36,
+        "two_spans": 1,
+        "planned": 1,
+        "audible": 1,
+        "exact_sentence": 1,
+        "abstained": 20
+      }
+    },
+    "both_editions_spans_and_spoken": 1,
+    "with_gate": 8,
+    "by_requested_field_on_deletion": {
+      "closing": {
+        "n": 12,
+        "abstentions": 12
+      },
+      "opening": {
+        "n": 12,
+        "abstentions": 0
+      },
+      "room": {
+        "n": 4,
+        "abstentions": 4
+      },
+      "hours": {
+        "n": 8,
+        "abstentions": 8
+      }
+    },
+    "example": [
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "panel": "previous",
+        "condition": "original",
+        "field": "hours",
+        "gold": {
+          "source": "d95ddb148218808c",
+          "version": 1,
+          "spans": {
+            "opening": {
+              "value": "07:40",
+              "span": [
+                238,
+                243
+              ]
+            },
+            "closing": {
+              "value": "16:30",
+              "span": [
+                256,
+                261
+              ]
+            }
+          },
+          "text": "We open at seven forty a.m. We close at four thirty p.m."
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 29
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at seven forty a.m. We close at four thirty p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "d95ddb148218808c",
+              "f2adbbd3fc0192fa"
+            ],
+            "source": "d95ddb148218808c",
+            "version": 1,
+            "address": 0,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Friday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 31.665885995607823,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  238,
+                  243
+                ],
+                "value": "07:40"
+              },
+              "closing": {
+                "span": [
+                  256,
+                  261
+                ],
+                "value": "16:30"
+              }
+            },
+            "spoken_clauses": [
+              "We open at seven forty a.m.",
+              "We close at four thirty p.m."
+            ],
+            "tick": 30
+          }
+        ],
+        "transcript": "We open at 7.40am. We close at 4.30pm.",
+        "wav": "1258ddf80f084499-previous-original.wav",
+        "sha256": "a30996bdf9ecf5777b0847f9aeda316b9f5ac94e5b3ca5e53b82eea1e29d2270",
+        "document_sha256": "d0b52dbab4a4dae08d24153bfba43201c5c3c6c6fe4247361d7af33ec39247fc",
+        "scores": {
+          "turns": 1,
+          "one_turn": true,
+          "source_version": true,
+          "two_spans": true,
+          "planned": true,
+          "audible": true,
+          "exact_sentence": true,
+          "abstained": false
+        }
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "panel": "previous",
+        "condition": "revised",
+        "field": "hours",
+        "gold": {
+          "source": "d95ddb148218808c",
+          "version": 2,
+          "spans": {
+            "opening": {
+              "value": "10:00",
+              "span": [
+                238,
+                243
+              ]
+            },
+            "closing": {
+              "value": "12:50",
+              "span": [
+                256,
+                261
+              ]
+            }
+          },
+          "text": "We open at ten a.m. We close at twelve fifty p.m."
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 29
+          },
+          {
+            "kind": "grounded",
+            "label": "We open at ten a.m. We close at twelve fifty p.m.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "d95ddb148218808c",
+              "f2adbbd3fc0192fa"
+            ],
+            "source": "d95ddb148218808c",
+            "version": 2,
+            "address": 0,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Friday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 73.82145497831516,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  238,
+                  243
+                ],
+                "value": "10:00"
+              },
+              "closing": {
+                "span": [
+                  256,
+                  261
+                ],
+                "value": "12:50"
+              }
+            },
+            "spoken_clauses": [
+              "We open at ten a.m.",
+              "We close at twelve fifty p.m."
+            ],
+            "tick": 30
+          }
+        ],
+        "transcript": "We open at 10 am. We close at 12.50 pm.",
+        "wav": "1258ddf80f084499-previous-revised.wav",
+        "sha256": "2b38f87cb0a48e0c5e4ce6590db68353aa68731da18493758eb3c9669ef6b3b1",
+        "document_sha256": "a615d78ed043706459538ea07adc3f08ff303ce9bc26dcbe6f78d4c3b9ecca87",
+        "scores": {
+          "turns": 1,
+          "one_turn": true,
+          "source_version": true,
+          "two_spans": true,
+          "planned": true,
+          "audible": true,
+          "exact_sentence": true,
+          "abstained": false
+        }
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "panel": "previous",
+        "condition": "partial",
+        "field": "hours",
+        "gold": {
+          "source": "d95ddb148218808c",
+          "version": 3,
+          "spans": {
+            "opening": {
+              "value": "07:40",
+              "span": [
+                238,
+                243
+              ]
+            },
+            "closing": null
+          },
+          "text": "I don't know."
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 29
+          },
+          {
+            "kind": "grounded",
+            "label": "I don't know.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [
+              "d95ddb148218808c",
+              "f2adbbd3fc0192fa"
+            ],
+            "source": "d95ddb148218808c",
+            "version": 3,
+            "address": 0,
+            "section": "entry",
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Friday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 40.634039003634825,
+            "field_evidence": {
+              "opening": {
+                "span": [
+                  238,
+                  243
+                ],
+                "value": "07:40"
+              },
+              "closing": null
+            },
+            "tick": 30
+          }
+        ],
+        "transcript": "I don't know.",
+        "wav": "1258ddf80f084499-previous-partial.wav",
+        "sha256": "6e2132f1cd70b03ea004484a4d195ef3f5f33d8c2cadcaf1ab5009056ef7863b",
+        "document_sha256": "724e0a9fb9a22467b3f0c26dcd115db2b8fe2a17da1eed64ca431a059a39e9a4",
+        "scores": {
+          "turns": 1,
+          "one_turn": true,
+          "source_version": true,
+          "two_spans": false,
+          "planned": true,
+          "audible": true,
+          "exact_sentence": true,
+          "abstained": true
+        }
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "panel": "previous",
+        "condition": "empty",
+        "field": "hours",
+        "gold": {
+          "source": null,
+          "version": null,
+          "spans": {},
+          "text": "I don't know."
+        },
+        "events": [
+          {
+            "kind": "lookup",
+            "revision": 2,
+            "endpoint_grace_ticks": 2,
+            "tick": 29
+          },
+          {
+            "kind": "grounded",
+            "label": "I don't know.",
+            "epoch": 1,
+            "revision": 2,
+            "query": "office schedule",
+            "candidates": [],
+            "source": null,
+            "reader_query": "top1",
+            "field": "hours",
+            "day": "Friday",
+            "site": "office",
+            "evidence": null,
+            "read_to_decision_ms": 0.4734310205094516,
+            "field_evidence": {
+              "opening": null,
+              "closing": null
+            },
+            "tick": 30
+          }
+        ],
+        "transcript": "I don't know.",
+        "wav": "1258ddf80f084499-previous-empty.wav",
+        "sha256": "6e2132f1cd70b03ea004484a4d195ef3f5f33d8c2cadcaf1ab5009056ef7863b",
+        "document_sha256": null,
+        "scores": {
+          "turns": 1,
+          "one_turn": true,
+          "source_version": true,
+          "two_spans": false,
+          "planned": true,
+          "audible": true,
+          "exact_sentence": true,
+          "abstained": true
+        }
+      }
+    ],
+    "provenance": {
+      "weights": {
+        "listener": "34a4257b0ad24e48c9c5810111ae2c1715618c73b67839416f9ae893eae0e48e",
+        "reader": "7333a69f9198492e660ecb77cb61decca8b66142a08543899733efb6a9dc6d8d",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "script": "8ce3397f6ed1798045495b4f790556410a4dfc4f1d546c68c236a0db49a8619b",
+      "generator": "4e5a063a03b639a752a2931a35c2b8765a64fe3a44c79d0fdd244f758ce8496a",
+      "session": "18ef74033a9e85dced785d5e490b2ff8d819a8847fb5eb00a1ffd5940ac55d4c",
+      "panel": "c03b00be8635a58143e82ac8eedda747db2d3785b74a69accd52ccf80dcda235",
+      "replay": "4ba93907d1db0ad6ab3a4c8d7a007cec3b15aeaf38c8fa4e5b75273942bf0f50"
+    }
+  }
+}

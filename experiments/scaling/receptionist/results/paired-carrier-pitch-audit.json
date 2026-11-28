@@ -1,0 +1,860 @@
+{
+  "scope": "Post-selection diagnostic on 12 qualified statement/question pairs. All aligned variants share recovered reference durations. Reference-1-2 and reference-3-7 each replace only the named subset of the seven acoustic books. The target is the full streaming codec reconstruction. The all-reference variant uses reference codes through the aligned output length.",
+  "voice_sha256": "364f60ad91996ff18338f9d2249d1297470da9a6f572170806a4f4abe8175d88",
+  "codec_sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+  "counts": {
+    "free": {
+      "measurable": 12,
+      "correct_direction": 6,
+      "median_absolute_error_semitones": 2.876984918347461
+    },
+    "reference-timing": {
+      "measurable": 12,
+      "correct_direction": 5,
+      "median_absolute_error_semitones": 2.449856937885794
+    },
+    "reference-first": {
+      "measurable": 12,
+      "correct_direction": 6,
+      "median_absolute_error_semitones": 2.792092380514629
+    },
+    "reference-seven": {
+      "measurable": 12,
+      "correct_direction": 12,
+      "median_absolute_error_semitones": 0.2604941208491368
+    },
+    "reference-1-2": {
+      "measurable": 12,
+      "correct_direction": 6,
+      "median_absolute_error_semitones": 3.402867799441977
+    },
+    "reference-3-7": {
+      "measurable": 12,
+      "correct_direction": 8,
+      "median_absolute_error_semitones": 2.350620258193073
+    },
+    "all-reference": {
+      "measurable": 12,
+      "correct_direction": 12,
+      "median_absolute_error_semitones": 0.0
+    }
+  },
+  "audio": [
+    {
+      "text": "You can confirm the time for the appointment.",
+      "reference": "722346c61c5407b47bf6c0bb95d50ebb0671d702be89de78a49818f986379ad3",
+      "outputs": {
+        "free": {
+          "sha256": "1ffa0ba2a08bed7a8c59314ef9b79b216c00563ff4cd3b35c03ba0e69660f3ff",
+          "movement": -6.653191820085802
+        },
+        "reference-timing": {
+          "sha256": "2e6331ebb36e96fdf53cc629ef1044d5fde6525d633a8693ad2f8e2ce9a2aef3",
+          "movement": -1.2629865919434395
+        },
+        "reference-first": {
+          "sha256": "ba1b98bf00c3d42e7f595b1259dee46aaa072df2e3509e448707427404a22017",
+          "movement": -0.3551925871143653
+        },
+        "reference-seven": {
+          "sha256": "31104e29ef32b299ff1ebe2d9160752e78bf3a3e5224d11fb4f029d0d7a13738",
+          "movement": 4.605099039425244
+        },
+        "all-reference": {
+          "sha256": "710579626911920499b256d0e1864943007782a8c677b616a3ae9f6b8f212b85",
+          "movement": 4.605099039425244
+        },
+        "reference-1-2": {
+          "sha256": "3de03be13aee2d349059fec003248eb5febc7cfce9630f4aab17f89433f8d72f",
+          "movement": -1.3362993582451483
+        },
+        "reference-3-7": {
+          "sha256": "ae9b9bbe14c987b2a80bdb90fd4cc43f6800c271a1a35bb20d67f63d5b30fae6",
+          "movement": 0.4309615622989119
+        }
+      }
+    },
+    {
+      "text": "You can confirm the time for the appointment?",
+      "reference": "fd1a040e0e804e06c0127895f2fc650d454fb45fd6f6d849a04e36b23befaa95",
+      "outputs": {
+        "free": {
+          "sha256": "4e4abfea385538d10cc6a9613bb39529417594a9322bbc7c7f2e7071b2aeb4e2",
+          "movement": -1.8152313066755514
+        },
+        "reference-timing": {
+          "sha256": "4e4abfea385538d10cc6a9613bb39529417594a9322bbc7c7f2e7071b2aeb4e2",
+          "movement": -1.8152313066755514
+        },
+        "reference-first": {
+          "sha256": "4501293b19cb4fe9344d236ec4782a5409238250933634edbe44f71b0b44109e",
+          "movement": -2.070555894149538
+        },
+        "reference-seven": {
+          "sha256": "15159d0216026b5edede71e5edc60488373cce88f00eccef0d1a827ad4e85684",
+          "movement": 6.8417815424575155
+        },
+        "all-reference": {
+          "sha256": "afff139f6e235bdf39cfcb4c755d97b5022b0ce4721f88d6bd63a0a4f35dec52",
+          "movement": 6.7823909507967155
+        },
+        "reference-1-2": {
+          "sha256": "69fb941e597c9fc0f5198729cf21d07d9fb55d641334e3fb2d871136cb3fbe13",
+          "movement": 8.310205489286298
+        },
+        "reference-3-7": {
+          "sha256": "bc3b2280e56ac5070cee4f23fb608dc2ac3cdeaa329dd8fd5035c995eddf8887",
+          "movement": -0.6103115267528181
+        }
+      }
+    },
+    {
+      "text": "I can repeat the day you gave me.",
+      "reference": "fe39fb09e265ad3347c9770eada7af90ddf5eed385d9e14e9a83f663c5297054",
+      "outputs": {
+        "free": {
+          "sha256": "3744f610069efef70899fe1154f24f9c13ed16bc0730676d7c60d6a5d33d88ea",
+          "movement": -2.288123782422223
+        },
+        "reference-timing": {
+          "sha256": "7d01f3d543adada248319665a36c6bd1ece3391e941e1b574b900d3da747e753",
+          "movement": -2.952846010233994
+        },
+        "reference-first": {
+          "sha256": "90cf293c9aacdc31088ba0fe4c3386c090a417d21ad5339a7124f9cbe222ddd4",
+          "movement": -3.166188725017407
+        },
+        "reference-seven": {
+          "sha256": "11950a4853733c873e241bc4479b9697b4a6565164eba51da864b28a382722cc",
+          "movement": -0.44590170217881575
+        },
+        "all-reference": {
+          "sha256": "258a5b0f15281186054a220c5d80a669159b4161bfded3097f33124b854a989a",
+          "movement": -0.14736130348197235
+        },
+        "reference-1-2": {
+          "sha256": "7f2b126cea0788ea41b7e04a69da5fffdd1ee79c0d9096755f7912868650328e",
+          "movement": -3.956751002009402
+        },
+        "reference-3-7": {
+          "sha256": "4ac0193a4a283909363b2bb3b8349fb43fa59105d027276247aedc51af918855",
+          "movement": -1.3531974980682364
+        }
+      }
+    },
+    {
+      "text": "I can repeat the day you gave me?",
+      "reference": "e19a093b503f939be8bf5d22ee218085468d334742f33f9a164ad21ddf167cdb",
+      "outputs": {
+        "free": {
+          "sha256": "a92f5c04baed0d7508553266658107f7fc2b971221e047676d0def9aa8434281",
+          "movement": -1.410577974288123
+        },
+        "reference-timing": {
+          "sha256": "f65b33ee48b9b4edfee47967e610bdf2a5eeeac125d86e3763c642065922ff35",
+          "movement": -2.405179852689264
+        },
+        "reference-first": {
+          "sha256": "c487fa2a652fd06152d010528f36762d1be0d5962881505bbccca129fbca368f",
+          "movement": -2.3478125742918445
+        },
+        "reference-seven": {
+          "sha256": "16956be9caa827e46ef72c5b2cc5b9fff59429a1e6613ac681d7bd95f82100e7",
+          "movement": -1.7698723956052462
+        },
+        "all-reference": {
+          "sha256": "5c9fa72e81453c3d6fecbad4d1e5980cc2217f30497a613512a4a99065bd616d",
+          "movement": -1.7698723956052462
+        },
+        "reference-1-2": {
+          "sha256": "629e72e61e8c1309a8b74143dc0df90ae949896efa06e3c1df33c459b876c7e2",
+          "movement": -5.514467475308888
+        },
+        "reference-3-7": {
+          "sha256": "c2daa88c4615c34e5fb175163537f6ce47fde970a8654e1ae5736c384d856d0d",
+          "movement": -2.418383754289479
+        }
+      }
+    },
+    {
+      "text": "We did check the number you heard.",
+      "reference": "2d51ea2fdb887d2d7a7cf9109b968da4434cf4d20689a6478bee090ee5e1f79f",
+      "outputs": {
+        "free": {
+          "sha256": "bd1dccfb1abbd6c9c257c43788ae24bb2d7cf7682464f16f477b601f97df0965",
+          "movement": -0.9012174628886254
+        },
+        "reference-timing": {
+          "sha256": "1a4cf79908694dcc6658bf263e14db4c001ac25d3b0b348d201c848f14665d62",
+          "movement": -0.7574426126347469
+        },
+        "reference-first": {
+          "sha256": "7cba0861e5672d314bbb581f65cc27c2372ae26fa085a8db8d4c0c0d972d07d9",
+          "movement": -0.5716100759365879
+        },
+        "reference-seven": {
+          "sha256": "9649217c39320d0347b2f2f5f00706551dd3ec8a2ab1a095147b523845209fda",
+          "movement": -1.9301950645938282
+        },
+        "all-reference": {
+          "sha256": "de0fc10bbc8f4db2756ed820909427b2325c506d2a9c19c6f0562d7f2b7d3dee",
+          "movement": -1.9301950645938282
+        },
+        "reference-1-2": {
+          "sha256": "405066ee715f57a0888e95c28fb02a1ca8637e69747c20ea023e7dbc91c5813a",
+          "movement": -3.4473834249656536
+        },
+        "reference-3-7": {
+          "sha256": "5e2e7d9023edd999aac65b2eccb1094cfcfdb3334461cba33ea8bfef2e10bf7e",
+          "movement": -0.5916289163114131
+        }
+      }
+    },
+    {
+      "text": "We did check the number you heard?",
+      "reference": "067be133eeca47074bd350d2a6a230e7f066f5093725a1ae9864303b513cec69",
+      "outputs": {
+        "free": {
+          "sha256": "c02264b02e64b38908c6fb746b3f47438dee76d1a820509cc452761cda1967f5",
+          "movement": 0.6398829895575938
+        },
+        "reference-timing": {
+          "sha256": "27dba3c2c86bfb682b43e2db2446b75d74441860c5ab8346a9ae130ecd8d1df7",
+          "movement": -0.4396792390673607
+        },
+        "reference-first": {
+          "sha256": "40a981693805c464e2451191c5219036e454270085c0a38e83960afac938a7be",
+          "movement": -0.6241913136061892
+        },
+        "reference-seven": {
+          "sha256": "27cceb6019aaba7af763681d4153a4feb12fa3a5abe2dd04d2e99a3138e64df2",
+          "movement": -3.330732147468921
+        },
+        "all-reference": {
+          "sha256": "f7f4ef41e6d51ece0747ab2df29bc49cbc44e6f3fd23775fc2bff9938ba6ff05",
+          "movement": -3.1082843044674906
+        },
+        "reference-1-2": {
+          "sha256": "3142a6a8497028a7ea07bc045b383a01c124752f6f6d692d7f83ce35ed040ce7",
+          "movement": -5.687010355397774
+        },
+        "reference-3-7": {
+          "sha256": "d2059d7a5f3af85a803507d3b7698a7853d704345502ec764e1b668c2c823e74",
+          "movement": 0.25937667282953836
+        }
+      }
+    },
+    {
+      "text": "We did check the appointment time.",
+      "reference": "fa48949941ff5b6866958c0fb1d8d8fd395231eef01df2910ba2f06a8b57be92",
+      "outputs": {
+        "free": {
+          "sha256": "76fdbc08a11f29b831065aa71e4be6a9e9a4a39d109317a31970f3ba9d7d6b5d",
+          "movement": 0.11720389124468567
+        },
+        "reference-timing": {
+          "sha256": "d933cbb9aa2550009b3cbc9c52c31b040b3fbd1e967f1fdee77aed8bbaafb768",
+          "movement": 0.06374561654354857
+        },
+        "reference-first": {
+          "sha256": "654ad796f91617c7c3ad4866905c826a8cc92f7cf0c64ea244189c06493d98da",
+          "movement": -0.31271339671998366
+        },
+        "reference-seven": {
+          "sha256": "d3819f95b177ae02ca47fe464e5f5d60ae76c9a03b55bd9871be68f76b16a92a",
+          "movement": -1.0688571027992904
+        },
+        "all-reference": {
+          "sha256": "51d8ecf15e7c9ea3a803e4e3954bb71e457b4faf57791dca4822711d04d656b7",
+          "movement": -1.0688571027992904
+        },
+        "reference-1-2": {
+          "sha256": "e3a4fcb97919be2a86bf9d658c99483959473d1b20f536d148c21c74b1fca77a",
+          "movement": 0.442037990388292
+        },
+        "reference-3-7": {
+          "sha256": "ea38d39a2f0ca8becca23e4746f7b48ad8679243e7b4ee10f2691e30b0c82217",
+          "movement": 0.11817343147616646
+        }
+      }
+    },
+    {
+      "text": "We did check the appointment time?",
+      "reference": "63b51fb0f3cff022a332a743f74a3477c9aa769786bcdbe3c335e81798bda109",
+      "outputs": {
+        "free": {
+          "sha256": "bc4e33e219366df999c5379b826a1d05daa87eebfe7d24c0c315b2ed887184c1",
+          "movement": 1.136056786631751
+        },
+        "reference-timing": {
+          "sha256": "3f9dff4e0b971de6596f7e708b6a4e753a29bc000a12333abf5bcc56f5406fec",
+          "movement": 2.178085053061599
+        },
+        "reference-first": {
+          "sha256": "16d7ad295c21a0e7474e71e201e724d81dd0efa4b36bb18f30dda8672d7d00c4",
+          "movement": 3.0306195978016204
+        },
+        "reference-seven": {
+          "sha256": "2207b57d0e7f004ad0ac39d5b5263b078c7224b897df31b5c1dc4acb308f6299",
+          "movement": 1.0016467151017587
+        },
+        "all-reference": {
+          "sha256": "ff95b29b3d12909d1ded2293fcd2c3a2802542078cc0726bca3b50326db253a0",
+          "movement": 0.26136325884226974
+        },
+        "reference-1-2": {
+          "sha256": "ac4d9ce9512a66d0d3026abe43201971aef198ee612aefffb9e27324d1e9cdde",
+          "movement": -0.3876611172505856
+        },
+        "reference-3-7": {
+          "sha256": "dd732e183f09cdcf2551e972f31f3da3340e06a6ef171e14f0af423640d98089",
+          "movement": 3.6470857850891827
+        }
+      }
+    },
+    {
+      "text": "You didn't catch the time for the appointment.",
+      "reference": "fcafe0116808136df64e61f84f1e04edfa5d61665a1b3a575433ce92acf2149a",
+      "outputs": {
+        "free": {
+          "sha256": "d5a823672268b0a5ee26cc26b96685b7405b11af0fb9b73d17776035007cf6f5",
+          "movement": -6.097930235140703
+        },
+        "reference-timing": {
+          "sha256": "a4352ee4fdf7a0c83e7774a3769caaf92f51259c9abe5e0d8cc4a30a2c390070",
+          "movement": -3.4527569116175725
+        },
+        "reference-first": {
+          "sha256": "758455c7018b70e3e5dc1d18d92d01aab779d029159bc65e0dfbeff8865d8d40",
+          "movement": -3.4527569116175725
+        },
+        "reference-seven": {
+          "sha256": "168b9b29b0de7e26c910bf51b0ced7193d94bf143d1caefeccfb313d721124aa",
+          "movement": 2.706332046462155
+        },
+        "all-reference": {
+          "sha256": "c5a09e0245c2d7e889544408ce88787a92b3917051f47f6ce38b8cfabd805988",
+          "movement": 2.6440615212902427
+        },
+        "reference-1-2": {
+          "sha256": "1a7f8ef6b05cd5abbf4bd67ed0621bf297da2186f6c9faeb2aba74797180230e",
+          "movement": -6.922564681831705
+        },
+        "reference-3-7": {
+          "sha256": "cae173b08182ef2b9a40543b95cabf3ecce9f6af24aa7acd552b14d264322eb6",
+          "movement": 6.221553378357053
+        }
+      }
+    },
+    {
+      "text": "You didn't catch the time for the appointment?",
+      "reference": "9a78dc1803930d21fd503c6a0ffbbe0cdc8ee52ff71bd2790f6b4427902675e7",
+      "outputs": {
+        "free": {
+          "sha256": "ed6a99e8f6877b3871509252b1a511cef7e69badf8e08b0a22c46a89b251a3af",
+          "movement": -6.385334537522979
+        },
+        "reference-timing": {
+          "sha256": "9f35903318a0c05f5bb2e9a74ed7c4ca3216f95eba3fb73a68cf460cb70ed3b4",
+          "movement": 0.4849362749181082
+        },
+        "reference-first": {
+          "sha256": "424d76519e49ebc1138b2d46d84f5912febe80c2651242a30d32dd5d22856a71",
+          "movement": 4.7931671361872485
+        },
+        "reference-seven": {
+          "sha256": "711ce7b68f7e12eb300b073ac01785d0209756c2e32e5159933dc3fc352551dc",
+          "movement": -3.3981470707251136
+        },
+        "all-reference": {
+          "sha256": "a76624e150e67f085db289e2bd3ceba4391c6155f1b87b212e9909f9956add35",
+          "movement": -3.471643878534912
+        },
+        "reference-1-2": {
+          "sha256": "2e6a1dab2b10e816c9864e5fa81e63735dcd8249cecf5c06b73547fb3f8ac5be",
+          "movement": -4.370331845151404
+        },
+        "reference-3-7": {
+          "sha256": "ee3c2833adc217b3f48efd9321d5b91959fbfd495da9d60339b08234be57f7e9",
+          "movement": -2.5694976642341683
+        }
+      }
+    },
+    {
+      "text": "You mean the time for the appointment.",
+      "reference": "68e820520d28a0b246d02ceec76f66b3961c49f2325e61ad3c88c27863fe0d40",
+      "outputs": {
+        "free": {
+          "sha256": "e2d078bede3daad7b9961d97f88e78a3ad500a1e5cced4021d58ae80991bb9ac",
+          "movement": -4.568239786221682
+        },
+        "reference-timing": {
+          "sha256": "9c665f29fc404ed3c7a545d470a0a915a0660d27bb4b13723d17f72493142be9",
+          "movement": -5.19171277963393
+        },
+        "reference-first": {
+          "sha256": "95a942b407790c93c4763812c32e13e1d837277ea36c6c5e4d9e6371f1616796",
+          "movement": -6.131329889474913
+        },
+        "reference-seven": {
+          "sha256": "f12855b635ccd0017b571cccb46a2d0d956275ee8f495c6d517b373271f1d091",
+          "movement": -3.1556034282394045
+        },
+        "all-reference": {
+          "sha256": "28b5ba3f7181714db755a27afc8f26fba5260591d7430fd31a73c21f4c3eeefa",
+          "movement": -3.008263470898163
+        },
+        "reference-1-2": {
+          "sha256": "ad4efae3e08dc6c211d194a1ceb911d1ddea4f02c8a74bdd51bfa113a7b65ff8",
+          "movement": 3.346644412951231
+        },
+        "reference-3-7": {
+          "sha256": "0eb2d4124127ad1f97cb54b480722d27b717f592411ce6c1a6ac88bfd8f7db1e",
+          "movement": -3.138863613063693
+        }
+      }
+    },
+    {
+      "text": "You mean the time for the appointment?",
+      "reference": "5a52b52104aec5d5dc154ed4c01dce25f9bf01b357d8f5804767aa335edfb572",
+      "outputs": {
+        "free": {
+          "sha256": "0a27706bd3182f1edbb13dff552534cb5e74148419dfd40978fe05fcfebd14b8",
+          "movement": 1.7440535728666005
+        },
+        "reference-timing": {
+          "sha256": "8b04e6eb25912d3b18f179be36cc01adf474dd3c76810f294a0831a6be9477b2",
+          "movement": -1.2371864610072185
+        },
+        "reference-first": {
+          "sha256": "cafcabde46cf190d1039db49a101b188f6c4257de18e70648b30a11e9a902d83",
+          "movement": -1.2371864610072185
+        },
+        "reference-seven": {
+          "sha256": "238ea474ecc63ec2a0cec5d67de5a2690d91cc0deaa4915b6dbf62df881e838f",
+          "movement": 2.847333410061637
+        },
+        "all-reference": {
+          "sha256": "df05a5184caf597dbc3e67b685a8b50966236e4fc60dff8cfeea1c246fefafd4",
+          "movement": 2.847333410061637
+        },
+        "reference-1-2": {
+          "sha256": "d4d4737bda62362c008cff24a85273baa96c0467fa9b0b36d87a137a104318b0",
+          "movement": -3.577151223409054
+        },
+        "reference-3-7": {
+          "sha256": "65ae29ee8b5676e2b7b7bd8993a745872d3234a49528e3856a4017ef4709f5b8",
+          "movement": 3.2472915064631396
+        }
+      }
+    },
+    {
+      "text": "You mean the day you gave me.",
+      "reference": "3aac281db1bfc52a3f1e1ec110c0d5a2bac512cba3bab453b9cece2dccfc53da",
+      "outputs": {
+        "free": {
+          "sha256": "13e28e488304a144318ea88a13b658b1688e3bcaffc8eb715bfba958a367ce02",
+          "movement": -2.8225975403283785
+        },
+        "reference-timing": {
+          "sha256": "fb9670d20968ba2fc9cfabf04fa0e68428e855ba1aae4ed1419502af10481430",
+          "movement": 3.914248485228147
+        },
+        "reference-first": {
+          "sha256": "f7507b3514a6d603a4faff98576caba9a1cda33683ca029ca6c6556f09658598",
+          "movement": 3.292731215980101
+        },
+        "reference-seven": {
+          "sha256": "7f30c4618537bc641e72cb6e58f33da251e793212072ce5a94b6e27ff7ea5699",
+          "movement": 0.1510133517008245
+        },
+        "all-reference": {
+          "sha256": "27febdf5c5504c385b2d40db958dec6abe35ad30ee15e542886a1b3f9a07a94b",
+          "movement": 1.5188573388061817
+        },
+        "reference-1-2": {
+          "sha256": "100edb9775ba3081377a920ca432a444040efe1a847fb489e18c5b046408c4d8",
+          "movement": 4.273725722703304
+        },
+        "reference-3-7": {
+          "sha256": "719b969618d151524a8369704d39c53b80640f9280b3e16f252cf660f70cc850",
+          "movement": -0.34893654390178735
+        }
+      }
+    },
+    {
+      "text": "You mean the day you gave me?",
+      "reference": "741af4b5184c741f3d8df9599e9e773b6f1609d4aedcaa5fda4623037bd87f80",
+      "outputs": {
+        "free": {
+          "sha256": "301529a9b23dc41fc00a52eeea0d9605dae8c89e80300d81b4478bdd8f7a2775",
+          "movement": 2.402992039340589
+        },
+        "reference-timing": {
+          "sha256": "2e794ebc78a7a56d24cff320d8e83efd2244e72bb421c8dbe5198480053489dc",
+          "movement": 0.43710822468738064
+        },
+        "reference-first": {
+          "sha256": "3ec201416b6e3ddc7bb0d2d17d3877ece20a0ee362482bc7c98fcc06e126cb62",
+          "movement": 0.2934365246944707
+        },
+        "reference-seven": {
+          "sha256": "668eab1a6d7c6863440423c34ce963564994923b111a4e02a1801613b8be7864",
+          "movement": 3.0913853674803162
+        },
+        "all-reference": {
+          "sha256": "38db6997ad59e30fb9496310dd4e6b8e3c61462542697cc03b6f438f1b3c0a71",
+          "movement": 3.588609302937017
+        },
+        "reference-1-2": {
+          "sha256": "fbd9c58f2a4b9ccb92c014378f5bf8f8d8459b12deeb3098dd5f2f98054b8731",
+          "movement": -3.66051310668625
+        },
+        "reference-3-7": {
+          "sha256": "8d97d46ac270addec9086f7edeed4c6f5244f27018022c1e2b3d202dd35d1cdc",
+          "movement": 4.223363944643737
+        }
+      }
+    },
+    {
+      "text": "You did say the number you heard.",
+      "reference": "72878ee6a979ddc7f7e5b213640527fbe93f01203bd5b110593cef0f7d295dec",
+      "outputs": {
+        "free": {
+          "sha256": "a6f9563fbf6798670e71584e13be06b0f78d4e28d3bf313ba1ffe3739560eba1",
+          "movement": 0.1905964992798631
+        },
+        "reference-timing": {
+          "sha256": "85a24379fc9ecc0065e33336fb64ebb3efed65bbdaaada0de86fa69ad749bb6f",
+          "movement": -0.6991845414251929
+        },
+        "reference-first": {
+          "sha256": "49f9ae786ed6ca113dccd5c1440166e8480cb1ba87ff311c86bda6aded3cf6c2",
+          "movement": -0.6991845414251929
+        },
+        "reference-seven": {
+          "sha256": "66069e7c78b34fb9fd156cea176298480eef15c5d782a3f09361eac70af2c815",
+          "movement": 0.2737271484249162
+        },
+        "all-reference": {
+          "sha256": "263f1b94af485b85d9779f95390b7dc150f0bcdac4d3db9cfa9362478cc973b7",
+          "movement": 0.2726409180010014
+        },
+        "reference-1-2": {
+          "sha256": "cbcd802a7e2cf9790f1ccc29f6d2d0352ad78fa356a9c4eddc54b61a838c6fcb",
+          "movement": 0.0
+        },
+        "reference-3-7": {
+          "sha256": "03cd3f380f1c2600c022b9c957e5dbd0fd19f7561240c5075727357ca9f90151",
+          "movement": 0.2694704499964142
+        }
+      }
+    },
+    {
+      "text": "You did say the number you heard?",
+      "reference": "f1e2da083c3f58b19c53859dd3016a4833e4e525d47947d0c7c53bbaa5f102db",
+      "outputs": {
+        "free": {
+          "sha256": "d46a667c738ae3563949b5457b67e1094081c0ca1d98e7525c13e2d80c7786c6",
+          "movement": -0.0649619542363741
+        },
+        "reference-timing": {
+          "sha256": "55098c0d3a51a3c04b4000b49b49e30b72dfa7e4c4d48d566b9244ce189e943e",
+          "movement": -1.4010649329068736
+        },
+        "reference-first": {
+          "sha256": "1824845def692804f45314e8c65f3969ef2d60361968de5be34b39ba43d24873",
+          "movement": -1.3958894156067836
+        },
+        "reference-seven": {
+          "sha256": "1e8cec9cd6f15d88a973d90589eadfaf0cbe82b488f83e589cd7a3aae2639f07",
+          "movement": -2.0224009442423627
+        },
+        "all-reference": {
+          "sha256": "710e0935b421bab12145031d58af4b9f7b1f99549572dcbc12c360a271220b68",
+          "movement": -2.0224009442423627
+        },
+        "reference-1-2": {
+          "sha256": "ecee2d4aa2d1189da34e92c333f29250e9f0a7770bcfa7632025c5d87899ef56",
+          "movement": -1.2446866768177662
+        },
+        "reference-3-7": {
+          "sha256": "1840ef94b7d13bd2db746f8c4348fa30258e8b1d12e680f7d6e8fe16d35f01a5",
+          "movement": -2.8636467973816977
+        }
+      }
+    },
+    {
+      "text": "You did say the last part.",
+      "reference": "8a054f36212d6649a0057f9d49caaa435f825ec833f9cfa335b6e43b4cdd909a",
+      "outputs": {
+        "free": {
+          "sha256": "393cf5cb4332c2ad4b352a4fe54b309f48736e7b99d04dcea21a29692684c8db",
+          "movement": 1.8853592738139826
+        },
+        "reference-timing": {
+          "sha256": "c4d7a1ac96c85f1d67c0c17d7b19855ea4120c7a367d34409fd2c4a029abf48a",
+          "movement": 2.2140484251583636
+        },
+        "reference-first": {
+          "sha256": "cf4c9f5202e9eb6333a47d631298d03afd88bb94dfe1d15d0907c5e2718772e5",
+          "movement": 2.2140484251583636
+        },
+        "reference-seven": {
+          "sha256": "4d3064353ef8a227716b0a367e069a7275e36715f7140d2fa6d7010282c42df8",
+          "movement": 1.3961413474225413
+        },
+        "all-reference": {
+          "sha256": "7a506e2505b7f60ad0ec617939192cb9b5950ea07f9543d8ebc4e9d2ea549813",
+          "movement": 1.3961413474225413
+        },
+        "reference-1-2": {
+          "sha256": "59cb0477d84faf516c85648680151663f427e6aadfa45ba5e405d693f5bea3e9",
+          "movement": -0.5617628292933566
+        },
+        "reference-3-7": {
+          "sha256": "4372ec6edade1cf41b1d0f1e0871433e0189018c3f2a1aefa950193cc2e0d040",
+          "movement": 4.250275649127888
+        }
+      }
+    },
+    {
+      "text": "You did say the last part?",
+      "reference": "580669a73a7f9f97105bb76d8b2f890b566dfccf18bc8b75ab3de965ac94d2e7",
+      "outputs": {
+        "free": {
+          "sha256": "3b0a97cd21acf8ee1f0b3cb19c67bab60b15610fac3ec5da070fac5c02bf608a",
+          "movement": 1.8587103564250032
+        },
+        "reference-timing": {
+          "sha256": "be7ddf78129f34157c6da62518203197253c85c12fd13d20486bd97a263a653c",
+          "movement": 2.3051796556239212
+        },
+        "reference-first": {
+          "sha256": "59df0201c88560fabcb38d459c43d24a8c65096b1cd3240de09beb8a5e7890a3",
+          "movement": 2.3051796556239212
+        },
+        "reference-seven": {
+          "sha256": "b9c14365e873233c5e9cc652060b25f027428d7532b938bd5b2cafaa3fb212b7",
+          "movement": 5.512950498623388
+        },
+        "all-reference": {
+          "sha256": "f4102e030e722cf1ea3a6f25dc9d20c5851494ffafe11d0f841c3a6ea8f0c38f",
+          "movement": 4.984086655678512
+        },
+        "reference-1-2": {
+          "sha256": "aa944ba19e4801e75431995ac898f976327615b93c67f00622537d8c9ba1020f",
+          "movement": 3.465051924954
+        },
+        "reference-3-7": {
+          "sha256": "20063e65424831bc60d4ef43c1cee8daeb1bf5aa6107f185a223e9e547b543a0",
+          "movement": 4.204729200367307
+        }
+      }
+    },
+    {
+      "text": "You did say the day we meet.",
+      "reference": "17c19bea0334ea5bb98ee81c975942fdb58c4be037ac6ae0c7ebf3ce34e70f44",
+      "outputs": {
+        "free": {
+          "sha256": "376913f4d26b0103ef693a61eda24d98e43690f1b0d6b86a0afc6b5e20640e71",
+          "movement": -1.2029533165576773
+        },
+        "reference-timing": {
+          "sha256": "75cb02cc4914bb8898d08995f2892c2e82f012d979f22549d7dcee942ea09a45",
+          "movement": 0.2603408531918277
+        },
+        "reference-first": {
+          "sha256": "cf079afa9d9e16ff1ac85b4316e7534c7d2b4ae48185e2f1e6c52a814e223b2a",
+          "movement": 0.45161803009509405
+        },
+        "reference-seven": {
+          "sha256": "7cd2ee69d6e8d8ede7305bb66475230552651491fba0b6536c6d95fbf1bedaa5",
+          "movement": -1.7112836113531666
+        },
+        "all-reference": {
+          "sha256": "8a69d8ad6903b077d4fbb11622f29f42be8695b887f416240df9c00165bfc9f6",
+          "movement": -1.7112836113531666
+        },
+        "reference-1-2": {
+          "sha256": "2b8f4a406f8491ae8cb2bbe27b2c04796680d6c6d0502a2b39ead427f8fffecd",
+          "movement": 0.8312584457336629
+        },
+        "reference-3-7": {
+          "sha256": "9fca7114720033e9a6842ea712a278271e823fd1e4042e4a794520fa01c48233",
+          "movement": -1.390826587528393
+        }
+      }
+    },
+    {
+      "text": "You did say the day we meet?",
+      "reference": "339bd4e7c2ccf040bcbb5aabc5434b30d08fd33afb0bd7dd60581f6409dd4c9d",
+      "outputs": {
+        "free": {
+          "sha256": "240508bec0ce2846ad3b5e0c677829901996622b1e89d9afbbbce67c4afacf52",
+          "movement": -1.8025377823581927
+        },
+        "reference-timing": {
+          "sha256": "f391b11835c9e280073c75c980a640f070d8d222b39a1b43add414a36942a65a",
+          "movement": -0.2564838095108028
+        },
+        "reference-first": {
+          "sha256": "ce4c7982383113ec61f6963881f85e0aaaccf2128dad1f8986a3fbb9c66529da",
+          "movement": -0.2564838095108028
+        },
+        "reference-seven": {
+          "sha256": "80e4d104ecc487b8c2acf757d4c946c9ab386af21a2557d6b812ec72d7ebaed6",
+          "movement": 1.8392013864599115
+        },
+        "all-reference": {
+          "sha256": "19f3d3e11bfb16ae6397f947c085b73a1914710f21cb854dd4161b25d959cdb0",
+          "movement": 0.7239120672213581
+        },
+        "reference-1-2": {
+          "sha256": "bfc632a403e9e3437f01dbd314253c219ba4bf39e5ef77df364741dcb6d44521",
+          "movement": -2.627301859807481
+        },
+        "reference-3-7": {
+          "sha256": "1b272788c6ed031dac6e1de8644dc445ccfd555b53759f4d047a59cc710fdf85",
+          "movement": 1.7196494524207586
+        }
+      }
+    },
+    {
+      "text": "You did say the appointment time.",
+      "reference": "39065e2fe7d32187d7e5d4bdd88c5f49eb891b7e7af8302b581696669c52054b",
+      "outputs": {
+        "free": {
+          "sha256": "eb8d37fb2393fc1c7e1f39c151ddd2dee2d52ce93dc24fdc2686f6b15f0d4322",
+          "movement": -1.7681489614607573
+        },
+        "reference-timing": {
+          "sha256": "30d02b10f1c4a784a5cfdfd0f399cb75e1938cdb583aa70ce738f0ff7375b6a6",
+          "movement": -2.2832362543820235
+        },
+        "reference-first": {
+          "sha256": "aee9d11e43d490ba9db56690ff633311e244c147098178987508e838e084c09d",
+          "movement": -2.2832362543820235
+        },
+        "reference-seven": {
+          "sha256": "e949a4d22f342d73bbbe43fe677ffdb91f48433f8789f94903c74bae7a5f683e",
+          "movement": 0.0661494634448401
+        },
+        "all-reference": {
+          "sha256": "12f13eb24b606eabbbc3bf038d8ba9b30b96d49fd0e57a79ade10ac6a3be1f74",
+          "movement": 0.0661494634448401
+        },
+        "reference-1-2": {
+          "sha256": "821391788861104596527c2bf130045afa5b2c4e3588de405255f55c8e899017",
+          "movement": -3.8794190093855274
+        },
+        "reference-3-7": {
+          "sha256": "818c8c3d2801a6250c24c54f359f81c65989082c43fe25da204f3e00209db83c",
+          "movement": 3.776849807598401
+        }
+      }
+    },
+    {
+      "text": "You did say the appointment time?",
+      "reference": "5db356d5b993aad1f37c2ba7784fb1f57ab9f86f07104f7b95e3cdd050b430d0",
+      "outputs": {
+        "free": {
+          "sha256": "e6e50b160bb975b4f9b7090ef7bd6b12a22d86e82e6a4238e7befaa1ed86cec6",
+          "movement": 0.0018584445823964513
+        },
+        "reference-timing": {
+          "sha256": "004cd78e7f5c0e9e4d65c1fc324e613f0024d606c1a6d2790909f8c7f29c6d46",
+          "movement": 1.6824203178153043
+        },
+        "reference-first": {
+          "sha256": "4f7f24230d2ab1f9c3e08dc8983714f80dc1c7770304458a90a7a3308237e8eb",
+          "movement": 1.2635393140751945
+        },
+        "reference-seven": {
+          "sha256": "2e524fcc8336a6f4dfd583a19940d1ea6bbe053de7bc686404ddd0ef6815f377",
+          "movement": -1.055469096864762
+        },
+        "all-reference": {
+          "sha256": "98916d7062284a4f7aa2894bf7922e6401e5a88e513e3fc8545f76e3e01e93c8",
+          "movement": -1.5347658009524463
+        },
+        "reference-1-2": {
+          "sha256": "8c1bb20fdd535d48a4be7e3bbb2ad16bb594e45d18be69598b343c920fbdf74e",
+          "movement": -0.8345181441792974
+        },
+        "reference-3-7": {
+          "sha256": "af3fe009048a378345ce217e238d343facdb5b6763765b27e06b0986d9031681",
+          "movement": -0.9725844590499058
+        }
+      }
+    },
+    {
+      "text": "I can check the room number.",
+      "reference": "7398ff9190755eed8d09fbea6c8b53b79b34c9478660d55939729797126bb09d",
+      "outputs": {
+        "free": {
+          "sha256": "06a2d9f33322e0b1630720578cb41f194eab96e960f84fc20c9e1f290baed41e",
+          "movement": -4.711776374077768
+        },
+        "reference-timing": {
+          "sha256": "9bfcd6603cc93d2654f24c4db0d5593bcf356a56fec976b6f6a5eefbedbb937e",
+          "movement": -4.827578414482397
+        },
+        "reference-first": {
+          "sha256": "ccce90bd72150b7c7ff88a4ccb2fbddf48b031cd9f8bf06db159b02d78324360",
+          "movement": -4.884999165266919
+        },
+        "reference-seven": {
+          "sha256": "8fb71b4466a819ee6be7d80b5abbeadcac6bf0119944896bdbf73f59fdb316ca",
+          "movement": -7.208384466801707
+        },
+        "all-reference": {
+          "sha256": "74a68ffb34eaf3f842a86e6c6d633e2ce3353e5ba57ed1b9d50e29fd9ea42acf",
+          "movement": -7.208384466801707
+        },
+        "reference-1-2": {
+          "sha256": "50c91d49992687e1c447e8e570518cfed58045737b42258697327f8ac33ba67d",
+          "movement": -6.893512282923459
+        },
+        "reference-3-7": {
+          "sha256": "fe723119c956cf06de1eab7840dba62aed0496dea01f19e443a78795bedf39cd",
+          "movement": -3.587593212202985
+        }
+      }
+    },
+    {
+      "text": "I can check the room number?",
+      "reference": "9d69485b13fe0fab881974c8f0940faf3f02fb469c9445034ba70cbc2596ab4e",
+      "outputs": {
+        "free": {
+          "sha256": "1b4524e87e75cfb98e3f3e709786dafa02151fbdb070f3e35f553c28adc46229",
+          "movement": -5.6679394269591645
+        },
+        "reference-timing": {
+          "sha256": "d794aacbdfc17381c3d98986431b92d46b0fe0989ef532060efdb052635508fb",
+          "movement": -4.17230717133652
+        },
+        "reference-first": {
+          "sha256": "1ce07659b9e89e1a7618f362ba45e451c9f569249449f9d07743add249a4c1fb",
+          "movement": -4.17230717133652
+        },
+        "reference-seven": {
+          "sha256": "5a583605f6e24520eab17ac10d94008fc70b13bc442d9706775f6c114d32b798",
+          "movement": -4.999155407390246
+        },
+        "all-reference": {
+          "sha256": "2394d091710483901d5f8037a2945fcf309ab72e28e9f905c68f376c9d2ab835",
+          "movement": -4.999155407390246
+        },
+        "reference-1-2": {
+          "sha256": "a067f39e5514f8e81cef6b262234656708c887bc47d59c2f397d3533d8080fca",
+          "movement": -4.999155407390246
+        },
+        "reference-3-7": {
+          "sha256": "e22b776317525d671c2575773d1c4f2a65541e30463d917d7ec9243e55e20dfd",
+          "movement": -4.353356778381138
+        }
+      }
+    }
+  ]
+}

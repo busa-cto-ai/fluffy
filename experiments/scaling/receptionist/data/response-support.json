@@ -1,0 +1,7 @@
+{
+  "features": "runs/receptionist-support-deletion-01",
+  "protocol": "data/support-deletion.json",
+  "training": "Use the same 384 independent English handbook triplets, initialized support head, seed, batches and 5000-update schedule as the support-only fit. Keep all ranking and span weights frozen. Train on exact written spans that can supply supported replies, and on deletions where the frozen proposed span could produce a spurious factual reply. Balance these two losses. Only these pairs enter the margin term. The renderer's deterministic English value validator supplies the mask during training; inference still uses the published evidence bank and the request alone.",
+  "selection": "On the 48 calibration triplets prefer checkpoints preserving the native reader's count of exact supported selections and its final abstentions when the requested field was removed. Rank by complete response triplets, supported exact decisions, missing abstentions and earliest step. Include step zero as the acceptance baseline; always report and replay the highest ranked trained endpoint as a diagnostic.",
+  "evaluation": "Evaluate the selected endpoint on 96 previously reviewed development triplets and 24 recorded requests under three matched deletions. Also replay 48 recorded questions under paired interleaved revisions. Hold candidate 05's voice fixed for these reader comparisons. Cross the selected acoustic challenger with both reader settings on the 72 deletion calls and verify that a voice-only change preserves upstream decisions."
+}

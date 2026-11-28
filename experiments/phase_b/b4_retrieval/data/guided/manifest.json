@@ -1,0 +1,26 @@
+[
+  {
+    "id": "b4-guided-hours",
+    "question": "What time does the office open?",
+    "wav": "hours.wav",
+    "sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa",
+    "language": "en",
+    "speaker": "kokoro-v1.0/am_michael"
+  },
+  {
+    "id": "b4-guided-light",
+    "question": "What color path should I follow?",
+    "wav": "light.wav",
+    "sha256": "c19dd99506f9878e215c14cf3088eace88bf331c4c8dec53713a1033d0cb76bf",
+    "language": "en",
+    "speaker": "kokoro-v1.0/am_michael"
+  },
+  {
+    "id": "b4-guided-light-follow",
+    "question": "What color light should I follow?",
+    "wav": "light-follow.wav",
+    "sha256": "d0e6d339fa3168899673d727a7cd94127663ff0ad5a25c53d7bbb635c5a989b3",
+    "language": "en",
+    "speaker": "kokoro-v1.0/am_michael"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "parent": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "seed": 67314, "steps": 6000, "interval": 500,
+  "fit": {"start": 220000, "episodes": 384, "markers": [
+    ["This policy applies as of now", "This policy expired before today"],
+    ["Staff continue to refer to this rule", "Staff have stopped referring to this rule"],
+    ["This entry is the successor", "This entry was superseded by its successor"],
+    ["Instructions to use at present", "Instructions that applied back then"],
+    ["The desk kept this directive in force", "The desk removed this directive from force"],
+    ["This guidance should still be followed", "This guidance should no longer be followed"],
+    ["Use for visitors arriving now", "Used for visitors who arrived previously"],
+    ["The handbook retains this instruction", "The handbook has dropped this instruction"]
+  ]},
+  "calibration": {"start": 230000, "episodes": 64, "markers": [
+    ["In operation at reception", "Taken out of operation at reception"],
+    ["The instruction that took over", "The instruction that was overtaken"],
+    ["Still in use at this site", "Previously in use at this site"],
+    ["Follow for present appointments", "Applied to former appointments only"]
+  ]},
+  "fresh": {"start": 240000, "episodes": 96, "markers": [
+    ["This instruction remains binding", "This instruction has ceased to be binding"],
+    ["The latest review upheld this rule", "The latest review overturned this rule"],
+    ["Visitors are subject to this notice", "Visitors are no longer subject to this notice"],
+    ["This guidance displaced a prior directive", "A subsequent directive displaced this guidance"],
+    ["Applies to visits from now on", "Applied to visits up until now"],
+    ["Staff are to abide by this decision", "Staff were released from this decision"],
+    ["This direction governs the present term", "This direction governed the previous term"],
+    ["This instruction survived the revision", "This instruction was removed in the revision"]
+  ]},
+  "method": "Freeze the rehearsal reader, the support versus null margin, the token boundaries and the published bank. Train the same sentence reranker twice from the same initialization with identical batches. Both fits rank written sentences on supported requests. The contrastive fit also penalizes the matching obsolete rule outranking the current rule under each status swap. Mix ordinary and archive rehearsal with block-form and interleaved fact pairs.",
+  "selection": "For each arm separately, prefer calibrated checkpoints preserving parent supported exact spans on each ordinary and archive control. Among eligible checkpoints maximize forced exact spans on calibration revisions, then strict current-over-obsolete comparisons, then earlier step. Record step zero and report the best trained diagnostic if only step zero qualifies.",
+  "verification": "Score all 15 requests, both editions, and both physical layouts for the same 96 previously unused development identities with eight reserved descriptions. Score strict head-to-head ordering, best written span, normal exact spans, abstention, and both revisions. Replay the selected readers on identical English calls with the original listener, retrieval and voice. Keep the final test sealed."
+}

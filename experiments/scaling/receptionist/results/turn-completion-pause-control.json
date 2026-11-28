@@ -1,0 +1,2251 @@
+{
+  "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+  "scores": {
+    "within-0": {
+      "trials": 10,
+      "correct_turn_count": 2,
+      "correct_weekday_sequence": 2
+    },
+    "within-2": {
+      "trials": 10,
+      "correct_turn_count": 6,
+      "correct_weekday_sequence": 6
+    },
+    "within-acoustic": {
+      "trials": 10,
+      "correct_turn_count": 6,
+      "correct_weekday_sequence": 6
+    },
+    "within-duration": {
+      "trials": 10,
+      "correct_turn_count": 2,
+      "correct_weekday_sequence": 2
+    },
+    "between-0": {
+      "trials": 10,
+      "correct_turn_count": 8,
+      "correct_weekday_sequence": 8
+    },
+    "between-2": {
+      "trials": 10,
+      "correct_turn_count": 4,
+      "correct_weekday_sequence": 4
+    },
+    "between-acoustic": {
+      "trials": 10,
+      "correct_turn_count": 8,
+      "correct_weekday_sequence": 8
+    },
+    "between-duration": {
+      "trials": 10,
+      "correct_turn_count": 8,
+      "correct_weekday_sequence": 8
+    }
+  },
+  "trials": [
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 52,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 51,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 53,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 51,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 52,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 54,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 52,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 52,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 53,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 30,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 55,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 30,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 53,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 53,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 55,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 30,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 57,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 30,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 55,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 28,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 55,
+          "day": "Thursday",
+          "site": "library",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "1696a05bf87ce24ce4f1a5f4b59c29951956ced421cc9fefce48772768140593"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 53,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 52,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 54,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 52,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 52,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 53,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 55,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 53,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 53,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 54,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 31,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 56,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 31,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 54,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 54,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 56,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 31,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 58,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 31,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 56,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "within",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 29,
+          "day": "Friday",
+          "site": "office",
+          "field": "opening",
+          "reply": "We open at eleven thirty a.m."
+        },
+        {
+          "tick": 56,
+          "day": "Thursday",
+          "site": "clinic",
+          "field": "room",
+          "reply": "Please use room two seven six."
+        }
+      ],
+      "inputs": [
+        "ca577d4275a4e247030cda6798d089513a59761f994f074f10dc5595477d37c2"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 99,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 101,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 99,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 99,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 100,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 102,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 100,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 100,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 101,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 103,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 101,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 101,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 52,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 52,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 106,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "af_sarah",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 50,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "75f8ce755c4e4021a76472595f7d1f759f7a1063d3f4788b17b288a6ae904ed7",
+        "a80976a11297ea9c2217714e1af00314fe51d72b5854767e20266609a5cb422a"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 3,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 102,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 103,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 105,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 103,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 4,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 103,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 106,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 5,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 104,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 105,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 53,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 107,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 105,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 6,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 105,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "0",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 107,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 2,
+      "policy": "2",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 53,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 109,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "acoustic",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 107,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    },
+    {
+      "within_or_between": "between",
+      "caller": "am_adam",
+      "gap_ticks": 8,
+      "grace_ticks": 0,
+      "policy": "duration",
+      "expected_days": [
+        "Monday",
+        "Friday"
+      ],
+      "observed": [
+        {
+          "tick": 51,
+          "day": "Monday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room three seven six."
+        },
+        {
+          "tick": 107,
+          "day": "Friday",
+          "site": "office",
+          "field": "room",
+          "reply": "Please use room two nine three."
+        }
+      ],
+      "inputs": [
+        "11aa4ce9b62adbfa76f07203d92468f42b4848baa3d301fdfce9919f45fa0206",
+        "23e9cbf1c3f081987b2d8c0a507428aad36811e1219b0a2e0e04822f285b8507"
+      ]
+    }
+  ]
+}

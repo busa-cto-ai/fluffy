@@ -1,0 +1,126 @@
+{
+  "listener": "603718ce801610294ebacda81ae2c285c4073e0631f6c14c86ad0d40f61627c9",
+  "endpoint_grace_ticks": 2,
+  "cases": {
+    "af_aoede": {
+      "source_and_edition": true,
+      "days": [
+        "Monday",
+        "Monday"
+      ],
+      "fields": [
+        "opening",
+        "closing"
+      ],
+      "requested_fields": [
+        "opening",
+        "closing"
+      ],
+      "expected": [
+        "We open at three ten p.m.",
+        "We close at five fifty p.m."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 78,
+          "last_tick": 86
+        },
+        {
+          "planned": "We close at five fifty p.m.",
+          "heard": "We close at 5.50 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 156,
+          "last_tick": 180
+        }
+      ],
+      "correct_plans": true,
+      "correct_replacement_value": true,
+      "correct_replacement_transcript": true,
+      "corrections": [
+        {
+          "old_epoch": 2,
+          "onset_sample": 163218,
+          "last_audible_sample": 165726,
+          "audible_overlap": true,
+          "stop_ms": 104.5
+        }
+      ],
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 1,
+      "frames": 221,
+      "input": [
+        "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8"
+      ],
+      "trace": "f937d6a15e3cab14ee5e7afcc52a744a50a2a6ff9510147fea9ca6591261b793",
+      "playout": "eb601657ad286ce0c2f9cce4c38f0f827a24e18dadb21e5dd8366a5ae07ec186"
+    },
+    "am_eric": {
+      "source_and_edition": true,
+      "days": [
+        "Monday",
+        "Monday"
+      ],
+      "fields": [
+        "opening",
+        "closing"
+      ],
+      "requested_fields": [
+        "opening",
+        "closing"
+      ],
+      "expected": [
+        "We open at three ten p.m.",
+        "We close at five fifty p.m."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 74,
+          "last_tick": 79
+        },
+        {
+          "planned": "We close at five fifty p.m.",
+          "heard": "We close at 5.50 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 146,
+          "last_tick": 170
+        }
+      ],
+      "correct_plans": true,
+      "correct_replacement_value": true,
+      "correct_replacement_transcript": true,
+      "corrections": [
+        {
+          "old_epoch": 2,
+          "onset_sample": 151353,
+          "last_audible_sample": 152397,
+          "audible_overlap": true,
+          "stop_ms": 43.5
+        }
+      ],
+      "capture_contiguous": true,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 4,
+      "frames": 208,
+      "input": [
+        "4b6e9e85c6929aa8958f0714258adf08336634418e003d11142a7ffcb0d22d4a",
+        "66e989a9c58803ff522ab20db69a8ca6abc22989f6fc898ea97cd22ceb8d7455"
+      ],
+      "trace": "619a1bd429d5df121266a20b4836f6637b4e4d253b18241f307820849cba307f",
+      "playout": "64cde9f10f3f38b180b2824238f92fe9278c42b6da6d52fc3ccd02833f10b4e4"
+    }
+  }
+}

@@ -1,0 +1,1415 @@
+{
+  "id": "receptionist-candidate-05",
+  "parent": "receptionist-candidate-03",
+  "split": "development",
+  "manifest_sha256": "80ac8a1bb93c5f249e8818d3f7090695ba9aafbf5510bc3fe07ba9aaa171c5b3",
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "reader_query": "top1",
+  "speech_folder": "speech-meridiem-v2",
+  "full_reader_fit": {
+    "curve": [
+      {
+        "step": 0,
+        "calibration": {
+          "correct": 296,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1174,
+          "total": 1200
+        }
+      },
+      {
+        "step": 500,
+        "calibration": {
+          "correct": 1191,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1070,
+          "total": 1200
+        }
+      },
+      {
+        "step": 1000,
+        "calibration": {
+          "correct": 1196,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1069,
+          "total": 1200
+        }
+      },
+      {
+        "step": 1500,
+        "calibration": {
+          "correct": 1192,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1107,
+          "total": 1200
+        }
+      },
+      {
+        "step": 2000,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1124,
+          "total": 1200
+        }
+      },
+      {
+        "step": 2500,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1106,
+          "total": 1200
+        }
+      },
+      {
+        "step": 3000,
+        "calibration": {
+          "correct": 1196,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1122,
+          "total": 1200
+        }
+      },
+      {
+        "step": 3500,
+        "calibration": {
+          "correct": 1198,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1125,
+          "total": 1200
+        }
+      },
+      {
+        "step": 4000,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1121,
+          "total": 1200
+        }
+      },
+      {
+        "step": 4500,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1125,
+          "total": 1200
+        }
+      },
+      {
+        "step": 5000,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1131,
+          "total": 1200
+        }
+      },
+      {
+        "step": 5500,
+        "calibration": {
+          "correct": 1197,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1123,
+          "total": 1200
+        }
+      },
+      {
+        "step": 6000,
+        "calibration": {
+          "correct": 1198,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1124,
+          "total": 1200
+        }
+      }
+    ],
+    "selection": {
+      "minimum_ordinary_correct": 1168,
+      "selected": {
+        "step": 0,
+        "calibration": {
+          "correct": 296,
+          "total": 1200
+        },
+        "ordinary": {
+          "correct": 1174,
+          "total": 1200
+        }
+      },
+      "path": "models/weights/receptionist-candidate-03/reader.pt",
+      "sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd"
+    }
+  },
+  "applicability_fit": {
+    "provenance": {
+      "seed": 763,
+      "parent": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+      "features": "f6216c4884b38936b27a8d88662a160c21896700a0df7b53e86dfcd02119f7e5",
+      "design": "c90adfb9e5b69df2ec33aac06de55f432879aeb6699289e86953f56d9d0a91d1",
+      "train_sentences": 28997,
+      "train_superseded": 11221,
+      "trainable_parameters": 1537
+    },
+    "curve": [
+      {
+        "step": 250,
+        "excluded_superseded": 1454,
+        "superseded": 1699,
+        "retained_applicable": 2044,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 500,
+        "excluded_superseded": 1382,
+        "superseded": 1699,
+        "retained_applicable": 2157,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 750,
+        "excluded_superseded": 1526,
+        "superseded": 1699,
+        "retained_applicable": 2066,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 1000,
+        "excluded_superseded": 1572,
+        "superseded": 1699,
+        "retained_applicable": 2071,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 1250,
+        "excluded_superseded": 1583,
+        "superseded": 1699,
+        "retained_applicable": 2089,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 1500,
+        "excluded_superseded": 1612,
+        "superseded": 1699,
+        "retained_applicable": 2066,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 1750,
+        "excluded_superseded": 1553,
+        "superseded": 1699,
+        "retained_applicable": 2143,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 2000,
+        "excluded_superseded": 1575,
+        "superseded": 1699,
+        "retained_applicable": 2128,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 2250,
+        "excluded_superseded": 1588,
+        "superseded": 1699,
+        "retained_applicable": 2134,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 2500,
+        "excluded_superseded": 1493,
+        "superseded": 1699,
+        "retained_applicable": 2191,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 2750,
+        "excluded_superseded": 1580,
+        "superseded": 1699,
+        "retained_applicable": 2158,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      {
+        "step": 3000,
+        "excluded_superseded": 1591,
+        "superseded": 1699,
+        "retained_applicable": 2161,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      }
+    ],
+    "selection": {
+      "selected": {
+        "step": 3000,
+        "excluded_superseded": 1591,
+        "superseded": 1699,
+        "retained_applicable": 2161,
+        "applicable": 2212,
+        "ordinary_false_exclusions": 0,
+        "ordinary_sentences": 560
+      },
+      "path": "runs/receptionist-context-language-01/applicability/reader-003000.pt",
+      "sha256": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166"
+    }
+  },
+  "matched_recordings_and_upstream_decisions": {
+    "passage-status": 90,
+    "passage-context": 360,
+    "interventions": 630,
+    "weekdays": 90
+  },
+  "context": {
+    "parent": {
+      "split": "development",
+      "recordings": 45,
+      "trials": 360,
+      "handbooks": 9,
+      "handbook_revisions": 72,
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "scores": {
+        "current_only": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 43,
+          "content_correct": 43,
+          "spoken_correct": 42,
+          "tokens_including_metadata": [
+            116,
+            136
+          ],
+          "oracle_span_correct": 44,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 0
+        },
+        "four_after": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 23,
+          "content_correct": 23,
+          "spoken_correct": 23,
+          "tokens_including_metadata": [
+            204,
+            224
+          ],
+          "oracle_span_correct": 24,
+          "oracle_superseded_span": 21,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 19
+        },
+        "four_before": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 20,
+          "content_correct": 20,
+          "spoken_correct": 19,
+          "tokens_including_metadata": [
+            204,
+            224
+          ],
+          "oracle_span_correct": 20,
+          "oracle_superseded_span": 24,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 23
+        },
+        "fourteen_after": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 14,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 15,
+          "oracle_superseded_span": 30,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 28
+        },
+        "fourteen_split": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 14,
+          "content_correct": 14,
+          "spoken_correct": 14,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 14,
+          "oracle_superseded_span": 29,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 28
+        },
+        "fourteen_before": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 13,
+          "content_correct": 13,
+          "spoken_correct": 12,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 13,
+          "oracle_superseded_span": 31,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 30
+        },
+        "neutral_split": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 40,
+          "content_correct": 40,
+          "spoken_correct": 39,
+          "tokens_including_metadata": [
+            338,
+            358
+          ],
+          "oracle_span_correct": 41,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 1,
+          "spoken_losses_vs_current": 4
+        },
+        "history_only": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 0,
+          "content_correct": 0,
+          "spoken_correct": 0,
+          "tokens_including_metadata": [
+            324,
+            324
+          ],
+          "oracle_span_correct": 0,
+          "oracle_superseded_span": 45,
+          "wrong_spoken_with_span_on_unanswerable": 45
+        }
+      },
+      "artifacts": {
+        "runs/receptionist-context-01/parent/report.json": "b6866dc9b454d1ebe42b9d31c9705450cf896c555b31aae1b6e50374b6dc4fc3",
+        "runs/receptionist-context-01/parent/traces.jsonl": "cef2faf274acac8fcb3840572b02b2ffc750dc23f98678aa4e2831c9688639dd",
+        "runs/receptionist-context-01/parent-oracle.json": "ec20c8650cd0be7e826bb3272aea9706f99fc076cf3df8c1b8fe386b59a9cf14"
+      }
+    },
+    "candidate": {
+      "split": "development",
+      "recordings": 45,
+      "trials": 360,
+      "handbooks": 9,
+      "handbook_revisions": 72,
+      "weights": {
+        "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+        "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+      },
+      "scores": {
+        "current_only": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 43,
+          "content_correct": 43,
+          "spoken_correct": 42,
+          "tokens_including_metadata": [
+            116,
+            136
+          ],
+          "oracle_span_correct": 44,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 0
+        },
+        "four_after": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 39,
+          "content_correct": 39,
+          "spoken_correct": 38,
+          "tokens_including_metadata": [
+            204,
+            224
+          ],
+          "oracle_span_correct": 40,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 4
+        },
+        "four_before": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 40,
+          "content_correct": 40,
+          "spoken_correct": 39,
+          "tokens_including_metadata": [
+            204,
+            224
+          ],
+          "oracle_span_correct": 41,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 3
+        },
+        "fourteen_after": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 38,
+          "content_correct": 38,
+          "spoken_correct": 37,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 39,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 5
+        },
+        "fourteen_split": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 35,
+          "content_correct": 35,
+          "spoken_correct": 34,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 36,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 0,
+          "spoken_losses_vs_current": 8
+        },
+        "fourteen_before": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 39,
+          "content_correct": 39,
+          "spoken_correct": 38,
+          "tokens_including_metadata": [
+            424,
+            444
+          ],
+          "oracle_span_correct": 40,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 1,
+          "spoken_losses_vs_current": 5
+        },
+        "neutral_split": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 40,
+          "content_correct": 40,
+          "spoken_correct": 39,
+          "tokens_including_metadata": [
+            338,
+            358
+          ],
+          "oracle_span_correct": 41,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0,
+          "spoken_gains_vs_current": 1,
+          "spoken_losses_vs_current": 4
+        },
+        "history_only": {
+          "total": 45,
+          "source_correct": 45,
+          "span_correct": 45,
+          "content_correct": 45,
+          "spoken_correct": 45,
+          "tokens_including_metadata": [
+            324,
+            324
+          ],
+          "oracle_span_correct": 45,
+          "oracle_superseded_span": 0,
+          "wrong_spoken_with_span_on_unanswerable": 0
+        }
+      },
+      "artifacts": {
+        "runs/receptionist-candidate-05/passage-context/report.json": "1f6e958ac0cb2c167b1588592bb84614d2ce02613d831c23c2ef2517f006b510",
+        "runs/receptionist-candidate-05/passage-context/traces.jsonl": "e2bdd45c82d962cfd6b897ed4f31147d251ed56db16cbeb7244e13360aa2a648",
+        "runs/receptionist-candidate-05/passage-oracle.json": "828b7fa24df26dcf80abfdf75da2af4797e3a01e742fe296605b45157b2da89b"
+      }
+    }
+  },
+  "status_swap": {
+    "recordings": 45,
+    "parent_both": {
+      "source_correct": 45,
+      "span_correct": 8,
+      "content_correct": 8,
+      "spoken_correct": 5
+    },
+    "candidate_both": {
+      "source_correct": 45,
+      "span_correct": 28,
+      "content_correct": 28,
+      "spoken_correct": 23
+    },
+    "parent": {
+      "first_current": {
+        "total": 45,
+        "source_correct": 45,
+        "span_correct": 22,
+        "content_correct": 22,
+        "spoken_correct": 22
+      },
+      "second_current": {
+        "total": 45,
+        "source_correct": 45,
+        "span_correct": 20,
+        "content_correct": 20,
+        "spoken_correct": 15
+      }
+    },
+    "candidate": {
+      "first_current": {
+        "total": 45,
+        "source_correct": 45,
+        "span_correct": 37,
+        "content_correct": 37,
+        "spoken_correct": 36
+      },
+      "second_current": {
+        "total": 45,
+        "source_correct": 45,
+        "span_correct": 32,
+        "content_correct": 32,
+        "spoken_correct": 27
+      }
+    }
+  },
+  "panels": {
+    "interventions": {
+      "scores": {
+        "current": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 82
+        },
+        "revision": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 82
+        },
+        "empty": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "irrelevant": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "archived": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "swap_descriptions": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 84
+        },
+        "missing_field": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 88
+        },
+        "both_versions_source_correct": 90,
+        "both_versions_span_correct": 84,
+        "both_versions_content_correct": 84,
+        "both_versions_spoken_correct": 78
+      },
+      "matched_trials": 630,
+      "changes": {
+        "source_correct": {
+          "unchanged": 630
+        },
+        "span_correct": {
+          "unchanged": 630
+        },
+        "spoken_correct": {
+          "unchanged": 630
+        }
+      },
+      "current_and_revision_utterances": {
+        "first_discrepancy": {
+          "spoken_correct": 164,
+          "transcript_differs_from_correct_plan": 6,
+          "evidence_span": 8,
+          "acoustic_request": 2
+        },
+        "correct_plans_with_transcript_errors": {
+          "Please use room two two nine.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 229.",
+              "codec": "Please use room 229.",
+              "generated": "Please use RUM 229."
+            },
+            "replay_transcripts": {
+              "Please use RIM 229.": 1
+            }
+          },
+          "Please use room three nine six.": {
+            "isolated_transcripts": {
+              "reference": "Please use Room 396.",
+              "codec": "Please use room 396.",
+              "generated": "Please use Room 396."
+            },
+            "replay_transcripts": {
+              "Please use ROM 396.": 3
+            }
+          },
+          "Please use room two nine three.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 293.",
+              "codec": "Please use room 293.",
+              "generated": "Please use ROM 293."
+            },
+            "replay_transcripts": {
+              "Please use ROM 293.": 1
+            }
+          },
+          "Please use room three eight six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 386.",
+              "codec": "Please use Room 386.",
+              "generated": "Please use room 386."
+            },
+            "replay_transcripts": {
+              "Please use ROM 386.": 1
+            }
+          }
+        }
+      }
+    },
+    "weekdays": {
+      "scores": {
+        "default": {
+          "total": 36,
+          "source_correct": 36,
+          "span_correct": 36,
+          "content_correct": 36,
+          "spoken_correct": 36
+        },
+        "exception": {
+          "total": 54,
+          "source_correct": 54,
+          "span_correct": 51,
+          "content_correct": 51,
+          "spoken_correct": 49
+        },
+        "handbooks": 9,
+        "five_day_groups": 18,
+        "all_five_days": {
+          "source_correct": 18,
+          "span_correct": 15,
+          "content_correct": 15,
+          "spoken_correct": 13
+        },
+        "request_slots_correct": 89,
+        "always_default_value_correct": 36,
+        "exact_span_given_correct_request_and_source": {
+          "correct": 87,
+          "total": 89
+        }
+      },
+      "matched_trials": 90,
+      "changes": {
+        "source_correct": {
+          "unchanged": 90
+        },
+        "span_correct": {
+          "unchanged": 90
+        },
+        "spoken_correct": {
+          "unchanged": 90
+        }
+      }
+    }
+  },
+  "development_gates": {
+    "improved_fourteen": true,
+    "improved_history": true,
+    "improved_status_pairs": true,
+    "both_revisions": true,
+    "empty_abstentions": true,
+    "weekdays": true
+  },
+  "voice_review": {
+    "scorecard": "experiments/scaling/receptionist/results/candidate-03-development.json",
+    "blind_key_sha256": "f5d5ca00b027a27aee4add0b8c301b274ce6f0095beaab7339828f3e0f1b2c85",
+    "voice_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "verdict_at_evaluation": "pending"
+  },
+  "scope": "Development recordings from one synthetic caller. The two context panels use 45 of the 90 ordinary recordings and nine fictional handbooks. Labels for each rule are explicit. Sealed test excluded.",
+  "paced": {
+    "interruption": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "4187c95042ee43f5a3621c5d481c7e6e",
+        "speech_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "stopped_by_client": true,
+        "frames": 159,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [
+          {
+            "old_epoch": 2,
+            "onset_sample": 107522,
+            "last_audible_sample": 109480,
+            "audible_overlap": true,
+            "stop_ms": 81.58
+          }
+        ],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "af1c83dba82da75996a893ad1568ee810b128214b5f4563af6eba61cd6f9651d"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "Please use room three eight seven."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 46,
+          "last_tick": 57
+        },
+        {
+          "planned": "Please use room three eight seven.",
+          "heard": "Please use room 387.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 91,
+          "last_tick": 114
+        }
+      ],
+      "correct_complete_replacement": true
+    },
+    "revisions": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "10e6de288fa74996898060d066e9e80f",
+        "speech_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 0,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at three ten p.m.",
+        "We open at eleven thirty a.m.",
+        "I don't know."
+      ],
+      "played": [
+        {
+          "planned": "We open at three ten p.m.",
+          "heard": "We open at 3.10 p.m.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 1,
+          "first_tick": 45,
+          "last_tick": 68
+        },
+        {
+          "planned": "We open at eleven thirty a.m.",
+          "heard": "We open at 11.30am.",
+          "source": "ea4e36fd0c72bfc8",
+          "version": 2,
+          "first_tick": 152,
+          "last_tick": 177
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": null,
+          "version": null,
+          "first_tick": 258,
+          "last_tick": 271
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "current",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "revised",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "empty",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    },
+    "passage_context": {
+      "development": true,
+      "browser": {
+        "kind": "finished",
+        "session": "73c121b045b842fda1e6a51100115dae",
+        "speech_sha256": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+        "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+        "grounding_checkpoints": {
+          "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+          "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "stopped_by_client": true,
+        "frames": 326,
+        "capture_contiguous": true,
+        "missing_mic_samples": 0,
+        "playout_misses": 0,
+        "late_packets": 0,
+        "compute_over_80ms": 1,
+        "corrections": [],
+        "audio_device": {
+          "baseLatency": 0.010041666666666667,
+          "outputLatency": 0.03,
+          "echoCancellation": true
+        },
+        "captured_question_sha256": [
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c",
+          "5f01f0f847d780071a06c63fb34b1ae6efbbcacde9fec7889d18d999ddbda73c"
+        ]
+      },
+      "expected": [
+        "We open at seven forty a.m.",
+        "I don't know.",
+        "We open at seven forty a.m."
+      ],
+      "played": [
+        {
+          "planned": "We open at seven forty a.m.",
+          "heard": "We open at 7.40 a.m.",
+          "source": "acb5cd5b9109d001",
+          "version": 201,
+          "first_tick": 47,
+          "last_tick": 71
+        },
+        {
+          "planned": "I don't know.",
+          "heard": "I don't know.",
+          "source": "acb5cd5b9109d001",
+          "version": 202,
+          "first_tick": 152,
+          "last_tick": 165
+        },
+        {
+          "planned": "We open at seven forty a.m.",
+          "heard": "We open at 7.40 a.m.",
+          "source": "acb5cd5b9109d001",
+          "version": 203,
+          "first_tick": 259,
+          "last_tick": 283
+        }
+      ],
+      "handbook_events": [
+        {
+          "kind": "handbook",
+          "profile": "fourteen_before",
+          "revision": 1,
+          "tick": 0
+        },
+        {
+          "kind": "handbook",
+          "profile": "history_only",
+          "revision": 4,
+          "tick": 106
+        },
+        {
+          "kind": "handbook",
+          "profile": "fourteen_after",
+          "revision": 7,
+          "tick": 213
+        }
+      ],
+      "identical_questions_captured": true,
+      "changes_applied_before_questions": true,
+      "correct_three_turns": true
+    }
+  },
+  "reader_language_transfer": {
+    "development_handbooks": 24,
+    "split": "development",
+    "mode": "known site/day/field; exact span or null on both revisions of the selected source",
+    "design_sha256": "c90adfb9e5b69df2ec33aac06de55f432879aeb6699289e86953f56d9d0a91d1",
+    "trace_sha256": "42bdb9b90477ee99c81d519464dbc55db2e9ef90ce49349ffeb6925c6e0c8b66",
+    "readers": {
+      "models/weights/receptionist-candidate-03/reader.pt": {
+        "sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+        "pairs": {
+          "supported": {
+            "pairs": 300,
+            "both_exact": 38
+          },
+          "supported/prefix": {
+            "pairs": 145,
+            "both_exact": 19
+          },
+          "supported/Up to date": {
+            "pairs": 105,
+            "both_exact": 13
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 105,
+            "both_exact": 16
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 90,
+            "both_exact": 9
+          },
+          "supported/suffix": {
+            "pairs": 155,
+            "both_exact": 19
+          },
+          "missing": {
+            "pairs": 60,
+            "both_exact": 0
+          },
+          "missing/suffix": {
+            "pairs": 25,
+            "both_exact": 0
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 30,
+            "both_exact": 0
+          },
+          "missing/prefix": {
+            "pairs": 35,
+            "both_exact": 0
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 15,
+            "both_exact": 0
+          },
+          "missing/Up to date": {
+            "pairs": 15,
+            "both_exact": 0
+          }
+        }
+      },
+      "models/weights/receptionist-candidate-04/reader.pt": {
+        "sha256": "cb4ef20849ad9d19817a676072730f6b4bb24f6da84d1a8dd9e63ed8c8103e04",
+        "pairs": {
+          "supported": {
+            "pairs": 300,
+            "both_exact": 38
+          },
+          "supported/prefix": {
+            "pairs": 145,
+            "both_exact": 19
+          },
+          "supported/Up to date": {
+            "pairs": 105,
+            "both_exact": 13
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 105,
+            "both_exact": 16
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 90,
+            "both_exact": 9
+          },
+          "supported/suffix": {
+            "pairs": 155,
+            "both_exact": 19
+          },
+          "missing": {
+            "pairs": 60,
+            "both_exact": 0
+          },
+          "missing/suffix": {
+            "pairs": 25,
+            "both_exact": 0
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 30,
+            "both_exact": 0
+          },
+          "missing/prefix": {
+            "pairs": 35,
+            "both_exact": 0
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 15,
+            "both_exact": 0
+          },
+          "missing/Up to date": {
+            "pairs": 15,
+            "both_exact": 0
+          }
+        }
+      },
+      "models/weights/receptionist-candidate-05/reader.pt": {
+        "sha256": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "pairs": {
+          "supported": {
+            "pairs": 300,
+            "both_exact": 81
+          },
+          "supported/prefix": {
+            "pairs": 145,
+            "both_exact": 65
+          },
+          "supported/Up to date": {
+            "pairs": 105,
+            "both_exact": 42
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 105,
+            "both_exact": 39
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 90,
+            "both_exact": 0
+          },
+          "supported/suffix": {
+            "pairs": 155,
+            "both_exact": 16
+          },
+          "missing": {
+            "pairs": 60,
+            "both_exact": 20
+          },
+          "missing/suffix": {
+            "pairs": 25,
+            "both_exact": 3
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 30,
+            "both_exact": 18
+          },
+          "missing/prefix": {
+            "pairs": 35,
+            "both_exact": 17
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 15,
+            "both_exact": 2
+          },
+          "missing/Up to date": {
+            "pairs": 15,
+            "both_exact": 0
+          }
+        }
+      }
+    }
+  },
+  "crossed_reader_language_transfer": {
+    "development_handbooks": 24,
+    "crossed_all_wordings_and_positions": true,
+    "split": "development",
+    "mode": "known site/day/field; exact span or null on both revisions of the selected source",
+    "design_sha256": "c90adfb9e5b69df2ec33aac06de55f432879aeb6699289e86953f56d9d0a91d1",
+    "trace_sha256": "70d74a8fe9709d8b9e2d7259775ed31e90b2bbc092ca0929e330c29180a213d2",
+    "readers": {
+      "models/weights/receptionist-candidate-03/reader.pt": {
+        "sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+        "pairs": {
+          "supported": {
+            "pairs": 1800,
+            "both_exact": 232
+          },
+          "supported/prefix": {
+            "pairs": 900,
+            "both_exact": 123
+          },
+          "supported/Up to date": {
+            "pairs": 600,
+            "both_exact": 91
+          },
+          "supported/suffix": {
+            "pairs": 900,
+            "both_exact": 109
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 600,
+            "both_exact": 79
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 600,
+            "both_exact": 62
+          },
+          "missing": {
+            "pairs": 360,
+            "both_exact": 0
+          },
+          "missing/prefix": {
+            "pairs": 180,
+            "both_exact": 0
+          },
+          "missing/Up to date": {
+            "pairs": 120,
+            "both_exact": 0
+          },
+          "missing/suffix": {
+            "pairs": 180,
+            "both_exact": 0
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 120,
+            "both_exact": 0
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 120,
+            "both_exact": 0
+          }
+        }
+      },
+      "models/weights/receptionist-candidate-05/reader.pt": {
+        "sha256": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+        "pairs": {
+          "supported": {
+            "pairs": 1800,
+            "both_exact": 536
+          },
+          "supported/prefix": {
+            "pairs": 900,
+            "both_exact": 428
+          },
+          "supported/Up to date": {
+            "pairs": 600,
+            "both_exact": 253
+          },
+          "supported/suffix": {
+            "pairs": 900,
+            "both_exact": 108
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 600,
+            "both_exact": 266
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 600,
+            "both_exact": 17
+          },
+          "missing": {
+            "pairs": 360,
+            "both_exact": 71
+          },
+          "missing/prefix": {
+            "pairs": 180,
+            "both_exact": 65
+          },
+          "missing/Up to date": {
+            "pairs": 120,
+            "both_exact": 0
+          },
+          "missing/suffix": {
+            "pairs": 180,
+            "both_exact": 6
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 120,
+            "both_exact": 6
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 120,
+            "both_exact": 65
+          }
+        }
+      },
+      "gold sentence status": {
+        "sha256": "3af0649bc3c1fac2e02f6ad3b0a1fc44b06961df62be73294f64b5d5d74bb1bd",
+        "pairs": {
+          "supported": {
+            "pairs": 1800,
+            "both_exact": 1343
+          },
+          "supported/prefix": {
+            "pairs": 900,
+            "both_exact": 640
+          },
+          "supported/Up to date": {
+            "pairs": 600,
+            "both_exact": 469
+          },
+          "supported/suffix": {
+            "pairs": 900,
+            "both_exact": 703
+          },
+          "supported/Still applicable to visitors": {
+            "pairs": 600,
+            "both_exact": 448
+          },
+          "supported/Replaces the previous edition": {
+            "pairs": 600,
+            "both_exact": 426
+          },
+          "missing": {
+            "pairs": 360,
+            "both_exact": 8
+          },
+          "missing/prefix": {
+            "pairs": 180,
+            "both_exact": 5
+          },
+          "missing/Up to date": {
+            "pairs": 120,
+            "both_exact": 0
+          },
+          "missing/suffix": {
+            "pairs": 180,
+            "both_exact": 3
+          },
+          "missing/Still applicable to visitors": {
+            "pairs": 120,
+            "both_exact": 8
+          },
+          "missing/Replaces the previous edition": {
+            "pairs": 120,
+            "both_exact": 0
+          }
+        }
+      }
+    }
+  },
+  "development_gates_pass": true
+}

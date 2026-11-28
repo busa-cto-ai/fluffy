@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "arm": "paired",
+    "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+    "bank": "5df5aff887041bd563eff8eb32e0f06cb9723407531b1c4aa631d59567328556",
+    "trainer": "fe7440055972114958543f05c4fb79318697e36f464ee3abcd9f630bb27dcb9b",
+    "protocol": "b3cfa0d1f38d9b92f6b8394cf00598d48fbf0df02c3e44a9934dfa8ab45edfda",
+    "rehearsal": "122d553e332c29f3800adfc0aca5dc907d08f1bf6f13dfab15659c8f1075144a",
+    "background": "74876cfb2800fbdda98ed2ab9969fc890e4754b1a9a5809cfc1121d5cde6c46d"
+  },
+  "updates": 8000,
+  "sampling": "48 new sentence pairs, 48 prior positives, 48 background",
+  "trainable_parameters": 4614,
+  "changed": [
+    "binding.status.weight",
+    "binding.status.bias",
+    "binding.field.weight",
+    "binding.field.bias"
+  ],
+  "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+  "checkpoint_step": 8000,
+  "training_books": 384
+}

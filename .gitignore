@@ -8,6 +8,7 @@ __pycache__/
 runs/
 /work/
 /results/
+/models/weights/
 
 # Keep recipes, manifests and reviewed reports in Git. Ignore bulk artifacts
 # wherever they are produced. Add narrow exceptions for published fixtures.
@@ -32,8 +33,10 @@ runs/
 
 # Small WAV inputs used by the versioned datasets and experiment panels.
 *.wav
-!/datasets/**/*.wav
-!/experiments/*/*/data/**/*.wav
+!/datasets/evidence-panel/*.wav
+!/datasets/evidence-panel-openai-v1/*.wav
+!/experiments/phase_a/*/data/**/*.wav
+!/experiments/phase_b/*/data/**/*.wav
 experiments/**/data/local/
 experiments/**/results/*/timing.json
 

@@ -1,0 +1,61 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scope": "native",
+    "grace": 2,
+    "script": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "generator": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+    "asr": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066"
+  },
+  "counts": {
+    "opening": {
+      "recordings": 2,
+      "current_spoke_value": 2,
+      "current_hours": 0,
+      "current_looked_up": 2,
+      "empty_abstained": 2,
+      "all_editions": 2,
+      "all_one_lookup": 2
+    },
+    "closing": {
+      "recordings": 2,
+      "current_spoke_value": 2,
+      "current_hours": 0,
+      "current_looked_up": 2,
+      "empty_abstained": 2,
+      "all_editions": 2,
+      "all_one_lookup": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "field-paired-0-0-0-af_aoede-0",
+      "field": "opening",
+      "input": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+      "record": "1bbd4bcf3812fa0589c7328e489c264f93df966f69bd787ea5a76d41cf7a334a"
+    },
+    {
+      "id": "field-paired-0-0-0-af_aoede-1",
+      "field": "closing",
+      "input": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+      "record": "e0fed8f325a4c34142a50fbbd9355bcbfe25ec92ba3cf830ec1e76c87f67da91"
+    },
+    {
+      "id": "field-paired-1-0-0-af_sarah-1",
+      "field": "closing",
+      "input": "1624f86d5031b4522e0b3cbd821b328375f0b1328a16344f21c19e5e0a1f31a6",
+      "record": "27b0cac7ee0d6528ce8d796c12bb4b67bb2f95614fcc2ba629b81b6f08caf596"
+    },
+    {
+      "id": "field-paired-2-0-0-af_aoede-0",
+      "field": "opening",
+      "input": "b3def2314f67c7cce6d661cc6752a252c01a009aa5c81bc060348d0e9bc81536",
+      "record": "e8409fe680638ff0ebc02ff71e2b24e9606284c5fc72af13f9c0582a0fd85a7c"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "conditions": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "2c3803847abae2f2e94afdc80ffaa68489bf3bdf9f753f8ea20cf6facd12b0ed",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "code": "e2bb52eb4aa581ce2e430597e8150cf30396ae0981e2e4072849b637eeebb332",
+    "design": {
+      "train_start": 1100000,
+      "train_books": 384,
+      "development_start": 1200000,
+      "development_books": 96,
+      "spoken_start": 1300000,
+      "spoken_books": 9,
+      "updates": 10000,
+      "seed": 24839,
+      "train_decisions": [
+        [
+          [
+            "The desk rejected the request to withdraw this active notice",
+            "The desk accepted the request to withdraw this active notice"
+          ],
+          [
+            "The desk accepted the request to restore this retired notice",
+            "The desk rejected the request to restore this retired notice"
+          ]
+        ],
+        [
+          [
+            "The proposal to suspend this live listing did not pass",
+            "The proposal to suspend this live listing passed"
+          ],
+          [
+            "The proposal to reactivate this suspended listing passed",
+            "The proposal to reactivate this suspended listing did not pass"
+          ]
+        ],
+        [
+          [
+            "Staff voted against taking this current notice out of effect",
+            "Staff voted for taking this current notice out of effect"
+          ],
+          [
+            "Staff voted for putting this lapsed notice back into effect",
+            "Staff voted against putting this lapsed notice back into effect"
+          ]
+        ],
+        [
+          [
+            "Withdrawal of the active instruction was vetoed",
+            "Withdrawal of the active instruction was authorized"
+          ],
+          [
+            "Restoration of the inactive instruction was authorized",
+            "Restoration of the inactive instruction was vetoed"
+          ]
+        ],
+        [
+          [
+            "An order voiding this entry was overturned",
+            "An order voiding this entry was upheld"
+          ],
+          [
+            "An order reinstating this entry was upheld",
+            "An order reinstating this entry was overturned"
+          ]
+        ],
+        [
+          [
+            "The effort to remove the current rule failed",
+            "The effort to remove the current rule succeeded"
+          ],
+          [
+            "The effort to revive the retired rule succeeded",
+            "The effort to revive the retired rule failed"
+          ]
+        ],
+        [
+          [
+            "Permission to end the active listing was refused",
+            "Permission to end the active listing was given"
+          ],
+          [
+            "Permission to renew the expired listing was given",
+            "Permission to renew the expired listing was refused"
+          ]
+        ],
+        [
+          [
+            "Management reversed its ruling that this item was invalid",
+            "Management confirmed its ruling that this item was invalid"
+          ],
+          [
+            "Management confirmed its ruling that this item was valid",
+            "Management reversed its ruling that this item was valid"
+          ]
+        ]
+      ],
+      "development_decisions": [
+        [
+          [
+            "The motion to repeal this standing instruction lost",
+            "The motion to repeal this standing instruction carried"
+          ],
+          [
+            "The motion to reinstate this rescinded instruction carried",
+            "The motion to reinstate this rescinded instruction lost"
+          ]
+        ],
+        [
+          [
+            "The branch declined to cancel the standing arrangement",
+            "The branch agreed to cancel the standing arrangement"
+          ],
+          [
+            "The branch agreed to bring back the cancelled arrangement",
+            "The branch declined to bring back the cancelled arrangement"
+          ]
+        ],
+        [
+          [
+            "The review board blocked removal of the existing entry",
+            "The review board endorsed removal of the existing entry"
+          ],
+          [
+            "The review board endorsed renewal of the defunct entry",
+            "The review board blocked renewal of the defunct entry"
+          ]
+        ],
+        [
+          [
+            "The attempt to scrap the active notice was unsuccessful",
+            "The attempt to scrap the active notice was successful"
+          ],
+          [
+            "The attempt to reinstate the withdrawn notice was successful",
+            "The attempt to reinstate the withdrawn notice was unsuccessful"
+          ]
+        ],
+        [
+          [
+            "The withdrawal order has been struck down",
+            "The withdrawal order has been ratified"
+          ],
+          [
+            "The reinstatement order has been ratified",
+            "The reinstatement order has been struck down"
+          ]
+        ],
+        [
+          [
+            "The desk considered ending the current rule and decided against it",
+            "The desk considered ending the current rule and decided to do so"
+          ],
+          [
+            "The desk considered reviving the defunct rule and decided to do so",
+            "The desk considered reviving the defunct rule and decided against it"
+          ]
+        ]
+      ]
+    },
+    "prose_generator": "75d6c571679b3e7910f3f97fb9486e07fc6280e018c9c1cd0a102472e57a17a9",
+    "prose_forms": "55d0fd9d50b37b8b4002810535cee56806ef554efab5f6733b0201f894b05434",
+    "generator": "a17c6c7d2f72e23673cd2cdc65dfb3a469f5e1344c7562458f76bfd2aef59c87",
+    "inputs": {
+      "opening": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+      "closing": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+      "room": "9a0e067d2a21bc3a322e078147d5d737e269c906d654c52be48cf58d75690771",
+      "hours": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f"
+    }
+  },
+  "scores": {
+    "decisions": {
+      "all": {
+        "turns": 180,
+        "supported": 42,
+        "unsupported": 138,
+        "bound": 180,
+        "requested": 180,
+        "exact_spans": 96,
+        "spoken": 110,
+        "joint": 96,
+        "exact_transcript": 110,
+        "matches_plan": 180,
+        "unsupported_value": 34,
+        "false_abstention": 36
+      },
+      "opening": {
+        "turns": 45,
+        "supported": 10,
+        "unsupported": 35,
+        "bound": 45,
+        "requested": 45,
+        "exact_spans": 23,
+        "spoken": 23,
+        "joint": 23,
+        "exact_transcript": 23,
+        "matches_plan": 45,
+        "unsupported_value": 13,
+        "false_abstention": 9
+      },
+      "closing": {
+        "turns": 45,
+        "supported": 10,
+        "unsupported": 35,
+        "bound": 45,
+        "requested": 45,
+        "exact_spans": 28,
+        "spoken": 28,
+        "joint": 28,
+        "exact_transcript": 28,
+        "matches_plan": 45,
+        "unsupported_value": 7,
+        "false_abstention": 10
+      },
+      "room": {
+        "turns": 45,
+        "supported": 18,
+        "unsupported": 27,
+        "bound": 45,
+        "requested": 45,
+        "exact_spans": 25,
+        "spoken": 25,
+        "joint": 25,
+        "exact_transcript": 25,
+        "matches_plan": 45,
+        "unsupported_value": 7,
+        "false_abstention": 13
+      },
+      "hours": {
+        "turns": 45,
+        "supported": 4,
+        "unsupported": 41,
+        "bound": 45,
+        "requested": 45,
+        "exact_spans": 20,
+        "spoken": 34,
+        "joint": 20,
+        "exact_transcript": 34,
+        "matches_plan": 45,
+        "unsupported_value": 7,
+        "false_abstention": 4
+      },
+      "complete": {
+        "books": 9,
+        "books_exact": 0,
+        "editions": 45,
+        "editions_exact": 14
+      }
+    },
+    "paragraphs": {
+      "all": {
+        "turns": 108,
+        "supported": 57,
+        "unsupported": 51,
+        "bound": 108,
+        "requested": 108,
+        "exact_spans": 71,
+        "spoken": 76,
+        "joint": 71,
+        "exact_transcript": 76,
+        "matches_plan": 108,
+        "unsupported_value": 5,
+        "false_abstention": 27
+      },
+      "opening": {
+        "turns": 27,
+        "supported": 15,
+        "unsupported": 12,
+        "bound": 27,
+        "requested": 27,
+        "exact_spans": 17,
+        "spoken": 17,
+        "joint": 17,
+        "exact_transcript": 17,
+        "matches_plan": 27,
+        "unsupported_value": 1,
+        "false_abstention": 9
+      },
+      "closing": {
+        "turns": 27,
+        "supported": 15,
+        "unsupported": 12,
+        "bound": 27,
+        "requested": 27,
+        "exact_spans": 22,
+        "spoken": 22,
+        "joint": 22,
+        "exact_transcript": 22,
+        "matches_plan": 27,
+        "unsupported_value": 0,
+        "false_abstention": 5
+      },
+      "room": {
+        "turns": 27,
+        "supported": 15,
+        "unsupported": 12,
+        "bound": 27,
+        "requested": 27,
+        "exact_spans": 18,
+        "spoken": 18,
+        "joint": 18,
+        "exact_transcript": 18,
+        "matches_plan": 27,
+        "unsupported_value": 3,
+        "false_abstention": 6
+      },
+      "hours": {
+        "turns": 27,
+        "supported": 12,
+        "unsupported": 15,
+        "bound": 27,
+        "requested": 27,
+        "exact_spans": 14,
+        "spoken": 19,
+        "joint": 14,
+        "exact_transcript": 19,
+        "matches_plan": 27,
+        "unsupported_value": 1,
+        "false_abstention": 7
+      },
+      "complete": {
+        "books": 9,
+        "books_exact": 0,
+        "editions": 27,
+        "editions_exact": 12
+      }
+    }
+  },
+  "books": {
+    "1300000": "0a09193b70fd5f465b54bcc5009c7ea14e95027f38232cecb997d01b78993b01",
+    "1300002": "6f08e3670cc3ccbd1a3286778908480f3008e6a0d21b88a36ed9fae7523fad84",
+    "1300004": "8bb6bf2cf83534cf925ece5d0a7251d7b839829be4edd5e4b9cb2451973e8aa6",
+    "1300006": "559780cb97efd30ff1ca90f928464bb9d7176dcea807f7afc658a77006c088c0",
+    "1300008": "65df57afd27a1dc314de79d764a5f754f58fabb7574ffcda744c1aecb00b71c8",
+    "1300010": "db7cc71df559db44da849091e4d47506e5f9461e1b2772bb4cfea96f4ce9121c",
+    "1300012": "058794c032045cd2efb3c409ec8124be2e24b70aea7d190e73a73bddb31dcd5a",
+    "1300014": "404c3c34c36504b8fd21dd0f9c3de64198d6cbe6ff63f49c82e415587eaa1552",
+    "1300016": "b36e84365a75826c871967b095b1348dfbc79443976cc4eaf38529dc116e00ef",
+    "1310000": "d169334884c283017d8ed84f8100073f7b6d3ea73c43ca900c9636617ce1c3b2",
+    "1310002": "e90d42742eac21b93cab2a5ee80aa4bc4c67d5ac04459c07aa418568de396b7b",
+    "1310004": "5eb9f4bd6405f53d225753cf0377b4eb33c81b76e2f43d05eade522faeaa13c0",
+    "1310006": "41d6a76dd5437cb6c4ac1d2dfff1ebb507dd1a4773c4f0c9ea788e8b1b894eba",
+    "1310008": "d51d0a496d40685d229523efdabfdedb5c5956139ef548f770db40d846a6178a",
+    "1310010": "364ad02146249bc1bdcabce14299a29bf71acc7b67e8ed878da4af93df2b936a",
+    "1310012": "f055c3ae482c446ecaf1524bf7fe5a75785aef86b3269d7c5706637d02ffb129",
+    "1310014": "99d7b9627a03ef8f08f5289ee78f5c667c0f0dfc37847262baced14a61cd6320",
+    "1310016": "41b2d415b5295da0914f894d7dd9958fafb478dea4590bb47a884aa3d0f3d8b0"
+  }
+}

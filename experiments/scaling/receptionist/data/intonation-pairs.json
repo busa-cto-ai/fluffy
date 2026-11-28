@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "single_voice": "kokoro-v1.0/af_heart",
+  "purpose": "Isolate how terminal question punctuation changes the same word sequence in the reference voice. The existing 3505 acoustic targets contain no such matched pair.",
+  "assignments": "Use 256 new training texts and 64 independent calibration texts, rendered with both period and question mark. Half in each group use training-inventory room numbers without weekday, organization or handbook identity. The other half are ordinary confirmation phrases. Calibration uses different sentence prefixes. Screen complete texts against previous acoustic and timing training and the published pitch panels.",
+  "admission": "24 kHz mono PCM16, teacher phoneme alignment, corrected American-English lexicon, a 500 ms digital-silence tail, independent SHA-256 manifest per split.",
+  "qualification": "Count every pair. A training target is informative for the pitch-direction diagnostic if clean references and the frozen Mimi training-code reconstruction both change by at least one semitone in the same direction. Both rising and falling contrasts qualify. Use the same terminal movement measurement as the original confirmation panel.",
+  "baseline": "Before a new pitch fit, run the candidate 03 renderer on all calibration texts and score its direction on every informative, measurable pair. Keep final-test audio reserved."
+}

@@ -1,0 +1,53 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "files": {
+      "field-authority.json": "188df2ef690bbede48bf469cb7423e12c4f54a36d0706d7f3b2263c8ba66b49f",
+      "authority_replay.py": "4f264d3c2cff57ff11c726e73fbf58870e5ae19d231db6de9ae2977348111d23",
+      "field_authority.py": "04f1145840624cae32e93f4c399249bf3d0d83a7d4f9547cacb741f2f75f720f",
+      "manifest.json": "0d14030e98381e684e9863e81a0a60071579574f8b76788e1c92b0ef0d3ec2ed"
+    }
+  },
+  "conditions": {
+    "current": {
+      "calls": 30,
+      "bound": 30,
+      "exact": 25,
+      "audible": 25,
+      "joint": 25
+    },
+    "retired": {
+      "calls": 30,
+      "bound": 30,
+      "exact": 5,
+      "audible": 5,
+      "joint": 5
+    },
+    "only-requested": {
+      "calls": 30,
+      "bound": 30,
+      "exact": 25,
+      "audible": 25,
+      "joint": 25
+    },
+    "except-requested": {
+      "calls": 30,
+      "bound": 30,
+      "exact": 8,
+      "audible": 8,
+      "joint": 8
+    }
+  },
+  "complete": {
+    "recordings": 30,
+    "all_edits": 0,
+    "opening": 0,
+    "closing": 0,
+    "room": 0
+  }
+}

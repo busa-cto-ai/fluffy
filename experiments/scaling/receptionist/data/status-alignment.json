@@ -1,0 +1,41 @@
+{
+  "parent_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "fit": {"start": 180000, "episodes": 512, "markers": [
+    ["{actor} still endorses this {entry}", "{actor} once endorsed this {entry}"],
+    ["{actor} continues to use this {entry}", "{actor} has ceased using this {entry}"],
+    ["This {entry} governs visits today", "This {entry} governed visits in the past"],
+    ["This {entry} has taken the place of the old one", "A newer {entry} has taken the place of this one"],
+    ["This {entry} has never been revoked", "This {entry} has been revoked"],
+    ["Keep using this {entry}", "Stop using this {entry}"],
+    ["This {entry} is binding on {actor}", "This {entry} is no longer binding on {actor}"],
+    ["Use this {entry} from today onward", "This {entry} was used only until yesterday"],
+    ["This {entry} remains on the books", "This {entry} has been taken off the books"],
+    ["This {entry} is the replacement", "This {entry} needed replacement and was replaced"],
+    ["Consult this {entry} for your visit", "Disregard this {entry} for your visit"],
+    ["This {entry} is still being enforced", "This {entry} is no longer being enforced"],
+    ["This {entry} is in use", "This {entry} fell out of use"],
+    ["{actor} gives this {entry} precedence", "{actor} no longer gives this {entry} precedence"],
+    ["This {entry} is authorized for visits starting today", "This {entry} was authorized for visits ending yesterday"],
+    ["{actor} has kept this {entry} in effect", "{actor} has allowed this {entry} to expire"]
+  ]},
+  "calibration": {"start": 190000, "episodes": 64, "markers": [
+    ["Staff act on this notice", "Staff no longer act on this notice"],
+    ["This notice is in operation today", "This notice stopped operating yesterday"],
+    ["The desk now directs visitors by this rule", "The desk formerly directed visitors by this rule"],
+    ["This directive took over from the former one", "This directive gave way to the later one"]
+  ]},
+  "confirmation": {"start": 200000, "episodes": 120, "markers": [
+    ["This instruction has standing", "This instruction has lost its standing"],
+    ["The desk is sticking with this arrangement", "The desk has moved on from this arrangement"],
+    ["This version overrides the earlier decision", "The later decision overrides this version"],
+    ["This notice is the one to go by", "This notice used to be the one to go by"],
+    ["Visitors should observe this direction", "Visitors should disregard this direction"],
+    ["This directive carries the director's approval", "The director has rescinded approval for this directive"]
+  ]},
+  "seed": 48502,
+  "steps": 6000,
+  "interval": 500,
+  "selection": "First minimize the worst drop in supported exact span rate against the frozen rehearsal reader on the separate archive and ordinary calibration controls. Then maximize the mean of supported exact and missing abstention rates on paired wording calibration. Step zero is eligible.",
+  "supervision": "Train on both status swaps of the same synthetic case. Distill sentence decisions from a frozen reader seeing the same facts labeled Current and Superseded, where its argmax agrees with the gold sentence. Supervise sentence choice and obsolete status directly. Rehearse archive and ordinary examples from the earlier training partition.",
+  "verification": "Reserve all confirmation templates and development identities before fitting. Count a paired success only when both contradictory editions are read correctly. Repeat the existing 72 revision and 90 ordinary audio replays with frozen voice and retrieval. Keep the final test sealed."
+}

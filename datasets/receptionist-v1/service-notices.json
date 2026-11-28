@@ -1,0 +1,56 @@
+{
+  "split": "external-development",
+  "language": "en",
+  "retrieved": "2026-11-28",
+  "scope": "Each trial asks for a clock time within the excerpt's stated service, day, season or holiday period. Days use Monday=0. Each query lists the day and the zero-based opening and closing clock occurrences. A null means no supported numeric answer in the excerpt. Closed and unstated are distinguished in the annotations. No source enters reader training.",
+  "sources": [
+    {
+      "id": "saltash", "site": "library", "locator": "Saltash Town Council, Library Hub operating-hours resolution, September 2025 agenda pack",
+      "url": "https://modern.saltash.gov.uk/documents/g1571/Public%20reports%20pack%2004th-Sep-2025%2019.00%20Saltash%20Town%20Council.pdf?T=10",
+      "body": "with the opening time adjusted from 10:00 AM to 9:30 AM on Monday, Tuesday, Thursday, and Friday",
+      "clocks": ["10:00", "09:30"], "queries": [[0,1,null]], "closed_days": []
+    },
+    {
+      "id": "milton-keynes", "site": "library", "locator": "Central Library, Christmas 2026 closure and reopening",
+      "url": "https://www.milton-keynes.gov.uk/libraries/library-info/library-hours",
+      "body": "Central Library will close at 12pm on Thursday 24 December 2026 and reopen at 9am on Tuesday 29 December 2026",
+      "clocks": ["12:00", "09:00"], "queries": [[3,null,0],[1,1,null]], "closed_days": []
+    },
+    {
+      "id": "dorset", "site": "library", "locator": "Upton Library, new opening hours, first four weekday rows",
+      "url": "https://www.dorsetcouncil.gov.uk/w/new-library-opening-hours",
+      "body": "Monday: 2pm to 5pm\nTuesday: 10am to 1pm\nWednesday: Midday to 6pm\nThursday: Closed",
+      "clocks": ["14:00","17:00","10:00","13:00","12:00","18:00"], "queries": [[0,0,1],[1,2,3],[2,4,5],[3,null,null]], "closed_days": [3]
+    },
+    {
+      "id": "manchester", "site": "library", "locator": "New Moston Library weekday rows",
+      "url": "https://www.manchester.gov.uk/libraries/opening-times-for-all-manchester-libraries",
+      "body": "Monday 1pm to 5pm\nTuesday 10am to 2pm\nWednesday 10am to 6pm\nThursday 10am to 5pm\nFriday Closed",
+      "clocks": ["13:00","17:00","10:00","14:00","10:00","18:00","10:00","17:00"], "queries": [[0,0,1],[1,2,3],[2,4,5],[3,6,7],[4,null,null]], "closed_days": [4]
+    },
+    {
+      "id": "haddonfield", "site": "library", "locator": "Updated Library Hours, January 2024",
+      "url": "https://www.haddonfieldlibrary.org/post/updated-library-hours",
+      "body": "Beginning January 1, 2024 the library will operate from 10AM to 5PM on Wednesdays and Fridays",
+      "clocks": ["10:00","17:00"], "queries": [[2,0,1]], "closed_days": []
+    },
+    {
+      "id": "rocky-mountain", "site": "office", "locator": "National Park Service, Rocky Mountain National Park Information Office telephone service, summer",
+      "url": "https://www.nps.gov/romo/planyourvisit/basicinfo.htm?fullweb=1",
+      "body": "During summer, the office is open from 8 am to 4 pm daily.",
+      "clocks": ["08:00","16:00"], "queries": [[4,0,1]], "closed_days": []
+    },
+    {
+      "id": "open-university", "site": "library", "locator": "Staff Library checklist, Opening hours and support",
+      "url": "https://university.open.ac.uk/library-research-support/researcher-skills/staff-library-checklist",
+      "body": "The Library building is open from Monday to Friday, 09:00-17:00.",
+      "clocks": ["09:00","17:00"], "queries": [[1,0,1]], "closed_days": []
+    },
+    {
+      "id": "exeter", "site": "library", "locator": "St Luke’s Library photo tour, staffed helpdesk on level 0",
+      "url": "https://libguides.exeter.ac.uk/libraries/lukeslib",
+      "body": "Library Helpdesk on level 0 is staffed 09:00 - 17:00 Monday to Friday.",
+      "clocks": ["09:00","17:00"], "queries": [[3,0,1]], "closed_days": []
+    }
+  ]
+}

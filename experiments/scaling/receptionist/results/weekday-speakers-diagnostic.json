@@ -1,0 +1,166 @@
+{
+  "parent": {
+    "trace": "ba872c4de6f94c9ce8d47ae82077be91687db87d077fe7b1d890698cf821e20f",
+    "components": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scores": {
+      "all": {
+        "recordings": 48,
+        "day_correct": 37,
+        "supported": 144,
+        "supported_spoken": 53,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 34,
+        "empty_abstention": 48
+      },
+      "af_sarah": {
+        "recordings": 24,
+        "day_correct": 13,
+        "supported": 72,
+        "supported_spoken": 19,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 16,
+        "empty_abstention": 24
+      },
+      "am_adam": {
+        "recordings": 24,
+        "day_correct": 24,
+        "supported": 72,
+        "supported_spoken": 34,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 18,
+        "empty_abstention": 24
+      }
+    }
+  },
+  "familiar-final": {
+    "trace": "6bfaae109c4c06668f6bc4f9870cd945aa00a7f9239216ee92b6e8845851639d",
+    "components": {
+      "listener": "bf1a9f10499caa0407b8f53438db6bd7e36f1ab1144792b0abdaed1c2a0670e7",
+      "reader": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scores": {
+      "all": {
+        "recordings": 48,
+        "day_correct": 43,
+        "supported": 144,
+        "supported_spoken": 60,
+        "gained_spoken": 11,
+        "lost_spoken": 4,
+        "requested_deleted_abstention": 36,
+        "empty_abstention": 48
+      },
+      "af_sarah": {
+        "recordings": 24,
+        "day_correct": 19,
+        "supported": 72,
+        "supported_spoken": 26,
+        "gained_spoken": 11,
+        "lost_spoken": 4,
+        "requested_deleted_abstention": 18,
+        "empty_abstention": 24
+      },
+      "am_adam": {
+        "recordings": 24,
+        "day_correct": 24,
+        "supported": 72,
+        "supported_spoken": 34,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 18,
+        "empty_abstention": 24
+      }
+    }
+  },
+  "varied-final": {
+    "trace": "e5a3c9f53994a1c9e63631a17aacbe29bc48b326854d06595fec8ec84140522b",
+    "components": {
+      "listener": "cb30b693abb7ced538ca4a0f9ec4b2092f457870ee61ec822b58ee2f60b8c535",
+      "reader": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scores": {
+      "all": {
+        "recordings": 48,
+        "day_correct": 35,
+        "supported": 144,
+        "supported_spoken": 52,
+        "gained_spoken": 0,
+        "lost_spoken": 1,
+        "requested_deleted_abstention": 34,
+        "empty_abstention": 48
+      },
+      "af_sarah": {
+        "recordings": 24,
+        "day_correct": 11,
+        "supported": 72,
+        "supported_spoken": 18,
+        "gained_spoken": 0,
+        "lost_spoken": 1,
+        "requested_deleted_abstention": 16,
+        "empty_abstention": 24
+      },
+      "am_adam": {
+        "recordings": 24,
+        "day_correct": 24,
+        "supported": 72,
+        "supported_spoken": 34,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 18,
+        "empty_abstention": 24
+      }
+    }
+  },
+  "localization-localized": {
+    "trace": "51fca7188072481f55a9f53bd00673ae3565febdf4c476d7a2afa1c15cb09192",
+    "components": {
+      "listener": "84b1bfa0130c372eb6543edcf5e2b19ee411407188fc5460604f5ee350e53535",
+      "reader": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scores": {
+      "all": {
+        "recordings": 48,
+        "day_correct": 35,
+        "supported": 144,
+        "supported_spoken": 52,
+        "gained_spoken": 0,
+        "lost_spoken": 1,
+        "requested_deleted_abstention": 34,
+        "empty_abstention": 48
+      },
+      "af_sarah": {
+        "recordings": 24,
+        "day_correct": 11,
+        "supported": 72,
+        "supported_spoken": 18,
+        "gained_spoken": 0,
+        "lost_spoken": 1,
+        "requested_deleted_abstention": 16,
+        "empty_abstention": 24
+      },
+      "am_adam": {
+        "recordings": 24,
+        "day_correct": 24,
+        "supported": 72,
+        "supported_spoken": 34,
+        "gained_spoken": 0,
+        "lost_spoken": 0,
+        "requested_deleted_abstention": 18,
+        "empty_abstention": 24
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "call_traces": {
+    "single": "a8566c37f892213792f09d2e8bd5d9c80c9940cb13f73e00b21f7295ce643080",
+    "telephone": "ec116c8a5845810cdaca0e3ebb8e2053b20a545cf544973c631986478fcf289b"
+  },
+  "reference": "f1b67d4854c079c18570aa9c4ec2583f07f67c4de19c8871e64497577e37551e",
+  "renderer": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+  "reference_voice": "af_heart",
+  "phrases": "f4113cde8935d91d004281a2aa6513f18a12e137a6b04067e100059293e7cddd",
+  "counts": {
+    "single": {
+      "requests": 52,
+      "single_turn": 52,
+      "whisper_matches_plan": 52
+    },
+    "telephone": {
+      "requests": 210,
+      "single_turn": 210,
+      "whisper_matches_plan": 210
+    }
+  },
+  "matched_phrases": {
+    "single": {
+      "renderer": {
+        "duration_ratio": {
+          "n": 20,
+          "median": 0.9900696536144578
+        },
+        "f0_contour_correlation": {
+          "n": 20,
+          "median": 0.7397299437804875
+        },
+        "aligned_mel_db": {
+          "n": 20,
+          "median": 6.498502518167022
+        },
+        "median_f0_error_semitones": {
+          "n": 20,
+          "median": -0.11161543830927467
+        }
+      },
+      "codec": {
+        "duration_ratio": {
+          "n": 20,
+          "median": 1.0
+        },
+        "f0_contour_correlation": {
+          "n": 20,
+          "median": 0.7868051190461618
+        },
+        "aligned_mel_db": {
+          "n": 20,
+          "median": 6.072096258480405
+        },
+        "median_f0_error_semitones": {
+          "n": 20,
+          "median": -0.037198580355092936
+        }
+      }
+    },
+    "abstention": {
+      "renderer": {
+        "duration_ratio": {
+          "n": 1,
+          "median": 0.9558823529411765
+        },
+        "f0_contour_correlation": {
+          "n": 1,
+          "median": 0.7858343235457347
+        },
+        "aligned_mel_db": {
+          "n": 1,
+          "median": 13.747073590271306
+        },
+        "median_f0_error_semitones": {
+          "n": 1,
+          "median": -0.08441332920626543
+        }
+      },
+      "codec": {
+        "duration_ratio": {
+          "n": 1,
+          "median": 0.9558823529411765
+        },
+        "f0_contour_correlation": {
+          "n": 1,
+          "median": 0.7928117652158448
+        },
+        "aligned_mel_db": {
+          "n": 1,
+          "median": 13.565592084219464
+        },
+        "median_f0_error_semitones": {
+          "n": 1,
+          "median": -0.07475194739553892
+        }
+      }
+    },
+    "combined": {
+      "renderer": {
+        "duration_ratio": {
+          "n": 3,
+          "median": 1.202054794520548
+        },
+        "f0_contour_correlation": {
+          "n": 3,
+          "median": 0.2189946689141342
+        },
+        "aligned_mel_db": {
+          "n": 3,
+          "median": 5.042345709422154
+        },
+        "median_f0_error_semitones": {
+          "n": 3,
+          "median": -0.9136411853659023
+        }
+      },
+      "codec": {
+        "duration_ratio": {
+          "n": 3,
+          "median": 1.0
+        },
+        "f0_contour_correlation": {
+          "n": 3,
+          "median": 0.8029231617382071
+        },
+        "aligned_mel_db": {
+          "n": 3,
+          "median": 5.137050363362323
+        },
+        "median_f0_error_semitones": {
+          "n": 3,
+          "median": -0.008390413809861386
+        }
+      }
+    }
+  }
+}

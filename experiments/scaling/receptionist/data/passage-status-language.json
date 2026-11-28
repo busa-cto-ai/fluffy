@@ -1,0 +1,12 @@
+{
+  "motivation": "Candidate 04 passed in-domain marker calibration but failed on the development word Superseded. This follow-up deliberately adds that known word to the training vocabulary. Improvement on the original panel is vocabulary adaptation.",
+  "method": "Same 1537 parameters, optimizer, 3000 updates, 250-update snapshots and checkpoint criterion. Add 768 paired invented handbooks from train-only values plus 96 independent calibration handbooks from the same training language. Mark both editions, independently vary their status wording, and balance prefix vs parenthetical sentence-end labels. Each document appears with its labels swapped. No score keys, label regex or gold offsets at inference.",
+  "current": ["Current", "Current schedule", "Approved", "In force", "Effective today", "Still valid", "Use this rule", "Active visitor entry", "Latest visitor schedule", "Official hours", "This rule applies", "Valid for visits", "Not withdrawn", "Approved replacement", "New edition", "Applicable", "Confirmed schedule", "This entry remains in force"],
+  "obsolete": ["Superseded", "Superseded schedule", "Retired", "Expired", "Previously valid", "Discontinued", "Obsolete visitor entry", "Old visitor schedule", "For historical reference only", "Do not use this rule", "This rule no longer applies", "Withdrawn", "No longer in force", "Replaced edition", "Invalid", "Former schedule", "Archived schedule", "This entry has been withdrawn"],
+  "transfer": [
+    ["Up to date", "Out of date"],
+    ["Still applicable to visitors", "No longer applicable to visitors"],
+    ["Replaces the previous edition", "Replaced by the latest edition"]
+  ],
+  "transfer_measure": "Fresh development episodes 60000-60023. Each held-out wording pair occurs on eight handbooks, with four prefix and four suffix placements. Exchange only the two labels and require exact gold spans on both revisions. All 15 weekday-field requests are scored using the correct acoustic request; missing fields are reported separately. Assess both the original reader and the vocabulary-expanded reader. These measurements bypass audio. No transfer phrase is used for fitting or checkpoint selection."
+}

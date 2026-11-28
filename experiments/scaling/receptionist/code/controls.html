@@ -1,0 +1,30 @@
+<h1>Receptionist voice trial</h1>
+<p><!-- instructions --></p>
+<label>Handbook <select id="handbook"><!-- profiles --></select></label>
+<p id="grounding" role="status">Ready</p>
+<script type="module">
+const handbook = document.querySelector("#handbook");
+const grounding = document.querySelector("#grounding");
+let applied = handbook.value;
+function select() {
+  document.dispatchEvent(new CustomEvent("duplex-control", {detail: {kind: "handbook", profile: handbook.value}}));
+}
+handbook.addEventListener("change", select);
+document.addEventListener("duplex-event", ({detail: e}) => {
+  if (e.kind === "ready") setTimeout(select, 0);
+  if (e.kind === "handbook") {
+    applied = e.profile;
+    grounding.textContent = "Listening with the " + handbook.selectedOptions[0].text + " handbook";
+  }
+  if (e.kind === "invalid_handbook") {
+    handbook.value = applied;
+    grounding.textContent = (e.reason || "Unknown handbook") + ". Start a new microphone session to revisit an earlier revision.";
+  }
+  if (e.kind === "lookup") grounding.textContent = "Searching the handbook";
+  if (e.kind === "lookup_skipped") grounding.textContent = "Listening · No schedule lookup requested";
+  if (e.kind === "grounded") {
+    const read = e.source ? "READ " + e.source + " v" + e.version : "No authorized source";
+    grounding.textContent = "SEARCH “" + e.query + "” · " + read + " · Speaking “" + e.label + "”";
+  }
+});
+</script>

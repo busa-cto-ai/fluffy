@@ -1,0 +1,145 @@
+{
+  "scope": "Frozen fact-ranking reader and text encoder, known day and field. New support head updates only the null score. Calibration selects among ten trained snapshots; the native reader also remains eligible.",
+  "training": {
+    "design": "a473c9bae3ac5ec6201f6d39f009d6917111b001d1eae2d003e3941f6e535119",
+    "reader": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+    "fit_bank": "1e6ea4297e8a242a4d0e228b0fe6706b2d1c5d2252b4d9248a2e96b19a03f8ef",
+    "calibration_bank": "283e045157dca34e0213c6e30786ad88bd2e0e095e165bc64401feabb7097ea5",
+    "trainer": "8ee2311d509bf8084677f51137786eddd5067c8a922a156fbc9800fbf2a32ba1",
+    "support_head": "6bed9eadd8f514bd89f6057050c35684497d300164df84f518bd98dcdee04048",
+    "trainable_parameters": 127187
+  },
+  "steps": 5000,
+  "calibration": [
+    {
+      "step": 0,
+      "handbooks": 48,
+      "intact_exact": 46,
+      "missing_abstained": 14,
+      "control_exact": 46,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 12
+    },
+    {
+      "step": 500,
+      "handbooks": 48,
+      "intact_exact": 42,
+      "missing_abstained": 26,
+      "control_exact": 46,
+      "false_refusals_on_supported": 8,
+      "complete_triplets": 20
+    },
+    {
+      "step": 1000,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 37,
+      "control_exact": 46,
+      "false_refusals_on_supported": 5,
+      "complete_triplets": 34
+    },
+    {
+      "step": 1500,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 38,
+      "control_exact": 46,
+      "false_refusals_on_supported": 5,
+      "complete_triplets": 35
+    },
+    {
+      "step": 2000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "missing_abstained": 38,
+      "control_exact": 46,
+      "false_refusals_on_supported": 6,
+      "complete_triplets": 34
+    },
+    {
+      "step": 2500,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 38,
+      "control_exact": 47,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 35
+    },
+    {
+      "step": 3000,
+      "handbooks": 48,
+      "intact_exact": 44,
+      "missing_abstained": 36,
+      "control_exact": 47,
+      "false_refusals_on_supported": 5,
+      "complete_triplets": 32
+    },
+    {
+      "step": 3500,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 36,
+      "control_exact": 47,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 33
+    },
+    {
+      "step": 4000,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 35,
+      "control_exact": 47,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 32
+    },
+    {
+      "step": 4500,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 35,
+      "control_exact": 47,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 32
+    },
+    {
+      "step": 5000,
+      "handbooks": 48,
+      "intact_exact": 45,
+      "missing_abstained": 35,
+      "control_exact": 47,
+      "false_refusals_on_supported": 4,
+      "complete_triplets": 32
+    }
+  ],
+  "accepted_step": 1500,
+  "evaluated_step": 1500,
+  "reader_path": "runs/receptionist-support-deletion-01/training/reader-001500.pt",
+  "reader_sha256": "2677f27a4afdc692f09096d06ec959c968faf6415eb1b06a523e4633b56c1cd0",
+  "fresh_bank": "465ea6d72aae24c7d78994e9bade1f5679d22e23ee860eb3b74589367db487db",
+  "fresh": {
+    "native": {
+      "handbooks": 96,
+      "intact_exact": 63,
+      "missing_abstained": 49,
+      "control_exact": 68,
+      "false_refusals_on_supported": 41,
+      "complete_triplets": 26
+    },
+    "threshold": {
+      "handbooks": 96,
+      "intact_exact": 27,
+      "missing_abstained": 88,
+      "control_exact": 48,
+      "false_refusals_on_supported": 107,
+      "complete_triplets": 22
+    },
+    "learned": {
+      "handbooks": 96,
+      "intact_exact": 53,
+      "missing_abstained": 76,
+      "control_exact": 67,
+      "false_refusals_on_supported": 60,
+      "complete_triplets": 36
+    }
+  }
+}

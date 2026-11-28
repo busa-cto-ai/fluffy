@@ -1,0 +1,661 @@
+{
+  "source": "Gridspace-Stanford HarperValleyBank",
+  "attribution": "Mike Wu, Jonathan Nafziger, Anthony Scodary and Andrew Maas",
+  "url": "https://github.com/cricketclub/gridspace-stanford-harper-valley",
+  "revision": "0bd721e877c4a85d8c13ff837e68661ea6200a98",
+  "license": "CC BY 4.0",
+  "license_url": "https://github.com/cricketclub/gridspace-stanford-harper-valley/blob/0bd721e877c4a85d8c13ff837e68661ea6200a98/LICENSE",
+  "split": "development",
+  "use": "English caller input only. General branch hours request, with both boundaries requested. One recording per corpus speaker. No assistant references or handbook labels taken from the call.",
+  "transform": "Crop the caller channel using source offsets and up to 200 ms of nonoverlapping context, resample 8 to 24 kHz mono PCM16, prepend 160 ms and append 500 ms of digital silence.",
+  "rows": [
+    {
+      "id": "0126ffdce48049a9",
+      "speaker": 57,
+      "text": "i wanted to know the local branch hours",
+      "language": "en",
+      "segment_index": 9,
+      "start_ms": 21690,
+      "duration_ms": 2580,
+      "crop_ms": [
+        21490,
+        24470
+      ],
+      "transcript_sha256": "3e2596a3d8dc09eaed3217c6d342acbf98637e6627591b82025d643920855b51",
+      "metadata_sha256": "28433fa15eea7b22051e5d0df87f83f4075cfb11a20efd51ecc7bc8f297c80f5",
+      "blob": "ec475e513c4c5d8489bef2336532c2c27b5ff5f5",
+      "source_sha256": "8d613efd1e1c140dee9b7cf4305482c26227cf91406e9fb0fc72849373560c8c",
+      "wav_sha256": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d"
+    },
+    {
+      "id": "04a1020bb9bc4a45",
+      "speaker": 38,
+      "text": "and i was wondering if you could tell me what are the local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 15320,
+      "duration_ms": 4230,
+      "crop_ms": [
+        15120,
+        19750
+      ],
+      "transcript_sha256": "6c21e16d7ec8356309187656a25c3b9b56ae86c143af406e3e0b75ac80c473f1",
+      "metadata_sha256": "361596543d320c65d8812235cf49a817be2f54b2e7fe0c42ae0f7b046dd0dca4",
+      "blob": "b748e14c34f523498fc4031c74996900ae56c1d7",
+      "source_sha256": "253111a899697c8ab1de39524e067817f313013382d73ec252440ba712d65170",
+      "wav_sha256": "a049ed463e8284e3fbe2e376b37d0b05a822b451a81ad98f6b25946e18cb77b5"
+    },
+    {
+      "id": "07c661a60f194d1b",
+      "speaker": 11,
+      "text": "and i'm calling to ask what the local branch hours are",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 14320,
+      "duration_ms": 3330,
+      "crop_ms": [
+        14120,
+        17850
+      ],
+      "transcript_sha256": "4009a337a14d7e065d396d39f936d874d1b75ac7fe142083f6e3de51a0c667c4",
+      "metadata_sha256": "99727e430aeb5ae646971b4bb8aa0e90a8bbc79021e6a47ecb0bab7a55f809d2",
+      "blob": "a9fd02c5190284af0aff0c77203d58b19e4e9bf5",
+      "source_sha256": "34fab35b95146ff128623eedc0bb5a3958ac30ac3299502f91cd550779d843d8",
+      "wav_sha256": "364158fdfca8e1c01bda8706aa5443579f169cc8fa2f2f09de9f8a8eb5de2359"
+    },
+    {
+      "id": "09934a6b5cf34e49",
+      "speaker": 33,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 10260,
+      "duration_ms": 1920,
+      "crop_ms": [
+        10060,
+        12380
+      ],
+      "transcript_sha256": "47d77a85d6e22baf31f61435e61b9bed533372d881c15c4052e736522b5a3023",
+      "metadata_sha256": "c6dd87508852d01208e71360178edccb7736f360d4656100b2e524a4679e464a",
+      "blob": "4d7a96dcd31e1bb85ccee510ac510f684c6d9d84",
+      "source_sha256": "00d3be79c13953279d3abf5b6c3dc390d432cb625d672560ea8866895fcce975",
+      "wav_sha256": "490d186b70693882b98d560286d2daa70128ee6bd182d015fdc6e7a82149af3f"
+    },
+    {
+      "id": "0ade4b6adcf941f0",
+      "speaker": 60,
+      "text": "uh huh what are the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 18120,
+      "duration_ms": 2220,
+      "crop_ms": [
+        17920,
+        20540
+      ],
+      "transcript_sha256": "8f2facede9ae9de674de3d6d45951850271269cd76b9107ab6790daaae93f673",
+      "metadata_sha256": "7e6b3d1222f233741a80f55ce72b5951ca86b335dcd53cb39c31124d07484c6c",
+      "blob": "53737e4d426bae9fd9cfb7e761c40da9cb2173ae",
+      "source_sha256": "d2722951581d0e07cf2368d4780dad34fdc57c2436040a2b066530c63944ab06",
+      "wav_sha256": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f"
+    },
+    {
+      "id": "0d48b37580c94ea6",
+      "speaker": 0,
+      "text": "could you tell me the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 15120,
+      "duration_ms": 2040,
+      "crop_ms": [
+        14920,
+        17360
+      ],
+      "transcript_sha256": "eb7222d75a82ddcaa286545f7416bdaa6bb1047bb0e5a99c4a4a25fa5da3db86",
+      "metadata_sha256": "531005beb9440ff90ad1583f9f4831dacad979e914f4c15dd33a352941f8cf61",
+      "blob": "eea2a05cec99841b457b97df480c2688340c4455",
+      "source_sha256": "6e25cf0545e9c6337a1d48ad6909c2825e4b363ec2dfd996c7a82de244301a45",
+      "wav_sha256": "0bc315c6f429222021af01f701a717cd89a31d8761aa62bc27ef38758b5aca85"
+    },
+    {
+      "id": "0d7efd9a397e4e02",
+      "speaker": 32,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 10159,
+      "duration_ms": 1710,
+      "crop_ms": [
+        9959,
+        12069
+      ],
+      "transcript_sha256": "56d6b21ba2ae486046a9b848ed056bb9ebc80758ee73364d34939cb20122b3e5",
+      "metadata_sha256": "761073fde0f66cbea01605a764430a0378b5c9cf320c2e254b2585ae37176660",
+      "blob": "05a0b629cdcd636b0b0a251be463d097a06f03aa",
+      "source_sha256": "47d2de3504b581b1b79ace9f33a5837c29fc161307de5342c7ea70c15e1e409f",
+      "wav_sha256": "3ccc3476cdcde026f1f0c5b82bb5bc03c5c71e24934770a4df01563cd1755c16"
+    },
+    {
+      "id": "0f590c57de074605",
+      "speaker": 9,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 14390,
+      "duration_ms": 1860,
+      "crop_ms": [
+        14190,
+        16450
+      ],
+      "transcript_sha256": "2427e3f0424ebfaa5a7ec1b5d6f958cc595d3e701c68733c27fef94a9f3589db",
+      "metadata_sha256": "510b82ad5eb722cb85c88bd55fb424207c147d395ce88a701c4b109166476e9a",
+      "blob": "e673a7b69ca5d5cf48f1810ce539b6758342f5c4",
+      "source_sha256": "d7693788168b66fcc6a978d967686788ef2734b47bbc4c74b8c4f1adf7a9eaee",
+      "wav_sha256": "c5820933395b4a246d9bbec85b48c41363cb2930b23ebfb923f10e73e369a76d"
+    },
+    {
+      "id": "10161def7657450f",
+      "speaker": 48,
+      "text": "and i would like to know what my local branch hours are",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 11210,
+      "duration_ms": 4560,
+      "crop_ms": [
+        11010,
+        15970
+      ],
+      "transcript_sha256": "3ba93b17156e113dd2353db25abe360534b1215866bfa5b5c71b23f1a61c3a3b",
+      "metadata_sha256": "e7f0305ccb8951083bc898546f5581ea24a8ddd0ac2050836ded2672260bc28b",
+      "blob": "a0cceb290259d93eb7f5fb81637ac2ab26faadee",
+      "source_sha256": "3b64429996a3a3c64022df630af1c2d784a2152c3f7aa4bc6e5c3f0b1ee278de",
+      "wav_sha256": "d89296d564098e791c47e3ec066f04d3900393a260403d00f306596c5400eb02"
+    },
+    {
+      "id": "111796e467334c1e",
+      "speaker": 20,
+      "text": "and i was wondering what the local branch hours are",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 11219,
+      "duration_ms": 2640,
+      "crop_ms": [
+        11019,
+        14059
+      ],
+      "transcript_sha256": "3d494e8e3900978ecd04f55168f5a8fe1ec39de84309b75a6792abc4da0c3fe8",
+      "metadata_sha256": "b32120f9d9b562db8f5faabdec2e0f19319f14e5773415cf68409134488bfeec",
+      "blob": "d7323468351adffd0d669dbfbee039b345101375",
+      "source_sha256": "ec6562f4dbb1ea161a20ab8cc9df290240142e8ff55125fd1db61711a8e1e0c5",
+      "wav_sha256": "30990b4bb903c53ffd837909c92be48124a2944e4ba0cf625205c64bf7f54ef3"
+    },
+    {
+      "id": "1258ddf80f084499",
+      "speaker": 40,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 12860,
+      "duration_ms": 1590,
+      "crop_ms": [
+        12660,
+        14650
+      ],
+      "transcript_sha256": "d2e17e007ee940590c8b78af7e32079603d9fdbcecd378172a3c565a5fb12b65",
+      "metadata_sha256": "c8c996d32b09af910aa31f8ad549962152dfda00b4c755cc4fca7a5910d09eb6",
+      "blob": "688b0c5cfa1962172a3f8d9df0c6b98cd8962d47",
+      "source_sha256": "7596b15e170767f28711e30fa9b4c76bca7c7f2ceadeb6219d646d95e0fd89d1",
+      "wav_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce"
+    },
+    {
+      "id": "160200fdf7aa42c2",
+      "speaker": 29,
+      "text": "what are your local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 20020,
+      "duration_ms": 1950,
+      "crop_ms": [
+        19820,
+        22170
+      ],
+      "transcript_sha256": "d5f51e84b320f2ba239fdb177576e5d3e54750aa767e32563d134333fea8b3d6",
+      "metadata_sha256": "fbfa08e6d2f4371110e3fb9e4de185eddadf0cda0ab896c1d1df07008dba2e4e",
+      "blob": "d6bb27375f51891b252c211283384b5ce858215d",
+      "source_sha256": "34548444695f4fe41b39accd3c43ec0520571b5f04718ad3b803eca117752690",
+      "wav_sha256": "fc83e125cf73289ea1d20d79e4a2b8b64bb8e5a46326f76df6568f2f2451ee8c"
+    },
+    {
+      "id": "16d255d6586f4220",
+      "speaker": 30,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 14620,
+      "duration_ms": 1920,
+      "crop_ms": [
+        14420,
+        16740
+      ],
+      "transcript_sha256": "0f9717d687d4f2443a33aca2c290e6b40e6b42bf55713cc0cee1c5e71c2dc626",
+      "metadata_sha256": "39165890171aa1efe6d32a10fa4800a573a3247878d6ff2a15bddb176251ddcd",
+      "blob": "c8dd832f5b9528715595892299f56b0c53a108a9",
+      "source_sha256": "403a79c17b67e33ef30394c785ac0ea0d1422581f95feaade540db001132f685",
+      "wav_sha256": "2497cdc19bf4b3ecf7b14a8a4f98cad257a7ed0bd424d4de98d2d27811408697"
+    },
+    {
+      "id": "1ba998d93a404df6",
+      "speaker": 6,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 13230,
+      "duration_ms": 1620,
+      "crop_ms": [
+        13030,
+        15050
+      ],
+      "transcript_sha256": "4ed308adf10a279b6a9042e214a2d4ebaf57cae0f155cbf74a9d71f98cb6316d",
+      "metadata_sha256": "0e809c6c87ad98d32b83bde5fb1d2ba66deee8b2ba2ef6718a74b4ffa90def67",
+      "blob": "af3d0e5c066801150088cae6ace39c5df5d48aad",
+      "source_sha256": "879bbea020b46352dde457dc259e2d5e0a789e986ebad5ef7b2c38f392da159a",
+      "wav_sha256": "f16eef9035f5862146b6d592b9f4ac974eab97bdc756f4cfc7318eb379314ebd"
+    },
+    {
+      "id": "1d786543925e4c6a",
+      "speaker": 44,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 14440,
+      "duration_ms": 1470,
+      "crop_ms": [
+        14240,
+        16110
+      ],
+      "transcript_sha256": "f8c764bc4e0ef23291b40239f0963b42901d3e8b8b210aaf07b4697180cc8981",
+      "metadata_sha256": "5d28719375c9d75b5b8f8567fdb8e8ae5c7d61b5f3eb8bb94b31e46893c6a351",
+      "blob": "10cc3c15242e2cc05f6da2991b48a7152b0903f5",
+      "source_sha256": "7b0621562e434c6a1f3665cf53aa6f042ce9c14ec459aca0085cc1e93312f870",
+      "wav_sha256": "3ead1ece7bc07ceca28962726600ce824969a70ffb765efdac88b30e6861d286"
+    },
+    {
+      "id": "24c26aab94a14e5b",
+      "speaker": 22,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 7,
+      "start_ms": 14770,
+      "duration_ms": 1800,
+      "crop_ms": [
+        14570,
+        16770
+      ],
+      "transcript_sha256": "1f7519892a514f83bf6fdfdfebe0f73981599bd883cf701a7606017dbd492ef2",
+      "metadata_sha256": "acaf7a00e56c0e036464783ad589a7c27a81af11705a313df0198b34657ba96a",
+      "blob": "d225d00aced6dc2acb1ef877799d80ce1a6e29d7",
+      "source_sha256": "95de0d97ee3c1d3bce10c2480440c50fde0f6148ddfc13b0276d6ea8a3fbcf02",
+      "wav_sha256": "f05416bee146e6ea1a33d41624e299551e1f828ae9eaeaa2d2145517626c14a2"
+    },
+    {
+      "id": "27f54b2ac7c24052",
+      "speaker": 45,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 12020,
+      "duration_ms": 2010,
+      "crop_ms": [
+        11820,
+        14230
+      ],
+      "transcript_sha256": "8f4c4f62b5bb2eb58462b9a588e63ca0c1dbd109d88929e6c25c0d0754174ec8",
+      "metadata_sha256": "d54780fc65ad1657c2286167eab13fb819744dc4813ca963d28f1c8f57d7ecc9",
+      "blob": "42314d8c00a21fd2880ca4fedcfe5bec67811df2",
+      "source_sha256": "222bdc418b45ea587b38892bc50d3db617cb97a7603d059b96d3dd7e96d3f36e",
+      "wav_sha256": "2bf53721f14ed873aef0f626463fdbf138a7bcc199149d460ef57b35e82f20b6"
+    },
+    {
+      "id": "3a4b664c13bb4645",
+      "speaker": 56,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 11990,
+      "duration_ms": 1770,
+      "crop_ms": [
+        11790,
+        13960
+      ],
+      "transcript_sha256": "9d856d25180ada836f517239c8b9d3c08217f4a4f64ef6cb6ddcacfad6791993",
+      "metadata_sha256": "babd4a6d82eb6083c58fb03d21125b37c4df3b30e6c22f10d72431a38937934b",
+      "blob": "4f68570f53c0e5cab33a7796cbf479d81d07c850",
+      "source_sha256": "07d14674670068bffe163517a48793b43b14d934a9f3b50e5a28636974556489",
+      "wav_sha256": "cdf0e4a014ce672200998508d2d22e4f099f0eb3fe5f298991117917e0fc0014"
+    },
+    {
+      "id": "43926f0584af403e",
+      "speaker": 39,
+      "text": "i'm wondering what the local branch hours are",
+      "language": "en",
+      "segment_index": 10,
+      "start_ms": 26620,
+      "duration_ms": 2340,
+      "crop_ms": [
+        26420,
+        29160
+      ],
+      "transcript_sha256": "28ef2506836d09b945102ea9ae5f6da1b05def65c6e6bdee4f03e39a228e4476",
+      "metadata_sha256": "ceef55ff763d579459b8c39027058db5a1b863572985620ea28c8f9bb45ded0e",
+      "blob": "017f1a06ea2e9219610c60deeadbb75a8a5766f6",
+      "source_sha256": "249fb0637bb3a81eede62d7743a8eb41dc1b6bc90d6f238b1de927d49a277d14",
+      "wav_sha256": "ce47a5d0a8a78a56afb53469e96fb1dac8487888a2fca6f841a58b998428dec7"
+    },
+    {
+      "id": "466b7f9ee32b438d",
+      "speaker": 58,
+      "text": "[noise] what are your local branch hours",
+      "language": "en",
+      "segment_index": 2,
+      "start_ms": 10260,
+      "duration_ms": 2070,
+      "crop_ms": [
+        10060,
+        12530
+      ],
+      "transcript_sha256": "ec6ecc560d26ae77a04507f6cb23a3d47aaeeb1a751dc79232d9e1ed24aecac0",
+      "metadata_sha256": "49f8bbcfbd86b459ed215e0787dc5c7c42edd19519e509cfc21995ff2509ccc1",
+      "blob": "80d3e227bd28f7e96f37c9337de8c28f2fe25efd",
+      "source_sha256": "66db44b04d2087d2af142d88e916ac788bb76d6c95f4ca7cdd5cf73173c907f0",
+      "wav_sha256": "c551b7e4b76b7c3e443f6ea42490b4f85618dff49e6e5346ed36b1a8c470a0b2"
+    },
+    {
+      "id": "499fe973983b49a1",
+      "speaker": 46,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 15990,
+      "duration_ms": 1980,
+      "crop_ms": [
+        15790,
+        18170
+      ],
+      "transcript_sha256": "6cf998c3fe618cc3ddedce433cc30857049face901e9224fe82c63617180d8d6",
+      "metadata_sha256": "5ff7aa2d0860600c6bfdb2aaa8bec19272ea0e6756fb653bb467087bbc2981b1",
+      "blob": "11977ce1f255591d19dc82f42f6cc5cd50a8d0e2",
+      "source_sha256": "60c69caee14d20c092c357d0fcaf58300f2ec8405034324171a9dd8d733511fe",
+      "wav_sha256": "65d947722e784633ba6ed0b70f9a2e48629601521ce6cfd16453f5a47cb0c76d"
+    },
+    {
+      "id": "4dbb9033cf4146bd",
+      "speaker": 19,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 14990,
+      "duration_ms": 1890,
+      "crop_ms": [
+        14790,
+        17080
+      ],
+      "transcript_sha256": "0894ffce1b09c8ab9d6de6ab91cdaf6f9d11bfb68bc33884b18806b262e8eaad",
+      "metadata_sha256": "60995b2358f3a128ac85ce69b0a40d8bb532d33f4a04e79c3b095bbae17eb984",
+      "blob": "3e0c1307147578018d6f3e1107c05661344aaa10",
+      "source_sha256": "3a02032ca4de71ca66fc872645f2a80010b67e3c6e0fca4213fce11d0df007a6",
+      "wav_sha256": "b66bcd31ae6c6da1b1645e802d47644abb53a252c87d4aba147e0fe066e7651a"
+    },
+    {
+      "id": "506cb86ff7794555",
+      "speaker": 7,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 12229,
+      "duration_ms": 2070,
+      "crop_ms": [
+        12029,
+        14499
+      ],
+      "transcript_sha256": "e220a0940fd222b9c4fccad43c29a2ad0a9f1cc7464790f67b3054d60b0627a4",
+      "metadata_sha256": "63ae46e08d84ea50a5b1e3a6044397a6a8747cba8394949acbfaa479c17d9ca4",
+      "blob": "ed6699a79b7c946e75feb8d89d53c48b7490182a",
+      "source_sha256": "12d0ba24a921ecd013abb90be524dfa7b17efc5766708f1cdf114e87c57bbb3a",
+      "wav_sha256": "1282456a342fd38e5e3858fed66e3e91288e1a3a183feecc748e1cc1b99f7f78"
+    },
+    {
+      "id": "53087739bb1b4dbb",
+      "speaker": 28,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 15260,
+      "duration_ms": 1680,
+      "crop_ms": [
+        15060,
+        17140
+      ],
+      "transcript_sha256": "c402be91ef68f7aedda36921d6ae2e05714088359956f42cc6c0bd4342fd5cb3",
+      "metadata_sha256": "de4a13d68418775c36319c925bd466f2b43ee341d7bfdab28a28783bfaf069e9",
+      "blob": "03056b720401372032a8a412b0b8194296c57bc5",
+      "source_sha256": "4adb3f67d90122f1ccd05fb46f4debc4d34c22d2ddf339f4032291c7adc33607",
+      "wav_sha256": "4589fcd9bf60b16b0a561a821c7b9e63d839066fbb56a682a4272405ecbde1f7"
+    },
+    {
+      "id": "59a8fcb538f847b9",
+      "speaker": 53,
+      "text": "what the local branch hours are",
+      "language": "en",
+      "segment_index": 9,
+      "start_ms": 30420,
+      "duration_ms": 2100,
+      "crop_ms": [
+        30220,
+        32720
+      ],
+      "transcript_sha256": "499be920424f619823aa6cff55546755a3a5e4dd23ddd45537fda9e89faa4fe8",
+      "metadata_sha256": "b5d418d49941cd2faa79503dd4f2b5eebfc13f9d8c2c14543989f0f9daac6eaf",
+      "blob": "38b0c990e6c1bae633587e4821050dd8da34433a",
+      "source_sha256": "23dd9b7d679ba53e0bdfc0661505fe04fd1e73780e60dc4da87072cead13f9e5",
+      "wav_sha256": "fdb81fa34d97af8809a8a93ff08c5c728eab927f5112857815072c2e5ac884c7"
+    },
+    {
+      "id": "633c961986ac4fec",
+      "speaker": 49,
+      "text": "and what are your local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 16520,
+      "duration_ms": 2580,
+      "crop_ms": [
+        16320,
+        19300
+      ],
+      "transcript_sha256": "410c53cb1cadeba4937840b8e62cdfe8da1924358bfcf7ee2ca681989aaffb5e",
+      "metadata_sha256": "01e087673540824b1db393907da7244d8ecfd64d8f72d1e6a7fead9192614583",
+      "blob": "ab0d9527e3e25bbb08b52be99dfb8a0b2a65811a",
+      "source_sha256": "cc2e32866d3213d0a0519b19cdf41680f45959ce76fddbe5c00c65ca93f5a3c2",
+      "wav_sha256": "3a295305bf351d5e17c2f3c45d416982e031a6ae40132484cc7ae478897ee3fb"
+    },
+    {
+      "id": "781b722c46b84ad2",
+      "speaker": 17,
+      "text": "uh what are your local branch hours",
+      "language": "en",
+      "segment_index": 6,
+      "start_ms": 13220,
+      "duration_ms": 2070,
+      "crop_ms": [
+        13020,
+        15490
+      ],
+      "transcript_sha256": "14557b76218cfa2a3b63992e565e3b5935394000a5487f37e1c557824d45aa20",
+      "metadata_sha256": "62600cb1c620fbc1dff452a2be6bcdf8fcf8668073deeb03875049920d339d69",
+      "blob": "317345115ad266d81138a48ea83af09e4ac0d2bc",
+      "source_sha256": "37bbc81428246f85d7cff0c0bcb2afdf752824f7a60abb60be8e3f38180763f5",
+      "wav_sha256": "ae9eb58f9d30cee9fb9378901f6a1150029a999c9bb62737ac3d58cb69409532"
+    },
+    {
+      "id": "7eb84995a3614310",
+      "speaker": 51,
+      "text": "um i'm actually wondering what the local branch hours are",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 15220,
+      "duration_ms": 4500,
+      "crop_ms": [
+        15020,
+        19920
+      ],
+      "transcript_sha256": "5965de37fc25c1f7f17a2426a5acb58753a6bd2cfd1916ce88b3f8d7cacf1742",
+      "metadata_sha256": "955fab04bbde23fbe787d5f1c958b0c0eb5042236c9b8ddaae315275111efef3",
+      "blob": "a7e820a7a0d9e03fbd418d9197315079e9660c4c",
+      "source_sha256": "455f8842625fbfe940f12bf642d595c82bb60d346f3256e20de7dfbdd11931f3",
+      "wav_sha256": "69c5f7af610423b06f90d6d0169a45f3f9cb1a228ca8bf783338b3540b371c0e"
+    },
+    {
+      "id": "85975aa175124cc7",
+      "speaker": 12,
+      "text": "and what are the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 13320,
+      "duration_ms": 3330,
+      "crop_ms": [
+        13120,
+        16850
+      ],
+      "transcript_sha256": "995b9b744a54b78eabfdd0d4b1bb7daa9f4ea4b040a83a87909eb95ab8e31432",
+      "metadata_sha256": "0f542cbf26d746ef4f87522ea2a05302c21b66944a6716767dc56c718588bb5d",
+      "blob": "f7269a55ae2e881327c2232d186ff7535aec3c77",
+      "source_sha256": "6d2f8ffe1d3355a54181cc86236e834ac4defb5d208705f0aed93aa1f2732163",
+      "wav_sha256": "4c75e612acdc2b86ab86261673423ac21a8c4f0a27fcd70f59c84da820986eb0"
+    },
+    {
+      "id": "8b45f167c0b44b41",
+      "speaker": 31,
+      "text": "uh what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 14060,
+      "duration_ms": 2730,
+      "crop_ms": [
+        13860,
+        16990
+      ],
+      "transcript_sha256": "ce0b421961741c3433e1487ae413d41bd18c06bb042a3523887c462c1c3697f9",
+      "metadata_sha256": "9468e5a60d9df83d99f4eff8b9a0d237412307671f0b8d57249d9fb9219c5d44",
+      "blob": "07cc51416a770afa5108e22034fea1e2f3cbac7e",
+      "source_sha256": "e9b5e96fd8b375ced0e056c5af06c7006cd948a1ab4ca2695d837f2792744503",
+      "wav_sha256": "91f12aead0809ff178d4bb8fa93c6df35ddf346bdab6d7f1be5b518eee0f1ea0"
+    },
+    {
+      "id": "907e2a39de0440c4",
+      "speaker": 8,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 13770,
+      "duration_ms": 1980,
+      "crop_ms": [
+        13570,
+        15950
+      ],
+      "transcript_sha256": "aca5f154d5fcf4863a67e117c819e7286d7d53dbe2ae862aa8c2bfd3de8d1d3e",
+      "metadata_sha256": "191055532bddef07ebd7c4860af0527658f5b0822abe69aa1b6c18905839939b",
+      "blob": "aa1825909080d231ca2bd4fcf2b2b44c3541e109",
+      "source_sha256": "99fa7764b8135a524a2d513ccbc1a48251ae739d4ebdc71ec4f31035dbb40ddd",
+      "wav_sha256": "42fb4780e99a76b337d42f8a91e373befabb05ddf29a8485744b608ef5f8addc"
+    },
+    {
+      "id": "9e05bd9ca9564089",
+      "speaker": 24,
+      "text": "and i would what are the local branch hours",
+      "language": "en",
+      "segment_index": 3,
+      "start_ms": 14020,
+      "duration_ms": 3510,
+      "crop_ms": [
+        13820,
+        17730
+      ],
+      "transcript_sha256": "34cf8270c2ddcfbe03c58c2c2a658f5c056c6229b70704c09510368a8d3a1e6a",
+      "metadata_sha256": "59aa9efc1d386360fceee812c393a4b804b8287279d665fb6bee3864b91e547e",
+      "blob": "6158bc05350f6e158ea0f331d33f4a174f97484b",
+      "source_sha256": "681502ccefb5fd49695da9847f84a557983e8e9a4416623b4dddb49d15dffbc2",
+      "wav_sha256": "24f3fabf0b0c47421df6390f0deb6a85b2b1d386093730291ceac6ea942157fa"
+    },
+    {
+      "id": "a559fb95cf3e4b1a",
+      "speaker": 52,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 12789,
+      "duration_ms": 1530,
+      "crop_ms": [
+        12589,
+        14519
+      ],
+      "transcript_sha256": "69ba959bb4c1489440078be39831762f8f1389c7fcb1c009b82e0e876c680b8d",
+      "metadata_sha256": "58ccf6abb3268c15eaba60cb17bb8426202b80f3364e1909316c7c8ee30b70cc",
+      "blob": "214149cb2a0bbbb51797d7f6d0ce4ffd7f3fd828",
+      "source_sha256": "1b0d929fb08c5d880319fc87b5a43dc0c2e5ff7ff121001b3a19f3edc35133b2",
+      "wav_sha256": "d40916f7dccbd223ecbb12cc1b6de963de3cc3e25a71e8e291fce669669c1117"
+    },
+    {
+      "id": "a65d6d27c9dd442d",
+      "speaker": 15,
+      "text": "what are the local branch hours",
+      "language": "en",
+      "segment_index": 4,
+      "start_ms": 11660,
+      "duration_ms": 1500,
+      "crop_ms": [
+        11460,
+        13360
+      ],
+      "transcript_sha256": "11aa359321ed51d1d2c4201ac68cdf31bd592e53e11b125e8a117dd85c520242",
+      "metadata_sha256": "4844b87fbb0675d4927688b81e7b65fdf0fef5baab800e4589c3fa069dfc5d84",
+      "blob": "6993b9d636913dc8f83bcc02826de28d2ac2784a",
+      "source_sha256": "94de59e4e15cd606a06b10b32e6019cc3bf7923c11931bedca8c98e662358d5a",
+      "wav_sha256": "4dbe9d479082433fbb9b756777be765205e8b90a6e211e45599ec95e0aec2a5d"
+    },
+    {
+      "id": "dff3c647104c4d10",
+      "speaker": 59,
+      "text": "um yes um what are your local branch hours",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 8780,
+      "duration_ms": 3600,
+      "crop_ms": [
+        8580,
+        12580
+      ],
+      "transcript_sha256": "daf157acd06149e7b11ced4362a9d667d88f3dff2321977200ce2221b89cc4a6",
+      "metadata_sha256": "e1fcaffda39af715581013417012eb27f98e415965c9f600237562def590d786",
+      "blob": "9893e916fb9dc31f3effd63cb6d60daa35813cfb",
+      "source_sha256": "f2e7531d069fce37db839938183e29c5015de7c71746335491b475e4b0f51d14",
+      "wav_sha256": "0d22f4c1b681154ae267bb6e4e63e705a60767b02a18153b39ef478cb9b28659"
+    },
+    {
+      "id": "f39aaffdd5d046b1",
+      "speaker": 25,
+      "text": "what are your local branch hours",
+      "language": "en",
+      "segment_index": 5,
+      "start_ms": 12666,
+      "duration_ms": 1920,
+      "crop_ms": [
+        12466,
+        14786
+      ],
+      "transcript_sha256": "5e17a71a78999c1d639ecef1eed6a1c8b6a6bb59a6e97bff69808a6cb9264818",
+      "metadata_sha256": "dec55dfdd6062de20d363536c788ae2a6d24fd53f8e33c9dbbe9acfaa114c290",
+      "blob": "3feb7ce892c7ffc4256a3d0c53e057a0801ae500",
+      "source_sha256": "5531b2a249461ac21ef00664a76d4c08b2871e524bec0f07e8701420ea9975aa",
+      "wav_sha256": "92ac319b28359fff4fdc7bf4d17b85cd50370096965e00997cc169e7ebf36b3c"
+    }
+  ]
+}

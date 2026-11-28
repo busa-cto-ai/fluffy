@@ -1,0 +1,214 @@
+{
+  "weight": "107f00b446121b4de1f1a75648dbb64f0b5b8ba36960a6dd61b79123a9b5f080",
+  "canonical": {
+    "step": 12000,
+    "voice_sha256": "107f00b446121b4de1f1a75648dbb64f0b5b8ba36960a6dd61b79123a9b5f080",
+    "exact": 48,
+    "total": 51,
+    "wer": 0.012048192771084338,
+    "median_aligned_mel_db": 2.976758272461967,
+    "median_f0_contour_correlation": 0.355963025593398,
+    "abstention_transcript": "I don't know."
+  },
+  "pitch": {
+    "utterances": 128,
+    "exact": 85,
+    "word_errors": 62,
+    "reference_words": 816,
+    "wer": 0.07598039215686274,
+    "pairs": 64,
+    "qualified": 12,
+    "measurable": 12,
+    "correct_direction": 7,
+    "rising_correct": 4,
+    "rising_total": 7,
+    "falling_correct": 3,
+    "falling_total": 5,
+    "median_absolute_error_semitones": 2.365465173875938
+  },
+  "ordinary": {
+    "split": "development",
+    "parent": "receptionist-candidate-05",
+    "selected_step": 12000,
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "voice": "107f00b446121b4de1f1a75648dbb64f0b5b8ba36960a6dd61b79123a9b5f080"
+    },
+    "parent_scores": {
+      "current": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 82
+      },
+      "revision": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 85,
+        "content_correct": 85,
+        "spoken_correct": 82
+      },
+      "empty": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "irrelevant": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "archived": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 90,
+        "content_correct": 90,
+        "spoken_correct": 90
+      },
+      "swap_descriptions": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 84
+      },
+      "missing_field": {
+        "total": 90,
+        "source_correct": 90,
+        "span_correct": 88,
+        "content_correct": 88,
+        "spoken_correct": 88
+      },
+      "both_versions_source_correct": 90,
+      "both_versions_span_correct": 84,
+      "both_versions_content_correct": 84,
+      "both_versions_spoken_correct": 78
+    },
+    "challenger": {
+      "scores": {
+        "current": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 75
+        },
+        "revision": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 85,
+          "content_correct": 85,
+          "spoken_correct": 83
+        },
+        "empty": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "irrelevant": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "archived": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 90,
+          "content_correct": 90,
+          "spoken_correct": 90
+        },
+        "swap_descriptions": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 85
+        },
+        "missing_field": {
+          "total": 90,
+          "source_correct": 90,
+          "span_correct": 88,
+          "content_correct": 88,
+          "spoken_correct": 88
+        },
+        "both_versions_source_correct": 90,
+        "both_versions_span_correct": 84,
+        "both_versions_content_correct": 84,
+        "both_versions_spoken_correct": 73
+      },
+      "matched_trials": 630,
+      "changes": {
+        "source_correct": {
+          "unchanged": 630
+        },
+        "span_correct": {
+          "unchanged": 630
+        },
+        "spoken_correct": {
+          "unchanged": 605,
+          "lost": 15,
+          "gained": 10
+        }
+      },
+      "current_and_revision_utterances": {
+        "first_discrepancy": {
+          "spoken_correct": 158,
+          "transcript_differs_from_correct_plan": 12,
+          "evidence_span": 8,
+          "acoustic_request": 2
+        },
+        "correct_plans_with_transcript_errors": {
+          "Please use room two five nine.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 259.",
+              "codec": "Please use room 259.",
+              "generated": "Please use room 259."
+            },
+            "replay_transcripts": {
+              "Please use RIM 259.": 3
+            }
+          },
+          "Please use room two seven six.": {
+            "isolated_transcripts": {
+              "reference": "Please use room 276.",
+              "codec": "Please use ROM 276.",
+              "generated": "Please use ROM 276."
+            },
+            "replay_transcripts": {
+              "Please use ROM 276.": 9
+            }
+          }
+        }
+      }
+    },
+    "trace_sha256": "02e0da2e0dcb1acb83c8dd72df123d06637f6745153d395c6821709704c9a231",
+    "scope": "90 synthetic English caller recordings, replayed across seven handbook conditions. Matched exact request audio, expected facts, source choices, spans and speech plans. This is an offline microphone replay."
+  },
+  "numeric": {
+    "candidate_05": {
+      "matched_pairs": 90,
+      "both_values_correct": 84,
+      "current_value_correct": 85,
+      "revision_value_correct": 85,
+      "traces_sha256": "5550ae88817a22c1827edef283e06dd09c3532fa6a91d7763dfaf0902e0971f8"
+    },
+    "paired_endpoint": {
+      "matched_pairs": 90,
+      "both_values_correct": 84,
+      "current_value_correct": 85,
+      "revision_value_correct": 85,
+      "traces_sha256": "02e0da2e0dcb1acb83c8dd72df123d06637f6745153d395c6821709704c9a231"
+    }
+  }
+}

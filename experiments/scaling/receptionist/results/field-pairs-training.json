@@ -1,0 +1,110 @@
+{
+  "parent": {
+    "retention": {
+      "opening": {
+        "correct": 120,
+        "total": 120
+      },
+      "closing": {
+        "correct": 118,
+        "total": 120
+      },
+      "room": {
+        "correct": 118,
+        "total": 120
+      }
+    }
+  },
+  "short": {
+    "updates": 6000,
+    "fit": {
+      "opening": {
+        "correct": 51,
+        "total": 51
+      },
+      "closing": {
+        "correct": 54,
+        "total": 54
+      },
+      "room": {
+        "correct": 48,
+        "total": 48
+      }
+    },
+    "retention": {
+      "opening": {
+        "correct": 120,
+        "total": 120
+      },
+      "closing": {
+        "correct": 116,
+        "total": 120
+      },
+      "room": {
+        "correct": 120,
+        "total": 120
+      }
+    },
+    "trainable": 771,
+    "kept": 153,
+    "paired_recordings": 180,
+    "rehearsal": 4325,
+    "checkpoint": "f149d015167df79f2fc3d7e0cccc00af50fb8038d274c19eee9a09a4df038fc3",
+    "provenance": {
+      "design": "45ac72ad9bbd40d61383377eb41297ae6ec8c9ad4918fea94bcc8e0da051a043",
+      "code": "8a23032313f7640cea90fb5f8a9404072bb90b0e36f9d67e9138af61e91c261b",
+      "arm": "short",
+      "training_states": {
+        "short": "bfc7032abfef14f3aafdf27885ee441636d340ed101a6834218d09f61cfcfa23",
+        "long": "70b3bf0650e49bcb98806f1169a8104c4db53ab0861a898f0e8c07d667fd9ce6"
+      }
+    },
+    "listener": "603718ce801610294ebacda81ae2c285c4073e0631f6c14c86ad0d40f61627c9"
+  },
+  "long": {
+    "updates": 6000,
+    "fit": {
+      "opening": {
+        "correct": 51,
+        "total": 51
+      },
+      "closing": {
+        "correct": 54,
+        "total": 54
+      },
+      "room": {
+        "correct": 48,
+        "total": 48
+      }
+    },
+    "retention": {
+      "opening": {
+        "correct": 120,
+        "total": 120
+      },
+      "closing": {
+        "correct": 114,
+        "total": 120
+      },
+      "room": {
+        "correct": 119,
+        "total": 120
+      }
+    },
+    "trainable": 771,
+    "kept": 153,
+    "paired_recordings": 180,
+    "rehearsal": 4325,
+    "checkpoint": "74dd9f17f221c616a0a22c0652d59ba21c3fbee78cb8c3cd705bd4dce13aa396",
+    "provenance": {
+      "design": "45ac72ad9bbd40d61383377eb41297ae6ec8c9ad4918fea94bcc8e0da051a043",
+      "code": "8a23032313f7640cea90fb5f8a9404072bb90b0e36f9d67e9138af61e91c261b",
+      "arm": "long",
+      "training_states": {
+        "short": "bfc7032abfef14f3aafdf27885ee441636d340ed101a6834218d09f61cfcfa23",
+        "long": "70b3bf0650e49bcb98806f1169a8104c4db53ab0861a898f0e8c07d667fd9ce6"
+      }
+    },
+    "listener": "66dbb33930d2f4ac38a8e9ac7d1c8129d461332d521764eff7cdf4b28bc71103"
+  }
+}

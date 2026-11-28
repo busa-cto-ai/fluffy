@@ -1,0 +1,296 @@
+{
+  "written": "184c956603e751df31f3154dc19c51301de5a1bb06434da4c918c6dd1b17049e",
+  "code": "0e91898b9508e201dae999677d08e0d609960149db1590ef8dc703621318e8f2",
+  "training": {
+    "plain-mean": {
+      "sentences": 4608,
+      "correct": 4515,
+      "mean_cross_entropy": 0.0819995752018359,
+      "books": 384,
+      "all_four_target_statuses": 364
+    },
+    "plain-attention": {
+      "sentences": 4608,
+      "correct": 4608,
+      "mean_cross_entropy": 1.5435618972029868e-05,
+      "books": 384,
+      "all_four_target_statuses": 384
+    },
+    "composed-mean": {
+      "sentences": 4608,
+      "correct": 2444,
+      "mean_cross_entropy": 0.743365165260103,
+      "books": 384,
+      "all_four_target_statuses": 4
+    },
+    "composed-attention": {
+      "sentences": 4608,
+      "correct": 3698,
+      "mean_cross_entropy": 0.5437210715479321,
+      "books": 384,
+      "all_four_target_statuses": 253
+    }
+  },
+  "effects": {
+    "decisions": {
+      "attention_on_plain": {
+        "difference_pp": -2.0833333333333344,
+        "book_resample_95": [
+          -5.729166666666667,
+          1.5625
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 0.5208333333333343,
+        "book_resample_95": [
+          -3.645833333333333,
+          4.6875
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": 1.0416666666666656,
+        "book_resample_95": [
+          -1.3020833333333344,
+          3.385416666666667
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": 3.6458333333333344,
+        "book_resample_95": [
+          -0.26041666666666713,
+          7.552083333333334
+        ]
+      },
+      "interaction": {
+        "difference_pp": 2.6041666666666687,
+        "book_resample_95": [
+          -1.8229166666666672,
+          7.291666666666667
+        ]
+      }
+    },
+    "paragraphs": {
+      "attention_on_plain": {
+        "difference_pp": 5.729166666666666,
+        "book_resample_95": [
+          2.0833333333333344,
+          10.416666666666666
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 15.104166666666668,
+        "book_resample_95": [
+          8.854166666666666,
+          21.875
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": -2.0833333333333344,
+        "book_resample_95": [
+          -4.166666666666669,
+          -0.5208333333333315
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": 7.291666666666669,
+        "book_resample_95": [
+          2.0833333333333313,
+          13.020833333333334
+        ]
+      },
+      "interaction": {
+        "difference_pp": 9.375000000000004,
+        "book_resample_95": [
+          3.645833333333337,
+          15.104166666666668
+        ]
+      }
+    },
+    "new-role-pairs": {
+      "attention_on_plain": {
+        "difference_pp": 8.984375,
+        "book_resample_95": [
+          4.166666666666669,
+          13.671875
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 11.588541666666663,
+        "book_resample_95": [
+          6.5104166666666625,
+          16.927083333333336
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": 0.390625,
+        "book_resample_95": [
+          -2.4739583333333313,
+          2.9980468749999547
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": 2.994791666666663,
+        "book_resample_95": [
+          -2.8645833333333313,
+          8.984375
+        ]
+      },
+      "interaction": {
+        "difference_pp": 2.604166666666663,
+        "book_resample_95": [
+          -3.515625,
+          8.723958333333332
+        ]
+      }
+    },
+    "crossed": {
+      "attention_on_plain": {
+        "difference_pp": 1.7578125,
+        "book_resample_95": [
+          0.390625,
+          3.3203125
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 1.171875,
+        "book_resample_95": [
+          0.1953125,
+          2.34375
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": 0.5859375,
+        "book_resample_95": [
+          -0.78125,
+          2.1484375
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": 0.0,
+        "book_resample_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "interaction": {
+        "difference_pp": -0.5859375,
+        "book_resample_95": [
+          -2.1484375,
+          0.78125
+        ]
+      }
+    },
+    "novel": {
+      "attention_on_plain": {
+        "difference_pp": -10.15625,
+        "book_resample_95": [
+          -16.40625,
+          -3.90625
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": -11.1328125,
+        "book_resample_95": [
+          -16.6015625,
+          -5.46875
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": -6.25,
+        "book_resample_95": [
+          -9.765625,
+          -2.5390625
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": -7.2265625,
+        "book_resample_95": [
+          -12.6953125,
+          -1.7578125
+        ]
+      },
+      "interaction": {
+        "difference_pp": -0.9765625,
+        "book_resample_95": [
+          -7.6171875,
+          5.6640625
+        ]
+      }
+    },
+    "reserved": {
+      "attention_on_plain": {
+        "difference_pp": 28.7109375,
+        "book_resample_95": [
+          23.046875,
+          34.57519531249993
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 32.2265625,
+        "book_resample_95": [
+          25.9765625,
+          38.28125
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": -8.203125,
+        "book_resample_95": [
+          -12.3046875,
+          -4.296875
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": -4.6875,
+        "book_resample_95": [
+          -9.765625,
+          0.1953125
+        ]
+      },
+      "interaction": {
+        "difference_pp": 3.515625,
+        "book_resample_95": [
+          -2.9345703124999982,
+          9.765625
+        ]
+      }
+    },
+    "earlier-calls": {
+      "attention_on_plain": {
+        "difference_pp": 0.29761904761904656,
+        "book_resample_95": [
+          0.0,
+          0.8928571428571508
+        ]
+      },
+      "attention_on_composed": {
+        "difference_pp": 0.0,
+        "book_resample_95": [
+          -0.8928571428571397,
+          0.8928571428571397
+        ]
+      },
+      "curriculum_with_mean": {
+        "difference_pp": 0.0,
+        "book_resample_95": [
+          -0.8928571428571397,
+          0.8928571428571397
+        ]
+      },
+      "curriculum_with_attention": {
+        "difference_pp": -0.29761904761904656,
+        "book_resample_95": [
+          -0.8928571428571508,
+          0.0
+        ]
+      },
+      "interaction": {
+        "difference_pp": -0.29761904761904656,
+        "book_resample_95": [
+          -1.7857142857142794,
+          0.8928571428571397
+        ]
+      }
+    }
+  },
+  "interval": "5000 paired draws of complete books; one training seed"
+}

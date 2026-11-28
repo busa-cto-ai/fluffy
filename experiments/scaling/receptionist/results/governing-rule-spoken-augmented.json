@@ -1,0 +1,960 @@
+{
+  "inheritance": {
+    "conditions": {
+      "inherit": {
+        "calls": 20,
+        "bound": 20,
+        "span": 10,
+        "audible": 10,
+        "exact_sentence": 10
+      }
+    },
+    "perfect": 10,
+    "callers": 20,
+    "example": [
+      {
+        "id": "field-paired-0-1-0-af_aoede-0",
+        "input_sha256": "69bf6030d917868109c841e603b829187d92c424d01afe708a52d3f5f1e2135c",
+        "layout": "inheritance",
+        "edit": "inherit",
+        "gold": {
+          "source": "45da18b96b302b08",
+          "version": 204,
+          "span": {
+            "span": [
+              304,
+              309
+            ],
+            "value": "16:30"
+          },
+          "answer": "We open at four thirty p.m."
+        },
+        "body_sha256": "82c35318ba242a338ecad40f90e5a79a483a6eae23c6c4fe99d9c046dbaaa849",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at four thirty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "38c5362bc99434e8",
+            "45da18b96b302b08",
+            "05770c33bda91b7f",
+            "15effd7469b4487d",
+            "874406da676ce624",
+            "d2c079aa52d668ff"
+          ],
+          "source": "45da18b96b302b08",
+          "version": 204,
+          "address": 1,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Tuesday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              304,
+              309
+            ],
+            "value": "16:30"
+          },
+          "read_to_decision_ms": 42.165737017057836,
+          "tick": 69
+        },
+        "heard": "We open at 4.30 pm.",
+        "wav": "field-paired-0-1-0-af_aoede-0-inheritance-inherit.wav",
+        "sha256": "a6983f65fa0052967a66961c39f4a1a227535e15bc59d6348c39990ecb36e114",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      }
+    ]
+  },
+  "inline": {
+    "conditions": {
+      "default": {
+        "calls": 20,
+        "bound": 20,
+        "span": 14,
+        "audible": 14,
+        "exact_sentence": 14
+      },
+      "deleted": {
+        "calls": 20,
+        "bound": 20,
+        "span": 4,
+        "audible": 6,
+        "exact_sentence": 6
+      },
+      "empty": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "exception": {
+        "calls": 20,
+        "bound": 20,
+        "span": 16,
+        "audible": 16,
+        "exact_sentence": 16
+      },
+      "other-day": {
+        "calls": 20,
+        "bound": 20,
+        "span": 16,
+        "audible": 16,
+        "exact_sentence": 16
+      }
+    },
+    "perfect": 2,
+    "callers": 20,
+    "example": [
+      {
+        "id": "field-paired-0-0-0-af_aoede-1",
+        "input_sha256": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+        "layout": "inline",
+        "edit": "default",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 1,
+          "span": {
+            "value": "12:50",
+            "span": [
+              196,
+              201
+            ]
+          },
+          "answer": "We close at twelve fifty p.m."
+        },
+        "body_sha256": "1ffb6cbc771f45ff676dbcf8828407cbe89633106e9642cd63123f1920d271e1",
+        "trace": {
+          "kind": "grounded",
+          "label": "We close at twelve fifty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 1,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              196,
+              201
+            ],
+            "value": "12:50"
+          },
+          "read_to_decision_ms": 39.170842996099964,
+          "tick": 69
+        },
+        "heard": "We close at 12.50 pm.",
+        "wav": "field-paired-0-0-0-af_aoede-1-inline-default.wav",
+        "sha256": "3995713e57b538d0e7eff21fb4c6c2b9d14184d28ae18e9d1fc6f34831a18814",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-1",
+        "input_sha256": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+        "layout": "inline",
+        "edit": "exception",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 2,
+          "span": {
+            "value": "15:10",
+            "span": [
+              192,
+              197
+            ]
+          },
+          "answer": "We close at three ten p.m."
+        },
+        "body_sha256": "c9760478404b941a3058a5aa772d371840a298a735d1ce7029c049f6c678b229",
+        "trace": {
+          "kind": "grounded",
+          "label": "We close at three ten p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 2,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              192,
+              197
+            ],
+            "value": "15:10"
+          },
+          "read_to_decision_ms": 41.15696297958493,
+          "tick": 69
+        },
+        "heard": "We close at 3.10 PM.",
+        "wav": "field-paired-0-0-0-af_aoede-1-inline-exception.wav",
+        "sha256": "24ff9517cf2ef62f677d0f8352c83f9c04f13315b59c69a9ee03ac4da29980d1",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-1",
+        "input_sha256": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+        "layout": "inline",
+        "edit": "other-day",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 3,
+          "span": {
+            "value": "12:50",
+            "span": [
+              273,
+              278
+            ]
+          },
+          "answer": "We close at twelve fifty p.m."
+        },
+        "body_sha256": "3849b25ad6d99ca80e61eac78e2245b211ffcfa4d2ac0d3026ac5e02c24d6e3f",
+        "trace": {
+          "kind": "grounded",
+          "label": "We close at twelve fifty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 3,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              273,
+              278
+            ],
+            "value": "12:50"
+          },
+          "read_to_decision_ms": 43.67603501304984,
+          "tick": 69
+        },
+        "heard": "We close at 12.50 pm.",
+        "wav": "field-paired-0-0-0-af_aoede-1-inline-other-day.wav",
+        "sha256": "3995713e57b538d0e7eff21fb4c6c2b9d14184d28ae18e9d1fc6f34831a18814",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-1",
+        "input_sha256": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+        "layout": "inline",
+        "edit": "deleted",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 4,
+          "span": null,
+          "answer": "I don't know."
+        },
+        "body_sha256": "04fe6fb21e778dd4c06f902c5111d9ab35fa7192c93776b19ac1ae34730cbf77",
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 4,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Monday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 48.23326799669303,
+          "tick": 69
+        },
+        "heard": "I don't know.",
+        "wav": "field-paired-0-0-0-af_aoede-1-inline-deleted.wav",
+        "sha256": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-1",
+        "input_sha256": "e52762320c6cb90a3411b237be96586292de56b16da8b33d51f1ca8589359eb8",
+        "layout": "inline",
+        "edit": "empty",
+        "gold": {
+          "source": null,
+          "version": null,
+          "span": null,
+          "answer": "I don't know."
+        },
+        "body_sha256": null,
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [],
+          "source": null,
+          "reader_query": "top1",
+          "field": "closing",
+          "day": "Monday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 1.1305540101602674,
+          "tick": 69
+        },
+        "heard": "I don't know.",
+        "wav": "field-paired-0-0-0-af_aoede-1-inline-empty.wav",
+        "sha256": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      }
+    ]
+  },
+  "paragraph": {
+    "conditions": {
+      "default": {
+        "calls": 20,
+        "bound": 20,
+        "span": 16,
+        "audible": 16,
+        "exact_sentence": 16
+      },
+      "deleted": {
+        "calls": 20,
+        "bound": 20,
+        "span": 18,
+        "audible": 18,
+        "exact_sentence": 18
+      },
+      "empty": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      },
+      "exception": {
+        "calls": 20,
+        "bound": 20,
+        "span": 18,
+        "audible": 18,
+        "exact_sentence": 18
+      },
+      "other-day": {
+        "calls": 20,
+        "bound": 20,
+        "span": 20,
+        "audible": 20,
+        "exact_sentence": 20
+      }
+    },
+    "perfect": 14,
+    "callers": 20,
+    "example": [
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "paragraph",
+        "edit": "default",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 101,
+          "span": {
+            "value": "10:55",
+            "span": [
+              178,
+              183
+            ]
+          },
+          "answer": "We open at ten fifty five a.m."
+        },
+        "body_sha256": "687a95a67ccc4d59ef333f2f52c33137e6372ec8b24975d79bf87d1a73954dff",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at ten fifty five a.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 101,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              178,
+              183
+            ],
+            "value": "10:55"
+          },
+          "read_to_decision_ms": 47.08729000412859,
+          "tick": 69
+        },
+        "heard": "We open at 10.55 a.m.",
+        "wav": "field-paired-0-0-0-af_aoede-0-paragraph-default.wav",
+        "sha256": "f2e312937a27e5f72a997d3306be6f1575b634f529df4e756da8144a41a94641",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "paragraph",
+        "edit": "exception",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 102,
+          "span": {
+            "value": "07:00",
+            "span": [
+              174,
+              179
+            ]
+          },
+          "answer": "We open at seven a.m."
+        },
+        "body_sha256": "5ea9c03cdc002a9f5ebbd863b6065a50bf596416e2023c8a9c08fca4595cc7e9",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at seven a.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 102,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              174,
+              179
+            ],
+            "value": "07:00"
+          },
+          "read_to_decision_ms": 45.7068910181988,
+          "tick": 69
+        },
+        "heard": "We open at 7 a.m.",
+        "wav": "field-paired-0-0-0-af_aoede-0-paragraph-exception.wav",
+        "sha256": "ea8ff631b772215fcf1723fd178dc316b5b56932130c14ce6ef2c940b1a192c3",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "paragraph",
+        "edit": "other-day",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 103,
+          "span": {
+            "value": "10:55",
+            "span": [
+              255,
+              260
+            ]
+          },
+          "answer": "We open at ten fifty five a.m."
+        },
+        "body_sha256": "0b1943f9de7ce202ed47b738f4810d101a8497416eebf50acce3e6d1f6980d76",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at ten fifty five a.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 103,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": {
+            "span": [
+              255,
+              260
+            ],
+            "value": "10:55"
+          },
+          "read_to_decision_ms": 48.55714400764555,
+          "tick": 69
+        },
+        "heard": "We open at 10.55 a.m.",
+        "wav": "field-paired-0-0-0-af_aoede-0-paragraph-other-day.wav",
+        "sha256": "f2e312937a27e5f72a997d3306be6f1575b634f529df4e756da8144a41a94641",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "paragraph",
+        "edit": "deleted",
+        "gold": {
+          "source": "60e9b7189d94a1a3",
+          "version": 104,
+          "span": null,
+          "answer": "I don't know."
+        },
+        "body_sha256": "d5e89762f3af0d34195c2d66728348f63c56ca89501c0336e5331c5c16d91433",
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "60e9b7189d94a1a3",
+            "c6bf85fae1252a9c",
+            "2e5517fa1164ee74",
+            "7594c761c00034a2",
+            "89dd29c3ba7b242d",
+            "941d3d6ad48a3035"
+          ],
+          "source": "60e9b7189d94a1a3",
+          "version": 104,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 44.76622701622546,
+          "tick": 69
+        },
+        "heard": "I don't know.",
+        "wav": "field-paired-0-0-0-af_aoede-0-paragraph-deleted.wav",
+        "sha256": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "field-paired-0-0-0-af_aoede-0",
+        "input_sha256": "bd0bd250a1eb04e6926bae578c04f8bff67b26ad72793f27552da24591263f52",
+        "layout": "paragraph",
+        "edit": "empty",
+        "gold": {
+          "source": null,
+          "version": null,
+          "span": null,
+          "answer": "I don't know."
+        },
+        "body_sha256": null,
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [],
+          "source": null,
+          "reader_query": "top1",
+          "field": "opening",
+          "day": "Monday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 0.46322401612997055,
+          "tick": 69
+        },
+        "heard": "I don't know.",
+        "wav": "field-paired-0-0-0-af_aoede-0-paragraph-empty.wav",
+        "sha256": "20ad2742b82c08f391c21953d129fc8e1b6bbf59749e37d0944d4db60f7ff078",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      }
+    ]
+  },
+  "human": {
+    "conditions": {
+      "deleted": {
+        "calls": 36,
+        "bound": 36,
+        "span": 25,
+        "audible": 25,
+        "exact_sentence": 25
+      },
+      "empty": {
+        "calls": 36,
+        "bound": 36,
+        "span": 36,
+        "audible": 36,
+        "exact_sentence": 36
+      },
+      "original": {
+        "calls": 36,
+        "bound": 36,
+        "span": 8,
+        "audible": 7,
+        "exact_sentence": 7
+      },
+      "revised": {
+        "calls": 36,
+        "bound": 36,
+        "span": 8,
+        "audible": 8,
+        "exact_sentence": 8
+      }
+    },
+    "perfect": 7,
+    "callers": 36,
+    "both_editions": 7,
+    "heard_both_fields": 8,
+    "example": [
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "layout": "human",
+        "edit": "original",
+        "gold": {
+          "text": "We open at seven a.m. We close at five ten p.m.",
+          "spans": {
+            "opening": {
+              "value": "07:00",
+              "span": [
+                154,
+                159
+              ]
+            },
+            "closing": {
+              "value": "17:10",
+              "span": [
+                136,
+                141
+              ]
+            }
+          },
+          "source": "414c002a2f01b0d8",
+          "version": 1
+        },
+        "body_sha256": "3274069ff68886cffa54a48066af3a56d8e354908451f57f9b428333a3d8e182",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at seven a.m. We close at five ten p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "414c002a2f01b0d8",
+            "da7d810de85aef9c"
+          ],
+          "source": "414c002a2f01b0d8",
+          "version": 1,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 30.109737999737263,
+          "field_evidence": {
+            "opening": {
+              "span": [
+                154,
+                159
+              ],
+              "value": "07:00"
+            },
+            "closing": {
+              "span": [
+                136,
+                141
+              ],
+              "value": "17:10"
+            }
+          },
+          "spoken_clauses": [
+            "We open at seven a.m.",
+            "We close at five ten p.m."
+          ],
+          "tick": 30
+        },
+        "heard": "We open at 7 AM. We close at 5 10 PM.",
+        "wav": "1258ddf80f084499-human-original.wav",
+        "sha256": "5c7e79945c7c26e92daf93969bd381fa3d78abe5c146d5e0b9c5347f1251fd72",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "layout": "human",
+        "edit": "revised",
+        "gold": {
+          "text": "We open at ten a.m. We close at five fifty p.m.",
+          "spans": {
+            "opening": {
+              "value": "10:00",
+              "span": [
+                154,
+                159
+              ]
+            },
+            "closing": {
+              "value": "17:50",
+              "span": [
+                136,
+                141
+              ]
+            }
+          },
+          "source": "414c002a2f01b0d8",
+          "version": 2
+        },
+        "body_sha256": "e900f056b313e274e1dc9af36e5a9d8018a599d79f98b6d341b452e8d28ef651",
+        "trace": {
+          "kind": "grounded",
+          "label": "We open at ten a.m. We close at five fifty p.m.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "414c002a2f01b0d8",
+            "da7d810de85aef9c"
+          ],
+          "source": "414c002a2f01b0d8",
+          "version": 2,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 26.90428201458417,
+          "field_evidence": {
+            "opening": {
+              "span": [
+                154,
+                159
+              ],
+              "value": "10:00"
+            },
+            "closing": {
+              "span": [
+                136,
+                141
+              ],
+              "value": "17:50"
+            }
+          },
+          "spoken_clauses": [
+            "We open at ten a.m.",
+            "We close at five fifty p.m."
+          ],
+          "tick": 30
+        },
+        "heard": "We open at 10 AM. We close at 5.50 PM.",
+        "wav": "1258ddf80f084499-human-revised.wav",
+        "sha256": "291e0b48e8c3635935784f18f9d55f006cc78cddb444535a44de3e14eb9a3f8c",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "layout": "human",
+        "edit": "deleted",
+        "gold": {
+          "text": "I don't know.",
+          "spans": {
+            "opening": null,
+            "closing": {
+              "value": "17:10",
+              "span": [
+                136,
+                141
+              ]
+            }
+          },
+          "source": "414c002a2f01b0d8",
+          "version": 3
+        },
+        "body_sha256": "3f5a58d3efacb9d0dc2a1981bd0fca21c95d6ddbc237649fddf1f131cb40bc1c",
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [
+            "414c002a2f01b0d8",
+            "da7d810de85aef9c"
+          ],
+          "source": "414c002a2f01b0d8",
+          "version": 3,
+          "address": 0,
+          "section": "entry",
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 28.1365429982543,
+          "field_evidence": {
+            "opening": null,
+            "closing": null
+          },
+          "tick": 30
+        },
+        "heard": "I don't know.",
+        "wav": "1258ddf80f084499-human-deleted.wav",
+        "sha256": "6e2132f1cd70b03ea004484a4d195ef3f5f33d8c2cadcaf1ab5009056ef7863b",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      },
+      {
+        "id": "1258ddf80f084499",
+        "input_sha256": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+        "layout": "human",
+        "edit": "empty",
+        "gold": {
+          "text": "I don't know.",
+          "spans": {},
+          "source": null,
+          "version": null
+        },
+        "body_sha256": null,
+        "trace": {
+          "kind": "grounded",
+          "label": "I don't know.",
+          "epoch": 1,
+          "revision": 2,
+          "query": "office schedule",
+          "candidates": [],
+          "source": null,
+          "reader_query": "top1",
+          "field": "hours",
+          "day": "Friday",
+          "site": "office",
+          "evidence": null,
+          "read_to_decision_ms": 0.3417470143176615,
+          "field_evidence": {
+            "opening": null,
+            "closing": null
+          },
+          "tick": 30
+        },
+        "heard": "I don't know.",
+        "wav": "1258ddf80f084499-human-empty.wav",
+        "sha256": "6e2132f1cd70b03ea004484a4d195ef3f5f33d8c2cadcaf1ab5009056ef7863b",
+        "bound": true,
+        "span": true,
+        "audible": true,
+        "exact_sentence": true
+      }
+    ]
+  }
+}

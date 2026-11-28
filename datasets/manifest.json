@@ -21,6 +21,7 @@
       "review/content-speech.jsonl",
       "review/b2-duplex.jsonl",
       "review/b3-evidence.jsonl",
+      "review/b4-guided.jsonl",
       "review/matched-hours-v1.jsonl"
     ],
     "replay_contexts": [
@@ -52,6 +53,7 @@
     "status": "Source WAV manifests frozen and materialized. Held from training and evaluation pending English utterance screening. Multiple readers are ineligible as assistant output targets. Single-voice adaptation and duplex training splits unassigned."
   },
   "local_data": [
+    {"id": "receptionist-v1", "path": "receptionist-v1/README.md", "role": "scaling study English caller and target-voice manifests", "target_voice": "kokoro-v1.0/af_heart", "production_handbooks_in_training": false},
     {"id": "library-pack", "path": "catalog.json", "role": "runtime retrieval fixture", "documents": 2},
     {"id": "synthetic-trajectory", "path": "fixture/index.json", "role": "compiler and optimizer fixture", "sessions": 1, "synthetic_ticks": 36},
     {"id": "b1-flite-train", "path": "../experiments/phase_b/b1_speech/data/paired-v1/train/manifest.jsonl", "codec_index": "../experiments/phase_b/b1_speech/data/paired-v1/train/codec/index.json", "role": "historical diagnostic training", "sessions": 11, "seconds": 46.64, "assistant_voiced_seconds": 4.16},

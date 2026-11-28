@@ -1,5 +1,11 @@
 # Evaluation
 
+The B4 behavioral baseline can be replayed from a verified model directory. Its small English microphone inputs are in Git. The receptionist study defines a separate held-out evaluation for unfamiliar callers, revised schedules and unseen answers. [Reproduce the baseline](../models/README.md#use-the-same-release-for-evaluation-and-serving) · [Receptionist cases](../experiments/scaling/receptionist/README.md#data-and-evaluation)
+
+For receptionist telephone replay, score request detection, selected handbook and revision, exact spans, and the transcribed output. Record whether the two-field lookup fired once after the complete request, and whether the deployment supplied the branch. [Spoken four-edition trials and timing controls](../experiments/scaling/receptionist/telephone-listener.md)
+
+For a learned lookup gate, report the fraction of unrelated turns that trigger SEARCH alongside the fraction of genuine requests it suppresses. Measure audible abstention separately from silence. When many calls produce the same disputed clock phrase, retain the full-utterance transcription and compare the identical closing samples in isolation. [Recorded caller and voice controls](../experiments/scaling/receptionist/recorded-fields.md)
+
 ## Checks before training
 
 Run these modules from the repository root with the dependencies and pretrained assets in the [setup guide](../src/README.md).
@@ -12,6 +18,8 @@ Run these modules from the repository root with the dependencies and pretrained 
 | `python -m evals.stage_io` | Stage data loading, checkpoint resume and transfer on short fixture runs |
 
 ## Behavioral gates
+
+**Receptionist handbook revisions.** Repeat the same recorded question while replacing the handbook. Score each turn against its source version, exact supporting span or abstention, and the words transcribed from browser playout. Report how many recordings pass every edition. Alternating answerable and retired facts exposes readers that always copy or always abstain. [Matched editions and recorded results](../experiments/scaling/receptionist/instruction-scope.md) · [Per-field withdrawals, competing values and held-out wording](../experiments/scaling/receptionist/field-binding.md)
 
 **Speech and interruptions.** Replay from user audio with the policy feeding back its own emitted codes. Score answer correctness, intelligibility, premature speech and silence controls. For a live B2 trial, interrupt an audible answer with a correction. Record capture continuity, time to stop, the corrected spoken answer and missed frame deadlines. [B2 human microphone result](../experiments/phase_b/b2_duplex/results/operator-01/report.json) · [B1 scoring](../experiments/phase_b/b1_speech/README.md) · [Phase criteria](../plan.md)
 

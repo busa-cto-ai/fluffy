@@ -1,0 +1,667 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "whole_schedule": false,
+    "code": "24254dc2cd966e402f4188f9275574e47cee9304a9ae749f25d9b8292fd73c2b",
+    "editions": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "session": "cb116e0a54de557830f77f69867dd86abf4ea75974083fc786e1a433ed82d37d",
+    "scope": "office",
+    "grace": 2
+  },
+  "counts": {
+    "short": {
+      "callers": 36,
+      "all_source_field_spans": 17,
+      "both_supported_joint": 17,
+      "both_withdrawn_audible_abstention": 18,
+      "empty_audible_abstention": 36,
+      "all_five_joint": 17,
+      "all_five_joint_one_timely_lookup": 17
+    },
+    "introduced": {
+      "callers": 6,
+      "all_source_field_spans": 3,
+      "both_supported_joint": 3,
+      "both_withdrawn_audible_abstention": 3,
+      "empty_audible_abstention": 6,
+      "all_five_joint": 3,
+      "all_five_joint_one_timely_lookup": 2
+    }
+  },
+  "distinct_supported_schedules": 50,
+  "callers": [
+    {
+      "id": "0ade4b6adcf941f0",
+      "speaker": 60,
+      "cohort": "short",
+      "record": "2e17f8f058c8dfe480e27336d93952cafe167fd60702562001ce48bb9f2cd602",
+      "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+      "schedule": [
+        "We open at nine ten a.m. We close at ten a.m.",
+        "We open at seven forty a.m. We close at nine ten a.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "f39aaffdd5d046b1",
+      "speaker": 25,
+      "cohort": "short",
+      "record": "df51caa617656b670895a8b46e0057694f8895ec2bdbdb8a9c555d8ff4063c88",
+      "input": "92ac319b28359fff4fdc7bf4d17b85cd50370096965e00997cc169e7ebf36b3c",
+      "schedule": [
+        "We open at twelve fifty p.m. We close at five fifty p.m.",
+        "We open at nine twenty a.m. We close at six oh five p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "8b45f167c0b44b41",
+      "speaker": 31,
+      "cohort": "short",
+      "record": "c7d1526f35a75fe31d90bf7d00f370bdba637bc560ffc37575d4628f31bcd3f8",
+      "input": "91f12aead0809ff178d4bb8fa93c6df35ddf346bdab6d7f1be5b518eee0f1ea0",
+      "schedule": [
+        "We open at ten a.m. We close at five fifty p.m.",
+        "We open at eleven thirty a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "0126ffdce48049a9",
+      "speaker": 57,
+      "cohort": "short",
+      "record": "0ef2a6a83b5879a7bb0cc3ff1462f019219db0c0e782a5865601376106b13611",
+      "input": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at three ten p.m.",
+        "We open at twelve fifty p.m. We close at five fifty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "c8bb710ae62d4566",
+      "speaker": 16,
+      "cohort": "introduced",
+      "record": "2c761762cd07b52ac64389a76a4605dc2a40061ea58950a906a05fddc514b144",
+      "input": "d4372395675338f1895311959005b2d7c6546f53c08c24c0509f6a4cd753acb3",
+      "schedule": [
+        "We open at eleven thirty a.m. We close at five fifty p.m.",
+        "We open at nine twenty a.m. We close at eleven thirty a.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "10de650dd51e4799",
+      "speaker": 55,
+      "cohort": "introduced",
+      "record": "a4dc194e00cba99752e276d4fdb939da4e5e911dba14272eb47daf0ecabb6e51",
+      "input": "b9a88517e67c15207153db7e514dae8a61b7571e3f8639c025db56cb1c2b0548",
+      "schedule": [
+        "We open at eleven thirty a.m. We close at twelve fifty p.m.",
+        "We open at ten a.m. We close at five fifty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "43926f0584af403e",
+      "speaker": 39,
+      "cohort": "short",
+      "record": "3b83e60815279d4c4b5d4f377d629f57e7a0cae19d6c6ea15d3feeb1fccb86fa",
+      "input": "ce47a5d0a8a78a56afb53469e96fb1dac8487888a2fca6f841a58b998428dec7",
+      "schedule": [
+        "We open at nine twenty a.m. We close at ten fifty five a.m.",
+        "We open at seven forty a.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "506cb86ff7794555",
+      "speaker": 7,
+      "cohort": "short",
+      "record": "7874e21970ae37e39a100d6accad8db53f4bcbc56f1c090dc97e3972b77cfba3",
+      "input": "1282456a342fd38e5e3858fed66e3e91288e1a3a183feecc748e1cc1b99f7f78",
+      "schedule": [
+        "We open at nine twenty a.m. We close at eleven thirty a.m.",
+        "We open at ten a.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "10161def7657450f",
+      "speaker": 48,
+      "cohort": "short",
+      "record": "b1ad99245eddd55ba29b563212fd1ad0b33311496132a631677d621490b1c52c",
+      "input": "d89296d564098e791c47e3ec066f04d3900393a260403d00f306596c5400eb02",
+      "schedule": [
+        "We open at eleven thirty a.m. We close at three ten p.m.",
+        "We open at ten a.m. We close at twelve fifty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "160200fdf7aa42c2",
+      "speaker": 29,
+      "cohort": "short",
+      "record": "dcfeab33dec44cbb4f9a28f50a9d7fcfd384144429af71b9dfab0c476724586c",
+      "input": "fc83e125cf73289ea1d20d79e4a2b8b64bb8e5a46326f76df6568f2f2451ee8c",
+      "schedule": [
+        "We open at nine ten a.m. We close at twelve fifty p.m.",
+        "We open at seven a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "33e00f807c604457",
+      "speaker": 26,
+      "cohort": "introduced",
+      "record": "8898683f3daa494d564fe8763f1e2200cf425374afc7c2258e6074be7bfb0cbc",
+      "input": "5ef759ab0d35c489334094eac2eb70a080530d51ab73951b3544fdc61083bb42",
+      "schedule": [
+        "We open at seven a.m. We close at four thirty p.m.",
+        "We open at nine ten a.m. We close at five fifty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "85975aa175124cc7",
+      "speaker": 12,
+      "cohort": "short",
+      "record": "396776c86cd1edddf9c5941bff05b95a7ec96bcac33afd50d71ce5655ab3e69f",
+      "input": "4c75e612acdc2b86ab86261673423ac21a8c4f0a27fcd70f59c84da820986eb0",
+      "schedule": [
+        "We open at twelve fifty p.m. We close at four thirty p.m.",
+        "We open at three ten p.m. We close at six oh five p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "907e2a39de0440c4",
+      "speaker": 8,
+      "cohort": "short",
+      "record": "e25d9f92d8a471983129efd26b5daf3193d54f97ff62257cbf159328f769833b",
+      "input": "42fb4780e99a76b337d42f8a91e373befabb05ddf29a8485744b608ef5f8addc",
+      "schedule": [
+        "We open at eleven thirty a.m. We close at twelve fifty p.m.",
+        "We open at three ten p.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "881602ec7ac94b3a",
+      "speaker": 47,
+      "cohort": "introduced",
+      "record": "e2e7cff9eed1cb4778ca0b5095605f06353d733149167a3011491a97f4c40812",
+      "input": "d7c7c398c9b0283274550843cbc9753e97972ea350d1e3f2521b571edafceea2",
+      "schedule": [
+        "We open at ten a.m. We close at twelve fifty p.m.",
+        "We open at nine ten a.m. We close at five fifty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "53087739bb1b4dbb",
+      "speaker": 28,
+      "cohort": "short",
+      "record": "455d14def9dc65a4bbf1db96a503a8fb21b7a12d3e6e1bea6e0dcc131ff212dd",
+      "input": "4589fcd9bf60b16b0a561a821c7b9e63d839066fbb56a682a4272405ecbde1f7",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at five fifty p.m.",
+        "We open at ten a.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "16d255d6586f4220",
+      "speaker": 30,
+      "cohort": "short",
+      "record": "ea4e59a8f8a1f10976d804ac00b08e6016a2db1f15a313157495161979580c26",
+      "input": "2497cdc19bf4b3ecf7b14a8a4f98cad257a7ed0bd424d4de98d2d27811408697",
+      "schedule": [
+        "We open at seven a.m. We close at nine twenty a.m.",
+        "We open at ten a.m. We close at three ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "04a1020bb9bc4a45",
+      "speaker": 38,
+      "cohort": "short",
+      "record": "cbe9870ddb728d6d752f12c13eda9b3d18a23faaaaf59e7ab33e5a741fe68a8f",
+      "input": "a049ed463e8284e3fbe2e376b37d0b05a822b451a81ad98f6b25946e18cb77b5",
+      "schedule": [
+        "We open at four thirty p.m. We close at six oh five p.m.",
+        "We open at seven forty a.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "499fe973983b49a1",
+      "speaker": 46,
+      "cohort": "short",
+      "record": "a5cd6d8b51a615e6890d6a425c5c29a85bf8f3e23e08c83501d9d71a3af40c08",
+      "input": "65d947722e784633ba6ed0b70f9a2e48629601521ce6cfd16453f5a47cb0c76d",
+      "schedule": [
+        "We open at seven a.m. We close at eleven thirty a.m.",
+        "We open at nine ten a.m. We close at ten a.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "1ba998d93a404df6",
+      "speaker": 6,
+      "cohort": "short",
+      "record": "c3dc6af1884b160b9d9e65d2a38e3c5a5c69e06ce0d58630bb16bf7c73c4fb6b",
+      "input": "f16eef9035f5862146b6d592b9f4ac974eab97bdc756f4cfc7318eb379314ebd",
+      "schedule": [
+        "We open at nine ten a.m. We close at three ten p.m.",
+        "We open at nine twenty a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "24c26aab94a14e5b",
+      "speaker": 22,
+      "cohort": "short",
+      "record": "09f2d6c657dc0512ec1102fdfd82fa329c188c38c3b3160515cd5d660464c530",
+      "input": "f05416bee146e6ea1a33d41624e299551e1f828ae9eaeaa2d2145517626c14a2",
+      "schedule": [
+        "We open at ten a.m. We close at ten fifty five a.m.",
+        "We open at seven a.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "09934a6b5cf34e49",
+      "speaker": 33,
+      "cohort": "short",
+      "record": "02e59aae12369ac8a37405ed745f7db87f7824282955265ad8c29d4e458d517a",
+      "input": "490d186b70693882b98d560286d2daa70128ee6bd182d015fdc6e7a82149af3f",
+      "schedule": [
+        "We open at twelve fifty p.m. We close at four thirty p.m.",
+        "We open at seven forty a.m. We close at ten a.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "633c961986ac4fec",
+      "speaker": 49,
+      "cohort": "short",
+      "record": "787dd71f4166e06b6c195fe1a192f20e0b30c2bc4c8131764e45884cf4d2aa1a",
+      "input": "3a295305bf351d5e17c2f3c45d416982e031a6ae40132484cc7ae478897ee3fb",
+      "schedule": [
+        "We open at twelve fifty p.m. We close at six oh five p.m.",
+        "We open at three ten p.m. We close at four thirty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "2a4cd03815db469a",
+      "speaker": 35,
+      "cohort": "introduced",
+      "record": "cc338701d52cfcfb1a2bec1c34131286fd5647ac0dfc4438768538e6fd4c7a8f",
+      "input": "07093c3f3af72230d8000a55bbbe2b3bf3e4d347afd7ecbcf16be47f5e055deb",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at twelve fifty p.m.",
+        "We open at four thirty p.m. We close at five ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "59a8fcb538f847b9",
+      "speaker": 53,
+      "cohort": "short",
+      "record": "147ce22e0c71105e4d0d87d32e6294bb18f3f949ee449e046183aafb666805ad",
+      "input": "fdb81fa34d97af8809a8a93ff08c5c728eab927f5112857815072c2e5ac884c7",
+      "schedule": [
+        "We open at nine ten a.m. We close at eleven thirty a.m.",
+        "We open at seven forty a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "dff3c647104c4d10",
+      "speaker": 59,
+      "cohort": "short",
+      "record": "5095832e35c41e24178fe13e2d58449238459a35a27af2b0911b4287d73effba",
+      "input": "0d22f4c1b681154ae267bb6e4e63e705a60767b02a18153b39ef478cb9b28659",
+      "schedule": [
+        "We open at nine twenty a.m. We close at ten a.m.",
+        "We open at ten a.m. We close at five ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "1d786543925e4c6a",
+      "speaker": 44,
+      "cohort": "short",
+      "record": "036161677d2afa1d517da7767e9e2f7cdec4ef192be34dcf14db4ae310e0dc6e",
+      "input": "3ead1ece7bc07ceca28962726600ce824969a70ffb765efdac88b30e6861d286",
+      "schedule": [
+        "We open at ten a.m. We close at three ten p.m.",
+        "We open at eleven thirty a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "0d7efd9a397e4e02",
+      "speaker": 32,
+      "cohort": "short",
+      "record": "cb3e46c833088cde8aa6affc6f83695d125989b14a610dbbfa442613d0c8259d",
+      "input": "3ccc3476cdcde026f1f0c5b82bb5bc03c5c71e24934770a4df01563cd1755c16",
+      "schedule": [
+        "We open at four thirty p.m. We close at five fifty p.m.",
+        "We open at three ten p.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "7eb84995a3614310",
+      "speaker": 51,
+      "cohort": "short",
+      "record": "25d4b66758f3449e14c146b9121a8c820f0b45bc8fd2df513caed0606bb8209a",
+      "input": "69c5f7af610423b06f90d6d0169a45f3f9cb1a228ca8bf783338b3540b371c0e",
+      "schedule": [
+        "We open at three ten p.m. We close at six oh five p.m.",
+        "We open at five ten p.m. We close at five fifty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "0f590c57de074605",
+      "speaker": 9,
+      "cohort": "short",
+      "record": "e162e997ae285e26a3601395b2d08b2eb2a7332ed85e9651be0a47c0d3a6ea45",
+      "input": "c5820933395b4a246d9bbec85b48c41363cb2930b23ebfb923f10e73e369a76d",
+      "schedule": [
+        "We open at seven forty a.m. We close at four thirty p.m.",
+        "We open at seven a.m. We close at eleven thirty a.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "4dbb9033cf4146bd",
+      "speaker": 19,
+      "cohort": "short",
+      "record": "47e4d57695d46021e8383424126252a35d14d3c3f7935f53f559217fa407299f",
+      "input": "b66bcd31ae6c6da1b1645e802d47644abb53a252c87d4aba147e0fe066e7651a",
+      "schedule": [
+        "We open at nine ten a.m. We close at four thirty p.m.",
+        "We open at four thirty p.m. We close at five fifty p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "111796e467334c1e",
+      "speaker": 20,
+      "cohort": "short",
+      "record": "db1609accc65328068d99b9dc388c8dd7e630130efed6ea192af77497085a97a",
+      "input": "30990b4bb903c53ffd837909c92be48124a2944e4ba0cf625205c64bf7f54ef3",
+      "schedule": [
+        "We open at nine twenty a.m. We close at four thirty p.m.",
+        "We open at seven a.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "9e05bd9ca9564089",
+      "speaker": 24,
+      "cohort": "short",
+      "record": "ea74b4915d535ca2c2be71d2ca7d6779a65ef961e82c567deb79346ec731adc8",
+      "input": "24f3fabf0b0c47421df6390f0deb6a85b2b1d386093730291ceac6ea942157fa",
+      "schedule": [
+        "We open at nine twenty a.m. We close at ten a.m.",
+        "We open at seven forty a.m. We close at three ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "a559fb95cf3e4b1a",
+      "speaker": 52,
+      "cohort": "short",
+      "record": "be948ae28aa241e58c90a5a87cf7fad7cf200dd870214fedff748fcd208e173f",
+      "input": "d40916f7dccbd223ecbb12cc1b6de963de3cc3e25a71e8e291fce669669c1117",
+      "schedule": [
+        "We open at nine twenty a.m. We close at ten fifty five a.m.",
+        "We open at ten a.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "07c661a60f194d1b",
+      "speaker": 11,
+      "cohort": "short",
+      "record": "4f7da3f1851a6fb0da4c1015dbdc497637630f08da1514215fd8e55735c3f763",
+      "input": "364158fdfca8e1c01bda8706aa5443579f169cc8fa2f2f09de9f8a8eb5de2359",
+      "schedule": [
+        "We open at nine ten a.m. We close at five fifty p.m.",
+        "We open at twelve fifty p.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "3a4b664c13bb4645",
+      "speaker": 56,
+      "cohort": "short",
+      "record": "cbe935202a9e2451f513058a684a9a4678639a7d479bcf31281ce424f65c5a11",
+      "input": "cdf0e4a014ce672200998508d2d22e4f099f0eb3fe5f298991117917e0fc0014",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at five ten p.m.",
+        "We open at ten a.m. We close at six oh five p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "01f7ec3700424bc0",
+      "speaker": 37,
+      "cohort": "introduced",
+      "record": "fec596c88c8cff1f540cad44ea08fa9790a63db37a16c394008d8990bf05987b",
+      "input": "7a36f581676ecb1ac6d8461d16eb58009ef0363ef30f4b1b77cd146353f3e2f2",
+      "schedule": [
+        "We open at twelve fifty p.m. We close at four thirty p.m.",
+        "We open at seven a.m. We close at ten fifty five a.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "781b722c46b84ad2",
+      "speaker": 17,
+      "cohort": "short",
+      "record": "ab8a6df6ebf06b3008e50b69f6df31a6c29f631defa17079671ee9f543400e6b",
+      "input": "ae9eb58f9d30cee9fb9378901f6a1150029a999c9bb62737ac3d58cb69409532",
+      "schedule": [
+        "We open at three ten p.m. We close at five ten p.m.",
+        "We open at five fifty p.m. We close at six oh five p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "27f54b2ac7c24052",
+      "speaker": 45,
+      "cohort": "short",
+      "record": "da0ab96cc2ab95a73c6fd52af026d8f11838b76dae14f33d2aa536ab8b91fb04",
+      "input": "2bf53721f14ed873aef0f626463fdbf138a7bcc199149d460ef57b35e82f20b6",
+      "schedule": [
+        "We open at seven a.m. We close at four thirty p.m.",
+        "We open at twelve fifty p.m. We close at three ten p.m."
+      ],
+      "passed_editions": []
+    },
+    {
+      "id": "466b7f9ee32b438d",
+      "speaker": 58,
+      "cohort": "short",
+      "record": "681d611656c45d96014ba26530231be9d8fa0a481a44f3453e8790e49a4ee6f8",
+      "input": "c551b7e4b76b7c3e443f6ea42490b4f85618dff49e6e5346ed36b1a8c470a0b2",
+      "schedule": [
+        "We open at nine ten a.m. We close at six oh five p.m.",
+        "We open at nine twenty a.m. We close at eleven thirty a.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "a65d6d27c9dd442d",
+      "speaker": 15,
+      "cohort": "short",
+      "record": "da42a54dc1701d604ef471be99f719ca575e769b4da3d2f4249bd93f3ca82054",
+      "input": "4dbe9d479082433fbb9b756777be765205e8b90a6e211e45599ec95e0aec2a5d",
+      "schedule": [
+        "We open at eleven thirty a.m. We close at five fifty p.m.",
+        "We open at twelve fifty p.m. We close at four thirty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "1258ddf80f084499",
+      "speaker": 40,
+      "cohort": "short",
+      "record": "637ab7e150ced902c3e21d01f97a8edd67b60c407dbb149fe0ba4d0a1203d54c",
+      "input": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at five ten p.m.",
+        "We open at eleven thirty a.m. We close at four thirty p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    },
+    {
+      "id": "0d48b37580c94ea6",
+      "speaker": 0,
+      "cohort": "short",
+      "record": "a529125a6296107792a2e470741f88907590f682bcd8463edb5fadcde4837819",
+      "input": "0bc315c6f429222021af01f701a717cd89a31d8761aa62bc27ef38758b5aca85",
+      "schedule": [
+        "We open at ten fifty five a.m. We close at eleven thirty a.m.",
+        "We open at twelve fifty p.m. We close at five ten p.m."
+      ],
+      "passed_editions": [
+        "current",
+        "revised",
+        "opening-withdrawn",
+        "closing-withdrawn",
+        "empty"
+      ]
+    }
+  ]
+}

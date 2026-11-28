@@ -1,0 +1,291 @@
+{
+  "parent": {
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "complete_request": 53,
+        "day": 64,
+        "single_lookup": 45,
+        "one_grounded_reply": 81,
+        "cached_day_agreement": 90,
+        "both_source_correct": 62,
+        "both_content_correct": 51,
+        "both_spoken_correct": 47,
+        "both_values": 51,
+        "empty_spoken": 90
+      },
+      "first": {
+        "recordings": 30,
+        "complete_request": 23,
+        "day": 25,
+        "single_lookup": 22,
+        "one_grounded_reply": 28,
+        "cached_day_agreement": 30,
+        "both_source_correct": 27,
+        "both_content_correct": 24,
+        "both_spoken_correct": 22,
+        "both_values": 24,
+        "empty_spoken": 30
+      },
+      "middle": {
+        "recordings": 30,
+        "complete_request": 4,
+        "day": 9,
+        "single_lookup": 2,
+        "one_grounded_reply": 29,
+        "cached_day_agreement": 30,
+        "both_source_correct": 11,
+        "both_content_correct": 4,
+        "both_spoken_correct": 4,
+        "both_values": 4,
+        "empty_spoken": 30
+      },
+      "last": {
+        "recordings": 30,
+        "complete_request": 26,
+        "day": 30,
+        "single_lookup": 21,
+        "one_grounded_reply": 24,
+        "cached_day_agreement": 30,
+        "both_source_correct": 24,
+        "both_content_correct": 23,
+        "both_spoken_correct": 21,
+        "both_values": 23,
+        "empty_spoken": 30
+      }
+    },
+    "request_errors": {
+      "site office to library": 3,
+      "day Monday to Thursday, site office to library": 1,
+      "day Tuesday to Thursday, site office to library": 2,
+      "day Wednesday to Thursday, site office to library": 1,
+      "day Friday to Thursday, site office to library": 1,
+      "day Friday to Thursday, site office to clinic": 1,
+      "field opening to closing": 3,
+      "day Tuesday to Monday": 2,
+      "day Wednesday to Tuesday": 2,
+      "day Wednesday to Monday": 1,
+      "day Thursday to Tuesday": 1,
+      "day Thursday to Monday": 1,
+      "site clinic to office": 2,
+      "day Friday to Monday": 3,
+      "site library to clinic": 3,
+      "day Monday to Tuesday, site library to clinic": 1,
+      "day Tuesday to Monday, site library to clinic": 1,
+      "day Wednesday to Tuesday, site library to clinic": 2,
+      "day Wednesday to Monday, site library to clinic": 1,
+      "day Thursday to Tuesday, site library to clinic": 3,
+      "day Friday to Monday, site library to clinic": 2
+    },
+    "spoken_misses_after_correct_plan": [
+      {
+        "intended": "Please use room two nine three.",
+        "transcript": "Please use ROM 293.",
+        "calls": 4
+      }
+    ],
+    "endpoint_grace_ticks": 0,
+    "trace": "a27afe2c1c8080e0fc21a6e34cd2c3a9caa8adf31942a4fcf197fd5be6a386cb",
+    "weights": {
+      "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  },
+  "utterance": {
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "complete_request": 54,
+        "day": 64,
+        "single_lookup": 45,
+        "one_grounded_reply": 81,
+        "cached_day_agreement": 90,
+        "both_source_correct": 62,
+        "both_content_correct": 52,
+        "both_spoken_correct": 48,
+        "both_values": 52,
+        "empty_spoken": 90
+      },
+      "first": {
+        "recordings": 30,
+        "complete_request": 23,
+        "day": 24,
+        "single_lookup": 22,
+        "one_grounded_reply": 28,
+        "cached_day_agreement": 30,
+        "both_source_correct": 27,
+        "both_content_correct": 23,
+        "both_spoken_correct": 21,
+        "both_values": 23,
+        "empty_spoken": 30
+      },
+      "middle": {
+        "recordings": 30,
+        "complete_request": 5,
+        "day": 10,
+        "single_lookup": 2,
+        "one_grounded_reply": 29,
+        "cached_day_agreement": 30,
+        "both_source_correct": 11,
+        "both_content_correct": 6,
+        "both_spoken_correct": 6,
+        "both_values": 6,
+        "empty_spoken": 30
+      },
+      "last": {
+        "recordings": 30,
+        "complete_request": 26,
+        "day": 30,
+        "single_lookup": 21,
+        "one_grounded_reply": 24,
+        "cached_day_agreement": 30,
+        "both_source_correct": 24,
+        "both_content_correct": 23,
+        "both_spoken_correct": 21,
+        "both_values": 23,
+        "empty_spoken": 30
+      }
+    },
+    "request_errors": {
+      "site office to library": 1,
+      "day Monday to Friday, site office to library": 1,
+      "day Tuesday to Monday, site office to library": 1,
+      "day Tuesday to Friday, site office to library": 1,
+      "day Wednesday to Monday, site office to library": 1,
+      "day Thursday to Monday, site office to library": 1,
+      "day Thursday to Tuesday, site office to library": 1,
+      "day Friday to Tuesday, site office to library": 1,
+      "day Friday to Tuesday, site office to clinic": 1,
+      "day Monday to Friday": 1,
+      "field opening to closing": 3,
+      "day Tuesday to Friday": 1,
+      "day Wednesday to Tuesday": 3,
+      "day Thursday to Friday": 1,
+      "day Thursday to Tuesday": 1,
+      "site clinic to office": 2,
+      "day Friday to Tuesday": 2,
+      "day Monday to Tuesday, site library to clinic": 1,
+      "day Monday to Thursday, site library to clinic": 1,
+      "day Tuesday to Friday, site library to clinic": 1,
+      "site library to clinic": 4,
+      "day Wednesday to Friday, site library to clinic": 1,
+      "day Wednesday to Tuesday, site library to clinic": 1,
+      "day Wednesday to Thursday, site library to clinic": 1,
+      "day Thursday to Tuesday, site library to clinic": 3
+    },
+    "spoken_misses_after_correct_plan": [
+      {
+        "intended": "Please use room two nine three.",
+        "transcript": "Please use ROM 293.",
+        "calls": 4
+      }
+    ],
+    "endpoint_grace_ticks": 0,
+    "trace": "80629f3d43c9db0bd911ae46ca895071a6a83b1085ce96047d1c939bd5bf1fbf",
+    "weights": {
+      "listener": "01ccc0c4b72b976b1d39e9ad7912aad7facf90cff0a37d1eabef649c300fba80",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  },
+  "word_timed": {
+    "scores": {
+      "all": {
+        "recordings": 90,
+        "complete_request": 54,
+        "day": 63,
+        "single_lookup": 45,
+        "one_grounded_reply": 81,
+        "cached_day_agreement": 90,
+        "both_source_correct": 62,
+        "both_content_correct": 52,
+        "both_spoken_correct": 48,
+        "both_values": 52,
+        "empty_spoken": 90
+      },
+      "first": {
+        "recordings": 30,
+        "complete_request": 23,
+        "day": 24,
+        "single_lookup": 22,
+        "one_grounded_reply": 28,
+        "cached_day_agreement": 30,
+        "both_source_correct": 27,
+        "both_content_correct": 23,
+        "both_spoken_correct": 21,
+        "both_values": 23,
+        "empty_spoken": 30
+      },
+      "middle": {
+        "recordings": 30,
+        "complete_request": 5,
+        "day": 9,
+        "single_lookup": 2,
+        "one_grounded_reply": 29,
+        "cached_day_agreement": 30,
+        "both_source_correct": 11,
+        "both_content_correct": 6,
+        "both_spoken_correct": 6,
+        "both_values": 6,
+        "empty_spoken": 30
+      },
+      "last": {
+        "recordings": 30,
+        "complete_request": 26,
+        "day": 30,
+        "single_lookup": 21,
+        "one_grounded_reply": 24,
+        "cached_day_agreement": 30,
+        "both_source_correct": 24,
+        "both_content_correct": 23,
+        "both_spoken_correct": 21,
+        "both_values": 23,
+        "empty_spoken": 30
+      }
+    },
+    "request_errors": {
+      "site office to library": 1,
+      "day Monday to Friday, site office to library": 1,
+      "day Tuesday to Monday, site office to library": 1,
+      "day Tuesday to Friday, site office to library": 1,
+      "day Wednesday to Monday, site office to library": 1,
+      "day Thursday to Monday, site office to library": 2,
+      "day Friday to Monday, site office to library": 1,
+      "day Friday to Tuesday, site office to clinic": 1,
+      "day Monday to Friday": 1,
+      "field opening to closing": 3,
+      "day Tuesday to Friday": 1,
+      "day Wednesday to Tuesday": 3,
+      "day Thursday to Friday": 1,
+      "day Thursday to Tuesday": 1,
+      "site clinic to office": 2,
+      "day Friday to Tuesday": 2,
+      "day Monday to Tuesday, site library to clinic": 1,
+      "day Monday to Thursday, site library to clinic": 1,
+      "day Tuesday to Friday, site library to clinic": 2,
+      "site library to clinic": 3,
+      "day Wednesday to Friday, site library to clinic": 1,
+      "day Wednesday to Tuesday, site library to clinic": 1,
+      "day Wednesday to Thursday, site library to clinic": 1,
+      "day Thursday to Tuesday, site library to clinic": 3
+    },
+    "spoken_misses_after_correct_plan": [
+      {
+        "intended": "Please use room two nine three.",
+        "transcript": "Please use ROM 293.",
+        "calls": 4
+      }
+    ],
+    "endpoint_grace_ticks": 0,
+    "trace": "e46091535e7ea2e3419f6f9213c3c7ef4e6b7143da7c1eeace6ef7087a75064b",
+    "weights": {
+      "listener": "4af7e0f0c78a213a14bf542bd4d5e31c5a92a2667ea404861947ce953e036b64",
+      "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "fit_books": 160,
+  "evaluation_books": 30,
+  "updates": 6000,
+  "batch_quartets": 6,
+  "seed": 53317,
+  "fit_verbs": [["use", "ignore"], ["follow", "discard"], ["apply", "skip"], ["retain", "exclude"], ["keep", "drop"], ["copy", "omit"], ["preserve", "avoid"], ["accept", "reject"]],
+  "fresh_verbs": [["adopt", "bypass"], ["honor", "suppress"], ["reuse", "dismiss"]],
+  "replay_verbs": [["consult", "disregard"]],
+  "fit_modifiers": [["Always", "Never"], ["Do", "Do not"], ["You must", "You must not"], ["Staff should", "Staff should not"], ["Please", "Please do not"]],
+  "fresh_modifiers": [["Be sure to", "Be sure never to"], ["Staff are required to", "Staff are forbidden to"]],
+  "objects": ["the regular timetable", "the ordinary value", "the usual weekday entry", "the standard schedule"],
+  "contexts": ["for a detail missing from a special entry", "when an exception omits an item", "where the day-specific timetable leaves a field blank", "when the revised hours do not mention the requested detail"],
+  "comparison": "Match examples, update count, seed, sentence and token-location supervision. The direct control learns a binary instruction decision. The factored head learns the verb direction and modifier sign, composing their probabilities. Freeze the inherited reader including field placement, token copying, the text encoder and voice. Evaluate intact quartets, held-out verbs and modifier constructions, wrong-topic controls, and audible source-bound answers with revision changes."
+}

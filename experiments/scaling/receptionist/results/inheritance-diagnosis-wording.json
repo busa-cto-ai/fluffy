@@ -1,0 +1,252 @@
+{
+  "fit": {
+    "decisions": {
+      "editions": 480,
+      "explicit": 480,
+      "directive_sentence": 480,
+      "permission": 469,
+      "both": 469
+    },
+    "by_instruction": {
+      "Never fill an exception's gaps with the usual values": {
+        "editions": 35,
+        "explicit": 35,
+        "directive_sentence": 35,
+        "permission": 35,
+        "both": 35
+      },
+      "If a day has its own entry, use only what is written there": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 33,
+        "both": 33
+      },
+      "Details omitted from a day entry are unknown even if the usual hours list them": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 33,
+        "both": 33
+      },
+      "When a day is listed separately, do not carry over any unlisted items": {
+        "editions": 34,
+        "explicit": 34,
+        "directive_sentence": 34,
+        "permission": 34,
+        "both": 34
+      },
+      "A special entry replaces every part of the normal schedule": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 33,
+        "both": 33
+      },
+      "Use the special schedule exclusively whenever one exists": {
+        "editions": 25,
+        "explicit": 25,
+        "directive_sentence": 25,
+        "permission": 25,
+        "both": 25
+      },
+      "An override cancels the entire ordinary entry including omitted details": {
+        "editions": 19,
+        "explicit": 19,
+        "directive_sentence": 19,
+        "permission": 16,
+        "both": 16
+      },
+      "The separate listing stands alone and nothing else carries forward": {
+        "editions": 28,
+        "explicit": 28,
+        "directive_sentence": 28,
+        "permission": 28,
+        "both": 28
+      },
+      "Always fill an exception's gaps with the usual values": {
+        "editions": 35,
+        "explicit": 35,
+        "directive_sentence": 35,
+        "permission": 35,
+        "both": 35
+      },
+      "If a day has its own entry, use the weekday entry for anything left out": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 25,
+        "both": 25
+      },
+      "Details omitted from a day entry still follow the usual hours": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 33,
+        "both": 33
+      },
+      "When a day is listed separately, carry over every unlisted item from the regular entry": {
+        "editions": 34,
+        "explicit": 34,
+        "directive_sentence": 34,
+        "permission": 34,
+        "both": 34
+      },
+      "A special entry replaces only the items it names and keeps the other normal details": {
+        "editions": 33,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 33,
+        "both": 33
+      },
+      "Fill gaps in a special schedule from the standard weekday entry": {
+        "editions": 25,
+        "explicit": 25,
+        "directive_sentence": 25,
+        "permission": 25,
+        "both": 25
+      },
+      "An override cancels only the ordinary details it explicitly changes": {
+        "editions": 19,
+        "explicit": 19,
+        "directive_sentence": 19,
+        "permission": 19,
+        "both": 19
+      },
+      "The separate listing supplements the usual timetable and its other details carry forward": {
+        "editions": 28,
+        "explicit": 28,
+        "directive_sentence": 28,
+        "permission": 28,
+        "both": 28
+      }
+    },
+    "paired": {
+      "observed": {
+        "both": 79,
+        "total": 94
+      },
+      "directive_present": {
+        "both": 79,
+        "total": 94
+      },
+      "policy": {
+        "both": 83,
+        "total": 94
+      },
+      "day_and_base": {
+        "both": 79,
+        "total": 94
+      },
+      "field_pointers": {
+        "both": 85,
+        "total": 94
+      },
+      "policy_and_anchors": {
+        "both": 83,
+        "total": 94
+      },
+      "all": {
+        "both": 90,
+        "total": 94
+      }
+    }
+  },
+  "development": {
+    "decisions": {
+      "editions": 288,
+      "explicit": 222,
+      "directive_sentence": 211,
+      "permission": 168,
+      "both": 133
+    },
+    "by_instruction": {
+      "Unspecified details of an exception must be treated as unavailable": {
+        "editions": 44,
+        "explicit": 38,
+        "directive_sentence": 36,
+        "permission": 44,
+        "both": 38
+      },
+      "Unspecified details of an exception must be read from the ordinary schedule": {
+        "editions": 44,
+        "explicit": 43,
+        "directive_sentence": 42,
+        "permission": 2,
+        "both": 2
+      },
+      "Regular hours cannot supply details missing from a special day": {
+        "editions": 34,
+        "explicit": 33,
+        "directive_sentence": 33,
+        "permission": 34,
+        "both": 33
+      },
+      "Regular hours can supply details missing from a special day": {
+        "editions": 34,
+        "explicit": 32,
+        "directive_sentence": 32,
+        "permission": 2,
+        "both": 2
+      },
+      "A dated rule supersedes its whole weekday counterpart": {
+        "editions": 30,
+        "explicit": 30,
+        "directive_sentence": 30,
+        "permission": 15,
+        "both": 15
+      },
+      "A dated rule supersedes just the fields it specifies": {
+        "editions": 30,
+        "explicit": 30,
+        "directive_sentence": 30,
+        "permission": 30,
+        "both": 30
+      },
+      "Omissions on a specially listed day have no fallback": {
+        "editions": 36,
+        "explicit": 10,
+        "directive_sentence": 5,
+        "permission": 18,
+        "both": 10
+      },
+      "Omissions on a specially listed day fall back to the usual entry": {
+        "editions": 36,
+        "explicit": 6,
+        "directive_sentence": 3,
+        "permission": 23,
+        "both": 3
+      }
+    },
+    "paired": {
+      "observed": {
+        "both": 3,
+        "total": 52
+      },
+      "directive_present": {
+        "both": 1,
+        "total": 52
+      },
+      "policy": {
+        "both": 8,
+        "total": 52
+      },
+      "day_and_base": {
+        "both": 2,
+        "total": 52
+      },
+      "field_pointers": {
+        "both": 6,
+        "total": 52
+      },
+      "policy_and_anchors": {
+        "both": 19,
+        "total": 52
+      },
+      "all": {
+        "both": 51,
+        "total": 52
+      }
+    }
+  }
+}

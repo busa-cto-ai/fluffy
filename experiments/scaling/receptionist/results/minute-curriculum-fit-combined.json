@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "arm": "combined",
+    "seed": 9461,
+    "steps": 8000,
+    "parent": "e516df0f26f8aac170d626f5a00479b09ecab4252f12541bd2d6e62457c4899a",
+    "banks": {
+      "train": {
+        "sha256": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+        "manifest": "58a7f4bbf371f54bf58307aadc094620e4e09ec4894b4b77cafcbae5062230a8",
+        "used": 427
+      },
+      "train-minute-opening-am": {
+        "sha256": "55cd620bb1eed2f87265e38fb9df93596e4283df0a0fd79f0feec090bbaf00b5",
+        "manifest": "eef3ffa16dbe435773ca475156c7807ba9e2cf4555fb58bfcc0bb4d296d3b236",
+        "used": 120
+      },
+      "train-minute-opening-pm": {
+        "sha256": "73da526f1ce0231cd030018cfb7dfb7e1ca3fbd6bafc3ea48ec476d3a38e3734",
+        "manifest": "1092bbf989f398045442c845eb722b59954b1e082f035b8d77b9fa8948c5b6d8",
+        "used": 120
+      },
+      "train-minute-closing-am": {
+        "sha256": "4c35e6f0994d5986b5c4ed4d20fc5bb8e4a3b7b51e3fade8d1b052e334aa3ea5",
+        "manifest": "b28dc1746d2d28bcefe4b562f66fb0f568ce2ca677506149af38d62f027a2047",
+        "used": 120
+      },
+      "train-minute-closing-pm": {
+        "sha256": "df0dbb716dd4a48fc6a9a7c81e5c350d2e06075e5e363bb513cf614df5960c85",
+        "manifest": "3ab30ee2a09a13e25b51b1402030349a36f3c671e67e34a2cda6db3fb6f72431",
+        "used": 120
+      },
+      "train-rich": {
+        "sha256": "1d0a6bc1389b5ebf78e22172c3814ee1cb390c227c624cf24e99f51412d81f5f",
+        "manifest": "f8f7883322a54512ca447e403f455c0ca3bec10d3e1a9e25bcc868ff543dfc48",
+        "used": 2566
+      },
+      "train-intonation": {
+        "sha256": "048f616ca96bb36c1099d2baf22535b950560f460e8d8d97006555666f946261",
+        "manifest": "b4a0c5ab2e1e41128184f3879951f002f78becdd94defaa6df42fad56ec74dd9",
+        "used": 512
+      },
+      "train-confirmation-contours": {
+        "sha256": "8f971994d89b8f99e7772db7472da4278369242b236ab20b690c757e35eb4cf1",
+        "manifest": "767762070a421c00b450c9309abb6322c6c7724fefb37a35ca1c0d882c959f8f",
+        "used": 288
+      }
+    },
+    "mimi": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "trainer": "c71551e2c7de118cff0cb0de3394416d27810ed35a707ba2853ca723f93c2b78",
+    "objective": "e9a7fc73214ec41228c3f66ad3ac98a228fed59cdd4a7c5f906862816293eb00",
+    "batch_size": 24
+  },
+  "checkpoint": "dce6375c6c3e573296ab2d72ef37ea29e672ca6f621a00c53c713b4025ce6171",
+  "voice": "97eb8a4b4c9579661515d7c93196de46bc9d7734878d646085d43372e379885c",
+  "history": [
+    {
+      "step": 500,
+      "mean_loss": 0.2343385009765625
+    },
+    {
+      "step": 1000,
+      "mean_loss": 0.2022720642089844
+    },
+    {
+      "step": 1500,
+      "mean_loss": 0.19177023315429687
+    },
+    {
+      "step": 2000,
+      "mean_loss": 0.18565919494628907
+    },
+    {
+      "step": 2500,
+      "mean_loss": 0.18139071655273437
+    },
+    {
+      "step": 3000,
+      "mean_loss": 0.1783072052001953
+    },
+    {
+      "step": 3500,
+      "mean_loss": 0.17601905822753905
+    },
+    {
+      "step": 4000,
+      "mean_loss": 0.17392770385742187
+    },
+    {
+      "step": 4500,
+      "mean_loss": 0.17173033142089844
+    },
+    {
+      "step": 5000,
+      "mean_loss": 0.17089013671875
+    },
+    {
+      "step": 5500,
+      "mean_loss": 0.17006764221191406
+    },
+    {
+      "step": 6000,
+      "mean_loss": 0.16888470458984375
+    },
+    {
+      "step": 6500,
+      "mean_loss": 0.16792539978027343
+    },
+    {
+      "step": 7000,
+      "mean_loss": 0.16784878540039064
+    },
+    {
+      "step": 7500,
+      "mean_loss": 0.16719747924804687
+    },
+    {
+      "step": 8000,
+      "mean_loss": 0.1669744873046875
+    }
+  ]
+}

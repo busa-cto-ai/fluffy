@@ -1,0 +1,542 @@
+{
+  "split": "development",
+  "parent": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+  "candidate": "5d9857625d2ac5f0b432b0ae227665222a08f637b8478e2394fa0c837d6fe141",
+  "trainable_parameters": 110721,
+  "frozen_tensor_count": 90,
+  "selected_step": 12000,
+  "training": {
+    "provenance": {
+      "seed": 621,
+      "parent_sha256": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+      "manifests": {
+        "train": "ec5cd295aea1dc37bc2e8abcf01ff8a1d1bdac5b0aec128cff7aa01009f00110",
+        "train-rich": "e15ade5b1d4add38add3b5e325b8271fd703517201f3ffa14e1a19aaa177afd0",
+        "development": "d8fcea7f5d094c0611909066f52873b61c2923c11ef46b62e141f181bb311dfc",
+        "paired-train": "d9b1a8cd4925ab713238c53da84f261890ec69829dd4252c4fe6b5a11feed449",
+        "paired-calibration": "868e073cceaed3a4e85ab430f895008533004ff643e66d4fc1a6a78f682a0925"
+      },
+      "steps": 15000,
+      "trainable": 110721,
+      "batch_draws": {
+        "train": 8,
+        "train-rich": 8,
+        "paired-train": 16
+      }
+    },
+    "history": [
+      {
+        "step": 0,
+        "boundary_mae_ms": 121.25000953674316,
+        "fact_phone_change_ms": 0.0,
+        "score": 121.25000953674316
+      },
+      {
+        "step": 500,
+        "boundary_mae_ms": 67.5000011920929,
+        "fact_phone_change_ms": 0.6483402489626556,
+        "score": 68.7966816900182
+      },
+      {
+        "step": 1000,
+        "boundary_mae_ms": 51.25000476837158,
+        "fact_phone_change_ms": 0.816908713692946,
+        "score": 52.883822195757475
+      },
+      {
+        "step": 1500,
+        "boundary_mae_ms": 52.916669845581055,
+        "fact_phone_change_ms": 0.5835062240663901,
+        "score": 54.083682293713835
+      },
+      {
+        "step": 2000,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.5186721991701245,
+        "score": 52.7040154360142
+      },
+      {
+        "step": 2500,
+        "boundary_mae_ms": 52.916669845581055,
+        "fact_phone_change_ms": 0.5835062240663901,
+        "score": 54.083682293713835
+      },
+      {
+        "step": 3000,
+        "boundary_mae_ms": 52.916669845581055,
+        "fact_phone_change_ms": 0.5316390041493776,
+        "score": 53.97994785387981
+      },
+      {
+        "step": 3500,
+        "boundary_mae_ms": 53.33333611488342,
+        "fact_phone_change_ms": 0.5446058091286307,
+        "score": 54.42254773314068
+      },
+      {
+        "step": 4000,
+        "boundary_mae_ms": 53.75000238418579,
+        "fact_phone_change_ms": 0.5964730290456431,
+        "score": 54.94294844227708
+      },
+      {
+        "step": 4500,
+        "boundary_mae_ms": 52.916669845581055,
+        "fact_phone_change_ms": 0.6483402489626556,
+        "score": 54.21335034350636
+      },
+      {
+        "step": 5000,
+        "boundary_mae_ms": 51.25000476837158,
+        "fact_phone_change_ms": 0.5057053941908713,
+        "score": 52.26141555675333
+      },
+      {
+        "step": 5500,
+        "boundary_mae_ms": 50.0,
+        "fact_phone_change_ms": 0.5705394190871369,
+        "score": 51.14107883817427
+      },
+      {
+        "step": 6000,
+        "boundary_mae_ms": 52.916669845581055,
+        "fact_phone_change_ms": 0.5705394190871369,
+        "score": 54.05774868375533
+      },
+      {
+        "step": 6500,
+        "boundary_mae_ms": 49.1666704416275,
+        "fact_phone_change_ms": 0.6094398340248963,
+        "score": 50.3855501096773
+      },
+      {
+        "step": 7000,
+        "boundary_mae_ms": 53.33333611488342,
+        "fact_phone_change_ms": 0.5446058091286307,
+        "score": 54.42254773314068
+      },
+      {
+        "step": 7500,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.6742738589211619,
+        "score": 53.01521875551627
+      },
+      {
+        "step": 8000,
+        "boundary_mae_ms": 50.416672229766846,
+        "fact_phone_change_ms": 0.5446058091286307,
+        "score": 51.505883848024105
+      },
+      {
+        "step": 8500,
+        "boundary_mae_ms": 49.58333671092987,
+        "fact_phone_change_ms": 0.5316390041493776,
+        "score": 50.64661471922862
+      },
+      {
+        "step": 9000,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.5057053941908713,
+        "score": 52.678081826055696
+      },
+      {
+        "step": 9500,
+        "boundary_mae_ms": 51.25000476837158,
+        "fact_phone_change_ms": 0.5186721991701245,
+        "score": 52.287349166711834
+      },
+      {
+        "step": 10000,
+        "boundary_mae_ms": 49.58333671092987,
+        "fact_phone_change_ms": 0.4927385892116183,
+        "score": 50.56881388935311
+      },
+      {
+        "step": 10500,
+        "boundary_mae_ms": 49.1666704416275,
+        "fact_phone_change_ms": 0.4149377593360996,
+        "score": 49.9965459602997
+      },
+      {
+        "step": 11000,
+        "boundary_mae_ms": 50.833338499069214,
+        "fact_phone_change_ms": 0.47977178423236516,
+        "score": 51.792882067533945
+      },
+      {
+        "step": 11500,
+        "boundary_mae_ms": 49.58333671092987,
+        "fact_phone_change_ms": 0.5057053941908713,
+        "score": 50.594747499311616
+      },
+      {
+        "step": 12000,
+        "boundary_mae_ms": 48.750001192092896,
+        "fact_phone_change_ms": 0.4927385892116183,
+        "score": 49.735478370516134
+      },
+      {
+        "step": 12500,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.4927385892116183,
+        "score": 52.65214821609719
+      },
+      {
+        "step": 13000,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.4538381742738589,
+        "score": 52.57434738622167
+      },
+      {
+        "step": 13500,
+        "boundary_mae_ms": 50.416672229766846,
+        "fact_phone_change_ms": 0.4927385892116183,
+        "score": 51.402149408190084
+      },
+      {
+        "step": 14000,
+        "boundary_mae_ms": 51.66667103767395,
+        "fact_phone_change_ms": 0.5057053941908713,
+        "score": 52.678081826055696
+      },
+      {
+        "step": 14500,
+        "boundary_mae_ms": 53.33333611488342,
+        "fact_phone_change_ms": 0.4927385892116183,
+        "score": 54.31881329330666
+      },
+      {
+        "step": 15000,
+        "boundary_mae_ms": 52.50000357627869,
+        "fact_phone_change_ms": 0.4538381742738589,
+        "score": 53.407679924826404
+      }
+    ]
+  },
+  "functional_gates": {
+    "pauses": true,
+    "factual_scripts": true,
+    "abstention": true,
+    "distance_to_codec": true
+  },
+  "parent_factual": {
+    "step": 40000,
+    "voice_sha256": "be631c8faba7b9f45153a83e91c5d17ab221f44c56eb490ff200073a8040255c",
+    "exact": 46,
+    "total": 51,
+    "wer": 0.03313253012048193,
+    "median_aligned_mel_db": 2.94760582615952,
+    "median_f0_contour_correlation": 0.36027955656244126,
+    "abstention_transcript": "I don't know.",
+    "abstention_passed": true
+  },
+  "candidate_factual": {
+    "voice_sha256": "5d9857625d2ac5f0b432b0ae227665222a08f637b8478e2394fa0c837d6fe141",
+    "source": "dev-facts",
+    "held_out_phrases": 51,
+    "exact": 47,
+    "wer": 0.02710843373493976,
+    "median_aligned_mel_db": 2.9340129395912355,
+    "abstention_transcript": "I don't know."
+  },
+  "parent_pauses": {
+    "measurable": 12,
+    "gap_increase_at_least_50ms": 5,
+    "median_absolute_difference_to_codec_ms": 175.0
+  },
+  "candidate_pauses": {
+    "measurable": 12,
+    "gap_increase_at_least_50ms": 12,
+    "median_absolute_difference_to_codec_ms": 45.0
+  },
+  "pause_pairs": [
+    {
+      "pair": "0-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "timing": 100,
+          "timing_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 220,
+          "codec": 220,
+          "timing": 200,
+          "timing_teacher_timing": 220
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 160,
+        "codec": 160,
+        "timing": 100,
+        "timing_teacher_timing": 170
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "0-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "timing": 40,
+          "timing_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 230,
+          "codec": 240,
+          "timing": 180,
+          "timing_teacher_timing": 250
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 170,
+        "codec": 180,
+        "timing": 140,
+        "timing_teacher_timing": 210
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "0-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "timing": 20,
+          "timing_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 160,
+          "codec": 170,
+          "timing": 140,
+          "timing_teacher_timing": 180
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 100,
+        "codec": 110,
+        "timing": 120,
+        "timing_teacher_timing": 130
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 70,
+          "timing": 60,
+          "timing_teacher_timing": 30
+        },
+        "comma": {
+          "reference": 300,
+          "codec": 300,
+          "timing": 280,
+          "timing_teacher_timing": 290
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 230,
+        "timing": 220,
+        "timing_teacher_timing": 260
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "timing": 40,
+          "timing_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 290,
+          "codec": 290,
+          "timing": 270,
+          "timing_teacher_timing": 270
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 230,
+        "codec": 230,
+        "timing": 230,
+        "timing_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "1-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 40,
+          "codec": 50,
+          "timing": 60,
+          "timing_teacher_timing": 50
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 280,
+          "timing": 280,
+          "timing_teacher_timing": 270
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 230,
+        "codec": 230,
+        "timing": 220,
+        "timing_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 60,
+          "codec": 60,
+          "timing": 30,
+          "timing_teacher_timing": 60
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 270,
+          "timing": 320,
+          "timing_teacher_timing": 280
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 210,
+        "codec": 210,
+        "timing": 290,
+        "timing_teacher_timing": 220
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 50,
+          "timing": 40,
+          "timing_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 310,
+          "codec": 300,
+          "timing": 340,
+          "timing_teacher_timing": 300
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 280,
+        "codec": 250,
+        "timing": 300,
+        "timing_teacher_timing": 260
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "2-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 50,
+          "codec": 60,
+          "timing": 40,
+          "timing_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 270,
+          "timing": 270,
+          "timing_teacher_timing": 320
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 220,
+        "codec": 210,
+        "timing": 230,
+        "timing_teacher_timing": 280
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-0",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 40,
+          "timing": 60,
+          "timing_teacher_timing": 20
+        },
+        "comma": {
+          "reference": 270,
+          "codec": 280,
+          "timing": 140,
+          "timing_teacher_timing": 110
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 240,
+        "timing": 80,
+        "timing_teacher_timing": 90
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-1",
+      "gaps_ms": {
+        "plain": {
+          "reference": 30,
+          "codec": 60,
+          "timing": 100,
+          "timing_teacher_timing": 40
+        },
+        "comma": {
+          "reference": 250,
+          "codec": 250,
+          "timing": 240,
+          "timing_teacher_timing": 250
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 220,
+        "codec": 190,
+        "timing": 140,
+        "timing_teacher_timing": 210
+      },
+      "qualified_controls": true
+    },
+    {
+      "pair": "3-2",
+      "gaps_ms": {
+        "plain": {
+          "reference": 40,
+          "codec": 40,
+          "timing": 20,
+          "timing_teacher_timing": 20
+        },
+        "comma": {
+          "reference": 280,
+          "codec": 290,
+          "timing": 210,
+          "timing_teacher_timing": 280
+        }
+      },
+      "comma_minus_plain_ms": {
+        "reference": 240,
+        "codec": 250,
+        "timing": 190,
+        "timing_teacher_timing": 260
+      },
+      "qualified_controls": true
+    }
+  ]
+}

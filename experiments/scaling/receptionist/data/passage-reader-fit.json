@@ -1,0 +1,9 @@
+{
+  "name": "Applicability of superseded schedules within an authorized READ",
+  "parent": "receptionist-candidate-03",
+  "adaptation": "Only the extractive SpanPolicy learns. Select a supporting sentence or null, then the start and end tokens for the field. All facts are invented and sampled from the train-only value inventory.",
+  "fit": {"seed": 8291, "steps": 6000, "checkpoint_interval": 500, "batch_new": 8, "batch_ordinary": 4, "new_passages": 512, "first_episode": 10000, "calibration_passages": 80, "first_calibration_episode": 20000},
+  "conditions": "New schedules have 2 to 14 obsolete rules and the current rules first, middle, last or absent. Each quarter of episodes uses each position equally. Field order and vocabulary vary. All three archive markers and schedule wording in this fit differ from the development panel marker. Calibration has different invented schedules from the same training distribution. Include regular documents in every optimizer batch.",
+  "checkpoint_selection": "Among step zero and eligible 500-update snapshots, maximize correct span or null on the 80 calibration documents (15 requests each). Require ordinary development exact span or null at least the parent's score minus 6 of 1200. Break ties by ordinary accuracy and then the earlier step.",
+  "development_comparison": "Replay the fixed 360 context trials, 630 interventions and 90 weekday calls. Promote only with more exact spoken answers in every contested 14-rule position, more archive-only abstentions, and no decline in paired revision spoken answers, empty abstentions or weekday spoken answers. Voice identity stays bound to its separate blind review."
+}

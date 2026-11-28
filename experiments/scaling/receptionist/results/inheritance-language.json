@@ -1,0 +1,111 @@
+{
+  "parent": {
+    "reader": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+    "development": {
+      "exact": 1651,
+      "supported": 3740,
+      "null": 344,
+      "missing": 580,
+      "perfect_books": 15,
+      "books": 288,
+      "pairs": 52,
+      "both": 0,
+      "physical_schedules": 26,
+      "all_changes_both_layouts": 0
+    },
+    "confirmation": {
+      "exact": 1669,
+      "supported": 3754,
+      "null": 364,
+      "missing": 566,
+      "perfect_books": 15,
+      "books": 288,
+      "pairs": 54,
+      "both": 0,
+      "physical_schedules": 27,
+      "all_changes_both_layouts": 0
+    },
+    "retention": {
+      "exact": 1774,
+      "supported": 3455,
+      "null": 494,
+      "missing": 865,
+      "perfect_books": 55,
+      "books": 288
+    }
+  },
+  "original": {
+    "reader": "6386da622277682379eac3b41f6b64b02104c45056b2e3ff355c0d99216f342c",
+    "development": {
+      "exact": 1578,
+      "supported": 3740,
+      "null": 501,
+      "missing": 580,
+      "perfect_books": 34,
+      "books": 288,
+      "pairs": 52,
+      "both": 7,
+      "physical_schedules": 26,
+      "all_changes_both_layouts": 0,
+      "mode_correct": 108
+    },
+    "confirmation": {
+      "exact": 1879,
+      "supported": 3754,
+      "null": 436,
+      "missing": 566,
+      "perfect_books": 42,
+      "books": 288,
+      "pairs": 54,
+      "both": 1,
+      "physical_schedules": 27,
+      "all_changes_both_layouts": 0,
+      "mode_correct": 142
+    },
+    "retention": {
+      "exact": 1778,
+      "supported": 3455,
+      "null": 805,
+      "missing": 865,
+      "perfect_books": 49,
+      "books": 288
+    }
+  },
+  "wording": {
+    "reader": "d002ee1b82fb8320e8eca5afaecba15a4741a46f136ec3f9b28a75a01a1500c3",
+    "development": {
+      "exact": 1645,
+      "supported": 3740,
+      "null": 489,
+      "missing": 580,
+      "perfect_books": 34,
+      "books": 288,
+      "pairs": 52,
+      "both": 3,
+      "physical_schedules": 26,
+      "all_changes_both_layouts": 0,
+      "mode_correct": 133
+    },
+    "confirmation": {
+      "exact": 1959,
+      "supported": 3754,
+      "null": 425,
+      "missing": 566,
+      "perfect_books": 41,
+      "books": 288,
+      "pairs": 54,
+      "both": 4,
+      "physical_schedules": 27,
+      "all_changes_both_layouts": 0,
+      "mode_correct": 142
+    },
+    "retention": {
+      "exact": 1667,
+      "supported": 3455,
+      "null": 821,
+      "missing": 865,
+      "perfect_books": 39,
+      "books": 288
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "662c979a1b4b91b291a2ee508950682bb2e733da6f54e3af9a7f7d9e62b34a0f",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "conditions": "native",
+  "distinct_callers": 42,
+  "editions": {
+    "visits-first": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 28,
+      "spoke_value": 14,
+      "unnecessary_hours": 21,
+      "source_version": 8,
+      "field_correct": 21,
+      "exact_spans": 2,
+      "audible": 2,
+      "exact_words": 2,
+      "joint": 2
+    },
+    "visits-second": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 28,
+      "spoke_value": 14,
+      "unnecessary_hours": 21,
+      "source_version": 8,
+      "field_correct": 21,
+      "exact_spans": 2,
+      "audible": 2,
+      "exact_words": 2,
+      "joint": 2
+    },
+    "phone-only": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 36,
+      "spoke_value": 6,
+      "unnecessary_hours": 21,
+      "source_version": 8,
+      "field_correct": 21,
+      "exact_spans": 8,
+      "audible": 36,
+      "exact_words": 36,
+      "joint": 2
+    },
+    "visits-restored": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 28,
+      "spoke_value": 14,
+      "unnecessary_hours": 21,
+      "source_version": 8,
+      "field_correct": 21,
+      "exact_spans": 2,
+      "audible": 2,
+      "exact_words": 2,
+      "joint": 2
+    },
+    "empty": {
+      "calls": 42,
+      "one_after_end": 41,
+      "abstained": 42,
+      "spoke_value": 0,
+      "unnecessary_hours": 21,
+      "source_version": 42,
+      "field_correct": 21,
+      "exact_spans": 21,
+      "audible": 42,
+      "exact_words": 42,
+      "joint": 21
+    }
+  },
+  "cohorts": {
+    "short": {
+      "callers": 36,
+      "all_five": 1,
+      "both_role_edits": 1,
+      "all_five_timely": 1
+    },
+    "introduced": {
+      "callers": 6,
+      "all_five": 1,
+      "both_role_edits": 1,
+      "all_five_timely": 0
+    }
+  },
+  "traces": "b060a7b10fa582b5a244dab1701d552df701ab30ab9ede0e883c66090e629c35"
+}

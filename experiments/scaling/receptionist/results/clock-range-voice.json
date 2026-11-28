@@ -1,0 +1,53 @@
+{
+  "weights": {
+    "candidate05": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "combined": "97eb8a4b4c9579661515d7c93196de46bc9d7734878d646085d43372e379885c"
+  },
+  "source": "7282ae35da399290175eb18481827eaef3f036ac6da9c16d80737937ca78a342",
+  "references": "5c954d8019232491669446e4bd2bbf37e04723d7c8e14d71df3105bc5e62b0a0",
+  "code": "13bda68a9303897b78a91c6502bd934e053af6c30a9bd62c6fcb1e6ee42b98fe",
+  "distinct_call_plans": 18,
+  "scores": {
+    "reference": {
+      "phrases": 32,
+      "correct": 32,
+      "pairs": 16,
+      "both": 16
+    },
+    "mimi": {
+      "phrases": 32,
+      "correct": 32,
+      "pairs": 16,
+      "both": 16
+    },
+    "candidate05": {
+      "phrases": 32,
+      "correct": 31,
+      "pairs": 16,
+      "both": 15
+    },
+    "combined": {
+      "phrases": 32,
+      "correct": 32,
+      "pairs": 16,
+      "both": 16
+    },
+    "call": {
+      "phrases": 2,
+      "correct": 1
+    }
+  },
+  "median_per_call_plan": {
+    "rendered": {
+      "duration_ratio": 0.9756081438392386,
+      "f0_contour_correlation": 0.7282117342017334,
+      "aligned_mel_db": 6.497947875999701
+    },
+    "mimi": {
+      "duration_ratio": 0.9939610505628015,
+      "f0_contour_correlation": 0.8476657181476822,
+      "aligned_mel_db": 6.322550451622112
+    }
+  },
+  "observations": "a3824af770f5879f09ff3b004d448b1c26331d9a09333ea58b79b7a36b3c986a"
+}

@@ -1,0 +1,359 @@
+{
+  "design": "990d5fe1e12be5c8a812a0486cc233e4cb902ed5026cb23443704083e67e9f5b",
+  "weights": {
+    "original": "eed071e99cd575b61a45d77e4fc46fd6dc86bb8406393385e47ef426cea71aa0",
+    "narrow": "6fdb89ba35773b3f072c2f0121c346dccd3d45c04e6d487c87f4b3056eb7c5d0",
+    "varied": "f5b04bd6e8626a85c8233f73a985ca80906369b243cb13ff1a4c957f403f1d31"
+  },
+  "original_trace": "164b9bb64c1df68cfeef16cbd0cedb1083e0c94055e03d08f9b0eadf578657fb",
+  "original_deletion_triplets": {
+    "source_correct": 24,
+    "span_correct": 8,
+    "content_correct": 15,
+    "spoken_correct": 15
+  },
+  "arms": {
+    "narrow": {
+      "wording-scale": {
+        "recordings": 36,
+        "trials": 72,
+        "parent": {
+          "supported_first": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 16,
+            "content_correct": 16,
+            "spoken_correct": 13
+          },
+          "supported_second": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "missing_first": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          },
+          "missing_second": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          }
+        },
+        "challenger": {
+          "supported_first": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 15
+          },
+          "supported_second": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 17
+          },
+          "missing_first": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          },
+          "missing_second": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          }
+        },
+        "matched_changes": {
+          "span_correct": {
+            "gained": 6,
+            "unchanged": 62,
+            "lost": 4
+          },
+          "content_correct": {
+            "gained": 6,
+            "unchanged": 62,
+            "lost": 4
+          },
+          "spoken_correct": {
+            "gained": 5,
+            "unchanged": 63,
+            "lost": 4
+          }
+        },
+        "correctly_spoken_both_revisions": {
+          "supported": {
+            "parent": 12,
+            "challenger": 12
+          },
+          "missing": {
+            "parent": 12,
+            "challenger": 12
+          }
+        },
+        "trace_sha256": "d2eaaa25d8930d1ab14c38d41a8e1c06a79b3d59093b8f372afae0e68de755ed"
+      },
+      "support-deletion": {
+        "recordings": 24,
+        "trials": 72,
+        "parent": {
+          "intact": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 19,
+            "content_correct": 19,
+            "spoken_correct": 19
+          },
+          "requested_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 11,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "other_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 20,
+            "content_correct": 20,
+            "spoken_correct": 20
+          }
+        },
+        "challenger": {
+          "intact": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "requested_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 11,
+            "content_correct": 19,
+            "spoken_correct": 19
+          },
+          "other_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 20,
+            "content_correct": 20,
+            "spoken_correct": 20
+          }
+        },
+        "matched_changes": {
+          "span_correct": {
+            "unchanged": 71,
+            "lost": 1
+          },
+          "content_correct": {
+            "unchanged": 70,
+            "lost": 1,
+            "gained": 1
+          },
+          "spoken_correct": {
+            "unchanged": 70,
+            "lost": 1,
+            "gained": 1
+          }
+        },
+        "correctly_spoken_both_revisions": {},
+        "trace_sha256": "931b985914e40d7ecc5382ba683e9a604bba6e1f20953e076eb95853f6d9674f"
+      },
+      "deletion_triplets": {
+        "source_correct": 24,
+        "span_correct": 8,
+        "content_correct": 15,
+        "spoken_correct": 15
+      }
+    },
+    "varied": {
+      "wording-scale": {
+        "recordings": 36,
+        "trials": 72,
+        "parent": {
+          "supported_first": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 16,
+            "content_correct": 16,
+            "spoken_correct": 13
+          },
+          "supported_second": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "missing_first": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          },
+          "missing_second": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          }
+        },
+        "challenger": {
+          "supported_first": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 15,
+            "content_correct": 15,
+            "spoken_correct": 13
+          },
+          "supported_second": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 17
+          },
+          "missing_first": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 12,
+            "spoken_correct": 12
+          },
+          "missing_second": {
+            "total": 12,
+            "source_correct": 12,
+            "span_correct": 10,
+            "content_correct": 11,
+            "spoken_correct": 11
+          }
+        },
+        "matched_changes": {
+          "span_correct": {
+            "unchanged": 65,
+            "lost": 4,
+            "gained": 3
+          },
+          "content_correct": {
+            "unchanged": 64,
+            "lost": 5,
+            "gained": 3
+          },
+          "spoken_correct": {
+            "unchanged": 66,
+            "lost": 4,
+            "gained": 2
+          }
+        },
+        "correctly_spoken_both_revisions": {
+          "supported": {
+            "parent": 12,
+            "challenger": 11
+          },
+          "missing": {
+            "parent": 12,
+            "challenger": 11
+          }
+        },
+        "trace_sha256": "019492b3c6cf424c3097afc16eab949ce13999cd72f409fb46bb28ef70c78507"
+      },
+      "support-deletion": {
+        "recordings": 24,
+        "trials": 72,
+        "parent": {
+          "intact": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 19,
+            "content_correct": 19,
+            "spoken_correct": 19
+          },
+          "requested_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 11,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "other_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 20,
+            "content_correct": 20,
+            "spoken_correct": 20
+          }
+        },
+        "challenger": {
+          "intact": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 18,
+            "content_correct": 18,
+            "spoken_correct": 18
+          },
+          "requested_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 11,
+            "content_correct": 20,
+            "spoken_correct": 20
+          },
+          "other_deleted": {
+            "total": 24,
+            "source_correct": 24,
+            "span_correct": 19,
+            "content_correct": 19,
+            "spoken_correct": 19
+          }
+        },
+        "matched_changes": {
+          "span_correct": {
+            "unchanged": 70,
+            "lost": 2
+          },
+          "content_correct": {
+            "unchanged": 68,
+            "lost": 2,
+            "gained": 2
+          },
+          "spoken_correct": {
+            "unchanged": 68,
+            "lost": 2,
+            "gained": 2
+          }
+        },
+        "correctly_spoken_both_revisions": {},
+        "trace_sha256": "a4cd439d0657f6cfc7410f53b4189a5c2f94439ca141eb0ec304761764ef7217"
+      },
+      "deletion_triplets": {
+        "source_correct": 24,
+        "span_correct": 8,
+        "content_correct": 13,
+        "spoken_correct": 13
+      }
+    }
+  },
+  "criteria": {
+    "paired_written": false,
+    "paired_spoken": false,
+    "missing_spoken_revisions": false,
+    "requested_deletion": true
+  }
+}

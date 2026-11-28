@@ -1,0 +1,94 @@
+{
+  "scope": "Text-side diagnostic after the protected calibration rule retained the parent. Both readers receive the intended weekday and field. Bias adds one scalar to the null logit. It is estimated only from the calibration passages. Forced rank always selects a written span.",
+  "parent_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "trained_sha256": "51eab2d7b4b6f4e00e7a5d5bad584176dd00326f9dcb63ca146d60f56734ec4c",
+  "trace_sha256": "1452410eba261b35a142a00ee58656f4e42c520b7989277a904315bcd15003ff",
+  "bank_sha256": {
+    "calibration": "ab7fdb6ee0da8ec3e09fd1610635ca321f7ca0aa67910a3dd2ff577ce6294d8e",
+    "confirmation": "0773bd6eb12254c0b03cdec976203f3fea36d36bcd43c9bbedbf48f8d8c5bcc1"
+  },
+  "matched_null_bias": 2.182948350906372,
+  "calibration_missing": {
+    "total": 334,
+    "reference_null": 284,
+    "aligned_null": 273,
+    "adjusted_null": 284
+  },
+  "confirmation": {
+    "rehearsal": {
+      "supported": {
+        "total": 2840,
+        "correct": 1442,
+        "abstained": 564,
+        "obsolete": 685,
+        "other_span": 149,
+        "pairs": 1420,
+        "both_correct": 455
+      },
+      "missing": {
+        "total": 760,
+        "correct": 667,
+        "obsolete": 42,
+        "other_span": 51,
+        "pairs": 380,
+        "both_correct": 324
+      }
+    },
+    "aligned": {
+      "supported": {
+        "total": 2840,
+        "correct": 1712,
+        "obsolete": 821,
+        "other_span": 259,
+        "abstained": 48,
+        "pairs": 1420,
+        "both_correct": 519
+      },
+      "missing": {
+        "total": 760,
+        "correct": 501,
+        "other_span": 164,
+        "obsolete": 95,
+        "pairs": 380,
+        "both_correct": 236
+      }
+    },
+    "aligned_calibrated": {
+      "supported": {
+        "total": 2840,
+        "correct": 1687,
+        "obsolete": 803,
+        "other_span": 246,
+        "abstained": 104,
+        "pairs": 1420,
+        "both_correct": 512
+      },
+      "missing": {
+        "total": 760,
+        "correct": 562,
+        "other_span": 126,
+        "obsolete": 72,
+        "pairs": 380,
+        "both_correct": 269
+      }
+    }
+  },
+  "forced_rank_supported": {
+    "rehearsal": {
+      "total": 2840,
+      "correct": 1731,
+      "obsolete": 839,
+      "other_span": 270,
+      "pairs": 1420,
+      "both_correct": 555
+    },
+    "aligned": {
+      "total": 2840,
+      "correct": 1729,
+      "obsolete": 844,
+      "other_span": 267,
+      "pairs": 1420,
+      "both_correct": 523
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "design": "2910f6ab61c8ab488361394c7ebf7ed59b70810895b300839fbc2188d042bbe0",
+  "parent": "e12819e81e5db382e7852e0c7e928e0228d930cbc3e5d82907272ae9a9406d3a",
+  "seed": 8631,
+  "steps": 6000,
+  "caches": {
+    "fit": "c75ec77eae7a9af11c0ba17bf8d92f8462a07fcd07c59dae84f673b2f0034b5d",
+    "calibration": "401bd7803217a10d88fc25f33ea9f154e6915498529ca2401415631f87c9f32c",
+    "development": "1b1b99a71407addf42999b91605158e41bb6b440f1d489915afd6c5bd6142e52"
+  },
+  "arms": {
+    "parent": {
+      "calibration": {
+        "supported": 2904,
+        "correct": 1908,
+        "exact": 1908,
+        "missing": 936,
+        "wrong": 574,
+        "missing_wrong": 57,
+        "target_correct_all_four": 29,
+        "books": 64
+      },
+      "development": {
+        "supported": 4308,
+        "correct": 2094,
+        "exact": 2087,
+        "missing": 1452,
+        "wrong": 760,
+        "missing_wrong": 77,
+        "target_correct_all_four": 24,
+        "books": 96
+      }
+    },
+    "threshold_only": {
+      "threshold": 0.0,
+      "calibration": {
+        "supported": 2904,
+        "correct": 1908,
+        "exact": 1908,
+        "missing": 936,
+        "wrong": 574,
+        "missing_wrong": 57,
+        "target_correct_all_four": 29,
+        "books": 64
+      },
+      "development": {
+        "supported": 4308,
+        "correct": 2094,
+        "exact": 2087,
+        "missing": 1452,
+        "wrong": 760,
+        "missing_wrong": 77,
+        "target_correct_all_four": 24,
+        "books": 96
+      }
+    },
+    "confidence": {
+      "threshold": 1.0,
+      "calibration": {
+        "supported": 2904,
+        "correct": 1986,
+        "exact": 1986,
+        "missing": 936,
+        "wrong": 478,
+        "missing_wrong": 57,
+        "target_correct_all_four": 32,
+        "books": 64
+      },
+      "development": {
+        "supported": 4308,
+        "correct": 1833,
+        "exact": 1828,
+        "missing": 1452,
+        "wrong": 338,
+        "missing_wrong": 43,
+        "target_correct_all_four": 24,
+        "books": 96
+      },
+      "trainable": 1935
+    },
+    "span": {
+      "threshold": 0.5,
+      "calibration": {
+        "supported": 2904,
+        "correct": 2188,
+        "exact": 2188,
+        "missing": 936,
+        "wrong": 569,
+        "missing_wrong": 33,
+        "target_correct_all_four": 37,
+        "books": 64
+      },
+      "development": {
+        "supported": 4308,
+        "correct": 2375,
+        "exact": 2369,
+        "missing": 1452,
+        "wrong": 728,
+        "missing_wrong": 65,
+        "target_correct_all_four": 20,
+        "books": 96
+      },
+      "trainable": 112719
+    }
+  }
+}

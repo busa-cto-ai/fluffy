@@ -1,0 +1,715 @@
+{
+  "previous_browser": "945bbda830a427277c08e289163033e3cb2289c80813e4bb50a7cbe2d42ec7c2",
+  "design": "b3cfa0d1f38d9b92f6b8394cf00598d48fbf0df02c3e44a9934dfa8ab45edfda",
+  "code": "76a83f84112ef8c7418f6e303c53fe686380784bdd1b9bec0d709abf7f11b6b9",
+  "arms": {
+    "paired": {
+      "0ade4b6adcf941f0-opening-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "43f85e41031f8d1a608d5ddd0e36bbc20ec45beef2e4fb2d26cd025789c3c253",
+            "playout": "fe75213466793102272ff59c5e71f99e34dcce48fd0dbe44a57aa742b3bfe287",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "f39aaffdd5d046b1-closing-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": false,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": false,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": false,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "ce0a1ac9d3bcc586241e3a1af4a3407249b4391c45c98a8666002b440f4db496",
+            "playout": "1bd93d3b21449d08d179d3849e5f129a2b7abe2863da7cf44f07b6be5f7448a4",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "2a4cd03815db469a-opening-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "12a979897ba04b110f981b12d862b698a5cdebd64e77cdd8a0252e21547b3a91",
+            "playout": "1bd93d3b21449d08d179d3849e5f129a2b7abe2863da7cf44f07b6be5f7448a4",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "new-wording": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "a14ca1af5ad8eb95831aff8d046a164305451bbb3fc58f6221d41898b6cfa3c2",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "current": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "We open at 3.10 p.m. We close at 5.10 p.m.",
+                "planned": [
+                  "We open at three ten p.m. We close at five ten p.m."
+                ],
+                "turns": 1
+              },
+              "revised": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "We open at 9.10 a.m. We close at 12.50 p.m.",
+                "planned": [
+                  "We open at nine ten a.m. We close at twelve fifty p.m."
+                ],
+                "turns": 1
+              },
+              "opening-withdrawn": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "closing-withdrawn": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "bf9007c07da98e7106b6afd4d80e086e947f871ab85a5aa8be79785254ec4b98",
+            "playout": "ec9f9737be1484bc6ce53bf5978fac294e568cba191c96acc363db79f94bad44",
+            "frames": 651,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      }
+    },
+    "parent": {
+      "0ade4b6adcf941f0-opening-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": false,
+                "audible": false,
+                "exact_sentence": false,
+                "joint": false,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": false,
+                "heard": "We open at 7.40am. We close at 9.10am.",
+                "planned": [
+                  "We open at seven forty a.m. We close at nine ten a.m."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "f080e7dc8bda5e77925773c2f88322a5b7520fd83ef78a5dc5ceb737e23eafe6",
+            "playout": "c2436ffc277e8a1de15641230abc3b43f40755a1c02ffb57700e312345626c68",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "f39aaffdd5d046b1-closing-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": false,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": false,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": false,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "862747cf2683082674417960641d63ba42ab5d067fdb557b6eb0cb8a26530872",
+            "playout": "1bd93d3b21449d08d179d3849e5f129a2b7abe2863da7cf44f07b6be5f7448a4",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "2a4cd03815db469a-opening-withdrawn": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "original": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "moved": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": false,
+                "audible": false,
+                "exact_sentence": false,
+                "joint": false,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": false,
+                "heard": "We open at 4.30 pm. We close at 5.10 pm.",
+                "planned": [
+                  "We open at four thirty p.m. We close at five ten p.m."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "665f758d18ee3cbbdd367e17fd72695efc9894ac074802cef2606cc6b66c5209",
+            "playout": "67afa731b33d080b28145e2b31691702682c275184a333354de260310e877c33",
+            "frames": 393,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      },
+      "new-wording": {
+        "weights": {
+          "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+          "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+          "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+          "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+        },
+        "scope": "office supplied",
+        "cases": {
+          "0ade4b6adcf941f0": {
+            "speaker": 60,
+            "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+            "same_capture": true,
+            "editions": {
+              "current": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "We open at 3.10 p.m. We close at 5.10 p.m.",
+                "planned": [
+                  "We open at three ten p.m. We close at five ten p.m."
+                ],
+                "turns": 1
+              },
+              "revised": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "We open at 9.10 a.m. We close at 12.50 p.m.",
+                "planned": [
+                  "We open at nine ten a.m. We close at twelve fifty p.m."
+                ],
+                "turns": 1
+              },
+              "opening-withdrawn": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "closing-withdrawn": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              },
+              "empty": {
+                "one_turn": true,
+                "both_requested": true,
+                "source_version": true,
+                "exact_spans": true,
+                "audible": true,
+                "exact_sentence": true,
+                "joint": true,
+                "lookup_seconds_from_input": [
+                  2.96
+                ],
+                "joint_after_annotated_end": true,
+                "heard": "I don't know.",
+                "planned": [
+                  "I don't know."
+                ],
+                "turns": 1
+              }
+            },
+            "trace": "7fafc95337bca9d2c597ad016916953a47a62dfa306e3ebbac8dff06cd3ae35d",
+            "playout": "ec9f9737be1484bc6ce53bf5978fac294e568cba191c96acc363db79f94bad44",
+            "frames": 651,
+            "capture_contiguous": true,
+            "missing_mic_samples": 0,
+            "playout_misses": 0,
+            "compute_over_80ms": 0
+          }
+        }
+      }
+    }
+  }
+}

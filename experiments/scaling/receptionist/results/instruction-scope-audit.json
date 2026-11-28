@@ -1,0 +1,388 @@
+{
+  "base_git_revision": "2619b0f7303f871105715f66949e9406c171b3b9",
+  "torch": "2.9.1+cu128",
+  "study_code_sha256": {
+    "authority_replay.py": "4f264d3c2cff57ff11c726e73fbf58870e5ae19d231db6de9ae2977348111d23",
+    "authority_span_fit.py": "68eac54cf5866583ca44135e079633540bdff63e7445a9b30c5e5c2895bb3498",
+    "duplex_probe.py": "f6fdd6d980d170ab2bb230550b61d7e1613d8ff94bcadb2b6e256cd009b9fd8f",
+    "evidence.py": "b27091ddbffe9e0129e7e31180ddf4c37a2bc4771c72059570c7d1659bd6b979",
+    "field_authority.py": "04f1145840624cae32e93f4c399249bf3d0d83a7d4f9547cacb741f2f75f720f",
+    "field_wording.py": "c6850333d6f3b9e000e36d8995dfc00c4a7ff9f4085b802660729bb85753d7ff",
+    "inheritance_live.py": "977050333a19031dc52c33a4ff86bc16a040ec46b014ee48cb0365959d2c08b4",
+    "instruction_scope.py": "3c32e70ca270825a5c167999773168ac8c66b93166813d930954b362e4258cd5",
+    "scope_audio.py": "17df94f322b7f156b13aa900969a10c29d391a822b2387f2f4fdcf69d8aaa41a",
+    "scope_audit.py": "2ddc728d2c68d3995803a789c7db12e2a52fe0dabae0f9681f64390cb5e6b49c",
+    "scope_controls.py": "c1c25fa70c05ecac5547e31764e43976ac34f1e8cc3fa2cf21ed241874f1e0cc",
+    "scope_evaluation.py": "d2e38d0487e496ac07034663776244e29a8b0b00479bf53db2d91c35a54575c0",
+    "scope_fit.py": "502ec2c2a93214d5bc4db44f2882c399721d99c0501992cfb01a2b0411bc7ada",
+    "scope_reader.py": "65241d1a15f31a79f75db525bc6e03a32b438e07c27a5e01c636ebdaa6a93add",
+    "scope_support.py": "db45d125dae71b48a3c5ba1231ca5ac228b1101437836d2a88ca3971cb5664a1",
+    "scope_support_fit.py": "aa54b8ec8d594259d512d8922c6303a5e7c4c1f99331d10abb56352e76355463",
+    "scope_support_review.py": "125a2ac6c95b62f7745ed4a0d459d7572577aa4b4b9c17faed5fe767202529ff",
+    "test_instruction_scope.py": "da3c26c96d5bc3a3977cccb32c3e8a919fb3627d781eab90491408104a992cf2"
+  },
+  "opposing": {
+    "trials_per_reader": 140,
+    "readers": 5,
+    "wav_hashes": 700,
+    "waveform": {
+      "planned": 140,
+      "complete_plan_transcribed": 140,
+      "same_planned_words": 117,
+      "same_trimmed_pcm": 117,
+      "distinct_plans": 19,
+      "clock_normalized_transcript_misses": {}
+    }
+  },
+  "field_changes": {
+    "trials_per_reader": 120,
+    "readers": 4,
+    "wav_hashes": 480,
+    "waveform": {
+      "planned": 120,
+      "complete_plan_transcribed": 119,
+      "same_planned_words": 53,
+      "same_trimmed_pcm": 53,
+      "distinct_plans": 16,
+      "clock_normalized_transcript_misses": {
+        "Please use room three nine six.": "Please use ROM 396."
+      }
+    }
+  },
+  "single": {
+    "trials_per_reader": 240,
+    "readers": 4,
+    "wav_hashes": 960,
+    "waveform": {
+      "planned": 240,
+      "complete_plan_transcribed": 240,
+      "same_planned_words": 233,
+      "same_trimmed_pcm": 233,
+      "distinct_plans": 18,
+      "clock_normalized_transcript_misses": {}
+    }
+  },
+  "human": {
+    "trials_per_reader": 144,
+    "readers": 4,
+    "wav_hashes": 576,
+    "waveform": {
+      "planned": 144,
+      "complete_plan_transcribed": 143,
+      "same_planned_words": 127,
+      "same_trimmed_pcm": 127,
+      "distinct_plans": 40,
+      "clock_normalized_transcript_misses": {
+        "Please use room three eight six.": "Please use ROM 386."
+      }
+    }
+  },
+  "checkpoints": {
+    "threshold": {
+      "step": 6000,
+      "changed_parameters": 1,
+      "sha256": "17f5cb077d27d1121a7f96aa969413cf7e7691c63981c1e55d8bab9c12f66560"
+    },
+    "locator": {
+      "step": 6000,
+      "changed_parameters": 65,
+      "sha256": "b274eb5a199d557be92ece76945953ce31aedc6b8b412940057131b6b1249679"
+    },
+    "context": {
+      "step": 6000,
+      "changed_parameters": 769,
+      "sha256": "c5698886da93fafeda81f7e2f69cda99b19cf77a79ab57b239fa99c83355ab2a"
+    },
+    "support": {
+      "step": 6000,
+      "changed_parameters": 3076,
+      "sha256": "a4187048c28bd8e42843aa5a2e486892caab3ac40f39930991821a284dbd3f8a"
+    },
+    "admission": {
+      "step": 6000,
+      "changed_parameters": 72202,
+      "sha256": "ae41ac9e4764858873a534a095c0d74a1f9a3afb94e030be91c7cc596d13b413"
+    },
+    "copy": {
+      "step": 6000,
+      "changed_parameters": 72202,
+      "sha256": "40c1d2c5c47bb721f0d91c505e0695dce263f1e6e094f921f13143214d8fab4c"
+    }
+  },
+  "distinct_fit_and_confirmation_passages": {
+    "scope": [
+      768,
+      240
+    ],
+    "authority": [
+      576,
+      240
+    ]
+  },
+  "voice_reference": {
+    "reference_voice": "af_heart",
+    "available_reference_lines": 51,
+    "matched_grounded_phrases": 20,
+    "exact_transcripts": 20,
+    "median": {
+      "duration_ratio": 1.1652225886708598,
+      "f0_contour_correlation": 0.28738853635273665,
+      "f0_range_ratio": 0.9248200468326235,
+      "median_f0_error_semitones": 0.12728341078011418
+    },
+    "lines": {
+      "We open at eleven thirty a.m.": {
+        "heard": "We open at 11.30am.",
+        "exact_transcript": true,
+        "output": "0f3bacdfa96d74eb228368abe99ce38a757466a402346cce40736803449641fd",
+        "reference": "eff0f4d133cb3dc9ea7775870a168c2b7b4385073fe5abc0b70ef779a93a7dd4",
+        "voiced": true,
+        "duration_ratio": 1.1256167244188446,
+        "f0_contour_correlation": 0.0694024926918268,
+        "median_f0_error_semitones": 0.883806227989103,
+        "f0_range_ratio": 0.9961992392391855
+      },
+      "We open at nine ten a.m.": {
+        "heard": "We open at 9.10 a.m.",
+        "exact_transcript": true,
+        "output": "1a8c74bbcbf7971a884b2081d479f1aad3bd871d352889f332ded70dba6d364d",
+        "reference": "e8fbb4243d6a1d793ef514fe6ffe1110a6a68c92d399b20272e4a1c20543946c",
+        "voiced": true,
+        "duration_ratio": 1.162425599301043,
+        "f0_contour_correlation": 0.11253437335187068,
+        "median_f0_error_semitones": -0.5818208867458541,
+        "f0_range_ratio": 0.879580797400457
+      },
+      "We open at nine twenty a.m.": {
+        "heard": "We open at 9.20 AM.",
+        "exact_transcript": true,
+        "output": "7816e500504bb9976c0f57b395292a0fd45306be792fcd601ce7a0f238450e1a",
+        "reference": "c2f23ef7acd303762ce706071b24949245263157c671e52793576c462c0b8606",
+        "voiced": true,
+        "duration_ratio": 1.201821063092584,
+        "f0_contour_correlation": 0.4179452415584963,
+        "median_f0_error_semitones": 0.24912293487199477,
+        "f0_range_ratio": 0.8525334052705205
+      },
+      "We open at twelve fifty p.m.": {
+        "heard": "We open at 12.50 pm.",
+        "exact_transcript": true,
+        "output": "1360653174b9d2ac941707f489367ac352ad7e10b8d5932b7a92b8e9441ec3f9",
+        "reference": "3e89a65c66cb38d7cc6eecf159dced916d80c56121d45846c1a45326f08ceaa9",
+        "voiced": true,
+        "duration_ratio": 1.1537074437391805,
+        "f0_contour_correlation": 0.19821352751937865,
+        "median_f0_error_semitones": -0.17301236820128274,
+        "f0_range_ratio": 0.7444351394175824
+      },
+      "We close at twelve fifty p.m.": {
+        "heard": "We close at 12.50 pm.",
+        "exact_transcript": true,
+        "output": "424979b1f1c45c0949c6ae796ff6618eb80307ae8037dd32a455ddb2dbccaf3b",
+        "reference": "f0ece7d2b0ac78dabb459762d7a827268941ecb5844c3bc98da91569877e4b77",
+        "voiced": true,
+        "duration_ratio": 1.1594689968072593,
+        "f0_contour_correlation": 0.24164867709505175,
+        "median_f0_error_semitones": -0.021046474221723344,
+        "f0_range_ratio": 0.797442956879118
+      },
+      "We close at ten fifty five a.m.": {
+        "heard": "We close at 10.55 a.m.",
+        "exact_transcript": true,
+        "output": "b08a6e65f19d2c1160cb9e7085e421ef5d155e6691ead89e2da6d07c083171b5",
+        "reference": "2d01aa6460e2bc256577db08899ca30150fa9efc1f1a4b175fd9f73e05e2d114",
+        "voiced": true,
+        "duration_ratio": 1.1334440269160184,
+        "f0_contour_correlation": 0.05661570063407086,
+        "median_f0_error_semitones": -0.3420491097099383,
+        "f0_range_ratio": 0.9258402200187874
+      },
+      "We close at five fifty p.m.": {
+        "heard": "We close at 5.50 pm.",
+        "exact_transcript": true,
+        "output": "fff63bd5995393ef38a34d41b21e37abbddde2c2b65d7139cc2cb4c4b17dc4a0",
+        "reference": "2c945ef1a536aad11a0ff9114bbbf3e6ee39c935610f74468b3df4cf5cc02e44",
+        "voiced": true,
+        "duration_ratio": 1.163042133650016,
+        "f0_contour_correlation": 0.4798302675591184,
+        "median_f0_error_semitones": -0.05005076446012602,
+        "f0_range_ratio": 1.0774923655848556
+      },
+      "We close at nine twenty a.m.": {
+        "heard": "We close at 9.20 AM.",
+        "exact_transcript": true,
+        "output": "10de633f241779b1e38e6f47a45343794f00c5d45d11ad6d59dbb2eab6e582aa",
+        "reference": "8447b57c972f4d8c8084690dd3816036a4359dc595cac657bafab1f550247bb3",
+        "voiced": true,
+        "duration_ratio": 1.2284522706209453,
+        "f0_contour_correlation": 0.04040146267749584,
+        "median_f0_error_semitones": -1.0251618469246626,
+        "f0_range_ratio": 0.9790028105578185
+      },
+      "We close at five ten p.m.": {
+        "heard": "We close at 5.10 p.m.",
+        "exact_transcript": true,
+        "output": "b3ecab9fb43d6c9af289452747904ba445f860621b08166f27e73c7d63386f35",
+        "reference": "fc495b24080a9b1285d87930eae219254ac9431c1f590ab88fff09fd67e2c638",
+        "voiced": true,
+        "duration_ratio": 1.1773234396379328,
+        "f0_contour_correlation": 0.6518378277638817,
+        "median_f0_error_semitones": 0.7586150865884296,
+        "f0_range_ratio": 0.9207365122685001
+      },
+      "We close at three ten p.m.": {
+        "heard": "We close at 3.10 PM.",
+        "exact_transcript": true,
+        "output": "4a734d679b8b3f90ba6a6b2eaa72234e5b79388caf74042862ba4b9820baa466",
+        "reference": "513cd7824914cdc86bb554ee43b22da52fb032b0f2e52160ae71dcf64243d7cf",
+        "voiced": true,
+        "duration_ratio": 1.1735768743770039,
+        "f0_contour_correlation": 0.5751179331737382,
+        "median_f0_error_semitones": -0.6588102117127175,
+        "f0_range_ratio": 1.1752782179039942
+      },
+      "We close at ten a.m.": {
+        "heard": "We close at 10 a.m.",
+        "exact_transcript": true,
+        "output": "9a4ac4e2d6f4963f024f810363f10ea35837396a097166508c68c33e80a998d1",
+        "reference": "2c6c04d1534f79bcfa9da557369620cfb47b9bb6c35c67cb151df3cda06ce32a",
+        "voiced": true,
+        "duration_ratio": 1.1674030436917036,
+        "f0_contour_correlation": 0.45043544677847824,
+        "median_f0_error_semitones": 0.12801323709151013,
+        "f0_range_ratio": 1.0424373471232204
+      },
+      "Please use room three six nine.": {
+        "heard": "Please use room 369.",
+        "exact_transcript": true,
+        "output": "40e6f47c83d1ec9b04f3a7f7b33509a0090f82d21a8d157d17e106a1f686372e",
+        "reference": "cc21bda55c7c490efe6ca46a56b57ba3b7006e691c0201ce3f224684a063d918",
+        "voiced": true,
+        "duration_ratio": 1.1799876878879598,
+        "f0_contour_correlation": 0.6166844830346153,
+        "median_f0_error_semitones": 0.263515395884804,
+        "f0_range_ratio": 0.9242541273460576
+      },
+      "Please use room three four seven.": {
+        "heard": "Please use room 347.",
+        "exact_transcript": true,
+        "output": "80824d1a97779745094cadd7d6c6606166e5c5225efc9f64e2e4228841b66aa1",
+        "reference": "593afa7847b66309c86750eef9852e71f5963aed616fcedd356cd1d107318039",
+        "voiced": true,
+        "duration_ratio": 1.195557882141789,
+        "f0_contour_correlation": 0.465311115077695,
+        "median_f0_error_semitones": 0.5617217676833093,
+        "f0_range_ratio": 0.9253859663191893
+      },
+      "Please use room three zero five.": {
+        "heard": "Please use room 305.",
+        "exact_transcript": true,
+        "output": "a2d69da6fa7ecab130864fc897b154b7ef189fbc6b02c01cec9ad0816f646e03",
+        "reference": "8ea096d59a7b2dfb2f8c241e16bc93c1841d87b469529edc903a66816b8b2981",
+        "voiced": true,
+        "duration_ratio": 1.2004279766473611,
+        "f0_contour_correlation": 0.2663456949973033,
+        "median_f0_error_semitones": 0.5334194208530736,
+        "f0_range_ratio": 1.035278297202285
+      },
+      "We open at seven a.m.": {
+        "heard": "We open at 7 a.m.",
+        "exact_transcript": true,
+        "output": "b83e2debb55d40db6899e9ecfa38776ff95e8c6487e67f8697512f4ae21377a2",
+        "reference": "07905fc8eb50b8156e85e78f9b3e427a052e3247259b7a684578446bfd85a545",
+        "voiced": true,
+        "duration_ratio": 1.149526285902149,
+        "f0_contour_correlation": 0.08032778095550192,
+        "median_f0_error_semitones": 0.6988701759575147,
+        "f0_range_ratio": 0.8562152224193482
+      },
+      "We open at seven forty a.m.": {
+        "heard": "We open at 7.40 a.m.",
+        "exact_transcript": true,
+        "output": "c1c7cd7d83875fafdf51dc817a8878d2c63c63d8e0d7715797c4fcc8d82919a8",
+        "reference": "a0bd0e010fff293fc92c073e40a3926f2a09bbde7456ea458e7a64493e1c0ffc",
+        "voiced": true,
+        "duration_ratio": 1.1416997194543872,
+        "f0_contour_correlation": 0.3084313777081699,
+        "median_f0_error_semitones": -0.08506078633028125,
+        "f0_range_ratio": 0.9115346428285767
+      },
+      "We close at six oh five p.m.": {
+        "heard": "We close at 6.05 p.m.",
+        "exact_transcript": true,
+        "output": "f247287a412615d96f917e10ce681f08cab22cd2b881ff8b62c9901295736515",
+        "reference": "f6b8faf727b597446a391e9d84c5683f3e41ceefaab566d8027167f9f903ea81",
+        "voiced": true,
+        "duration_ratio": 1.1515649546827795,
+        "f0_contour_correlation": 0.0969707635054313,
+        "median_f0_error_semitones": -0.4007184669770627,
+        "f0_range_ratio": 0.8566643158885314
+      },
+      "We open at ten a.m.": {
+        "heard": "We open at 10 a.m.",
+        "exact_transcript": true,
+        "output": "0287d1d0a059cb7d880bb65c31d86e04348271904bc4e96ec824090bb48e828c",
+        "reference": "648c772d027b272af3596b75a207ad019871b857b3054df51f7b5601566f2a4d",
+        "voiced": true,
+        "duration_ratio": 1.1797016730497882,
+        "f0_contour_correlation": 0.367003998317493,
+        "median_f0_error_semitones": 0.12655358446871823,
+        "f0_range_ratio": 0.9949361690630258
+      },
+      "We close at four thirty p.m.": {
+        "heard": "We close at 4.30 p.m.",
+        "exact_transcript": true,
+        "output": "3502927894a77e599295b09b62ae519892ee5681e9d92dac4c6e7b23ececf074",
+        "reference": "c0fd0d34cfb4441b3139e8eae2aebe2f4f87f67fa1736f0b7175b81657578cf5",
+        "voiced": true,
+        "duration_ratio": 1.1721411812710394,
+        "f0_contour_correlation": 0.4629068514729782,
+        "median_f0_error_semitones": 0.5570047041176913,
+        "f0_range_ratio": 1.027256137109379
+      },
+      "We open at ten fifty five a.m.": {
+        "heard": "We open at 10.55 a.m.",
+        "exact_transcript": true,
+        "output": "56d5855ba19a241765962dbcc455065238b91221a5ab44749bd8e073a73c1d7e",
+        "reference": "a124f00b3bbbb4f12c98a5b5bbcefca79b8ea242e8b0d34c2ef80ff681102df9",
+        "voiced": true,
+        "duration_ratio": 1.152248278345411,
+        "f0_contour_correlation": 0.2623581202390516,
+        "median_f0_error_semitones": 0.7129742989367251,
+        "f0_range_ratio": 0.7620000417621214
+      }
+    }
+  },
+  "four_turn_browser_sessions": {
+    "context": {
+      "correct_turns": 4,
+      "turns": 8,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous_sessions": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "copy": {
+      "correct_turns": 4,
+      "turns": 8,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous_sessions": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    },
+    "copy-familiar": {
+      "correct_turns": 6,
+      "turns": 8,
+      "complete_sessions": 0,
+      "frames": 1085,
+      "continuous_sessions": 2,
+      "missing_mic_samples": 0,
+      "playout_misses": 0,
+      "compute_over_80ms": 0
+    }
+  }
+}

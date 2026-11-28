@@ -1,0 +1,21 @@
+{
+  "weights": {
+    "listener": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+    "reader": "d002ee1b82fb8320e8eca5afaecba15a4741a46f136ec3f9b28a75a01a1500c3",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "protocol": "16edbc0fa6beee73732714d93bc14fdfadec5d00f59067037abbb763a23f3a8d",
+  "scores": {
+    "callers": 20,
+    "both_consult": 15,
+    "both_disregard": 0,
+    "all_four": 0,
+    "conditions": {
+      "consult-strict": 16,
+      "disregard-strict": 14,
+      "consult-inherit": 16,
+      "disregard-inherit": 1
+    }
+  }
+}

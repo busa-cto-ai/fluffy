@@ -1,0 +1,80 @@
+{
+  "models": {
+    "candidate-05": {
+      "components": {
+        "Mimi": 79308609,
+        "directory_BERT": 4369408,
+        "passage_ModernBERT": 149014272,
+        "retrieval": 111996,
+        "voice": 3521474,
+        "listener": 1585678,
+        "reader": 234881
+      },
+      "total": 238146318,
+      "listener_sha256": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "reader_sha256": "d8658e5fe44a3c80794a17d0a05e13309e85bd8e6a62875cf60f7c55949e6166",
+      "locally_fitted_modules": 5454029
+    },
+    "pointer": {
+      "components": {
+        "Mimi": 79308609,
+        "directory_BERT": 4369408,
+        "passage_ModernBERT": 149014272,
+        "retrieval": 111996,
+        "voice": 3521474,
+        "listener": 1598287,
+        "reader": 1048245
+      },
+      "total": 238972291,
+      "listener_sha256": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader_sha256": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+      "locally_fitted_modules": 6280002
+    },
+    "independent-37": {
+      "components": {
+        "Mimi": 79308609,
+        "directory_BERT": 4369408,
+        "passage_ModernBERT": 149014272,
+        "retrieval": 111996,
+        "voice": 3521474,
+        "listener": 1598287,
+        "reader": 1351447
+      },
+      "total": 239275493,
+      "listener_sha256": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader_sha256": "be525f54714baeb77581ecc0a04141fa9a4c7c0c439a3ef4ea4db9b0305b902a",
+      "locally_fitted_modules": 6583204
+    },
+    "joint-37": {
+      "components": {
+        "Mimi": 79308609,
+        "directory_BERT": 4369408,
+        "passage_ModernBERT": 149014272,
+        "retrieval": 111996,
+        "voice": 3521474,
+        "listener": 1598287,
+        "reader": 1354576
+      },
+      "total": 239278622,
+      "listener_sha256": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader_sha256": "662c979a1b4b91b291a2ee508950682bb2e733da6f54e3af9a7f7d9e62b34a0f",
+      "locally_fitted_modules": 6586333
+    },
+    "service-fusion-speech-37": {
+      "components": {
+        "Mimi": 79308609,
+        "directory_BERT": 4369408,
+        "passage_ModernBERT": 149014272,
+        "retrieval": 111996,
+        "voice": 3521474,
+        "listener": 1598287,
+        "reader": 355458
+      },
+      "total": 238279504,
+      "listener_sha256": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader_sha256": "153b69e2d96c3ce08fc980bcd0d40a7ca54cda1db60e727bc71c8816278f2e35",
+      "locally_fitted_modules": 5587215
+    }
+  },
+  "counting": "Unique component weights, including each frozen backbone once. Input/output Mimi copies share checkpoint contents. Excludes teacher, evaluation ASR, and unused directory-passage projection. Locally fitted is cumulative across stages; each fit optimizes a subset."
+}

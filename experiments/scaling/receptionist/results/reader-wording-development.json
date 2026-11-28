@@ -1,0 +1,310 @@
+{
+  "scope": "Post-hoc wording intervention on the 96 conflicting-edition handbooks from confirmation. Standardized wording uses the previously trained labels Current and Superseded. The audio listener is bypassed. Both readers receive the intended day and field.",
+  "source_sha256": "609abf943bb89f194bd026a2295f957327c661d8bb3b0c0cf2c63817f5ec1a0b",
+  "reader_sha256": "6505529be0fe9f9200105d3617f1468fdd080e29ecc85fb501891cf5194863cd",
+  "original_trace_sha256": "7624e4bd110a887f5781041423091bfc5a83744b61e47b6405a41d0ba4787b98",
+  "standardized": {
+    "episodes": 96,
+    "passages": 192,
+    "bank_sha256": "8cf920888a20acdcd06a95e1d028c7a493383295d5504dd27b400818666931d3",
+    "trace_sha256": "371732c82a57a08407fb3a8b4e359037b13cda8fac122a6524474af0c40729b3",
+    "scores": {
+      "parent": {
+        "all": {
+          "supported": 2394,
+          "supported_correct": 1472,
+          "missing": 486,
+          "missing_correct": 167
+        },
+        "revision": {
+          "supported": 2394,
+          "supported_correct": 1472,
+          "missing": 486,
+          "missing_correct": 167
+        }
+      },
+      "challenger": {
+        "all": {
+          "supported": 2394,
+          "supported_correct": 1815,
+          "missing": 486,
+          "missing_correct": 417
+        },
+        "revision": {
+          "supported": 2394,
+          "supported_correct": 1815,
+          "missing": 486,
+          "missing_correct": 417
+        }
+      }
+    },
+    "revision_pairs": {
+      "parent": {
+        "supported": {
+          "pairs": 1197,
+          "both": 541,
+          "one": 390,
+          "neither": 266
+        },
+        "missing": {
+          "pairs": 243,
+          "both": 73,
+          "neither": 149,
+          "one": 21
+        }
+      },
+      "challenger": {
+        "supported": {
+          "pairs": 1197,
+          "both": 815,
+          "one": 185,
+          "neither": 197
+        },
+        "missing": {
+          "pairs": 243,
+          "both": 199,
+          "neither": 25,
+          "one": 19
+        }
+      }
+    }
+  },
+  "paired": {
+    "original": {
+      "parent": {
+        "all": {
+          "supported": {
+            "pairs": 1197,
+            "one": 571,
+            "neither": 526,
+            "both": 100
+          },
+          "missing": {
+            "pairs": 243,
+            "both": 86,
+            "neither": 148,
+            "one": 9
+          }
+        },
+        "Published for forthcoming visits": {
+          "supported": {
+            "pairs": 350,
+            "one": 245,
+            "neither": 80,
+            "both": 25
+          },
+          "missing": {
+            "pairs": 85,
+            "both": 34,
+            "one": 4,
+            "neither": 47
+          }
+        },
+        "This entry is to be observed": {
+          "supported": {
+            "pairs": 404,
+            "neither": 153,
+            "one": 205,
+            "both": 46
+          },
+          "missing": {
+            "pairs": 91,
+            "neither": 67,
+            "both": 22,
+            "one": 2
+          }
+        },
+        "This is the rule to consult": {
+          "supported": {
+            "pairs": 443,
+            "one": 121,
+            "neither": 293,
+            "both": 29
+          },
+          "missing": {
+            "pairs": 67,
+            "neither": 34,
+            "one": 3,
+            "both": 30
+          }
+        }
+      },
+      "challenger": {
+        "all": {
+          "supported": {
+            "pairs": 1197,
+            "neither": 313,
+            "one": 547,
+            "both": 337
+          },
+          "missing": {
+            "pairs": 243,
+            "both": 206,
+            "neither": 26,
+            "one": 11
+          }
+        },
+        "Published for forthcoming visits": {
+          "supported": {
+            "pairs": 350,
+            "neither": 120,
+            "one": 208,
+            "both": 22
+          },
+          "missing": {
+            "pairs": 85,
+            "both": 75,
+            "neither": 8,
+            "one": 2
+          }
+        },
+        "This entry is to be observed": {
+          "supported": {
+            "pairs": 404,
+            "neither": 82,
+            "one": 178,
+            "both": 144
+          },
+          "missing": {
+            "pairs": 91,
+            "both": 74,
+            "neither": 10,
+            "one": 7
+          }
+        },
+        "This is the rule to consult": {
+          "supported": {
+            "pairs": 443,
+            "both": 171,
+            "neither": 111,
+            "one": 161
+          },
+          "missing": {
+            "pairs": 67,
+            "neither": 8,
+            "both": 57,
+            "one": 2
+          }
+        }
+      }
+    },
+    "standardized": {
+      "parent": {
+        "all": {
+          "supported": {
+            "pairs": 1197,
+            "both": 541,
+            "one": 390,
+            "neither": 266
+          },
+          "missing": {
+            "pairs": 243,
+            "both": 73,
+            "neither": 149,
+            "one": 21
+          }
+        },
+        "Published for forthcoming visits": {
+          "supported": {
+            "pairs": 350,
+            "both": 187,
+            "one": 97,
+            "neither": 66
+          },
+          "missing": {
+            "pairs": 85,
+            "both": 30,
+            "one": 8,
+            "neither": 47
+          }
+        },
+        "This entry is to be observed": {
+          "supported": {
+            "pairs": 404,
+            "both": 177,
+            "one": 145,
+            "neither": 82
+          },
+          "missing": {
+            "pairs": 91,
+            "neither": 52,
+            "both": 31,
+            "one": 8
+          }
+        },
+        "This is the rule to consult": {
+          "supported": {
+            "pairs": 443,
+            "neither": 118,
+            "one": 148,
+            "both": 177
+          },
+          "missing": {
+            "pairs": 67,
+            "neither": 50,
+            "both": 12,
+            "one": 5
+          }
+        }
+      },
+      "challenger": {
+        "all": {
+          "supported": {
+            "pairs": 1197,
+            "both": 815,
+            "one": 185,
+            "neither": 197
+          },
+          "missing": {
+            "pairs": 243,
+            "both": 199,
+            "neither": 25,
+            "one": 19
+          }
+        },
+        "Published for forthcoming visits": {
+          "supported": {
+            "pairs": 350,
+            "both": 245,
+            "neither": 60,
+            "one": 45
+          },
+          "missing": {
+            "pairs": 85,
+            "both": 74,
+            "neither": 8,
+            "one": 3
+          }
+        },
+        "This entry is to be observed": {
+          "supported": {
+            "pairs": 404,
+            "both": 278,
+            "one": 60,
+            "neither": 66
+          },
+          "missing": {
+            "pairs": 91,
+            "both": 75,
+            "one": 9,
+            "neither": 7
+          }
+        },
+        "This is the rule to consult": {
+          "supported": {
+            "pairs": 443,
+            "both": 292,
+            "one": 80,
+            "neither": 71
+          },
+          "missing": {
+            "pairs": 67,
+            "neither": 10,
+            "one": 7,
+            "both": 50
+          }
+        }
+      }
+    }
+  }
+}

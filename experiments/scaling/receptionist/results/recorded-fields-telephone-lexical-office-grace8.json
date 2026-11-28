@@ -1,0 +1,331 @@
+{
+  "provenance": {
+    "weights": {
+      "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+      "reader": "c34d4350a378d7da6239b7eaa9b9381cecd09187df84c9f0afa296ae9b880540",
+      "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+      "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+    },
+    "scope": "office",
+    "grace": 8,
+    "script": "593c0e9aaea3571b9c3c595ccede911fff0ea186ea13f7578b8cf9c176011687",
+    "generator": "0ec6bc7865eb82fe50d0eb8a3447d909421ed4910dacebd3f49cdd895162c307",
+    "asr": "6014ac49b506df900f66f4aca6b0801eed7245594ace97bcaf73e0ae5b863066"
+  },
+  "counts": {
+    "short": {
+      "recordings": 36,
+      "current_spoke_value": 36,
+      "current_hours": 18,
+      "current_looked_up": 36,
+      "empty_abstained": 36,
+      "all_editions": 0,
+      "all_one_lookup": 0,
+      "all_timely": 0
+    },
+    "introduced": {
+      "recordings": 11,
+      "current_spoke_value": 11,
+      "current_hours": 4,
+      "current_looked_up": 11,
+      "empty_abstained": 11,
+      "all_editions": 0,
+      "all_one_lookup": 0,
+      "all_timely": 0
+    },
+    "introduced-primary": {
+      "recordings": 6,
+      "current_spoke_value": 6,
+      "current_hours": 2,
+      "current_looked_up": 6,
+      "empty_abstained": 6,
+      "all_editions": 0,
+      "all_one_lookup": 0,
+      "all_timely": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "0126ffdce48049a9",
+      "field": "hours",
+      "input": "7d537b897b758e8b4ebe12b09f5f37949df0dd51ddb8838fbc0e2a17078d8f3d",
+      "record": "90af562c0d63ebe4a03b74eb770b9063b616d42ace188a92b4198be3013e53d1"
+    },
+    {
+      "id": "04a1020bb9bc4a45",
+      "field": "hours",
+      "input": "a049ed463e8284e3fbe2e376b37d0b05a822b451a81ad98f6b25946e18cb77b5",
+      "record": "7c27df5ea0df78cc49452ca10d915b64fe0f1100a5273a06adbe0b795762ae09"
+    },
+    {
+      "id": "07c661a60f194d1b",
+      "field": "hours",
+      "input": "364158fdfca8e1c01bda8706aa5443579f169cc8fa2f2f09de9f8a8eb5de2359",
+      "record": "50917062800922b6ed7f1826d0bbd47d98ed4639272c80cee96ad9e1d526e145"
+    },
+    {
+      "id": "09934a6b5cf34e49",
+      "field": "hours",
+      "input": "490d186b70693882b98d560286d2daa70128ee6bd182d015fdc6e7a82149af3f",
+      "record": "b02f1d7357a70c932f2bcd9c232b4059115a6077e2b522d11f86d4c23f08df89"
+    },
+    {
+      "id": "0ade4b6adcf941f0",
+      "field": "hours",
+      "input": "646a9c5cec4f9394d08d0595dae4dba00288be3beef1cb9d7b0a42e054c3134f",
+      "record": "13925ba6c9ebc341f68b9cf6d49616fb91e3dc1d9f53375555599b10b09ed482"
+    },
+    {
+      "id": "0d48b37580c94ea6",
+      "field": "hours",
+      "input": "0bc315c6f429222021af01f701a717cd89a31d8761aa62bc27ef38758b5aca85",
+      "record": "776adea9b7387e6fe8157187ecce54f0c00816932eb5e2bcc109615a65d9a31a"
+    },
+    {
+      "id": "0d7efd9a397e4e02",
+      "field": "hours",
+      "input": "3ccc3476cdcde026f1f0c5b82bb5bc03c5c71e24934770a4df01563cd1755c16",
+      "record": "c02b562993d8d8408dbd3cba50956433f389d7ed052657f8dca8dacb0a01ddfc"
+    },
+    {
+      "id": "0f590c57de074605",
+      "field": "hours",
+      "input": "c5820933395b4a246d9bbec85b48c41363cb2930b23ebfb923f10e73e369a76d",
+      "record": "7aa8089fdb271a71d6df71affaa054886cda3fb9278853f202177cab4237a4a0"
+    },
+    {
+      "id": "10161def7657450f",
+      "field": "hours",
+      "input": "d89296d564098e791c47e3ec066f04d3900393a260403d00f306596c5400eb02",
+      "record": "e04dbece0552d78b4d518409a685c38ed40cf40e437f56ef2c628dc1b80e0363"
+    },
+    {
+      "id": "111796e467334c1e",
+      "field": "hours",
+      "input": "30990b4bb903c53ffd837909c92be48124a2944e4ba0cf625205c64bf7f54ef3",
+      "record": "79638e9d957cf7166aed0ecc81a0927e460c1b65aadfc9cb55325fbaece71c62"
+    },
+    {
+      "id": "1258ddf80f084499",
+      "field": "hours",
+      "input": "c3c513435e37a983471ba068273acef6f4ba98b020f21eb457b333d9ced263ce",
+      "record": "6726b1155e1d747f85042712a994c8ea204c8d868fb3e40ef286f102d6529c2a"
+    },
+    {
+      "id": "160200fdf7aa42c2",
+      "field": "hours",
+      "input": "fc83e125cf73289ea1d20d79e4a2b8b64bb8e5a46326f76df6568f2f2451ee8c",
+      "record": "b410efd0d9b0746029374060b342213666a6811ab540c2afd74af06c7b1650ad"
+    },
+    {
+      "id": "16d255d6586f4220",
+      "field": "hours",
+      "input": "2497cdc19bf4b3ecf7b14a8a4f98cad257a7ed0bd424d4de98d2d27811408697",
+      "record": "69ae5f5e81be34e597339d326de760aa1ba8c860cf9b438b814df74a3313444e"
+    },
+    {
+      "id": "1ba998d93a404df6",
+      "field": "hours",
+      "input": "f16eef9035f5862146b6d592b9f4ac974eab97bdc756f4cfc7318eb379314ebd",
+      "record": "a4d43e8f5c8557d566541b105dc2aecead617ab76151ae09c30d79529629eb7a"
+    },
+    {
+      "id": "1d786543925e4c6a",
+      "field": "hours",
+      "input": "3ead1ece7bc07ceca28962726600ce824969a70ffb765efdac88b30e6861d286",
+      "record": "121dfd40ae3f1e9b1cea33912db2f3cd1049b661e6634cc3dfba240504a31c23"
+    },
+    {
+      "id": "24c26aab94a14e5b",
+      "field": "hours",
+      "input": "f05416bee146e6ea1a33d41624e299551e1f828ae9eaeaa2d2145517626c14a2",
+      "record": "325047b300d659efacd85bb0d79dc02cb580050f2777eee8a9d1b3112d7cef40"
+    },
+    {
+      "id": "27f54b2ac7c24052",
+      "field": "hours",
+      "input": "2bf53721f14ed873aef0f626463fdbf138a7bcc199149d460ef57b35e82f20b6",
+      "record": "055350b5c9f0027d9f41441584ee3adaa26e3118eaf6922de32a5b83ec62d695"
+    },
+    {
+      "id": "3a4b664c13bb4645",
+      "field": "hours",
+      "input": "cdf0e4a014ce672200998508d2d22e4f099f0eb3fe5f298991117917e0fc0014",
+      "record": "6ae46a6320da9f0b6753c5bdf8426177907e340321d33d5023e337a040d56f30"
+    },
+    {
+      "id": "43926f0584af403e",
+      "field": "hours",
+      "input": "ce47a5d0a8a78a56afb53469e96fb1dac8487888a2fca6f841a58b998428dec7",
+      "record": "51e5d35785da2b8210fca84c7e45ee0043ead282f8932441f29dcda5e32e8446"
+    },
+    {
+      "id": "466b7f9ee32b438d",
+      "field": "hours",
+      "input": "c551b7e4b76b7c3e443f6ea42490b4f85618dff49e6e5346ed36b1a8c470a0b2",
+      "record": "9f667f1de81373b65e8c536b813cd58163d24ee6154423b80e4d081f4c912ae3"
+    },
+    {
+      "id": "499fe973983b49a1",
+      "field": "hours",
+      "input": "65d947722e784633ba6ed0b70f9a2e48629601521ce6cfd16453f5a47cb0c76d",
+      "record": "7ec13547d110bd704fdffddd6acb52cc6234a36599112880f9d4cb49e8724852"
+    },
+    {
+      "id": "4dbb9033cf4146bd",
+      "field": "hours",
+      "input": "b66bcd31ae6c6da1b1645e802d47644abb53a252c87d4aba147e0fe066e7651a",
+      "record": "71ba2a329b71dd134d4e636a623c7d9f07be7b0e400d40b2034923b4d37a42bd"
+    },
+    {
+      "id": "506cb86ff7794555",
+      "field": "hours",
+      "input": "1282456a342fd38e5e3858fed66e3e91288e1a3a183feecc748e1cc1b99f7f78",
+      "record": "0822cb3a2f78a7c5dc819f198f9f200324a6aea9835ee30f9f76b3827195da6e"
+    },
+    {
+      "id": "53087739bb1b4dbb",
+      "field": "hours",
+      "input": "4589fcd9bf60b16b0a561a821c7b9e63d839066fbb56a682a4272405ecbde1f7",
+      "record": "d6b57bcac27f4f1a0bbdc6275e105331d027fc211577610001a6b0603a57ebd5"
+    },
+    {
+      "id": "59a8fcb538f847b9",
+      "field": "hours",
+      "input": "fdb81fa34d97af8809a8a93ff08c5c728eab927f5112857815072c2e5ac884c7",
+      "record": "a5a2c9584e815c767260d77b23404f8aaefa7692ed9880de580de131d41d0a77"
+    },
+    {
+      "id": "633c961986ac4fec",
+      "field": "hours",
+      "input": "3a295305bf351d5e17c2f3c45d416982e031a6ae40132484cc7ae478897ee3fb",
+      "record": "7e4525e55a34cd8e3346db1a8c612de2cd6466bc06429870884c3a06614cd84e"
+    },
+    {
+      "id": "781b722c46b84ad2",
+      "field": "hours",
+      "input": "ae9eb58f9d30cee9fb9378901f6a1150029a999c9bb62737ac3d58cb69409532",
+      "record": "f452d5feb15e9742eca88ab31579e0d3204b940da6a31821323f6fd84c2a65f8"
+    },
+    {
+      "id": "7eb84995a3614310",
+      "field": "hours",
+      "input": "69c5f7af610423b06f90d6d0169a45f3f9cb1a228ca8bf783338b3540b371c0e",
+      "record": "c9f6bbce02bbd9d69065192a0384e42efa25f5ee0ec27e455ea4f41060afb8d5"
+    },
+    {
+      "id": "85975aa175124cc7",
+      "field": "hours",
+      "input": "4c75e612acdc2b86ab86261673423ac21a8c4f0a27fcd70f59c84da820986eb0",
+      "record": "97a18be3320e30a695c4b0306ca2ac4fe45690721630f168e000074afc922dcf"
+    },
+    {
+      "id": "8b45f167c0b44b41",
+      "field": "hours",
+      "input": "91f12aead0809ff178d4bb8fa93c6df35ddf346bdab6d7f1be5b518eee0f1ea0",
+      "record": "30875dab59f0875cd215c1bcf256b4ca1e7e881c1e5d1573df8771d4d6499f75"
+    },
+    {
+      "id": "907e2a39de0440c4",
+      "field": "hours",
+      "input": "42fb4780e99a76b337d42f8a91e373befabb05ddf29a8485744b608ef5f8addc",
+      "record": "830a5803047ab2899902d01561a787ad61fb5c2c97293510edcd41e7e7185273"
+    },
+    {
+      "id": "9e05bd9ca9564089",
+      "field": "hours",
+      "input": "24f3fabf0b0c47421df6390f0deb6a85b2b1d386093730291ceac6ea942157fa",
+      "record": "1a7786faf7aca8133e1f8478e057d38854ee847adeadc5fd1bda3611e7840aa8"
+    },
+    {
+      "id": "a559fb95cf3e4b1a",
+      "field": "hours",
+      "input": "d40916f7dccbd223ecbb12cc1b6de963de3cc3e25a71e8e291fce669669c1117",
+      "record": "4959e95822cb520f3046104032f411bf670f8e27d7d631f620d5de9f017c9392"
+    },
+    {
+      "id": "a65d6d27c9dd442d",
+      "field": "hours",
+      "input": "4dbe9d479082433fbb9b756777be765205e8b90a6e211e45599ec95e0aec2a5d",
+      "record": "3754f14aafe401b2ef9c02b462b869d2f13d47bc1bb4808980fb9e653c597945"
+    },
+    {
+      "id": "dff3c647104c4d10",
+      "field": "hours",
+      "input": "0d22f4c1b681154ae267bb6e4e63e705a60767b02a18153b39ef478cb9b28659",
+      "record": "7503992777e05b5ac4558d1a9f7c24515d3cda4b15b63684effbe34ed6cc7a29"
+    },
+    {
+      "id": "f39aaffdd5d046b1",
+      "field": "hours",
+      "input": "92ac319b28359fff4fdc7bf4d17b85cd50370096965e00997cc169e7ebf36b3c",
+      "record": "7ac4fb6706d6434f3e7b972c1c6e74cbbb799891e120ce54263d3d225e8f24c6"
+    },
+    {
+      "id": "01f7ec3700424bc0",
+      "field": "hours",
+      "input": "7a36f581676ecb1ac6d8461d16eb58009ef0363ef30f4b1b77cd146353f3e2f2",
+      "record": "c6b14f8490bc5419d679e8c36f65ee0a4332ce1b31816de3d2bbc77956562969"
+    },
+    {
+      "id": "10de650dd51e4799",
+      "field": "hours",
+      "input": "b9a88517e67c15207153db7e514dae8a61b7571e3f8639c025db56cb1c2b0548",
+      "record": "aad7b5369aa09e8f5c43bb8aee9317219cbf4ee3dbd65ed739886c080afc0efc"
+    },
+    {
+      "id": "2a4cd03815db469a",
+      "field": "hours",
+      "input": "07093c3f3af72230d8000a55bbbe2b3bf3e4d347afd7ecbcf16be47f5e055deb",
+      "record": "e0868fb161f599771894e551a646c489c0cb892ad187412177b94be38875f7b6"
+    },
+    {
+      "id": "33e00f807c604457",
+      "field": "hours",
+      "input": "5ef759ab0d35c489334094eac2eb70a080530d51ab73951b3544fdc61083bb42",
+      "record": "b617b8faaadb04b84fc8c2195f218f8272c6a8d9d7ccfb173eed200ebc3159c8"
+    },
+    {
+      "id": "50273d1bd0fc4983",
+      "field": "hours",
+      "input": "c9f18c9c9cdde83720e7c09cc06fe16fcb162bcbb49a28a0a387a404f6c32cb4",
+      "record": "d1dcb8639b43db14ad3e74371260e417961faf61d5712f08fcc650e94421ed45"
+    },
+    {
+      "id": "881602ec7ac94b3a",
+      "field": "hours",
+      "input": "d7c7c398c9b0283274550843cbc9753e97972ea350d1e3f2521b571edafceea2",
+      "record": "2c72f0d9c5181c765945177758fabd815cd235c83e8df3506eb34ebf7bbe90ff"
+    },
+    {
+      "id": "9aaffb9ac967432e",
+      "field": "hours",
+      "input": "5ec7cb8d3dc0343ec3d388437cc5833fd9c493b1ecdc812bca046399891e02c0",
+      "record": "108838cf828c1c0c076b258d63856b682ddd361d67483d0e06397db06e085a93"
+    },
+    {
+      "id": "a9ee422cc94d445f",
+      "field": "hours",
+      "input": "df050d02431513d782e0df683f88acdac38da9c81d468915a5498c2a171f368f",
+      "record": "359f5e9f4e1247a2a398e12f6453d4c972cf711a2c39b126b8d31ec2aaed2ec1"
+    },
+    {
+      "id": "b0ced65122b441a8",
+      "field": "hours",
+      "input": "c7a4a8fa51c8c37fca0a68da08d6ff800ac4192c93cf7d136ec4cf2617980679",
+      "record": "9b7d189116b152a1419e871edc0afaabf3f532d1659bed22ee9be8f0156bc83f"
+    },
+    {
+      "id": "c8bb710ae62d4566",
+      "field": "hours",
+      "input": "d4372395675338f1895311959005b2d7c6546f53c08c24c0509f6a4cd753acb3",
+      "record": "9187df6492ad0a35d76ce52340d3a23db1661624443db5d66dff918747e525aa"
+    },
+    {
+      "id": "db570fe7fb5343d3",
+      "field": "hours",
+      "input": "2db063b211efb24e3edbc7f9305500a34140e51dd469259fd500fa659414d6cb",
+      "record": "96bdf22eb92760ef5a1834bded8c6f773bc527f5536570424ee86629918d75a2"
+    }
+  ]
+}

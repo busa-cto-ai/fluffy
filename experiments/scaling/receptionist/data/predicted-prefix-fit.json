@@ -1,0 +1,8 @@
+{
+  "parent": "receptionist-candidate-05",
+  "matched_experiment": "acoustic-code-fit.json",
+  "change": "At each training step, run the frozen acoustic quantizer on the renderer projection to choose its seven IDs. At each book, subtract the actual earlier centroids from the original continuous reference acoustic vector and label the nearest centroid in the current book. Score the predicted residual against this target. Prefix choices and target labels have no gradient.",
+  "controls": "Same parent weights, initialization, 344512 trainable parameters, batch order, reference embedding and temporal losses, periodic decoded-waveform loss, English recordings, voice, 12000 updates, learning-rate schedule and checkpoint cadence as the reference-prefix arm. The inference program is identical.",
+  "selection": "Use the four calibration checkpoints and the acoustic-code-fit selection rule unchanged. Compare all checkpoints to the prior arm at equal updates. Carry the selected checkpoint into free-running development evaluation as a diagnostic even if no checkpoint qualifies.",
+  "development": "Keep the existing 51 factual and 128 confirmation evaluation criteria, including spoken abstention. Request a new blind listen and run the integrated microphone replay only if all automatic development gates pass. Keep the final split sealed."
+}

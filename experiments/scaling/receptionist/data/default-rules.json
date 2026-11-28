@@ -1,0 +1,10 @@
+{
+  "fit_episodes": 192,
+  "development_episodes": 64,
+  "updates": 6000,
+  "checkpoint_interval": 500,
+  "seed": 36029,
+  "fit": "Start from candidate 05. Fit only its sentence keys, sentence queries and null vector, using the live frozen status mask. Match an ordinary/archived rehearsal-only control and a 50:50 new-curriculum/rehearsal fit by optimizer, number of books per update and steps. New synthetic books express the same schedule as a default or named weekdays. Opening, closing and room values, edition assignment, exception day, ordering, omitted details and obsolete entries vary independently of the question recording. No human audio or target handbooks enter fitting.",
+  "decision": "Score both fixed 6000-update endpoints. Report exact spans and missing-field nulls on new editions and distinct wordings, plus separate ordinary and archive retention. Count paired complete schedule recovery only when both times come from the correct source under both revisions. Keep baseline as deployed during the study.",
+  "audio": "Repeat the 36 human full-schedule requests against the same original, revised, partial and empty handbooks with the same learned acoustic listener, fixed branch scope, backend and voice. Separately replay new held-out handbook editions sharing a caller. Independently transcribe generated PCM, including meridiem, order and abstention."
+}

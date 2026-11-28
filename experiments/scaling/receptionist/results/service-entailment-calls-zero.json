@@ -1,0 +1,84 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "fd76d1915109eda0aefd2632c0058dd8f87513137ff5c5b0318eacf34f5dc3e1",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "d3d8d7886d073b3d9613a2160c91c66c518e40a055676327946143cfdda0e1a3",
+  "confirmation": "7713632db90a35e6449389e5641c615ac3ddf928f315c9672515ad1326704e18",
+  "callers": "1a22c57f6e4906eb7c59cd9988a0d60d9f7d1aa2532bdf546ea84e6543429bf0",
+  "traces": "274bb7ba0b15c074ca001ab65c82b309e223bc16366012648ce697e0018ebb54",
+  "scores": {
+    "public-access": {
+      "turns": 24,
+      "request": 24,
+      "bound": 24,
+      "exact_spans": 3,
+      "correct_plan": 3,
+      "spoken": 3,
+      "supported": 14,
+      "supported_spoken": 1,
+      "whole_sentence": 3,
+      "matches_plan": 24,
+      "joint": 3,
+      "unsupported_numeric": 8
+    },
+    "visits-first": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 2,
+      "correct_plan": 2,
+      "spoken": 2,
+      "supported": 2,
+      "supported_spoken": 2,
+      "whole_sentence": 2,
+      "matches_plan": 2,
+      "joint": 2,
+      "unsupported_numeric": 0
+    },
+    "visits-second": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 0,
+      "correct_plan": 0,
+      "spoken": 0,
+      "supported": 2,
+      "supported_spoken": 0,
+      "whole_sentence": 0,
+      "matches_plan": 2,
+      "joint": 0,
+      "unsupported_numeric": 0
+    },
+    "phone-only": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 2,
+      "correct_plan": 2,
+      "spoken": 2,
+      "supported": 0,
+      "supported_spoken": 0,
+      "whole_sentence": 2,
+      "matches_plan": 2,
+      "joint": 2,
+      "unsupported_numeric": 0
+    },
+    "visits-restored": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 1,
+      "correct_plan": 1,
+      "spoken": 1,
+      "supported": 2,
+      "supported_spoken": 1,
+      "whole_sentence": 1,
+      "matches_plan": 2,
+      "joint": 1,
+      "unsupported_numeric": 0
+    }
+  }
+}

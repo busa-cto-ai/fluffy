@@ -1,0 +1,25 @@
+{
+  "train_schedules": 240,
+  "development_schedules": 72,
+  "steps": 8000,
+  "checkpoint_interval": 500,
+  "batch": 32,
+  "seed": 82705,
+  "fit": [
+    ["A special entry replaces every part of the normal schedule", "A special entry replaces only the items it names and keeps the other normal details"],
+    ["When a day is listed separately, do not carry over any unlisted items", "When a day is listed separately, carry over every unlisted item from the regular entry"],
+    ["Details omitted from a day entry are unknown even if the usual hours list them", "Details omitted from a day entry still follow the usual hours"],
+    ["Use the special schedule exclusively whenever one exists", "Fill gaps in a special schedule from the standard weekday entry"],
+    ["Never fill an exception's gaps with the usual values", "Always fill an exception's gaps with the usual values"],
+    ["An override cancels the entire ordinary entry including omitted details", "An override cancels only the ordinary details it explicitly changes"],
+    ["The separate listing stands alone and nothing else carries forward", "The separate listing supplements the usual timetable and its other details carry forward"],
+    ["If a day has its own entry, use only what is written there", "If a day has its own entry, use the weekday entry for anything left out"]
+  ],
+  "development": [
+    ["A dated rule supersedes its whole weekday counterpart", "A dated rule supersedes just the fields it specifies"],
+    ["Unspecified details of an exception must be treated as unavailable", "Unspecified details of an exception must be read from the ordinary schedule"],
+    ["Omissions on a specially listed day have no fallback", "Omissions on a specially listed day fall back to the usual entry"],
+    ["Regular hours cannot supply details missing from a special day", "Regular hours can supply details missing from a special day"]
+  ],
+  "evaluation": "Evaluate null versus exact inherited spans on both editions of the same unseen schedule. Score intact, absent-default and changed-value controls, both layouts, prior confirmation handbooks and the previously reserved spoken weekday instruction panel. Compare the deployed policy with its own permission disabled."
+}

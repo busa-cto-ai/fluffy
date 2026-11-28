@@ -1,0 +1,152 @@
+{
+  "reader": "5340965c4c046612f08c9fb7322a4caf3aa24bee33c18710be46448fa2a6eb3e",
+  "data": {
+    "previous": "1fe756e571c184392c04cfea9eb4759f8744017f6d5e0b9371db76793baff4b0",
+    "seen": "8acc4bcf89e618731b067c4ce624037ee110f36e02a3a83e0e053b9bc494ea96",
+    "crossed": "48d438017e2f3a43bf3e405e3d1a23b75baddf948f4671a10fa61b6b3734c875",
+    "novel": "0bf78e0bca1faf11552ce3656a4760558124bbc22e09546658e0069ac12bc51c"
+  },
+  "panels": {
+    "previous": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 161,
+          "correct_supporting_sentence": 162,
+          "correct_value_with_gold_sentence": 179
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 24
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 50,
+          "correct_supporting_sentence": 50,
+          "correct_value_with_gold_sentence": 60,
+          "missing": 120,
+          "correct_abstention": 17
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 8,
+          "supported": 120,
+          "correct_value": 105,
+          "correct_supporting_sentence": 106,
+          "correct_value_with_gold_sentence": 119
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 0,
+      "all_edits_every_field": 0
+    },
+    "seen": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 113,
+          "correct_supporting_sentence": 117,
+          "correct_value_with_gold_sentence": 165
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 67
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 40,
+          "correct_supporting_sentence": 40,
+          "correct_value_with_gold_sentence": 57,
+          "missing": 120,
+          "correct_abstention": 47
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 19,
+          "supported": 120,
+          "correct_value": 66,
+          "correct_supporting_sentence": 70,
+          "correct_value_with_gold_sentence": 107
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 0,
+      "all_edits_every_field": 0
+    },
+    "crossed": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 106,
+          "correct_supporting_sentence": 110,
+          "correct_value_with_gold_sentence": 163
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 77
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 31,
+          "correct_supporting_sentence": 31,
+          "correct_value_with_gold_sentence": 57,
+          "missing": 120,
+          "correct_abstention": 51
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 22,
+          "supported": 120,
+          "correct_value": 61,
+          "correct_supporting_sentence": 64,
+          "correct_value_with_gold_sentence": 106
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 1,
+      "all_edits_every_field": 0
+    },
+    "novel": {
+      "scores": {
+        "current": {
+          "supported": 180,
+          "correct_value": 84,
+          "correct_supporting_sentence": 86,
+          "correct_value_with_gold_sentence": 161
+        },
+        "retired": {
+          "missing": 180,
+          "correct_abstention": 91
+        },
+        "only-requested": {
+          "supported": 60,
+          "correct_value": 27,
+          "correct_supporting_sentence": 27,
+          "correct_value_with_gold_sentence": 55,
+          "missing": 120,
+          "correct_abstention": 67
+        },
+        "except-requested": {
+          "missing": 60,
+          "correct_abstention": 23,
+          "supported": 120,
+          "correct_value": 44,
+          "correct_supporting_sentence": 46,
+          "correct_value_with_gold_sentence": 103
+        }
+      },
+      "books": 60,
+      "all_edits_requested": 0,
+      "all_edits_every_field": 0
+    }
+  },
+  "opposing_rules": {
+    "schedules": 60,
+    "opposite_route": 49,
+    "all_route": 35,
+    "opposite_meaning": 49,
+    "all_meaning": 35,
+    "opposite_span": 37,
+    "all_span": 15
+  }
+}

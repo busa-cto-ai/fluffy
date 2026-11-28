@@ -1,0 +1,300 @@
+{
+  "arms": {
+    "parent": {
+      "weights": "17e8f1ea10a564e51445da9c581fb8b428c712fd0a245bb2b745173773951d5f",
+      "selected_step": 0,
+      "scores": {
+        "diagnostic": {
+          "correct": 37,
+          "total": 48,
+          "by_voice": {
+            "af_sarah": {
+              "correct": 13,
+              "total": 24
+            },
+            "am_adam": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 37,
+              "total": 48
+            }
+          },
+          "confusions": {
+            "Monday to Thursday": 5,
+            "Tuesday to Thursday": 1,
+            "Wednesday to Thursday": 2,
+            "Friday to Thursday": 3
+          }
+        },
+        "fresh": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_aoede": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_eric": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        },
+        "retention": {
+          "correct": 358,
+          "total": 360,
+          "by_voice": {
+            "slt": {
+              "correct": 358,
+              "total": 360
+            }
+          },
+          "by_condition": {
+            "features": {
+              "correct": 90,
+              "total": 90
+            },
+            "second-turn": {
+              "correct": 268,
+              "total": 270
+            }
+          },
+          "confusions": {
+            "Monday to Wednesday": 1,
+            "Monday to Friday": 1
+          }
+        },
+        "calibration": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_kore": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_liam": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        }
+      }
+    },
+    "familiar-final": {
+      "weights": "bf1a9f10499caa0407b8f53438db6bd7e36f1ab1144792b0abdaed1c2a0670e7",
+      "snapshot": "98a6f7593714f1f2dc0e28c4f489eb35b2c089e188ab9307934bb3691574d19d",
+      "step": 6000,
+      "selected_weights_equal_parent": true,
+      "scores": {
+        "diagnostic": {
+          "correct": 43,
+          "total": 48,
+          "by_voice": {
+            "af_sarah": {
+              "correct": 19,
+              "total": 24
+            },
+            "am_adam": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 43,
+              "total": 48
+            }
+          },
+          "confusions": {
+            "Tuesday to Monday": 3,
+            "Friday to Monday": 1,
+            "Thursday to Monday": 1
+          }
+        },
+        "fresh": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_aoede": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_eric": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        },
+        "retention": {
+          "correct": 345,
+          "total": 360,
+          "by_voice": {
+            "slt": {
+              "correct": 345,
+              "total": 360
+            }
+          },
+          "by_condition": {
+            "features": {
+              "correct": 87,
+              "total": 90
+            },
+            "second-turn": {
+              "correct": 258,
+              "total": 270
+            }
+          },
+          "confusions": {
+            "Monday to Thursday": 12,
+            "Wednesday to Thursday": 1,
+            "Thursday to Friday": 2
+          }
+        },
+        "calibration": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_kore": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_liam": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        }
+      }
+    },
+    "varied-final": {
+      "weights": "cb30b693abb7ced538ca4a0f9ec4b2092f457870ee61ec822b58ee2f60b8c535",
+      "snapshot": "33634b5b00fe1406fce9f2f7f9793d8e10a493dcb3fa0644851817e6361d8251",
+      "step": 6000,
+      "selected_weights_equal_parent": true,
+      "scores": {
+        "diagnostic": {
+          "correct": 35,
+          "total": 48,
+          "by_voice": {
+            "af_sarah": {
+              "correct": 11,
+              "total": 24
+            },
+            "am_adam": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 35,
+              "total": 48
+            }
+          },
+          "confusions": {
+            "Monday to Thursday": 5,
+            "Tuesday to Thursday": 3,
+            "Wednesday to Thursday": 2,
+            "Friday to Thursday": 3
+          }
+        },
+        "fresh": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_aoede": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_eric": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        },
+        "retention": {
+          "correct": 360,
+          "total": 360,
+          "by_voice": {
+            "slt": {
+              "correct": 360,
+              "total": 360
+            }
+          },
+          "by_condition": {
+            "features": {
+              "correct": 90,
+              "total": 90
+            },
+            "second-turn": {
+              "correct": 270,
+              "total": 270
+            }
+          },
+          "confusions": {}
+        },
+        "calibration": {
+          "correct": 90,
+          "total": 90,
+          "by_voice": {
+            "af_kore": {
+              "correct": 45,
+              "total": 45
+            },
+            "am_liam": {
+              "correct": 45,
+              "total": 45
+            }
+          },
+          "by_condition": {
+            "first_turn": {
+              "correct": 90,
+              "total": 90
+            }
+          },
+          "confusions": {}
+        }
+      }
+    }
+  },
+  "design": "bd168148bb1963bd7aa1d5df2b7dbb42b599bb27de82d8ef41c7e9d9e6005462"
+}

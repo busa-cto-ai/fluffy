@@ -1,0 +1,96 @@
+{
+  "reader_sha256": "2677f27a4afdc692f09096d06ec959c968faf6415eb1b06a523e4633b56c1cd0",
+  "trace_sha256": "81fa830d0d2b9db44f87e876dc63d1e8daa453793e1a156dfe63b28403c91a47",
+  "microphone": {
+    "recordings": 48,
+    "trials": 96,
+    "parent": {
+      "missing_first": {
+        "total": 16,
+        "source_correct": 16,
+        "span_correct": 16,
+        "content_correct": 16,
+        "spoken_correct": 16
+      },
+      "missing_second": {
+        "total": 16,
+        "source_correct": 16,
+        "span_correct": 15,
+        "content_correct": 16,
+        "spoken_correct": 16
+      },
+      "supported_first": {
+        "total": 32,
+        "source_correct": 32,
+        "span_correct": 14,
+        "content_correct": 14,
+        "spoken_correct": 14
+      },
+      "supported_second": {
+        "total": 32,
+        "source_correct": 32,
+        "span_correct": 13,
+        "content_correct": 13,
+        "spoken_correct": 13
+      }
+    },
+    "challenger": {
+      "missing_first": {
+        "total": 16,
+        "source_correct": 16,
+        "span_correct": 15,
+        "content_correct": 16,
+        "spoken_correct": 16
+      },
+      "missing_second": {
+        "total": 16,
+        "source_correct": 16,
+        "span_correct": 15,
+        "content_correct": 16,
+        "spoken_correct": 16
+      },
+      "supported_first": {
+        "total": 32,
+        "source_correct": 32,
+        "span_correct": 14,
+        "content_correct": 14,
+        "spoken_correct": 14
+      },
+      "supported_second": {
+        "total": 32,
+        "source_correct": 32,
+        "span_correct": 13,
+        "content_correct": 13,
+        "spoken_correct": 13
+      }
+    },
+    "matched_changes": {
+      "span_correct": {
+        "unchanged": 89,
+        "gained": 3,
+        "lost": 4
+      },
+      "content_correct": {
+        "unchanged": 90,
+        "gained": 3,
+        "lost": 3
+      },
+      "spoken_correct": {
+        "unchanged": 90,
+        "gained": 3,
+        "lost": 3
+      }
+    },
+    "correctly_spoken_both_revisions": {
+      "missing": {
+        "parent": 16,
+        "challenger": 16
+      },
+      "supported": {
+        "parent": 12,
+        "challenger": 11
+      }
+    },
+    "trace_sha256": "81fa830d0d2b9db44f87e876dc63d1e8daa453793e1a156dfe63b28403c91a47"
+  }
+}

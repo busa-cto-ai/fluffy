@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "arm": "together",
+    "parent": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d",
+    "pairs": "731eb76f4a825cfe8ba6933a97e5cfd31a3f1e38217007e139e364b150701c75",
+    "whole_bank": "98f0812740b2af0ce6d826a0027d4513845191da6c3ba42bead75f6a9bf3a7a3",
+    "single_bank": "15c0dd65d23cd823e68d2646b7a7610ea2c0cf64afbbeb99268d1aed321adf92",
+    "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "trainer": "2aad436b288e96e34f5739029b3ec10ab7f89b9ad0c9edcb79d2283b0312d914",
+    "objective": "e9a7fc73214ec41228c3f66ad3ac98a228fed59cdd4a7c5f906862816293eb00",
+    "seed": 7307,
+    "steps": 5000,
+    "training_pairs": 384,
+    "single_rehearsal": 427
+  },
+  "checkpoint": "dfdbaa1e71c662e9bfd9fe56884e74142aa2ab3e7ae54c1c4c164b5cd7c6bc22",
+  "voice_sha256": "089fd43b63e8526fff4bb81f95317046c03807a99066266341151518840296b5",
+  "parameters": 3521474,
+  "history": [
+    {
+      "step": 500,
+      "mean_loss": 0.27804
+    },
+    {
+      "step": 1000,
+      "mean_loss": 0.200231
+    },
+    {
+      "step": 1500,
+      "mean_loss": 0.182749
+    },
+    {
+      "step": 2000,
+      "mean_loss": 0.173479
+    },
+    {
+      "step": 2500,
+      "mean_loss": 0.167165
+    },
+    {
+      "step": 3000,
+      "mean_loss": 0.163193
+    },
+    {
+      "step": 3500,
+      "mean_loss": 0.160644
+    },
+    {
+      "step": 4000,
+      "mean_loss": 0.15908
+    },
+    {
+      "step": 4500,
+      "mean_loss": 0.157376
+    },
+    {
+      "step": 5000,
+      "mean_loss": 0.157154
+    }
+  ]
+}

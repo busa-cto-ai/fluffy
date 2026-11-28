@@ -1,0 +1,98 @@
+{
+  "weights": {
+    "listener": "4c308138991a22744a897be6c79ded51308af3bf50bfee433cd2185c910aa9e1",
+    "reader": "51095f144c418e3b3889bcf1a8b3039cecc29335212cf6e10cb2933f56f68ef2",
+    "retrieval": "1e975ca9333849462cebeefaea5c843197a9eda345ded13e7328d43bc4469337",
+    "voice": "68088dda8a76d025c4b4ff62a29de37470f669e48a13467fbc26e427c8cbf24d"
+  },
+  "code": "d3d8d7886d073b3d9613a2160c91c66c518e40a055676327946143cfdda0e1a3",
+  "confirmation": "987a358584baef1b2ae02bc065c5b77a2f300fc2613d9e54493b3dc9f4d366bb",
+  "callers": "1a22c57f6e4906eb7c59cd9988a0d60d9f7d1aa2532bdf546ea84e6543429bf0",
+  "traces": "eab26fdfda169f3a23d1e075eb883ac6e475a466f8c448a25117f8f3f6265b7e",
+  "scores": {
+    "reserved": {
+      "turns": 20,
+      "request": 20,
+      "bound": 20,
+      "exact_spans": 9,
+      "correct_plan": 11,
+      "spoken": 11,
+      "supported": 10,
+      "supported_spoken": 7,
+      "whole_sentence": 11,
+      "matches_plan": 20,
+      "joint": 9,
+      "unsupported_numeric": 6
+    },
+    "public-access": {
+      "turns": 24,
+      "request": 24,
+      "bound": 24,
+      "exact_spans": 8,
+      "correct_plan": 9,
+      "spoken": 9,
+      "supported": 14,
+      "supported_spoken": 9,
+      "whole_sentence": 9,
+      "matches_plan": 24,
+      "joint": 8,
+      "unsupported_numeric": 10
+    },
+    "visits-first": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 2,
+      "correct_plan": 2,
+      "spoken": 2,
+      "supported": 2,
+      "supported_spoken": 2,
+      "whole_sentence": 2,
+      "matches_plan": 2,
+      "joint": 2,
+      "unsupported_numeric": 0
+    },
+    "visits-second": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 0,
+      "correct_plan": 0,
+      "spoken": 0,
+      "supported": 2,
+      "supported_spoken": 0,
+      "whole_sentence": 0,
+      "matches_plan": 2,
+      "joint": 0,
+      "unsupported_numeric": 0
+    },
+    "phone-only": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 2,
+      "correct_plan": 2,
+      "spoken": 2,
+      "supported": 0,
+      "supported_spoken": 0,
+      "whole_sentence": 2,
+      "matches_plan": 2,
+      "joint": 2,
+      "unsupported_numeric": 0
+    },
+    "visits-restored": {
+      "turns": 2,
+      "request": 2,
+      "bound": 2,
+      "exact_spans": 2,
+      "correct_plan": 2,
+      "spoken": 2,
+      "supported": 2,
+      "supported_spoken": 2,
+      "whole_sentence": 2,
+      "matches_plan": 2,
+      "joint": 2,
+      "unsupported_numeric": 0
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "listener": "b160955a744530a6165f64f9aabf575a581037744940b82a2215bd26ca1a4929",
+  "counts": {
+    "human": {
+      "recordings": 36,
+      "one_endpoint": 36,
+      "both": 36,
+      "any_false_both": 0,
+      "true_both": 21,
+      "correct_field": 21
+    },
+    "respoken": {
+      "recordings": 36,
+      "one_endpoint": 36,
+      "both": 36,
+      "any_false_both": 0,
+      "true_both": 29,
+      "correct_field": 29
+    },
+    "single": {
+      "recordings": 100,
+      "one_endpoint": 100,
+      "other": 100,
+      "any_false_both": 0,
+      "true_both": 0,
+      "correct_field": 91
+    },
+    "introduced": {
+      "recordings": 11,
+      "one_endpoint": 8,
+      "both": 11,
+      "any_false_both": 0,
+      "true_both": 2,
+      "correct_field": 2
+    },
+    "introduced-primary": {
+      "recordings": 6,
+      "one_endpoint": 5,
+      "both": 6,
+      "any_false_both": 0,
+      "true_both": 1,
+      "correct_field": 1
+    },
+    "social": {
+      "recordings": 19,
+      "one_endpoint": 18,
+      "other": 19,
+      "any_false_both": 8,
+      "true_both": 0
+    },
+    "narration": {
+      "recordings": 7,
+      "one_endpoint": 3,
+      "other": 7,
+      "any_false_both": 3,
+      "true_both": 0
+    },
+    "taskmaster-wideband": {
+      "recordings": 52,
+      "one_endpoint": 52,
+      "both": 24,
+      "any_false_both": 4,
+      "true_both": 18,
+      "correct_field": 38,
+      "other": 28
+    },
+    "taskmaster-telephone": {
+      "recordings": 52,
+      "one_endpoint": 52,
+      "both": 24,
+      "any_false_both": 1,
+      "true_both": 16,
+      "correct_field": 37,
+      "other": 28
+    },
+    "taskmaster-wideband-contrast": {
+      "recordings": 20,
+      "one_endpoint": 20,
+      "other": 12,
+      "any_false_both": 5,
+      "true_both": 1,
+      "correct_field": 4,
+      "both": 8
+    },
+    "taskmaster-telephone-contrast": {
+      "recordings": 20,
+      "one_endpoint": 20,
+      "other": 12,
+      "any_false_both": 4,
+      "true_both": 2,
+      "correct_field": 6,
+      "both": 8
+    }
+  },
+  "control_bank": "306ff8558c84be766f169123f901ae0c6c9f5e0d388721cd1b8d1eefef5c2009",
+  "synthetic_bank": "1a650c4895b29c16d5f2b7c47542ae168444045e93dc11734a9e92b39be699a6",
+  "decisions": "4ef20fb552e9a601d81d44eba9a7ddbaf37bc6820807600483f29a708ec4425a"
+}

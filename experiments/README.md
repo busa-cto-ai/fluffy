@@ -2,6 +2,8 @@
 
 Each implemented experiment owns a directory under its phase. `code/` contains its entry point, `data/` describes or contains inputs, and `results/<run>/` contains one execution. Phase B follows the same layout. The project-level decisions and success criteria live in [plan.md](../plan.md).
 
+The first scaling study targets one receptionist role. Its protocol records the data still needed and the held-out behaviors to score against the B4 release. [Receptionist study](scaling/receptionist/README.md)
+
 | Phase A experiment | Question | Input and recorded outcome |
 | --- | --- | --- |
 | [Audio transport](phase_a/audio_transport/code/run.py) | Can capture continue during playback? | [Input notes](phase_a/audio_transport/data/README.md) · [Live WSL trace summary](phase_a/audio_transport/results/live-01/report.json) · [Replay after queue change](phase_a/audio_transport/results/wsl-burst-replay-01/report.json). The 500-block replay preserved samples. Capture-to-submission delay still peaked at 1.61 s. |

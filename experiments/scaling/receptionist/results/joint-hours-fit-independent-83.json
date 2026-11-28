@@ -1,0 +1,71 @@
+{
+  "provenance": {
+    "mode": "independent",
+    "seed": 83,
+    "steps": 8000,
+    "features": "3ab67dfbafa712a175a603b5c343789e38be7c292bbf7e2dea1d783e7d8ca94d",
+    "fit_code": "cd66278d1e76d4214a30cb70ad0a2a9b71e64065c98b605f2ca07ccba93f9c4b"
+  },
+  "parameters_fit": 303202,
+  "minibatch_loss": {
+    "2000": 0.0790230855345726,
+    "4000": 0.1072724312543869,
+    "6000": 0.08270658552646637,
+    "8000": 0.04248480498790741
+  },
+  "test": {
+    "all": {
+      "exact_fields": 4510,
+      "exact_pairs": 2184,
+      "exact_passages": 373,
+      "supported_exact": 1837,
+      "supported": 2059,
+      "unsupported_numeric": 68,
+      "unsupported": 2741,
+      "passages": 480
+    },
+    "ordinary": {
+      "exact_fields": 897,
+      "exact_pairs": 432,
+      "exact_passages": 74,
+      "supported_exact": 506,
+      "supported": 537,
+      "unsupported_numeric": 32,
+      "unsupported": 423,
+      "passages": 96
+    },
+    "availability": {
+      "exact_fields": 945,
+      "exact_pairs": 470,
+      "exact_passages": 88,
+      "supported_exact": 384,
+      "supported": 386,
+      "unsupported_numeric": 13,
+      "unsupported": 574,
+      "passages": 96
+    },
+    "single-day": {
+      "exact_fields": 946,
+      "exact_pairs": 467,
+      "exact_passages": 85,
+      "supported_exact": 152,
+      "supported": 160,
+      "unsupported_numeric": 6,
+      "unsupported": 800,
+      "passages": 96
+    },
+    "service-period": {
+      "exact_fields": 1722,
+      "exact_pairs": 815,
+      "exact_passages": 126,
+      "supported_exact": 795,
+      "supported": 976,
+      "unsupported_numeric": 17,
+      "unsupported": 944,
+      "passages": 192
+    }
+  },
+  "reader": {
+    "independent-83": "d9e007bc9f3a4ff1bb78c8ff1a9802debcef5b39d6cd946f047cdfccfa57fbbb"
+  }
+}

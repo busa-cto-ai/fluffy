@@ -36,10 +36,12 @@ class BytePassage(nn.Module):
 
 
 class GroundedReader(nn.Module):
-    def __init__(self, encoder="bert", width=64):
+    def __init__(self, encoder="bert", width=64, *, bert_dir=None):
         super().__init__()
         self.encoder = (
-            PassageEncoder(width) if encoder == "bert" else BytePassage(width)
+            PassageEncoder(width, directory=bert_dir)
+            if encoder == "bert"
+            else BytePassage(width)
         )
         if encoder == "bert":
             self.encoder.bert.requires_grad_(False)

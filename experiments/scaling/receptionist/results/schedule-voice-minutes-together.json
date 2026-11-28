@@ -1,0 +1,466 @@
+{
+  "provenance": {
+    "voice": "089fd43b63e8526fff4bb81f95317046c03807a99066266341151518840296b5",
+    "manifest": "f27399dc73b2bbbbb02344e84df4c83a448638390456d7ffef9954236958119b",
+    "codec": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+    "code": "6d168813c8db136f5a8d482613a02ffbf3627e5f6af86b45cd4cd1ae2e1c927e"
+  },
+  "counts": {
+    "whole": {
+      "grid": {
+        "recordings": 12,
+        "values": 10,
+        "exact": 10
+      },
+      "low": {
+        "recordings": 12,
+        "values": 7,
+        "exact": 7
+      },
+      "teens": {
+        "recordings": 12,
+        "values": 10,
+        "exact": 10
+      },
+      "compound": {
+        "recordings": 12,
+        "values": 9,
+        "exact": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at seven a.m. We close at seven forty a.m.",
+      "heard": "We open at 7 a.m. We close at 740 a.m.",
+      "output": "71904d5d487e7f6836ed1b5880e939cb54778fb1bcc951ba37b823b6d9845c18",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at seven a.m. We close at seven oh one a.m.",
+      "heard": "We open at 7 a.m. We close at 7, it was 1 a.m.",
+      "output": "db9e0c20f144e7dd088afc7066127fdc354e65d8e91338d09b5d1effe314239d",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at seven a.m. We close at seven eleven a.m.",
+      "heard": "We open at 7 a.m. We close at 7, 11 a.m.",
+      "output": "caa0ef121b94d4646f1065a2c2a0215dc65f4fdd4b4f61677bff286cb8937481",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at seven a.m. We close at seven twenty one a.m.",
+      "heard": "We open at 7 a.m. We close at 7 21 a.m.",
+      "output": "557cbf5be94f5fa570b11b107f6a6116c5b14af98a0463790136992939454df1",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at seven a.m. We close at nine ten a.m.",
+      "heard": "We open at 7 a.m. We close at 9, 10 a.m.",
+      "output": "fd0c456dc70b8301045a658ae03d6775adbdffcdbb8bcbdd0cda45aab1f5d612",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at seven a.m. We close at nine oh two a.m.",
+      "heard": "We open at 7 a.m. We close at 9.02 a.m.",
+      "output": "2bde0c28d165c65fc7380bee6a851a193019a8b53741bc9326f64f081e2ebd29",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at seven a.m. We close at nine twelve a.m.",
+      "heard": "We open at 7 a.m. We close at 9, 12 a.m.",
+      "output": "eedce9cb7161f6dc4b671d35efaaf4bdf75e8acdfd324db1c8eb95f463272445",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at seven a.m. We close at nine twenty three a.m.",
+      "heard": "We open at 7 a.m. We close at 9 23 a.m.",
+      "output": "9b331885111d47ac0fcd089713463de8de183ae10a1b3ff8734df6c646310592",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at seven forty a.m. We close at nine twenty a.m.",
+      "heard": "We open at 7.40 a.m. We close at 9.20 a.m.",
+      "output": "3151731c06f33c0c6f73b8d4ec12161b3bf23d1572b352b985df99cdf499ca35",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at seven forty a.m. We close at nine oh three a.m.",
+      "heard": "We open at 7.40 a.m. We close at 9.03 a.m.",
+      "output": "8907f1e2790a4b7ac8668fb0cb5a670e2f28084e1abee4a3ebe0615fd460a791",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at seven forty a.m. We close at nine thirteen a.m.",
+      "heard": "We open at 7.40 a.m. We close at 9.13 a.m.",
+      "output": "943543021f2abdad34cf7daf63edbe340b88c2cfa8d83b18dca7ab3fd4bd06ce",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at seven forty a.m. We close at nine twenty six a.m.",
+      "heard": "We open at 7.40 a.m. We close at 9.20 x a.m.",
+      "output": "180f4fdf854fbf4a3c7fb6c4c56e931098575d80000476bd4c3cbae5d319b2de",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at seven forty a.m. We close at ten a.m.",
+      "heard": "We open at 7.40 a.m. We close at 10 a.m.",
+      "output": "0bfc4136b0e149be17865e7aa74f456743031a71d3add2a24fe4bbf07fdda0cb",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at seven forty a.m. We close at ten oh four a.m.",
+      "heard": "We open at 7.40 a.m. We close at 10 o'clock a.m.",
+      "output": "e04af68865da5ff69a7f61d837121788bb08b072ae0447cea7170801ea494fb7",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at seven forty a.m. We close at ten fourteen a.m.",
+      "heard": "We open at 7.40 a.m. We close at 10.14 a.m.",
+      "output": "5a7f8bb17fd81833c3f1860a410bb6d518888c1d2e80562fff2138efb9743801",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at seven forty a.m. We close at ten twenty nine a.m.",
+      "heard": "We open at 7.40 a.m. We close at 10.29 a.m.",
+      "output": "1abd9854a7e4cd7c17f10b9eabda3da99788000a44196905d610ef73caf3439e",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at nine ten a.m. We close at ten fifty five a.m.",
+      "heard": "We open at 9.10 a.m. We close at 10.55 a.m.",
+      "output": "1a594c849edfc97d5b881e8614c08e34f5817315a70e57cde682210df0ab4ef6",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at nine ten a.m. We close at ten oh six a.m.",
+      "heard": "We open at 9.10 a.m. We close at 10.06 a.m.",
+      "output": "54d7f7117b05d906766bb3cda8f3e0c408e380f1f202196d676e3901c432c352",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at nine ten a.m. We close at ten sixteen a.m.",
+      "heard": "We open at 9.10 a.m. We close at 10.16 a.m.",
+      "output": "7b05fbfddd08c9d7db440f27da74963197f596469a635c2a6ec6ce30ecb80a57",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at nine ten a.m. We close at ten thirty one a.m.",
+      "heard": "We open at 9.10 a.m. We close at 10.31 a.m.",
+      "output": "9afa536396aa231a26df327b08c0230367daf1c28afb337898ddd058345fb863",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at nine ten a.m. We close at eleven thirty a.m.",
+      "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+      "output": "84648244b66fee301592080ed6dac57b1ea189c0ce19051522f490d9c08d4290",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at nine ten a.m. We close at eleven oh seven a.m.",
+      "heard": "We open at 9.10 a.m. We close at 11.07 a.m.",
+      "output": "f2f536dcb52021e1886ed6e8d0c864cdd098f61096dab6011cb7a40ff273f146",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at nine ten a.m. We close at eleven seventeen a.m.",
+      "heard": "We open at 9.10 a.m. We close at 11.17 a.m.",
+      "output": "3af0bd6a803ee447490e5a673ba4d27a040d5e3ef7e933d05c33359d4875270a",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at nine ten a.m. We close at eleven thirty four a.m.",
+      "heard": "We open at 9.10 a.m. We close at 11.30 a.m.",
+      "output": "da2c6cd24e04ee76e1848d0533d6a664eb38bd6c4e6e48ab1250fe8c99b468f8",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at nine twenty a.m. We close at twelve fifty p.m.",
+      "heard": "We open at 9.20 a.m. We close at 12.50 p.m.",
+      "output": "14e8752db9d473c59cd02ec75ea9ee724ed2f7a17314cdc0793b310586c762b4",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at nine twenty a.m. We close at twelve oh eight p.m.",
+      "heard": "We open at 9.20 AM. We close at 12.00 PM.",
+      "output": "1ab4f1c0a5097172b06732adef615f20c88aa995fb21716e56d0ab70e27148a3",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at nine twenty a.m. We close at twelve eighteen p.m.",
+      "heard": "We open at 9.20 a.m. We close at 12.18 p.m.",
+      "output": "5c7c3ea5546e361062e489f2153dd4f74d2711dae9bdd722727ab46bd2bd9138",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at nine twenty a.m. We close at twelve thirty eight p.m.",
+      "heard": "We open at 9.20 AM. We close at 12.38 PM.",
+      "output": "f18e4a4a23e1b8591f728634046525f359c7f134028ba7d26f110ee53b44633f",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at nine twenty a.m. We close at three ten p.m.",
+      "heard": "We open at 9.20 a.m. We close at 3.10 p.m.",
+      "output": "8d5e4621f0ec79882c63d5488acbe4186e29c5fd57199afae8f132c2135a23d4",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at nine twenty a.m. We close at three oh nine p.m.",
+      "heard": "We open at 9.20 a.m. We close at 3.09 p.m.",
+      "output": "532776d5f8f3806a3be3facad75a52793b49fe1691fc17f6f98629f8a5e7d009",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at nine twenty a.m. We close at three nineteen p.m.",
+      "heard": "We open at 9.20 a.m. We close at 3.90 p.m.",
+      "output": "fbec0fb3d2f074cf2c69019b0672fbffb22768637d1f0fc5927119b09b7c40b4",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at nine twenty a.m. We close at three forty one p.m.",
+      "heard": "We open at 9.20 a.m. We close at 3.41 p.m.",
+      "output": "a3b6be6a5e11157e3223050810edb896bf91308ca6bdbeb208ecd84848494ea0",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at ten a.m. We close at four thirty p.m.",
+      "heard": "We open at 10 a.m. We close at 4.30 p.m.",
+      "output": "4e799dafe7c4ea5d16b4631a272309aaaefb8ab2a5d9ea583f86643b031e0307",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at ten a.m. We close at four oh one p.m.",
+      "heard": "We open at 10 a.m. We close at 4.01 p.m.",
+      "output": "bd7b335d0d85468520fa323d53af02e9682aaea7a31bd7f49033ecfdf180932d",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at ten a.m. We close at four eleven p.m.",
+      "heard": "We open at 10 a.m. We close at 4.11 p.m.",
+      "output": "1c232fce63b10e8d166a227bf31edafc7eea4035dd9d1fdb4c0b2324932a8e57",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at ten a.m. We close at four forty three p.m.",
+      "heard": "We open at 10 a.m. We close at 4.43 a.m.",
+      "output": "9cfb7c6276c67a1c2d3dd04da967d053a347992d879f36c035b35ad9e0ede199",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at ten a.m. We close at five ten p.m.",
+      "heard": "We open at 10 a.m. We close at 5, 10 p.m.",
+      "output": "7970e3bd2c5c064ead86e3726f8bbb75f910d5b112849bc93c903dd618d045bd",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at ten a.m. We close at five oh two p.m.",
+      "heard": "We open at 10 a.m. We close at 5.02 p.m.",
+      "output": "0e2625ebb242d997ba328782cda0ec223dc27725ea86eefd0c4707660760512e",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at ten a.m. We close at five twelve p.m.",
+      "heard": "We open at 10 a.m. We close at 5.12 p.m.",
+      "output": "bc2654076b8fe50072dd73c8360d77287e5eaa029edb0dff854d3dc46ba86408",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at ten a.m. We close at five forty seven p.m.",
+      "heard": "We open at 10 a.m. We close at 5.47 p.m.",
+      "output": "af437e441bdddcef6cfe79caccad375f91692e542ed9777966ac41101634be6a",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at ten fifty five a.m. We close at five fifty p.m.",
+      "heard": "We open at 10.55 a.m. We close at 5.50 p.m.",
+      "output": "d9744375a9d6a4ccab7c49660be4825df217cbb1706f956f06055c4566da4893",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at ten fifty five a.m. We close at five oh three p.m.",
+      "heard": "We open at 10.55 a.m. We close at 5.03 a.m.",
+      "output": "3d468c214e53f85900f2570e5f29b6f2f54ee7e03b1de85e18b2ee2d09b54684",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at ten fifty five a.m. We close at five thirteen p.m.",
+      "heard": "We open at 10.55 a.m. We close at 5.30 p.m.",
+      "output": "d772309662ecb9047df3b5058c5a2539fdc7817c35547c0a1e368bba3183b7b5",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at ten fifty five a.m. We close at five fifty two p.m.",
+      "heard": "We open at 10.55 a.m. We close at 5.52 p.m.",
+      "output": "86d83c8e880ae318fecb80a786dcd1fe95d91fe75093b5c5da25a7ea01d3939a",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "grid",
+      "text": "We open at ten fifty five a.m. We close at six oh five p.m.",
+      "heard": "We open at 10.55 a.m. We close at 6 at 5 p.m.",
+      "output": "05e3b5739ee94c7d326174a66185ec8e303ae8a06e8b365b522f9464904ec219",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "low",
+      "text": "We open at ten fifty five a.m. We close at six oh four p.m.",
+      "heard": "We open at 10.55 a.m. We close at 6.04 a.m.",
+      "output": "b22f92a88ccb2bee161350606d276ca47ae65f2c6b6ca52691de8c8caad178c1",
+      "exact": false,
+      "values": false
+    },
+    {
+      "mode": "whole",
+      "group": "teens",
+      "text": "We open at ten fifty five a.m. We close at six fourteen p.m.",
+      "heard": "We open at 10.55 a.m. We close at 6.14 p.m.",
+      "output": "f323ec8f5d05b4b40499002bb8afe7e137870370b3ff2b416732995ac2e2805e",
+      "exact": true,
+      "values": true
+    },
+    {
+      "mode": "whole",
+      "group": "compound",
+      "text": "We open at ten fifty five a.m. We close at six fifty nine p.m.",
+      "heard": "We open at 10.55 a.m. We close at 6.59 p.m.",
+      "output": "aaed53ff68c83c52fe5c93711b6cb42b65214e3ad56deb0b805bd79ca29ccc1c",
+      "exact": true,
+      "values": true
+    }
+  ]
+}

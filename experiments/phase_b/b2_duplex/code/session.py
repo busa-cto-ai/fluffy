@@ -24,7 +24,7 @@ AUDIBLE = 128
 
 
 class Engine:
-    def __init__(self, listener_path, speech_path, device):
+    def __init__(self, listener_path, speech_path, device, *, mimi_path=None):
         if file_hash(speech_path) != REVIEWED:
             raise ValueError("Expected the human-reviewed connected-speech checkpoint")
         bundle = torch.load(listener_path, map_location="cpu", weights_only=True)
@@ -33,8 +33,8 @@ class Engine:
         self.listener = Listener(bundle["inputs"]).to(device).eval()
         self.listener.load_state_dict(bundle["weights"])
         self.speech = load(speech_path, device)
-        self.input = MimiCodec(device)
-        self.output = MimiCodec(device)
+        self.input = MimiCodec(device, weights=mimi_path)
+        self.output = MimiCodec(device, weights=mimi_path)
         self.listener_hash = file_hash(listener_path)
         self.device = device
 
@@ -45,8 +45,14 @@ class Engine:
 
 
 class Session:
-    def __init__(self, engine):
+    max_turn_ticks = 75
+
+    def __init__(self, engine, *, endpoint_grace_ticks=0):
+        if not isinstance(endpoint_grace_ticks, int) or endpoint_grace_ticks < 0:
+            raise ValueError("Endpoint grace must be a nonnegative number of frames")
         self.engine = engine
+        self.endpoint_grace_ticks = endpoint_grace_ticks
+        self.pause_grace_ticks = endpoint_grace_ticks
         self.input_stream = engine.input.model.streaming(1)
         self.input_stream.__enter__()
         self.stream = None
@@ -86,13 +92,14 @@ class Session:
         if color != "other":
             self.epoch += 1
             self.stream = engine.reply(color)
-            events.append(
-                {"kind": "reply", "epoch": self.epoch, "label": color}
-            )
+            events.append({"kind": "reply", "epoch": self.epoch, "label": color})
         return events
 
     def before_output(self, events):
         """Optional speech conditioning after the current input tick has been processed."""
+
+    def grace_for_pause(self, events):
+        return self.endpoint_grace_ticks
 
     @torch.inference_mode()
     def step(self, pcm):
@@ -102,6 +109,11 @@ class Session:
         ]
         codes = engine.input.model.encode(x)
         vector = features(engine.input, codes)[0, 0]
+        return self.step_features(pcm, vector)
+
+    @torch.inference_mode()
+    def step_features(self, pcm, vector):
+        """Advance the duplex clock with the matching causal codec frame."""
         rms = float(np.sqrt(np.mean(np.square(pcm.astype(float)))) / 32768)
         voiced = rms >= RMS_GATE
         events = []
@@ -128,11 +140,20 @@ class Session:
         if self.turn or voiced:
             self.turn.append(vector)
             self.quiet = 0 if voiced else self.quiet + 1
-            if len(self.turn) > 75:
-                self.turn = self.turn[-75:]
+            limit = self.max_turn_ticks + self.endpoint_grace_ticks
+            if len(self.turn) > limit:
+                self.turn = self.turn[-limit:]
                 self.overflow = True
             if self.quiet == QUIET_TICKS:
-                seq = torch.stack(self.turn)[None]
+                self.pause_grace_ticks = self.grace_for_pause(events)
+            if self.quiet == QUIET_TICKS + self.pause_grace_ticks:
+                # Wait through a short within-sentence pause without changing
+                # the amount of final silence seen by the trained listener.
+                end = len(self.turn) - self.pause_grace_ticks
+                self.overflow |= end > self.max_turn_ticks
+                seq = torch.stack(self.turn[max(0, end - self.max_turn_ticks) : end])[
+                    None
+                ]
                 events.extend(self.decide(seq))
                 self.turn.clear()
                 self.overflow = False

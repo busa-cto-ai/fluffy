@@ -1,0 +1,10 @@
+{
+  "split": "development",
+  "reference": "kokoro-v1.0/af_heart",
+  "candidate": "models/receptionist-candidate-02.json",
+  "panel": "confirmations",
+  "sampling": "Exhaustive eight English confirmation prefixes by eight endings. Each complete prompt appears as both a question and a statement. All 64 pairs enter the report. Prefixes and endings recur across pairs.",
+  "measurement": "Use the original terminal pitch metric and threshold. For each clip compare pitch in two successive windows of 16 voiced frames at the end. Subtract the statement movement from the question movement. Include a pair in the directional comparison only when the clean teacher and frozen Mimi both change by at least one semitone and agree on sign.",
+  "comparisons": "For measurable eligible pairs report the candidate's sign, whether its contrast also reaches one semitone, and its median absolute error against the codec contrast. Compare with the direction counts for the two constant predictions and the median error obtained by predicting zero contrast. Report every excluded or unmeasurable pair.",
+  "scope": "These same-word prompts isolate punctuation under a single synthetic voice. They do not measure open-ended dialogue, listener preference or general naturalness. The weights and the panel are fixed before computing candidate outcomes."
+}

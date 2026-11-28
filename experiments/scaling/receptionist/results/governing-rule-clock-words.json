@@ -1,0 +1,68 @@
+{
+  "previous": {
+    "callers": 36,
+    "strict_both_editions": 0,
+    "clock_normalized_both_editions": 0,
+    "changes": [],
+    "matched_waveforms": 364,
+    "instruction_pair_spoken": {
+      "strict_abstention": 8,
+      "permitted_fact": 14,
+      "both": 2
+    }
+  },
+  "latent": {
+    "callers": 36,
+    "strict_both_editions": 1,
+    "clock_normalized_both_editions": 1,
+    "changes": [],
+    "matched_waveforms": 364,
+    "instruction_pair_spoken": {
+      "strict_abstention": 6,
+      "permitted_fact": 2,
+      "both": 0
+    }
+  },
+  "supervised": {
+    "callers": 36,
+    "strict_both_editions": 7,
+    "clock_normalized_both_editions": 8,
+    "changes": [
+      {
+        "id": "1ba998d93a404df6",
+        "edit": "original",
+        "heard": "We open at 10 a.m. We close at 6 o 5 p.m.",
+        "normalized": "We open at 10 a.m. We close at 6:05 p.m.",
+        "expected": "We open at ten a.m. We close at six oh five p.m.",
+        "sha256": "8419234d169f7b86204ca0e5309c5407a49342c466bf099bd0e64b75cf6ef03a"
+      }
+    ],
+    "matched_waveforms": 364,
+    "instruction_pair_spoken": {
+      "strict_abstention": 8,
+      "permitted_fact": 4,
+      "both": 0
+    }
+  },
+  "augmented": {
+    "callers": 36,
+    "strict_both_editions": 7,
+    "clock_normalized_both_editions": 8,
+    "changes": [
+      {
+        "id": "1ba998d93a404df6",
+        "edit": "original",
+        "heard": "We open at 10 a.m. We close at 6 o 5 p.m.",
+        "normalized": "We open at 10 a.m. We close at 6:05 p.m.",
+        "expected": "We open at ten a.m. We close at six oh five p.m.",
+        "sha256": "8419234d169f7b86204ca0e5309c5407a49342c466bf099bd0e64b75cf6ef03a"
+      }
+    ],
+    "matched_waveforms": 364,
+    "instruction_pair_spoken": {
+      "strict_abstention": 6,
+      "permitted_fact": 10,
+      "both": 0
+    }
+  }
+}
