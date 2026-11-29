@@ -22,5 +22,13 @@
     "sha256": "d0e6d339fa3168899673d727a7cd94127663ff0ad5a25c53d7bbb635c5a989b3",
     "language": "en",
     "speaker": "kokoro-v1.0/am_michael"
+  },
+  {
+    "id": "b4-guided-badge",
+    "question": "Where do I go to collect my badge?",
+    "wav": "badge.wav",
+    "sha256": "dc391d82730be9508b6b8d4dfc78a1f3b9ccf162b60faabe11c05ab40337cce4",
+    "language": "en",
+    "speaker": "kokoro-v1.0/am_michael"
   }
 ]

@@ -88,7 +88,7 @@ const recordedTrials = {
   "badge": {
     "standard": {
       "question": "Where do I go to collect my badge?",
-      "audio": "media/badge-standard.wav",
+      "audio": "media/badge-standard.wav?v=am-michael",
       "search": {
         "query": "office badge",
         "search_id": 0,
@@ -106,25 +106,25 @@ const recordedTrials = {
             "preview": "Current handbook edition"
           }
         ],
-        "tick": 34
+        "tick": 29
       },
-      "answerTime": 3.2,
+      "answerTime": 2.8,
       "transcript": "Use the East entrance.",
       "read": {
         "source": "d93",
         "version": 1,
         "doc_slot": 0,
-        "tick": 35
+        "tick": 30
       },
       "passage": {
         "section": "entry",
         "text": "Credentials are issued at the east entrance.",
-        "tick": 36
+        "tick": 31
       }
     },
     "updated": {
       "question": "Where do I go to collect my badge?",
-      "audio": "media/badge-updated.wav",
+      "audio": "media/badge-updated.wav?v=am-michael",
       "search": {
         "query": "office badge",
         "search_id": 0,
@@ -142,32 +142,32 @@ const recordedTrials = {
             "preview": "Current handbook edition"
           }
         ],
-        "tick": 34
+        "tick": 29
       },
-      "answerTime": 3.2,
+      "answerTime": 2.8,
       "transcript": "Use the West entrance.",
       "read": {
         "source": "d93",
         "version": 2,
         "doc_slot": 0,
-        "tick": 35
+        "tick": 30
       },
       "passage": {
         "section": "entry",
         "text": "Credentials are issued at the west entrance.",
-        "tick": 36
+        "tick": 31
       }
     },
     "empty": {
       "question": "Where do I go to collect my badge?",
-      "audio": "media/badge-empty.wav",
+      "audio": "media/badge-empty.wav?v=am-michael",
       "search": {
         "query": "office badge",
         "search_id": 0,
         "candidates": [],
-        "tick": 34
+        "tick": 29
       },
-      "answerTime": 2.96,
+      "answerTime": 2.56,
       "transcript": "I do not know."
     }
   },
