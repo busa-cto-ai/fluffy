@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .venv/
+/node_modules/
 .pytest_cache/
 .ruff_cache/
 .cache/
@@ -37,6 +38,7 @@ runs/
 !/datasets/evidence-panel-openai-v1/*.wav
 !/experiments/phase_a/*/data/**/*.wav
 !/experiments/phase_b/*/data/**/*.wav
+!/experiments/phase_b/b4_retrieval/demo/media/*.wav
 experiments/**/data/local/
 experiments/**/results/*/timing.json
 

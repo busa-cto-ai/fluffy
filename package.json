@@ -1,0 +1,10 @@
+{
+  "name": "fluffy-paper",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

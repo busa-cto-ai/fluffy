@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Handbook voice lab · Fluffy B4</title>
+  <link rel="stylesheet" href="replay.css">
+  <script src="trials.js" defer></script>
+  <script src="replay.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Article"><a href="https://busa-cto-ai.github.io/editorial/fluffy/" target="_top">← Fluffy feasibility study</a></nav>
+    <header>
+      <div class="signature"><span class="soundmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Fluffy B4</div>
+      <h1>Handbook voice lab</h1>
+      <p>Play a recorded question and B4’s spoken reply. Change the handbook to hear how the same recording produces a different answer.</p>
+    </header>
+    <noscript><p>Enable JavaScript to switch recordings and inspect their retrieval traces.</p></noscript>
+    <div class="panels">
+      <section class="console" aria-label="Recorded conversation">
+        <fieldset id="topics">
+          <legend>Recorded question</legend>
+          <label><input type="radio" name="question" value="hours" checked><span>Office hours</span></label>
+          <label><input type="radio" name="question" value="badge"><span>Badge</span></label>
+          <label><input type="radio" name="question" value="light"><span>Signal light</span></label>
+        </fieldset>
+        <p class="question" id="question">What time does the office open?</p>
+        <label class="edition-label" for="edition">Visitor handbook</label>
+        <select id="edition">
+          <option value="standard">Standard handbook</option>
+          <option value="updated">Updated handbook</option>
+          <option value="empty">Empty handbook</option>
+        </select>
+        <div class="playback">
+          <div class="head-row"><h2>Conversation replay</h2><span id="state" role="status">Ready</span></div>
+          <audio controls preload="none" id="audio" src="media/hours-standard.wav" aria-label="Play the recorded question and answer"></audio>
+          <p class="response-label">Spoken answer</p>
+          <p class="quote" id="answer">Play the recording to hear B4’s reply.</p>
+        </div>
+      </section>
+      <section class="paper" aria-labelledby="retrieval-heading">
+        <div class="head-row"><h2 id="retrieval-heading">Retrieval trace</h2><label class="toggle"><input type="checkbox" id="inspect"> Show full trace</label></div>
+        <ol class="steps">
+          <li><div class="step-title"><b>SEARCH</b><span id="search-meta">Pending</span></div>
+            <p id="search-text">Waiting for the question.</p>
+            <ul id="candidates" aria-label="Returned search results"></ul>
+          </li>
+          <li><div class="step-title"><b>READ</b><span id="read-meta">Pending</span></div>
+            <p id="read-text">Waiting for a search result.</p>
+            <blockquote id="passage" hidden></blockquote>
+          </li>
+        </ol>
+        <details>
+          <summary id="fact-summary">All handbook facts</summary>
+          <ul id="facts" aria-labelledby="fact-summary"></ul>
+          <p id="empty-facts" hidden>This handbook contains no facts.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

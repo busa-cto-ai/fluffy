@@ -1,5 +1,11 @@
 # B4 · Conversation with autonomous handbook retrieval
 
+The [recorded browser demo](https://busa-cto-ai.github.io/fluffy/) plays nine captured question-and-answer trials and shows the corresponding retrieval traces. To run the standalone copy locally, serve the [demo directory](demo/) and open `http://127.0.0.1:9039/`. It uses the checked-in WAVs.
+
+```bash
+python3 -m http.server 9039 --bind 127.0.0.1 --directory experiments/phase_b/b4_retrieval/demo
+```
+
 The live demo uses frozen B4 for listening, SEARCH, READ and spoken output. Choose one of three questions, then start the microphone or play the matching recording. [Open the B4 voice lab](http://127.0.0.1:9038/) · [Launch locally](../../../models/README.md#guided-b4-handbook-demo)
 
 - What time does the office open?

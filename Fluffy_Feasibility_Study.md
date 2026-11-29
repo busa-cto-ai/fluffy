@@ -1,6 +1,14 @@
-# Fluffy: Source-Bound Retrieval in Interruptible Speech-to-Speech Conversation
+---
+title: "Fluffy: Source-Bound Retrieval in Interruptible Speech-to-Speech Conversation"
+authors:
+  - name: Nate Busa
+    affiliation: BUSA / CTO AI
+publication_date: "2026-11-28"
+paper_url: https://busa-cto-ai.github.io/editorial/fluffy/
+demo_url: https://busa-cto-ai.github.io/fluffy/
+---
 
-*An empirical systems study · 26 November 2026*
+# Fluffy: Source-Bound Retrieval in Interruptible Speech-to-Speech Conversation
 
 ## Abstract
 
@@ -76,9 +84,11 @@ The text worker computes the passage keys and values once per publication. The B
 Let $x$ be the 192-dimensional question representation. The frozen intent classifier maps $x$ to six logits. The reader divides them by 0.5, takes a softmax, and projects the six probabilities to a 64-dimensional query $q$. For $M$ body rows, indexing the null row by $0$, its inference rule is
 
 $$
-a_i = \operatorname{softmax}_i(q^\top k_i / \sqrt{64}), \qquad
-P(\mathrm{unknown})=a_0, \qquad
-P(y)=\sum_{i=1}^M a_i\,\operatorname{softmax}(W_v v_i+b_v)_y .
+\begin{aligned}
+a_i &= \operatorname{softmax}_i(q^\top k_i / \sqrt{64}), \\
+P(\mathrm{unknown}) &= a_0, \\
+P(y) &= \sum_{i=1}^M a_i\,\operatorname{softmax}(W_v v_i+b_v)_y .
+\end{aligned}
 $$
 
 Here $y$ ranges over the eight speakable facts. An empty bank returns unknown directly. For a nonempty bank, each body value predicts a distribution over facts, and the attention weights mix those distributions. The highest-probability outcome, including unknown, selects the speech content. If a bank update changes that choice during an answer, the session starts a new output epoch. This discrete decision is the interface between evidence and synthesis in the scored system. The shared Transformer in §3.5 implements a continuous residual at the corresponding boundary. [Fact readout](experiments/phase_b/b3_evidence/code/span_reader.py) · [Speech handoff](experiments/phase_b/b3_evidence/code/session.py) · [Gated residual](src/text.py)
@@ -291,7 +301,7 @@ The [Fluffy Scaling Study](archived/Fluffy_Scaling_Study.md) reports the subsequ
 
 ## Reproducibility and artifact availability
 
-The guided B4 demo and release manifest are in revision `1c11646`. For inference on another machine, download the seven Fluffy-fitted checkpoints, Kyutai’s Mimi codec and Google’s BERT-Tiny assets from their pinned repositories and verify all 11 files against the manifest. The browser offers three recorded questions, a live microphone and switchable handbooks. On a clean checkout, the three fixed recordings each produced the expected spoken answer or abstention across all three handbooks (9/9). [Recorded browser trials](https://busa-cto-ai.github.io/assets/fluffy/) · [Release replay scorecard](experiments/phase_b/b4_retrieval/results/guided-release.json) · [Weight verification and launch instructions](models/README.md#download-the-b4-release) · [Guided demo protocol](experiments/phase_b/b4_retrieval/README.md)
+The guided B4 demo and release manifest are in revision `1c11646`. For inference on another machine, download the seven Fluffy-fitted checkpoints, Kyutai’s Mimi codec and Google’s BERT-Tiny assets from their pinned repositories and verify all 11 files against the manifest. The browser offers three recorded questions, a live microphone and switchable handbooks. On a clean checkout, the three fixed recordings each produced the expected spoken answer or abstention across all three handbooks (9/9). [Recorded browser trials](https://busa-cto-ai.github.io/fluffy/) · [Release replay scorecard](experiments/phase_b/b4_retrieval/results/guided-release.json) · [Weight verification and launch instructions](models/README.md#download-the-b4-release) · [Guided demo protocol](experiments/phase_b/b4_retrieval/README.md)
 
 The implementation and archived scorecards for the released checkpoint are in repository revision `905f789`. The B4 operator observation was recorded subsequently. The published laptop runs used WSL 2 and an NVIDIA GeForce RTX 5090 Laptop GPU. The B1 hardware report identifies PyTorch 2.9.1+cu128 and CUDA 12.8. Generated weights and bulk media are normally excluded from Git. Reproduction requires rebuilding or obtaining the matching local artifacts, including frozen Mimi, BERT-Tiny, Whisper small.en, the B2/B3 checkpoints and the B3 training-state cache. The fit records give hashes for verifying their identity. [Setup](src/README.md) · [Artifact policy](docs/processes.md) · [Hardware and codec revision](experiments/phase_b/b1_speech/results/laptop-5090-01/report.json)
 

@@ -2,7 +2,7 @@
 
 Fluffy B4 is an interruptible English speech-to-speech research demo. A spoken question triggers `SEARCH`, a learned pointer selects a handbook entry for `READ`, and the speech model uses the retrieved passage to answer aloud. The microphone stays open during retrieval and playback. [Feasibility study](Fluffy_Feasibility_Study.md) · [Architecture and results](experiments/phase_b/b4_retrieval/README.md)
 
-[Listen to the recorded demo](https://busa-cto-ai.github.io/assets/fluffy/) · [Read the illustrated paper](https://busa-cto-ai.github.io/editorial/fluffy/) · [Get the fitted weights](https://huggingface.co/natbusa/fluffy-b4-handbook-v1)
+[Listen to the recorded demo](https://busa-cto-ai.github.io/fluffy/) · [Read the illustrated paper](https://busa-cto-ai.github.io/editorial/fluffy/) · [Get the fitted weights](https://huggingface.co/natbusa/fluffy-b4-handbook-v1)
 
 ## Try the B4 demo
 
@@ -38,6 +38,16 @@ python -m evals.check --pilot
 ```
 
 Git tags identify earlier models. Use `git tag --list 'fluffy-v*'` to list baselines and `git rev-parse HEAD` to record the exact revision used for a run. [Release history](docs/README.md#release-history)
+
+## Regenerate the paper
+
+With Pandoc, GNU Make and Node.js 20+ installed, run these commands. Edit the title, author list, affiliations and publication date in the manuscript’s YAML front matter. Re-run `make fluffy-paper` after editing the manuscript or figures, and commit the PDF with its source. [Markdown manuscript](Fluffy_Feasibility_Study.md) · [PDF](Fluffy_Feasibility_Study.pdf)
+
+```bash
+npm ci --ignore-scripts
+npx playwright install chromium --only-shell
+make fluffy-paper
+```
 
 ## License
 

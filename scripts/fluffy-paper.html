@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>$title$</title>
+$for(authors)$
+  <meta name="author" content="$authors.name$">
+$endfor$
+  <style>
+  @page {
+    size: A4;
+    margin: 19mm 22mm 20mm;
+    @bottom-center {
+      content: counter(page);
+      font: 9pt "Times New Roman", "Liberation Serif", serif;
+      color: #404040;
+    }
+  }
+  body {
+    margin: 0;
+    color: #171717;
+    font: 11pt/1.36 "Times New Roman", "Liberation Serif", serif;
+    orphans: 3;
+    widows: 3;
+    overflow-wrap: anywhere;
+  }
+  header { text-align: center; margin: 0 0 1.7em; break-inside: avoid; }
+  h1 { font-size: 22pt; line-height: 1.13; margin: 0 0 .65em; }
+  header p { margin: .2em 0; }
+  .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: .45em 1.6em; }
+  .author { font-size: 12pt; }
+  .affiliation { font-size: 10pt; }
+  .paper-links { font-size: 9.5pt; margin-top: .6em; }
+  h2, h3, h4 { line-height: 1.2; break-after: avoid; }
+  h2 { font-size: 15pt; margin: 1.25em 0 .45em; }
+  h3 { font-size: 12.5pt; margin: 1.15em 0 .4em; }
+  h4 { font-size: 11pt; margin: 1em 0 .35em; }
+  p { margin: 0 0 .65em; }
+  a { color: #173e70; text-decoration: none; }
+  li { margin-bottom: .3em; }
+  code { font: .86em "DejaVu Sans Mono", monospace; overflow-wrap: anywhere; }
+  pre { background: #f4f4f4; padding: .6em .8em; break-inside: avoid; white-space: pre-wrap; }
+  p:has(+ table) { break-after: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: .4em 0 .95em; font-size: 9.5pt; line-height: 1.25; }
+  thead { display: table-header-group; border-block: 1px solid #444; }
+  tr { break-inside: avoid; border-bottom: .5px solid #c3c3c3; }
+  th, td { text-align: left; vertical-align: top; padding: .4em .52em; }
+  figure { margin: 1em 0 1.15em; break-inside: avoid; }
+  p:has(> img) { margin-top: 1em; break-after: avoid; }
+  p:has(> img) + p { font-size: 9.5pt; line-height: 1.3; }
+  figure img, p > img { width: 100%; height: auto; max-height: 245pt; object-fit: contain; display: block; }
+  figcaption { font-size: 9.5pt; line-height: 1.3; margin-top: .45em; }
+  math[display="block"] { margin: .55em auto; break-inside: avoid; }
+  #references + ol { font-size: 10.5pt; line-height: 1.29; }
+  #references + ol li { margin-bottom: .2em; break-inside: avoid; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>$title$</h1>
+    <div class="authors">
+$for(authors)$
+      <div>
+        <p class="author">$authors.name$</p>
+$if(authors.affiliation)$
+        <p class="affiliation">$authors.affiliation$</p>
+$endif$
+      </div>
+$endfor$
+    </div>
+    <p><time datetime="$publication_date$">$publication_date$</time></p>
+    <p class="paper-links"><a href="$paper_url$">Online paper</a> · <a href="$demo_url$">Recorded B4 demo</a></p>
+  </header>
+  <main>
+$body$
+  </main>
+</body>
+</html>
