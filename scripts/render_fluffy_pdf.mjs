@@ -41,6 +41,28 @@ try {
   await page.evaluate(async (sourceUrl) => {
     const repeatedTitle = document.querySelector("main > h1:first-child");
     if (repeatedTitle?.textContent === document.title) repeatedTitle.remove();
+    const title = document.querySelector("header h1");
+    const parts = title.textContent.split(/(\b(?:[\w]+-)+[\w]+\b)/);
+    title.replaceChildren(...parts.map((part, index) => {
+      if (index % 2 === 0) return part;
+      const compound = document.createElement("span");
+      compound.textContent = part;
+      return compound;
+    }));
+
+    const heading = document.getElementById("abstract");
+    if (heading) {
+      const abstract = document.createElement("section");
+      abstract.className = "abstract";
+      abstract.setAttribute("aria-labelledby", heading.id);
+      heading.before(abstract);
+      let block = heading;
+      do {
+        const next = block.nextElementSibling;
+        abstract.append(block);
+        block = next;
+      } while (block && block.tagName !== "H2");
+    }
 
     const publication = document.querySelector("time");
     publication.textContent = new Intl.DateTimeFormat("en-GB", {
@@ -60,6 +82,21 @@ try {
       img.loading = "eager";
       return img.decode();
     }));
+    try {
+      await Promise.all([
+        '11pt "Paper Roman"',
+        'bold 11pt "Paper Roman"',
+        'italic 11pt "Paper Roman"',
+        'bold italic 11pt "Paper Roman"',
+        '22pt "Paper Title"',
+        '10pt "Paper Mono"',
+        '11pt "Paper Math"',
+      ].map((font) => document.fonts.load(font)));
+    } catch (error) {
+      throw new Error("Install the Latin Modern OpenType fonts (fonts-lmodern on Linux) before generating the paper.", {
+        cause: error,
+      });
+    }
     await document.fonts.ready;
   }, sourceUrl);
   await page.pdf({ path: output, preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });

@@ -89,6 +89,53 @@ for (const event of ["timeupdate", "play", "playing", "pause", "ended", "seeked"
 }
 selectTrial();
 
+const interruption = elem("interruption");
+const interruptionButton = elem("play-interruption");
+const interruptionAudio = elem("interruption-audio");
+const cues = [...interruption.querySelectorAll("[data-at]")];
+const interruptionStatus = elem("interruption-status");
+let cueFrame;
+let currentCue;
+
+function renderInterruption() {
+  const current = cues.findLast(cue => interruptionAudio.currentTime >= Number(cue.dataset.at));
+  if (current !== currentCue) {
+    currentCue?.removeAttribute("aria-current");
+    current?.setAttribute("aria-current", "step");
+    currentCue = current;
+  }
+  const state = interruptionAudio.error ? "Audio unavailable" :
+    interruptionAudio.ended ? "Finished" :
+    interruptionAudio.paused ? (interruptionAudio.currentTime ? "Paused" : "Ready") : "Playing";
+  if (state !== interruptionStatus.textContent) interruptionStatus.textContent = state;
+}
+
+interruptionButton.addEventListener("click", async () => {
+  interruption.hidden = false;
+  interruptionButton.setAttribute("aria-expanded", "true");
+  interruptionAudio.currentTime = 0;
+  try {
+    await interruptionAudio.play();
+  } catch {
+    interruptionStatus.textContent = "Use the audio controls to play";
+  }
+});
+audio.addEventListener("play", () => interruptionAudio.pause());
+function updateCues() {
+  renderInterruption();
+  if (!interruptionAudio.paused && !interruptionAudio.ended) {
+    cueFrame = requestAnimationFrame(updateCues);
+  }
+}
+interruptionAudio.addEventListener("play", () => {
+  audio.pause();
+  cancelAnimationFrame(cueFrame);
+  updateCues();
+});
+for (const event of ["pause", "ended", "seeked", "error"]) {
+  interruptionAudio.addEventListener(event, renderInterruption);
+}
+
 if (document.documentElement.classList.contains("embedded") && window.parent !== window) {
   const resize = () => window.parent.postMessage({
     type: "fluffy-replay-resize",

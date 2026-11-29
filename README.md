@@ -41,7 +41,7 @@ Git tags identify earlier models. Use `git tag --list 'fluffy-v*'` to list basel
 
 ## Regenerate the paper
 
-With Pandoc, GNU Make and Node.js 20+ installed, run these commands. Edit the title, author list, affiliations and publication date in the manuscript’s YAML front matter. Re-run `make fluffy-paper` after editing the manuscript or figures, and commit the PDF with its source. [Markdown manuscript](Fluffy_Feasibility_Study.md) · [PDF](Fluffy_Feasibility_Study.pdf)
+With Pandoc, GNU Make, Node.js 20+, and the Latin Modern OpenType fonts installed (`fonts-lmodern` on Debian or Ubuntu), run these commands. Edit the title, author list, affiliations and publication date in the manuscript’s YAML front matter. Re-run `make fluffy-paper` after editing the manuscript or figures, and commit the PDF with its source. [Markdown manuscript](Fluffy_Feasibility_Study.md) · [PDF](Fluffy_Feasibility_Study.pdf)
 
 ```bash
 npm ci --ignore-scripts

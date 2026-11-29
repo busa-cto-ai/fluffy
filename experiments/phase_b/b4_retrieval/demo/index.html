@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Handbook voice lab · Fluffy B4</title>
-  <link rel="stylesheet" href="replay.css">
+  <link rel="stylesheet" href="replay.css?v=interruption">
   <script src="trials.js?v=badge-voice" defer></script>
-  <script src="replay.js" defer></script>
+  <script src="replay.js?v=interruption" defer></script>
 </head>
 <body>
   <main>
@@ -15,9 +15,25 @@
     <header>
       <div class="signature"><span class="soundmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Fluffy B4</div>
       <h1>Handbook voice lab</h1>
-      <p>Play a recorded question and B4’s spoken reply. Change the handbook to hear how the same recording produces a different answer.</p>
+      <p>Hear B4 answer a recorded question from the visitor handbook. Switch handbooks and play the same question again to hear the answer change.</p>
+      <button class="interrupt-button" id="play-interruption" type="button" aria-controls="interruption" aria-expanded="false">Play interruption demo</button>
     </header>
     <noscript><p>Enable JavaScript to switch recordings and inspect their retrieval traces.</p></noscript>
+    <section id="interruption" class="paper interruption" aria-labelledby="interruption-heading" hidden>
+      <div class="head-row">
+        <h2 id="interruption-heading">Interrupting a spoken answer</h2>
+        <span class="metadata" id="interruption-status" role="status">Ready</span>
+      </div>
+      <p>The caller asks about office hours, then asks about badge pickup while B4 is answering. In this browser recording, the old reply cuts off 244 ms after the correction onset marked by the runtime.</p>
+      <audio controls preload="none" id="interruption-audio" src="media/interruption.wav" aria-label="Recorded office-hours answer interrupted by a badge question"></audio>
+      <ol class="cue-list" aria-label="Events during the recording">
+        <li data-at=".218"><time datetime="PT0.22S">0.22 s</time>Caller asks about office hours</li>
+        <li data-at="2.72"><time datetime="PT2.72S">2.72 s</time>B4 starts answering</li>
+        <li data-at="3.12"><time datetime="PT3.12S">3.12 s</time>Caller interrupts with the badge question</li>
+        <li data-at="3.364"><time datetime="PT3.36S">3.36 s</time>The office-hours reply is cut off</li>
+        <li data-at="5.76"><time datetime="PT5.76S">5.76 s</time>B4 answers “Use the east entrance.”</li>
+      </ol>
+    </section>
     <div class="panels">
       <section class="console" aria-label="Recorded conversation">
         <fieldset id="topics">
@@ -59,6 +75,24 @@
         </details>
       </section>
     </div>
+    <section class="paper system" aria-labelledby="system-heading">
+      <h2 id="system-heading">How B4 works</h2>
+      <dl>
+        <div>
+          <dt>A small speech model</dt>
+          <dd>B4 has 93.26 million parameters in total, including the frozen Mimi codec and BERT-Tiny text encoder. The Fluffy team fitted 9.58 million parameters. A 70-billion-parameter text model has about 750 times as many parameters as the full B4 system.</dd>
+        </div>
+        <div>
+          <dt>Speech-to-speech RAG</dt>
+          <dd>The spoken question conditions a learned <code>SEARCH</code> query and a <code>READ</code> choice. The selected handbook passage supplies the fact B4 speaks. The trace shows the query, source, and exact passage.</dd>
+        </div>
+        <div>
+          <dt>Asynchronous cross-attention</dt>
+          <dd>While audio capture continues, a worker encodes the retrieved passage as token-level keys and values. Once published, the speech model can attend to the whole passage on each audio tick while the passage is active.</dd>
+        </div>
+      </dl>
+      <p><a href="https://busa-cto-ai.github.io/editorial/fluffy/" target="_top">Read the feasibility study</a></p>
+    </section>
   </main>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # B4 · Conversation with autonomous handbook retrieval
 
-The [recorded browser demo](https://busa-cto-ai.github.io/fluffy/) plays nine captured question-and-answer trials and shows the corresponding retrieval traces. To run the standalone copy locally, serve the [demo directory](demo/) and open `http://127.0.0.1:9039/`. It uses the checked-in WAVs.
+The [recorded browser demo](https://busa-cto-ai.github.io/fluffy/) plays nine captured question-and-answer trials and shows the corresponding retrieval traces. **Play interruption demo** replays the caller asking for a badge during a spoken office-hours reply. The original reply cuts off 244 ms after the correction onset marked by the runtime. To run the standalone copy locally, serve the [demo directory](demo/) and open `http://127.0.0.1:9039/`. [Interruption scorecard](results/guided-interruption.json)
 
 ```bash
 python3 -m http.server 9039 --bind 127.0.0.1 --directory experiments/phase_b/b4_retrieval/demo

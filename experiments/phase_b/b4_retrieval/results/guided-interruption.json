@@ -1,0 +1,34 @@
+{
+  "release": "b4-handbook-v1",
+  "protocol": "Chromium worklet, standard handbook, guided live capture. The same Kokoro caller recorded both questions. The replay mixes the captured PCM with browser playout and appends 0.5 seconds of silence.",
+  "input": {
+    "hours": {
+      "file": "data/guided/hours.wav",
+      "sha256": "85c5a770b1c73c86ec46516f4af17270bc72d005bbd2de3ea59ba1a6bc1456fa",
+      "fixture_start_sample": 0
+    },
+    "badge": {
+      "file": "data/guided/badge.wav",
+      "sha256": "dc391d82730be9508b6b8d4dfc78a1f3b9ccf162b60faabe11c05ab40337cce4",
+      "fixture_start_sample": 71040
+    }
+  },
+  "sample_rate_hz": 24000,
+  "first_reply_start_sample": 65280,
+  "correction": {
+    "old_epoch": 1,
+    "onset_sample": 74880,
+    "last_audible_sample": 80729,
+    "audible_overlap": true,
+    "stop_ms": 243.71
+  },
+  "replacement_reply_start_sample": 138240,
+  "playout_misses": 0,
+  "missing_mic_samples": 0,
+  "late_packets": 0,
+  "grounded_labels": [
+    "seven",
+    "east"
+  ],
+  "replay_sha256": "132ed61d586431e8b0cad09c269b3c75c2276bf52f03df039bce53c6c6a9dd1e"
+}

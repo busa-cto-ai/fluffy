@@ -16,7 +16,19 @@ nav { padding: .4rem 0 .85rem; border-bottom: 1px solid var(--rule); font-size: 
 a { color: var(--moss); text-underline-offset: .2em; }
 header { padding: 1.5rem 0 1.2rem; }
 header p, #facts, #empty-facts { color: var(--subdued); }
-header p { max-width: 58ch; margin: .5rem 0 0; }
+header p { max-width: 64ch; margin: .5rem 0 0; }
+.interrupt-button {
+  margin-top: .85rem;
+  border: 1px solid var(--moss);
+  border-radius: 7px;
+  padding: .5rem .75rem;
+  background: var(--moss);
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.interrupt-button:hover { background: #173d31; }
 .signature, .head-row { display: flex; align-items: center; gap: .55rem; }
 .signature { color: var(--moss); font-size: .86rem; font-weight: 700; }
 .soundmark { display: flex; gap: 2px; align-items: center; height: 21px; }
@@ -63,10 +75,22 @@ blockquote { margin: .65rem 0 0; padding: .7rem .85rem; background: #edf1e3; bor
 details { border-top: 1px solid var(--rule); padding-top: .65rem; font-size: .88rem; }
 summary { cursor: pointer; color: var(--moss); font-weight: 650; }
 #empty-facts { margin: .3rem 0 0; }
+.interruption { margin-bottom: 1rem; }
+.interruption > p { max-width: 78ch; margin: .5rem 0; }
+.cue-list { list-style: none; padding: 0; margin: 0; }
+.cue-list li { display: flex; gap: .65rem; padding: .42rem .55rem; border-radius: 4px; font-size: .9rem; }
+.cue-list time { flex: 0 0 4rem; color: var(--subdued); font-variant-numeric: tabular-nums; }
+.cue-list [aria-current="step"] { background: #edf1e3; color: var(--moss); font-weight: 650; }
+.system { margin-top: 1rem; }
+.system dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem 1.25rem; margin: .6rem 0; }
+.system dt { font-weight: 650; }
+.system dd { margin: .3rem 0 0; color: var(--subdued); font-size: .93rem; }
+.system > p { margin: .8rem 0 0; }
 .embedded nav, .embedded .signature, .embedded h1 { display: none; }
 .embedded main { padding-top: 0; }
 .embedded header { padding-top: .9rem; }
 @media (max-width: 670px) {
   main { width: min(100% - 1.5rem, 34rem); }
   .panels { grid-template-columns: 1fr; gap: .75rem; }
+  .system dl { grid-template-columns: 1fr; }
 }
